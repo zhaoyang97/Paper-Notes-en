@@ -17,7 +17,7 @@
 
 ## 🌐 Read Online
 
-**[https://en.papernotes.org/](https://en.papernotes.org/)**
+**[https://en.papernotes.org/](https://en.papernotes.org/)** · [Browse Top 100 by Topic](https://en.papernotes.org/topics/) ([LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/) · [Awesome Classic Deep Notes](https://awesome.papernotes.org/en/))
 
 ## 💬 Feedback
 We welcome feedback on the website and its content. If you would like us to add notes on your paper, remove or revise existing notes on your paper, or share any other comments or suggestions, please contact us in either of the following ways:
@@ -83,61 +83,61 @@ IJCAI also has a satellite event in Hengqin on August 15–17.
 
 | Folder | Area | Notes |
 |--------|------|------:|
-| `3d_vision/` | 🧊 3D Vision | 2,003 |
-| `ai_safety/` | 🛡️ AI Safety / Privacy | 637 |
-| `aigc_detection/` | 🔎 AIGC Detection | 97 |
-| `anomaly_detection/` | 🔍 Anomaly Detection | 17 |
-| `audio_speech/` | 🎵 Audio & Speech | 386 |
-| `autonomous_driving/` | 🚗 Autonomous Driving | 562 |
-| `causal_inference/` | 🔗 Causal Inference | 158 |
-| `code_intelligence/` | 💻 Code Intelligence | 199 |
-| `computational_biology/` | 🧬 Computational Biology | 395 |
-| `dialogue/` | 🗣️ Dialogue Systems | 75 |
-| `earth_science/` | 🌍 Earth Science | 21 |
-| `federated_learning/` | 🤝 Federated Learning | 19 |
-| `graph_learning/` | 🕸️ Graph Learning | 343 |
-| `hallucination/` | 👻 Hallucination Detection | 200 |
-| `human_understanding/` | 🧑 Human Understanding | 415 |
-| `image_generation/` | 🎨 Image Generation | 2,026 |
-| `image_restoration/` | 🖼️ Image Restoration | 364 |
-| `information_retrieval/` | 🔍 Information Retrieval / RAG | 336 |
-| `interpretability/` | 🔬 Interpretability | 591 |
-| `knowledge_editing/` | ✏️ Knowledge Editing | 67 |
-| `learning_theory/` | 📐 Learning Theory | 382 |
-| `llm_agent/` | 🦾 LLM Agent | 499 |
-| `llm_alignment/` | ⚖️ Alignment / RLHF | 347 |
-| `llm_efficiency/` | ⚡ LLM Efficiency | 353 |
-| `llm_evaluation/` | 📊 LLM Evaluation | 483 |
-| `llm_nlp/` | 💬 LLM (Other) | 745 |
-| `llm_pretraining/` | 📚 Pretraining | 286 |
-| `llm_reasoning/` | 💡 LLM Reasoning | 620 |
-| `llm_safety/` | 🔒 LLM Safety | 555 |
-| `medical_imaging/` | 🏥 Medical Imaging | 598 |
-| `medical_nlp/` | 🩺 Medical NLP | 136 |
-| `model_compression/` | 📦 Model Compression | 1,021 |
-| `multi_agent/` | 🤝 Multi-Agent | 174 |
-| `multilingual_mt/` | 🌐 Multilingual / Translation | 184 |
-| `multimodal_vlm/` | 🧩 Multimodal VLM | 1,437 |
-| `nlp_generation/` | ✍️ NLP Generation | 65 |
-| `nlp_understanding/` | 📖 NLP Understanding | 75 |
-| `object_detection/` | 🎯 Object Detection | 303 |
-| `optimization/` | 📐 Optimization & Theory | 563 |
-| `others/` | 📂 Others | 940 |
-| `physics/` | ⚛️ Physics & Scientific Computing | 206 |
-| `recommender/` | 🎁 Recommender Systems | 134 |
-| `reinforcement_learning/` | 🎮 Reinforcement Learning | 873 |
-| `remote_sensing/` | 🛰️ Remote Sensing | 131 |
-| `robotics/` | 🤖 Robotics & Embodied AI | 583 |
-| `scientific_computing/` | 🧮 Scientific Computing | 3 |
-| `segmentation/` | ✂️ Segmentation | 485 |
-| `self_supervised/` | 🔄 Self-Supervised Learning | 337 |
-| `signal_comm/` | 📡 Signal & Communications | 38 |
-| `social_computing/` | 👥 Social Computing | 150 |
-| `time_series/` | 📈 Time Series | 306 |
-| `video_generation/` | 🎬 Video Generation | 507 |
-| `video_understanding/` | 📹 Video Understanding | 505 |
-| `vlm_efficiency/` | ⚡ VLM Efficiency | 133 |
-| `vlm_reasoning/` | 🧠 VLM Reasoning | 416 |
+| `3d_vision/` | [🧊 3D Vision](https://en.papernotes.org/topics/3d_vision/) | 2,003 |
+| `ai_safety/` | [🛡️ AI Safety / Privacy](https://en.papernotes.org/topics/ai_safety/) | 637 |
+| `aigc_detection/` | [🔎 AIGC Detection](https://en.papernotes.org/topics/aigc_detection/) | 97 |
+| `anomaly_detection/` | [🔍 Anomaly Detection](https://en.papernotes.org/topics/anomaly_detection/) | 17 |
+| `audio_speech/` | [🎵 Audio & Speech](https://en.papernotes.org/topics/audio_speech/) | 386 |
+| `autonomous_driving/` | [🚗 Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/) | 562 |
+| `causal_inference/` | [🔗 Causal Inference](https://en.papernotes.org/topics/causal_inference/) | 158 |
+| `code_intelligence/` | [💻 Code Intelligence](https://en.papernotes.org/topics/code_intelligence/) | 199 |
+| `computational_biology/` | [🧬 Computational Biology](https://en.papernotes.org/topics/computational_biology/) | 395 |
+| `dialogue/` | [🗣️ Dialogue Systems](https://en.papernotes.org/topics/dialogue/) | 75 |
+| `earth_science/` | [🌍 Earth Science](https://en.papernotes.org/topics/earth_science/) | 21 |
+| `federated_learning/` | [🤝 Federated Learning](https://en.papernotes.org/topics/federated_learning/) | 19 |
+| `graph_learning/` | [🕸️ Graph Learning](https://en.papernotes.org/topics/graph_learning/) | 343 |
+| `hallucination/` | [👻 Hallucination Detection](https://en.papernotes.org/topics/hallucination/) | 200 |
+| `human_understanding/` | [🧑 Human Understanding](https://en.papernotes.org/topics/human_understanding/) | 415 |
+| `image_generation/` | [🎨 Image Generation](https://en.papernotes.org/topics/image_generation/) | 2,026 |
+| `image_restoration/` | [🖼️ Image Restoration](https://en.papernotes.org/topics/image_restoration/) | 364 |
+| `information_retrieval/` | [🔍 Information Retrieval / RAG](https://en.papernotes.org/topics/information_retrieval/) | 336 |
+| `interpretability/` | [🔬 Interpretability](https://en.papernotes.org/topics/interpretability/) | 591 |
+| `knowledge_editing/` | [✏️ Knowledge Editing](https://en.papernotes.org/topics/knowledge_editing/) | 67 |
+| `learning_theory/` | [📐 Learning Theory](https://en.papernotes.org/topics/learning_theory/) | 382 |
+| `llm_agent/` | [🦾 LLM Agent](https://en.papernotes.org/topics/llm_agent/) | 499 |
+| `llm_alignment/` | [⚖️ Alignment / RLHF](https://en.papernotes.org/topics/llm_alignment/) | 347 |
+| `llm_efficiency/` | [⚡ LLM Efficiency](https://en.papernotes.org/topics/llm_efficiency/) | 353 |
+| `llm_evaluation/` | [📊 LLM Evaluation](https://en.papernotes.org/topics/llm_evaluation/) | 483 |
+| `llm_nlp/` | [💬 LLM (Other)](https://en.papernotes.org/topics/llm_nlp/) | 745 |
+| `llm_pretraining/` | [📚 Pretraining](https://en.papernotes.org/topics/llm_pretraining/) | 286 |
+| `llm_reasoning/` | [💡 LLM Reasoning](https://en.papernotes.org/topics/llm_reasoning/) | 620 |
+| `llm_safety/` | [🔒 LLM Safety](https://en.papernotes.org/topics/llm_safety/) | 555 |
+| `medical_imaging/` | [🏥 Medical Imaging](https://en.papernotes.org/topics/medical_imaging/) | 598 |
+| `medical_nlp/` | [🩺 Medical NLP](https://en.papernotes.org/topics/medical_nlp/) | 136 |
+| `model_compression/` | [📦 Model Compression](https://en.papernotes.org/topics/model_compression/) | 1,021 |
+| `multi_agent/` | [🤝 Multi-Agent](https://en.papernotes.org/topics/llm_agent/) | 174 |
+| `multilingual_mt/` | [🌐 Multilingual / Translation](https://en.papernotes.org/topics/multilingual_mt/) | 184 |
+| `multimodal_vlm/` | [🧩 Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) | 1,437 |
+| `nlp_generation/` | [✍️ NLP Generation](https://en.papernotes.org/topics/nlp_generation/) | 65 |
+| `nlp_understanding/` | [📖 NLP Understanding](https://en.papernotes.org/topics/nlp_understanding/) | 75 |
+| `object_detection/` | [🎯 Object Detection](https://en.papernotes.org/topics/object_detection/) | 303 |
+| `optimization/` | [📐 Optimization & Theory](https://en.papernotes.org/topics/optimization/) | 563 |
+| `others/` | [📂 Others](https://en.papernotes.org/topics/others/) | 940 |
+| `physics/` | [⚛️ Physics & Scientific Computing](https://en.papernotes.org/topics/physics/) | 206 |
+| `recommender/` | [🎁 Recommender Systems](https://en.papernotes.org/topics/recommender/) | 134 |
+| `reinforcement_learning/` | [🎮 Reinforcement Learning](https://en.papernotes.org/topics/reinforcement_learning/) | 873 |
+| `remote_sensing/` | [🛰️ Remote Sensing](https://en.papernotes.org/topics/remote_sensing/) | 131 |
+| `robotics/` | [🤖 Robotics & Embodied AI](https://en.papernotes.org/topics/robotics/) | 583 |
+| `scientific_computing/` | [🧮 Scientific Computing](https://en.papernotes.org/topics/scientific_computing/) | 3 |
+| `segmentation/` | [✂️ Segmentation](https://en.papernotes.org/topics/segmentation/) | 485 |
+| `self_supervised/` | [🔄 Self-Supervised Learning](https://en.papernotes.org/topics/self_supervised/) | 337 |
+| `signal_comm/` | [📡 Signal & Communications](https://en.papernotes.org/topics/signal_comm/) | 38 |
+| `social_computing/` | [👥 Social Computing](https://en.papernotes.org/topics/social_computing/) | 150 |
+| `time_series/` | [📈 Time Series](https://en.papernotes.org/topics/time_series/) | 306 |
+| `video_generation/` | [🎬 Video Generation](https://en.papernotes.org/topics/video_generation/) | 507 |
+| `video_understanding/` | [📹 Video Understanding](https://en.papernotes.org/topics/video_understanding/) | 505 |
+| `vlm_efficiency/` | [⚡ VLM Efficiency](https://en.papernotes.org/topics/vlm_efficiency/) | 133 |
+| `vlm_reasoning/` | [🧠 VLM Reasoning](https://en.papernotes.org/topics/vlm_reasoning/) | 416 |
 
 ## 📂 Directory Structure
 

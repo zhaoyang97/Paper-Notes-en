@@ -10,7 +10,7 @@
 
 **Read a top-tier AI paper in 5 minutes — one repo to keep up with the latest AI progress.**
 
-- 📖 **23,000+** AI · LLM · NLP · CV top-venue paper notes
+- 📖 **33000+** AI · LLM · NLP · CV top-venue paper notes
 - 🏛️ Covers ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV and more
 - 🔬 Spans LLM Reasoning · VLM · Agent · RLHF · RAG · AIGC · Robotics and 55 research areas
 - 🔄 Continuously updated
@@ -62,12 +62,24 @@ We welcome feedback on the website and its content. If you would like us to add 
 
 ## 🗓️ Roadmap
 
-Notes for the following conferences will be added once their acceptance lists are announced. All dates are estimates, subject to official announcements.
-
 | Conference | Notification | List Released | Conference Dates |
 |------------|--------------|---------------|------------------|
-| ICLR 2027 | 2027-01 | 2027-01 | 2027-04 |
-| CVPR 2027 | 2027-02 | 2027-03 | 2027-06 |
+| [ICLR 2027](https://www.iclr.cc/Conferences/2027/Dates) | 2026-12-16 | TBA | 2027-04-26 |
+| [CVPR 2027](https://cvpr.thecvf.com/Conferences/2027/Dates) | 2027-02-25 | TBA | 2027-06-20 |
+| [ICML 2027](https://icml.cc/Conferences/2027/Dates) | 2027-05-03 | TBA | 2027-07-31 |
+| [ACL 2027](https://2027.aclweb.org/) | 2027-05-07 | TBA | 2027-08-17 |
+| [ICCV 2027](https://iccv.thecvf.com/Conferences/2027/Dates) | TBA | TBA | 2027-10-03 |
+| [EMNLP 2027](https://www.sigdat.org/) | TBA | TBA | TBA |
+| [NeurIPS 2027](https://neurips.cc/Conferences/FutureMeetings) | TBA | TBA | TBA (Europe) |
+
+<!--
+| [EACL 2027](https://2027.eacl.org/calls/papers/) | 2026-11-12 | TBA | 2027-03-09 |
+| [NAACL 2027](https://2027.naacl.org/calls/main_conference_papers/) | 2027-02-10 | TBA | 2027-06-01 |
+| [KDD 2027](https://kdd2027.kdd.org/) | Multiple cycles; see website | TBA | 2027-08-01 |
+| [IJCAI 2027](https://2027.ijcai.org/) | 2027-04-21 | TBA | 2027-08-07 |
+
+IJCAI also has a satellite event in Hengqin on August 15–17.
+-->
 
 ## 🔍 Research Areas
 

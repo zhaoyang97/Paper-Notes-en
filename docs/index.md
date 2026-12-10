@@ -1,6 +1,6 @@
 ---
 title: "AI Conference Paper Notes | 23000+ In-Depth Summaries"
-description: "23000+ AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas. Covers ACL, CVPR, ICLR, AAAI, NeurIPS, ICCV, ICML, ECCV across 11 venues and 55 research areas. Each note includes a TL;DR, motivation, method, experiments, highlights, and limitations."
+description: "23000+ AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas. Covers ACL, CVPR, ICLR, AAAI, NeurIPS, ICCV, ICML, ECCV across 12 venues and 55 research areas. Each note includes a TL;DR, motivation, method, experiments, highlights, and limitations."
 tags:
   - "AI paper notes"
   - "LLM"
@@ -25,8 +25,8 @@ hide:
 <p class="hero-subtitle">AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas.<br>Covers ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV<br>Continuously updated</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">23489</span><span class="stat-label">Notes</span></div>
-<div class="stat"><span class="stat-number">11</span><span class="stat-label">Conferences</span></div>
+<div class="stat"><span class="stat-number">23760</span><span class="stat-label">Notes</span></div>
+<div class="stat"><span class="stat-number">12</span><span class="stat-label">Conferences</span></div>
 <div class="stat"><span class="stat-number">55</span><span class="stat-label">Areas</span></div>
 </div>
 
@@ -35,6 +35,103 @@ hide:
 ---
 
 <div class="conf-grid" markdown>
+
+<div class="conf-card" markdown>
+
+### 🤖 [AAAI2027](AAAI2027/index.md)
+
+<div class="conf-count">271 notes · 46 areas</div>
+
+<div class="area-groups">
+<div class="area-group">
+<div class="area-group-label">LLM</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/llm_reasoning/">LLM Reasoning 4</a>
+<a class="area-tag" href="AAAI2027/llm_agent/">LLM Agent 13</a>
+<a class="area-tag" href="AAAI2027/llm_safety/">Safety 13</a>
+<a class="area-tag" href="AAAI2027/llm_evaluation/">LLM Evaluation 4</a>
+<a class="area-tag" href="AAAI2027/llm_efficiency/">LLM Efficiency 7</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">LLM Applications</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/nlp_generation/">Text Generation 2</a>
+<a class="area-tag" href="AAAI2027/dialogue/">Dialogue Systems 1</a>
+<a class="area-tag" href="AAAI2027/multilingual_mt/">Multilingual & Translation 1</a>
+<a class="area-tag" href="AAAI2027/information_retrieval/">Information Retrieval & RAG 10</a>
+<a class="area-tag" href="AAAI2027/code_intelligence/">Code Intelligence 4</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">Generation & Multimodal</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/image_generation/">Image Generation 9</a>
+<a class="area-tag" href="AAAI2027/video_generation/">Video Generation 5</a>
+<a class="area-tag" href="AAAI2027/multimodal_vlm/">Multimodal VLM 12</a>
+<a class="area-tag" href="AAAI2027/vlm_reasoning/">VLM Reasoning 7</a>
+<a class="area-tag" href="AAAI2027/vlm_efficiency/">VLM Efficiency 8</a>
+<a class="area-tag" href="AAAI2027/audio_speech/">Audio & Speech 10</a>
+<a class="area-tag" href="AAAI2027/aigc_detection/">AIGC Detection 3</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">Visual Perception</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/3d_reconstruction/">3D Reconstruction & Rendering 5</a>
+<a class="area-tag" href="AAAI2027/3d_generation/">3D Generation & Editing 2</a>
+<a class="area-tag" href="AAAI2027/3d_understanding/">3D Representation & Scene Understanding 5</a>
+<a class="area-tag" href="AAAI2027/localization_slam/">Geometric Matching & Localization 3</a>
+<a class="area-tag" href="AAAI2027/object_detection/">Object Detection 2</a>
+<a class="area-tag" href="AAAI2027/segmentation/">Segmentation 4</a>
+<a class="area-tag" href="AAAI2027/image_restoration/">Image Restoration 5</a>
+<a class="area-tag" href="AAAI2027/remote_sensing/">Remote Sensing 6</a>
+<a class="area-tag" href="AAAI2027/anomaly_detection/">Anomaly Detection 7</a>
+<a class="area-tag" href="AAAI2027/human_understanding/">Human Understanding 3</a>
+<a class="area-tag" href="AAAI2027/video_understanding/">Video Understanding 6</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">Decision & Embodied</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/autonomous_driving/">Autonomous Driving 3</a>
+<a class="area-tag" href="AAAI2027/robotics/">Robotics & Embodied AI 14</a>
+<a class="area-tag" href="AAAI2027/reinforcement_learning/">Reinforcement Learning 10</a>
+<a class="area-tag" href="AAAI2027/recommender/">Recommender Systems 6</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">Foundations & Theory</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/optimization/">Optimization & Theory 18</a>
+<a class="area-tag" href="AAAI2027/learning_theory/">Learning Theory 5</a>
+<a class="area-tag" href="AAAI2027/causal_inference/">Causal Inference 1</a>
+<a class="area-tag" href="AAAI2027/interpretability/">Interpretability 4</a>
+<a class="area-tag" href="AAAI2027/model_compression/">Model Compression 10</a>
+<a class="area-tag" href="AAAI2027/graph_learning/">Graph Learning 6</a>
+<a class="area-tag" href="AAAI2027/federated_learning/">Federated Learning 2</a>
+<a class="area-tag" href="AAAI2027/time_series/">Time Series 11</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">Science & Cross-Disciplinary</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/medical_imaging/">Medical Imaging 5</a>
+<a class="area-tag" href="AAAI2027/medical_nlp/">Medical LLM 1</a>
+<a class="area-tag" href="AAAI2027/computational_biology/">Computational Biology 5</a>
+<a class="area-tag" href="AAAI2027/physics/">Physics & Scientific Computing 4</a>
+<a class="area-tag" href="AAAI2027/social_computing/">Social Computing 1</a>
+</div>
+</div>
+<div class="area-group">
+<div class="area-group-label">Others</div>
+<div class="area-tags">
+<a class="area-tag" href="AAAI2027/others/">Others 4</a>
+</div>
+</div>
+</div>
+
+</div>
 
 <div class="conf-card" markdown>
 

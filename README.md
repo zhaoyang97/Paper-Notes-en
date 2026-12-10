@@ -44,6 +44,10 @@ We welcome feedback on the website and its content. If you would like us to add 
 
 | Conference | Notes | Full Paper List |
 |------------|------:|:----------------|
+| [AAAI 2027](https://en.papernotes.org/AAAI2027/) | 269 | [AAAI2027-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/AAAI2027-Papers.md) |
+| [NeurIPS 2026](https://en.papernotes.org/NeurIPS2026/) | 4,476 | [NeurIPS2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/NeurIPS2026-Papers.md) |
+| [EMNLP 2026](https://en.papernotes.org/EMNLP2026/) | 2,031 | [EMNLP2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/EMNLP2026-Papers.md) |
+| [ECCV 2026](https://en.papernotes.org/ECCV2026/) | 2,836 | [ECCV2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ECCV2026-Papers.md) |
 | [ICLR 2026](https://en.papernotes.org/ICLR2026/) | 5,327 | [ICLR2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ICLR2026-Papers.md) |
 | [CVPR 2026](https://en.papernotes.org/CVPR2026/) | 4,066 | [CVPR2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/CVPR2026-Papers.md) |
 | [NeurIPS 2025](https://en.papernotes.org/NeurIPS2025/) | 2,530 | [NeurIPS2025-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/NeurIPS2025-Papers.md) |
@@ -62,10 +66,6 @@ Notes for the following conferences will be added once their acceptance lists ar
 
 | Conference | Notification | List Released | Conference Dates |
 |------------|--------------|---------------|------------------|
-| ECCV 2026 | 2026-06 | 2026-07 | 2026-09 |
-| NeurIPS 2026 | 2026-09 | 2026-09 | 2026-12 |
-| EMNLP 2026 | 2026-08 | 2026-10 | 2026-10 |
-| AAAI 2027 | 2026-11 | 2026-12 | 2027-01 |
 | ICLR 2027 | 2027-01 | 2027-01 | 2027-04 |
 | CVPR 2027 | 2027-02 | 2027-03 | 2027-06 |
 

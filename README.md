@@ -27,6 +27,19 @@ We welcome feedback on the website and its content. If you would like us to add 
 - [Open an issue](https://github.com/zhaoyang97/Paper-Notes-en/issues/new)
 - Email [contact@papernotes.org](mailto:contact@papernotes.org)
 
+## 🎉 Releases
+
+- **v1.9.0** (2026-12-12): Added AAAI 2027 paper notes
+- **v1.8.0** (2026-11-21): Added EMNLP 2026 paper notes
+- **v1.7.0** (2026-10-10): Added NeurIPS 2026 paper notes
+- **v1.6.0** (2026-09-19): Added more ECCV 2026 paper notes; improved paper ordering
+- **v1.5.0** (2026-07-11): Added ECCV 2026 paper notes
+- **v1.4.0** (2026-06-20): Completed notes for all approximately 5,000 ICLR 2026 papers
+- **v1.3.0** (2026-06-13): Completed notes for all approximately 4,000 CVPR 2026 papers
+- **v1.2.0** (2026-05-23): Added ICML 2026 paper notes
+- **v1.1.0** (2026-04-25): Added ACL 2026 paper notes
+- **v1.0.0** (2026-04-18): First official release, with 13,000+ paper notes covering nine conferences: CVPR 2026, ICLR 2026, AAAI 2026, NeurIPS 2025, ICCV 2025, ACL 2025, ICML 2025, CVPR 2025, and ECCV 2024
+
 ## 📊 Conference Coverage
 
 | Conference | Notes | Full Paper List |

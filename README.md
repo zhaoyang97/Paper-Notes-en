@@ -19,6 +19,8 @@
 
 ## 🌐 Read Online
 
+- **GitHub reading collection**: [NeurIPS 2026 · 948 highly cited paper notes](docs/NeurIPS2026/)
+
 - **Website**: [https://en.papernotes.org/](https://en.papernotes.org/)
 - **Cross-Venue Top 100 by Topic**: [https://en.papernotes.org/topics/](https://en.papernotes.org/topics/) (Featured: [LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/))
 

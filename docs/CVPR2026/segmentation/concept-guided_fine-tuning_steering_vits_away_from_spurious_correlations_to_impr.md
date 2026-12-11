@@ -97,7 +97,7 @@ This directly incorporates "looking at the right place" into the differentiable 
 
 ## Key Experimental Results
 
-### Background
+### Experimental Setup
 
 - **In-distribution**: ImageNet-1K validation set.
 - **OOD Benchmarks** (5): ImageNet-A (Natural adversarial examples), ObjectNet (New viewpoints/backgrounds), ImageNet-R (Artistic rendering styles), ImageNet-Sketch (Sketches), SI-Score (Synthetic shape/texture control).

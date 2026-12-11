@@ -117,7 +117,7 @@ Two other graphical ablation studies are shown (Figure 3): (a) Replacing the LVL
 - **Visual info is the bottleneck**: Substituting the LVLM in the reward component with a text-only LLM results in a sharp performance drop, especially on tasks heavily reliant on charts and geometry (like MathVision / CharXiv), proving that the self-reward mechanism truly utilizes visual conditions rather than just acting as a placeholder.
 - **Multimodal test-time scaling law holds**: As the number of sample steps / MCTS iterations increases, VReST-Vote consistently outperforms CoT-Vote, Best-of-N, and ToT across all settings, and the lead widens with more iterations. This shows it can efficiently use extra compute to iterate and refine reasoning chains continuously.
 
-<h2>Highlights & Insights</h2>
+## Highlights & Insights
 
 - **"First token Yes probability" as reward**: Without training a reward model or introducing external models, directly using the probability of the LVLM answering "Yes" to "Is this sub-problem useful? / Is the answer correct?" as a continuous reward signal. This preserves fair comparisons with baselines while naturally conditioning the reward on the image. This trick can be transferred to any multimodal search scenario requiring training-free scoring.
 - **Geometric mean instead of arithmetic mean**: $R = \sqrt{R_1 R_2}$ ensures that chains with "useful sub-problems but wrong answers" (or vice versa) do not receive high scores, which pushes the model to find paths that are both correct in direction and output, acting as a small yet elegant design.

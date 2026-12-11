@@ -185,9 +185,7 @@ GoRA ($r^{\text{ref}}=128$) **surpasses full fine-tuning** on GSM8k and HumanEva
 
 ## Core Problem
 
-## Method
 
-## Key Experimental Results
 
 ## Highlights & Insights
 

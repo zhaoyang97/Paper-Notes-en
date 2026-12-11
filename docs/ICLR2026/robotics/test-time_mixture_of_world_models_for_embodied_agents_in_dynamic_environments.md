@@ -7,7 +7,7 @@ tags:
   - ICLR 2026
   - Robotics & Embodied AI
 date: 2026-05-08
-content_hash: b82d7dbe8cd72844
+content_hash: 712dfdd1f75cafd2
 ---
 # Test-Time Mixture of World Models for Embodied Agents in Dynamic Environments
 
@@ -23,21 +23,23 @@ This paper extends the static routing of MoE to **test-time trainable routing**�
 
 ---
 
+## TL;DR
+
+TMoW lets an embodied agent recombine existing world models from its observations and instructions, updating only routing prototypes in related domains and fine-tuning a new expert from a few demonstrations in unfamiliar domains; its mean zero-shot success rate across three simulation benchmarks was 27.21 percentage points above the strongest baseline.
+
 ## Background & Motivation
 
-Embodied agents based on language models are rapidly being deployed in homes, factories, and virtual environments. Existing representative solutions include Code as Policies, Language to Rewards, LLM + domain models (SayCanPay), and In-Context Learning (LLM-Planner). However, these methods face a **Key Challenge**:
+The objects, layouts, and tasks an embodied agent encounters can change after deployment; the planning rules learned during training do not update on their own. Full retraining requires data and compute, while supplying more demonstrations to an in-context method such as LLM-Planner increases inference context. A conventional mixture of experts already separates knowledge into modules, but a router fixed after training may not know how to recombine that knowledge for a new scene.
 
-> Real-world deployment environments vary continuously in time and space, yet the capabilities of agents are frozen after training. The only ways to adapt to new domains are full retraining (costly in computation and data) or in-context learning (leading to context window bloat during inference).
-
-Although MoE architectures achieve structural modularity through expert modules, their routing functions are fixed after training, preventing the reconfiguration of expert combinations after deployment. The **Core Idea** of TMoW is to **make the routing function updatable at test time**—not by changing the expert weights themselves, but by changing "who is selected and in what proportion they are mixed."
-
----
+TMoW distinguishes two problems. If the agent has the relevant knowledge but is **combining it poorly**, update the prototypes used for scene matching and leave the existing experts frozen. If the experts **lack knowledge the new domain requires**, initialize a new adapter from a mixture of related experts and fine-tune it on a few demonstrations.
 
 ## Method
 
 ### Overall Architecture
 
-TMoW attaches $N$ domain adapters $\{m_j\}_{j=1}^N$ to a base model $M$ in the form of LoRA, where each adapter serves as a world model (state transition + policy) for a specific domain. For every frame of structured observation and instruction, an MPNN graph processor extracts **multi-granularity prototypes** layer-by-layer. At each layer, routing scores are calculated based on the similarity between the prototypes and current embeddings to select a top-K weighted mixture of experts—this is the TMoW "router." Unlike traditional MoE, this routing is not frozen; it follows two update paths depending on the familiarity of the domain: for OOD but related similar domains, it performs **online prototype refinement** to combine new expert ratios; for entirely unseen new domains, it use routing weights to **distill and mix** a brand-new expert into the system. These three mechanisms cover the entire adaptation spectrum from "in-distribution changes → OOD similar domains → entirely new domains" without ever modifying the expert weights or requiring retraining.
+The base model $M$ carries $N$ domain-specific LoRA adapters $\{m_j\}_{j=1}^N$, each modeling state transitions and policies in one domain. Given a structured observation graph and an instruction, an MPNN encodes the current scene; the router compares each layer’s embedding with the stored domain prototypes. **Multi-granularity prototype routing** selects the top-K experts per layer and combines them using normalized similarities.
+
+For familiar environments, the mixture can be used directly for planning. For a related but unseen domain, **test-time prototype refinement** updates the matching prototypes without changing the existing experts. For an unfamiliar domain with a few demonstrations available, **distillation mixture enhancement** trains a new adapter and registers its prototype with the router. The method avoids training from scratch or retraining the whole system, not all training in every setting.
 
 ```mermaid
 %%{init: {'flowchart': {'rankSpacing': 24, 'nodeSpacing': 28, 'padding': 6, 'wrappingWidth': 400}}}%%

@@ -7,15 +7,20 @@ tags:
   - ACL 2025
   - Others
 date: 2026-05-08
-content_hash: 2b3ef51764ab9c20
+content_hash: 4388fefd55cf793d
 ---
 # Intuitive Fine-Tuning: Towards Simplifying Alignment into a Single Process
+
+**Paper**: [ACL Anthology](https://aclanthology.org/2025.acl-long.6/)
 
 | Conference | Area | Keywords |
 |------|------|--------|
 | ACL 2025 | Other / Alignment & Fine-tuning | LLM Alignment, SFT, Preference Optimization, MDP, Residual Connection, Unified Framework |
 
-> **TL;DR**: By unifying SFT and Preference Optimization (PO) under an MDP framework, this paper reveals that SFT is merely a special case of PO. It proposes Intuitive Fine-Tuning (IFT), which leverages temporal residual connections to merge the data efficiency of SFT with the alignment performance of PO, achieving results close to or exceeding SFT+PO using only positive samples and a single-policy model.
+## TL;DR
+
+By unifying SFT and Preference Optimization (PO) under an MDP framework, this paper reveals that SFT is merely a special case of PO. It proposes Intuitive Fine-Tuning (IFT), which leverages temporal residual connections to merge the data efficiency of SFT with the alignment performance of PO, achieving results close to or exceeding SFT+PO using only positive samples and a single-policy model.
+
 
 ## Background & Motivation
 
@@ -33,10 +38,16 @@ content_hash: 2b3ef51764ab9c20
 
 ### Overall Architecture
 
-IFT consists of three steps:
-1. **One-step Forward Inference**: For each ground truth prefix, the current model predicts the next token to obtain the model's preference.
-2. **Intuitive Preference Estimation**: Blend the embedding of the model-predicted token with the embedding of the ground truth token weighted by $\lambda$, constructing a prior state closer to the model's distribution.
-3. **Dynamic Relation Propagation**: Reconstruct the loss function via cumulative summation, allowing the gradient of the current token to be influenced by the accuracy of future tokens.
+IFT starts with ordinary positive SFT examples rather than collecting an additional preferred/dispreferred response pair. The model predicts one step from each reference prefix, and a **temporal residual connection** mixes that prediction into the state used for the next training step. **Dynamic relation propagation** then includes transitions from that position through the end of the response, so the learning signal is not limited to the immediately following token.
+
+```mermaid
+%%{init: {'flowchart': {'rankSpacing': 24, 'nodeSpacing': 28, 'padding': 6, 'wrappingWidth': 400}}}%%
+flowchart TD
+    A["Positive examples and reference prefixes"] --> B["One-step prediction from current model"]
+    B --> C["Temporal residual connection<br/>Mix predicted and reference states"]
+    C --> D["Dynamic relation propagation<br/>Accumulate later transition losses"]
+    D --> E["Update a single policy model"]
+```
 
 ### Key Designs
 

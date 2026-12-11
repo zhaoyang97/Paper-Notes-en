@@ -145,7 +145,6 @@ This work primarily concerns a dataset and evaluation pipeline; it does not invo
 - Writing Quality: ⭐⭐⭐⭐ The pipeline description is clear and the tables are information-dense.
 - Value: ⭐⭐⭐⭐⭐ Provides the SWE agent community with both the large-scale training data and the trustworthy evaluation framework it urgently needs.
 
-## Key Experimental Results
 
 <!-- RELATED:START -->
 

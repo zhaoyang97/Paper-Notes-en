@@ -9,7 +9,7 @@ tags:
   - "Social media public opinion"
   - "bilingual polling"
 date: 2026-05-08
-content_hash: 57ab0fa7e5d84477
+content_hash: 92023434a9155cf1
 ---
 
 # MindVote: When AI Meets the Wild West of Social Media Opinion
@@ -21,54 +21,34 @@ content_hash: 57ab0fa7e5d84477
 **Keywords**: Opinion prediction, social media, LLM benchmark, cultural bias, context dependency
 
 ## TL;DR
-This paper introduces MindVote — the first LLM opinion prediction benchmark grounded in real social media poll data, comprising 3,918 naturally occurring polls (across 23 topics) collected from Reddit and Weibo, enriched with platform- and topic-level context. Evaluation of 15 LLMs reveals: the best model (o3-medium) achieves a 1-Wasserstein score of only 0.892 versus an upper bound of 0.972; survey-specialized fine-tuned models underperform general-purpose models (the "survey specialization trap"); and models exhibit strong cultural alignment — Western models excel on Reddit while Chinese models excel on Weibo.
+
+MindVote uses 3,918 real Reddit and Weibo polls across 23 topics to test whether 15 large language models can predict vote shares given platform and topic context; survey-tuned models trail general-purpose models, and performance varies by platform.
 
 ## Background & Motivation
 
-### State of the Field
+Using a language model to predict public opinion first requires specifying whose opinions it should predict. Structured questionnaires standardize questions and options, but usually omit community norms, surrounding discussions, and the news relevant to a social media poll. Preferences learned from surveys may therefore transfer poorly to the discussions and polls that users initiate on a platform.
 
-**Background**: LLMs are increasingly used as scalable substitutes for surveys — predicting public opinion distributions before costly surveys are deployed. However, existing evaluations are based on traditional structured questionnaires.
-
-### Limitations of Prior Work
-
-**Limitations of Prior Work**: Traditional surveys lack the contextual signals inherent to social media (platform norms, community discourse, cultural factors).
-
-### Root Cause
-
-**Key Challenge**: Survey data is decoupled from real social discussions — questionnaires strip away the social environment in which opinions are actually formed.
-
-### Proposed Direction
-
-**Proposed Direction**: Existing benchmarks are topically narrow, culturally homogeneous, and lack contextual metadata.
-
-**Key Challenge**: LLMs are deployed in social media settings in practice, yet are evaluated on structured surveys that differ fundamentally in style from social media content.
-
-**Goal**: Construct an opinion prediction benchmark grounded in real social media discussions.
-
-**Key Insight**: Collect authentic poll data (not artificially constructed) from Reddit and Weibo, accompanied by platform- and topic-level context.
-
-**Core Idea**: Real social polls + dual-platform cross-cultural design + rich contextual metadata = ecologically valid opinion evaluation.
+MindVote replaces constructed questionnaire items with polls posted by users and retains platform and topic information that helps situate each question. **Core Idea: Predict the actual vote distribution on a particular social platform, then test which contextual information closes the gap between predicted and observed votes.** Vote shares describe the users who participated, not the population at large.
 
 ## Method
 
 ### Overall Architecture
-Collect 3,918 naturally occurring polls from Reddit/Weibo → filter across 23 topics via whitelist → annotate platform context (user demographics, technical orientation) and topic context (current news, industry data) → zero-shot evaluation of 15 LLMs.
+
+Each item comes from an existing poll. The model sees the question, its options, and the corresponding context, then predicts the support for each option in a zero-shot setting. The benchmark compares those predictions with recorded vote shares and uses context ablations to separate the contributions of platform and topic information.
 
 ### Key Designs
 
-1. **Dual-Platform Cross-Cultural Design**:
+**1. Two-platform sampling: Test the same prediction task in different communities**
 
-    - Function: Covers distinct community norms and cultures across the Western and Chinese spheres.
-    - Reddit (English/Western users) and Weibo (Chinese/Chinese users), with translation augmentation (BLEU > 35).
-    - Design Motivation: Enables direct comparison of model performance on the same topics across different cultural contexts.
+The benchmark draws on English-language Reddit and Chinese-language Weibo. Topic filtering yields 3,918 naturally occurring polls spanning 23 topics. The two-platform design lets researchers compare performance across communities, but because platform, language, and voting population vary together, cross-platform differences cannot be attributed to culture alone.
 
-2. **Structured Context Annotation**:
+**2. Two levels of context: Test community and topic information separately**
 
-    - Function: Provides each poll with context that influences opinion formation.
-    - Includes platform context + topic context.
-    - Ablation finding: Removing all context degrades performance by 5.91% — context is a critical signal.
+Platform context describes the user community and its discussion tendencies; topic context provides relevant news or industry information. Supplying or removing these separately, as well as together, tests whether the model benefits from knowing more about the voters or from knowing more about the issue.
 
-3. **Four-Metric Evaluation**: 1-Wasserstein / KL divergence / Spearman correlation / Accuracy.
+**3. Distribution-level evaluation: Measure more than whether the top option is correct**
+
+Fifteen models are evaluated on the same zero-shot task. A 1-Wasserstein-based score and KL divergence compare distributions, Spearman correlation captures agreement in option rankings, and accuracy provides a complementary measure. A model can identify the winning option while overstating its support or misranking the remaining choices; accuracy alone does not distinguish those errors.
 
 ## Key Experimental Results
 
@@ -117,19 +97,6 @@ Collect 3,918 naturally occurring polls from Reddit/Weibo → filter across 23 t
 
 **Area**: NLP Understanding / Opinion Analysis
 **Keywords**: Social media public opinion, bilingual polling, LLM evaluation
-
-## Additional Summary
-MindVote is a bilingual benchmark (3,918 naturally occurring Reddit/Weibo polls × 23 topics) for evaluating the opinion prediction capabilities of 15 LLMs. A key finding is that survey-specialized fine-tuned models underperform general-purpose models (the "specialization trap").
-
-## Method
-
-### Key Designs
-1. **3,918 naturally occurring polls** (bilingual)
-2. **Evaluation of 15 LLMs**
-3. **Multi-metric evaluation**: Wasserstein / KL divergence / rank correlation
-
-## Highlights & Insights
-- **Specialization Trap**: Survey fine-tuned models < general-purpose models — a counterintuitive and important finding.
 
 <!-- RELATED:START -->
 

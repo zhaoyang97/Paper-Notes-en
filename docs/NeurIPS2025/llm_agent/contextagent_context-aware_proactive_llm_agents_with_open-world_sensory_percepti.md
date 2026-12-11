@@ -121,7 +121,6 @@ With Qwen2.5-7B as the backbone, ContextAgent achieves 0.894 Acc-P, 0.645 F1, an
 - **Writing Quality**: ⭐⭐⭐⭐ Problem formulation is clear, experimental organization is systematic, and the appendix provides sufficient detail.
 - **Value**: ⭐⭐⭐⭐ Opens a new direction of "perception-augmented proactive agents," and the benchmark will facilitate follow-up research, though practical deployment remains distant.
 
-## Key Experimental Results
 
 <!-- RELATED:START -->
 

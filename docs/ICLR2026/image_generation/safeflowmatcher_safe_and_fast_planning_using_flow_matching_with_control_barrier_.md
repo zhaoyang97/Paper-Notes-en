@@ -77,7 +77,7 @@ The barrier certificate constitutes a set of inequality constraints. In implemen
 
 ## Key Experimental Results
 
-### Background
+### Experimental Setup
 
 - Maze Navigation (Maze2D)
 - Motion Control (Locomotion)

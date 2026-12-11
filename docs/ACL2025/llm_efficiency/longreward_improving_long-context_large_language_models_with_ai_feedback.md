@@ -9,7 +9,7 @@ tags:
   - AI Feedback
   - DPO
 date: 2026-05-08
-content_hash: 228e77ba4f3b7bcc
+content_hash: 0048404fffa0b795
 ---
 # LongReward: Improving Long-context Large Language Models with AI Feedback
 
@@ -19,96 +19,56 @@ content_hash: 228e77ba4f3b7bcc
 **Area**: LLM Efficiency  
 **Keywords**: Long-context Alignment, AI Feedback, DPO, Hallucination Mitigation, Long-document QA
 
+## TL;DR
+
+LongReward uses an off-the-shelf language model to score long-context answers for helpfulness, logicality, faithfulness, and completeness, then pairs the highest- and lowest-scoring answers for DPO, outperforming supervised fine-tuning alone on long-context evaluations for both base models.
+
 ## Background & Motivation
 
-The engineering capabilities of long-context models have improved rapidly over the past two years, making 128k or even longer windows no longer scarce. However, "being able to read long context" and "understanding long context" are two entirely different matters.
-The authors point out that the post-training phase of many long-context models heavily relies on automatically synthesized QA data. While affordable, this step inevitably introduces quality issues into the models.
-These deficiencies can still be masked by templated responses in short-context scenarios, but they are directly exposed as omissions, hallucinations, logical fragmentation, and irrelevant answers in long-document QA and summarization.
-Existing RLHF or RLAIF frameworks have proven that reward learning is effective for short contexts, but the long-context counterpart has long lacked a viable reward signal.
-Annotating long-context preferences with human annotators is excessively expensive, as reviewing a single long-context response is comparable to a complete reading task itself.
-Traditional short-context reward models have context windows that are too short to consume the entire source document, making it impossible to determine whether a response, though fluent, is genuinely supported by the context.
-Consequently, the authors deconstruct the problem into two levels.
-The first level is reward design: how to enable an off-the-shelf LLM to provide reliable evaluations in long-context scenarios.
-The second level is training implementation: how to convert these evaluations into trainable preference pairs to truly enhance long-context models.
-The core observation of this paper is that the quality of long-context responses is not a single scalar value, but is instead determined by at least four relatively independent dimensions.
-Helpfulness focuses on whether the response directly addresses the query.
-Logicality examines whether the reasoning chain contains self-contradictions.
-Faithfulness verifies whether the facts in the response are supported by the context.
-Completeness assesses whether crucial information is omitted, especially information nested in the middle or end of long texts.
-Collectively, these four dimensions closely approximate authentic user subjective evaluations of long-text responses.
-From a motivational standpoint, this paper does not aim to train a new long-context reward model from scratch. Instead, it builds a reliable evaluation pipeline using an existing strong model and integrates it into offline RL frameworks like DPO.
-The value of this approach lies in its lower barrier to entry, faster implementation, and better alignment with the rapidly evolving state of long-context data.
+A context window can extend to 128k tokens without guaranteeing that an answer uses the right evidence. Long-document QA and summarization expose flaws that are hard to filter from synthetic training data: a response can sound fluent while missing the question, contradicting itself, introducing unsupported claims, or overlooking facts spread across sections.
+
+Human preference annotation is expensive because a reviewer must read the source and compare multiple answers. A short-context reward model, meanwhile, may not even see the evidence it needs. Instead of training a new long-context judge, LongReward separates four questions: Does the answer address the request? Is its reasoning consistent? Is it supported by the source? Does it cover the information the question calls for? The first two can be judged from the question and answer; the last two require organizing evidence first.
 
 ## Method
 
-The overall workflow of LongReward can be summarized as "multi-dimensional scoring, preference pair construction from scores, and long-context DPO".
-The input consists of a long-context prompt (typically composed of a long document context and a user query) along with a candidate response.
-The output comprises 0-10 scores across the four dimensions, and their average serves as the final reward.
-Instead of forcing a single prompt template to resolve all aspects, the authors design distinct evaluation pipelines for different dimensions, which is the most critical engineering design of this work.
+### Overall Architecture
 
-The first component is helpfulness scoring.
-Helpfulness primarily relies on the query and the response, essentially assessing whether the response is relevant, satisfactory, and informative.
-Since the authors allocate truthfulness specifically to faithfulness, helpfulness evaluation does not strictly depend on the original long context.
-The specific practice is to provide the judge model with scoring principles, few-shot examples, and CoT prompts, instructing it to analyze before scoring.
-The advantage of this approach is extracting "long-context content retrieval" from helpfulness, preventing excessive computational overhead during evaluation.
+Given a long document and a question, LongReward samples several answers from a supervised fine-tuned (SFT) model. An off-the-shelf language model scores them along four dimensions. Helpfulness and logicality check the answer directly; faithfulness retrieves evidence for each factual claim; completeness starts from the source to identify points an answer should cover. The four scores are each on a 0–10 scale and are averaged equally. For a given question, the highest- and lowest-scoring answers form the positive and negative examples for preference training.
 
-The second component is logicality scoring.
-The authors observe that a common type of error in long-context models is not factual inaccuracy, but inconsistency in reasoning.
-For example, a model might draw a conclusion in the beginning but contradict it in a later paragraph, or commit an intermediate calculation error while arriving at a seemingly correct conclusion.
-Logicality also primarily depends on the query and response, and thus also employs a direct scoring strategy via few-shot learning and CoT.
-Unlike helpfulness, the logicality prompt explicitly demands that the judge locate logical errors before outputting a score.
-This effectively transforms "fault-finding" into a pre-requisite for scoring, reducing the risk of the model assigning high scores solely based on language fluency.
+```mermaid
+%%{init: {'flowchart': {'rankSpacing': 24, 'nodeSpacing': 28, 'padding': 6, 'wrappingWidth': 400}}}%%
+flowchart TD
+    A["Long document and question"] --> B["Sample 10 SFT answers"]
+    B --> C["Direct scoring<br/>Helpfulness and logicality"]
+    B --> D["Evidence verification<br/>Faithfulness"]
+    B --> E["Chunked coverage assessment<br/>Completeness"]
+    C --> F["Average scores and form pairs"]
+    D --> F
+    E --> F
+    F --> G["DPO + cross-entropy on winners"]
+```
 
-The third component is faithfulness scoring.
-This is the most technically sophisticated part of LongReward, as it must explicitly verify that the response is derived from the context.
-The authors adapt the break-and-check approach of FactScore, making three key modifications for long-context scenarios.
-First, instead of breaking the response down into atomic facts, it decomposes it into sentence-level factual statements, which yields more robust retrieval recall and reduces the number of verifications required for extremely long responses.
-Second, functional sentences (e.g., "Here are several reasons below") that do not carry factual claims are filtered out.
-Third, each statement is not evaluated on a binary basis, but rather graded on a three-tier system: full support, partial support, and no support, corresponding to values of 1, 0.5, and 0.
-Finally, the faithfulness score is aggregated as $10 \cdot \sum_i a_i / n$, where $a_i$ represents the support level of each statement.
-To find evidence for each statement, the system uses the statement as a query to retrieve the top-5 128-token segments from the original context, and then tasks the judge with assessing the level of support.
-This step transforms "reading the entire long text to verify a sentence" into "local evidence verification", keeping costs highly manageable.
+### Key Designs
 
-The fourth component is completeness scoring.
-Completeness does not evaluate whether the response contains nonsense, but rather whether it misses key points.
-The authors emphasize that long-context models often forget information located in the middle; hence, feeding the entire long context along with the response directly to a judge might cause the judge itself to overlook details.
-LongReward adopts a divide-and-conquer strategy.
-It first partitions the original context into coarse-grained blocks of 4096 tokens.
-Then, it instructs the judge to extract query-relevant information from each block.
-Next, it aggregates the extracted information from all blocks and tasks the judge with evaluating whether the response covers these key points.
-The essence of this design is to perform "information summarization" first, followed by "coverage assessment," thereby preventing the evaluation model from suffering from position bias on ultra-long inputs.
+**1. Direct scoring: check whether the answer is useful and internally consistent**
 
-Following the four-dimensional scoring, the final reward is the average of the four scores.
-Rather than manually tuning the weights of different dimensions, the authors apply equal weighting by default.
-This reflects the paper's stance: usefulness, logic, truthfulness, and completeness are all indispensable, and establishing a working pipeline with a balanced objective is more critical than elaborate fine-tuning of weights at this stage.
+Helpfulness and logicality rely mainly on the question and answer, so the judge need not reread the entire document. Each rubric uses scoring criteria, few-shot examples, and prompts to analyze before assigning a score. Helpfulness asks whether the answer meets the user's needs and supplies enough detail; logicality first looks for conflicting conclusions, gaps in reasoning, or calculation errors. Checking claims against the document is left to faithfulness, so fluent wording does not substitute for evidence.
 
-After obtaining the rewards, the authors construct long-context preference data.
-For each long-context prompt, 10 candidate responses are first sampled from the SFT model utilizing a temperature of 1.0.
-LongReward is then executed for each of the 10 candidates.
-The response with the highest score is designated as the winning response, while the lowest is marked as the losing response.
-This effectively converts "score supervision" into the pairwise preferences required by DPO.
+**2. Evidence verification: trace each factual statement to its source**
 
-During the training phase, DPO is deployed, but the authors do not rely solely on the standard DPO loss.
-To stabilize training, they incorporate a cross-entropy regularization term on the winning response.
-The total loss is calculated as $\mathcal{L}_{merge} = \mathcal{L}_{DPO} + \lambda \mathcal{L}_{CE}$.
-The intuition here is clear: while DPO widens the relative probability gap between good and bad responses, an excessively strong DPO constraint may impair the stability of language modeling; the CE regularization helps prevent the model from drifting too far from its original generation distribution.
+This component adapts FactScore's break-and-check approach. It splits the answer into sentence-level factual statements and filters out transitions such as “Here are several reasons,” which make no factual claim. For each statement it retrieves the five most relevant 128-token passages and asks the judge to assign full, partial, or no support, worth 1, 0.5, or 0 respectively. For $n$ statements with support scores $a_i$, faithfulness is $10 \cdot \sum_i a_i / n$. Sentence-level units give retrieval more context and require fewer checks than verifying individual atomic facts.
 
-Methodologically, the crux of LongReward is not simply "creating yet another judge prompt," but rather decomposing long-context scoring into actionable, locally verifiable sub-problems.
-This enables an off-the-shelf LLM to provide robust rewards along a structured workflow rather than relying on intuition to assign a single overall score for long-document tasks.
+**3. Chunked coverage assessment: look to the document for what is missing**
 
-| Dimension | Input Dependency | Core Mechanism | Main Problem Solved |
-|------|----------|----------|----------------|
-| Helpfulness | query + response | few-shot + CoT direct scoring | Addresses user needs |
-| Logicality | query + response | Identify logical errors before scoring | Contradictions and reasoning gaps |
-| Faithfulness | response + retrieved segments | Sentence splitting, retrieval, three-tier support determination | Hallucinations and factual distortion |
-| Completeness | query + chunked context + response | Chunk-wise key info extraction followed by coverage assessment | Omissions of critical long-text information |
+An answer can be faithful and still omit half of what matters. The completeness judge first extracts question-relevant evidence from each 4,096-token chunk of the source. It then uses the aggregated evidence to check whether the candidate covers the key points. Explicitly visiting each chunk reduces the risk of overlooking relevant details in the middle when judging a long document in one pass.
 
-| DPO Data Construction Step | Concrete Implementation | Purpose |
-|------------------|----------|------|
-| Candidate Sampling | Sample 10 responses per prompt | Guarantees sufficient diversity among candidates for the same query |
-| LongReward Scoring | Calculate average score across four dimensions for each response | Generates stable rewards |
-| Preference Pair Extraction | Highest score vs. lowest score | Converts to DPO-trainable samples |
-| DPO + CE Training | $\beta=0.15$, $\lambda=0.1$ | Simultaneously improves preference learning and training stability |
+**4. Average scores and form pairs: compare answers to the same question**
+
+For each input, the SFT model samples 10 answers at temperature 1.0. The arithmetic mean of the four scores determines the winner and loser, which form one preference pair. Equal weighting avoids hand-tuning the reward for specific tasks, while allowing an answer that excels on one dimension to lose overall.
+
+### Loss & Training
+
+Training uses $\mathcal{L}_{merge} = \mathcal{L}_{DPO} + \lambda \mathcal{L}_{CE}$, with $\beta=0.15$ and $\lambda=0.1$ in the experimental setup. DPO learns the relative preference. Cross-entropy is applied only to the winning answer, keeping the model directly supervised on positive text as it learns to widen the relative gap.
 
 ## Key Experimental Results
 

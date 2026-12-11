@@ -135,7 +135,6 @@ The system comprises a set of heterogeneous agents $\mathcal{A} = \{(m, r, t)\}$
 - Writing Quality: ⭐⭐⭐⭐ The puppetry analogy is vivid and intuitive, though the heavy use of notation can be demanding.
 - Value: ⭐⭐⭐⭐⭐ Provides a principled solution for the automated organizational design of multi-agent systems.
 
-## Key Experimental Results
 
 <!-- RELATED:START -->
 

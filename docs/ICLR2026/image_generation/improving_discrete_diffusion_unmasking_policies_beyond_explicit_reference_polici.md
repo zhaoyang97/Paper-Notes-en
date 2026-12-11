@@ -89,7 +89,7 @@ $$\mathcal{L}_{\mathrm{UPO}} = \frac{1}{G}\sum_g \left(\frac{1}{L}\sum_n \min\le
 
 The implementation provides three reference policies: max-confidence (with CE regularization), softmax-confidence (with KL regularization), and Top-K (with KL regularization). The Top-K variant supports random initialization, allowing training without pre-training the policy network.
 
-<h2>Key Experimental Results</h2>
+## Key Experimental Results
 
 ### Main Results
 

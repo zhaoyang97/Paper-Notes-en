@@ -146,9 +146,7 @@ RDS achieves 38.2 FPS (1.3× speedup) with only 7.6M parameters (3% of total), w
 - Writing Quality: ⭐⭐⭐⭐ (Clear motivation and well-structured evidence)
 - Value: ⭐⭐⭐⭐ (Practical utility for deploying SAM2-based models on edge devices)
 
-</div>
 
-<!-- RELATED:END -->
 
 
 <!-- RELATED:START -->

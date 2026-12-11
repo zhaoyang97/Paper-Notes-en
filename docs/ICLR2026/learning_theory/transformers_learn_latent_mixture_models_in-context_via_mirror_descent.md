@@ -138,9 +138,7 @@ The authors emphasize this is a **performance comparison rather than an optimali
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Clear progression from motivation to theoretical construction and empirical verification.
 - **Value**: ⭐⭐⭐⭐⭐ Provides a new algorithmic perspective on latent variable inference in attention mechanisms.
 
-</div>
 
-<!-- RELATED:END -->
 
 
 <!-- RELATED:START -->

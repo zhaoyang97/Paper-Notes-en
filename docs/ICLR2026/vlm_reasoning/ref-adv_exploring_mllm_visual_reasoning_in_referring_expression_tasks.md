@@ -134,12 +134,10 @@ Compared to 90%+ on RefCOCO, no model exceeds 64% Acc@0.5 on Ref-Adv. Even **GPT
 - Writing Quality: ⭐⭐⭐⭐ Clear problem definition and clever test designs.
 - Value: ⭐⭐⭐⭐ Exposes the "false prosperity" of saturated RefCOCO scores and sets a higher standard for the community.
 
-<div class="related-papers" markdown="1">
 
 [1] Kazemzadeh et al. "Referitgame: Referring to objects in photographs of natural scenes." (RefCOCO)
 [2] Yu et al. "Modeling context in referring expressions." (RefCOCOg)
 [3] Mao et al. "Generation and comprehension of unambiguous object descriptions." (RefCOCO+)
-</div>
 
 
 <!-- RELATED:START -->

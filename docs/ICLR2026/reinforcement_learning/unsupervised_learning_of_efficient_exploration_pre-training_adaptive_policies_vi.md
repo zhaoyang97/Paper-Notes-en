@@ -81,7 +81,7 @@ A Transformer-XL backbone processes the long-range history, and PPO optimizes th
 
 ## Key Experimental Results
 
-### Background
+### Experimental Setup
 - **Environment**: XLand-MiniGrid, a JAX-based procedurally generated partially observable grid environment.
 - **Benchmarks**: 4Rooms-Trivial, 4Rooms-Small, 6Rooms-Small.
 - **Baselines**: DIAYN, PPO (from scratch), RND (online exploration), RL² (meta-learning).

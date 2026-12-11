@@ -16,6 +16,8 @@ content_hash: e119485897222bb2
 ---
 # TL;DR
 
+## TL;DR
+
 To address the retransformation bias problem in transformed MSE regression models for recommender systems, this paper proposes TranSUN, a preemptive debiasing method that introduces an auxiliary branch to explicitly model the bias via joint learning, thereby eliminating bias intrinsically during the training phase. The method offers theoretical unbiasedness guarantees and favorable convergence properties, and has been deployed in the "Guess You Like" item and short-video recommendation scenarios on the Taobao homepage.
 
 ## Background & Motivation

@@ -110,8 +110,6 @@ Cactus achieves the highest acceptance rates across all benchmarks while maintai
 - **Writing Quality**: ⭐⭐⭐⭐ — Progresses logically from motivation to theorems and approximations; the analysis of TAS's flaws is particularly clear.
 - **Value**: ⭐⭐⭐⭐ — A near-zero overhead, easily applicable improvement for lossy speculative sampling with a reusable design paradigm.
 
-<div class="related-papers" markdown="1">
-</div>
 
 
 <!-- RELATED:START -->

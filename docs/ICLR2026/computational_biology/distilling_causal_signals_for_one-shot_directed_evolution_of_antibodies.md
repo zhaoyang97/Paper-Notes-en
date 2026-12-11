@@ -148,9 +148,7 @@ Averaged across 5000 samples for 4 seeds:
 - Writing Quality: ⭐⭐⭐⭐ (Clear problem formulation and mapping to theory)
 - Value: ⭐⭐⭐⭐⭐ (Practical drop-in tool for data-scarce antibody optimization)
 
-<div class="related-papers" markdown="1">
 
-</div>
 
 
 <!-- RELATED:START -->

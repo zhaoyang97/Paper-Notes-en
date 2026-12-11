@@ -125,13 +125,11 @@ Rollout error is nearly halved compared to UNISOMA (11.46 → 6.50), with the lo
 - **vs. BSMS-GNN**: BSMS uses topological bi-stride pooling; Ours uses physics TopK + KNN remeshing. The performance jump (16.60 → 6.50) proves that physical "focus" matters more than preserving original topology.
 - **vs. UNISOMA**: UNISOMA uses fixed slice tokens; Ours explicitly selects nodes by residual, better capturing local details in stress concentrations.
 
-<div class="related-papers" markdown="1">
 
 [1] MeshGraphNets: Learning Mesh-based Simulation with Graph Networks (ICML 2021)  
 [2] BSMS-GNN: Bi-stride Multi-scale Graph Neural Network for PDE Simulation (ICLR 2023)  
 [3] UNISOMA: Unified Soft-masked Attention for Multi-scale MeshGraphNets (NeurIPS 2024)
 
-</div>
 
 
 <!-- RELATED:START -->

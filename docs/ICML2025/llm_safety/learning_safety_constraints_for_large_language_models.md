@@ -215,7 +215,7 @@ This paper suggests that:
 - Writing Quality: ⭐⭐⭐⭐☆ (4/5) Problem definition, method motivation, and contributions are clearly stated.
 - Value: ⭐⭐⭐⭐⭐ (5/5) Highly industry-friendly, balancing interpretability with post-processing controllability.
 
-## Related Papers
+## Additional References
 Xin Chen, Yarden As, Andreas Krause. **Learning Safety Constraints for Large Language Models**. ICML 2025.
 
 <!-- RELATED:START -->

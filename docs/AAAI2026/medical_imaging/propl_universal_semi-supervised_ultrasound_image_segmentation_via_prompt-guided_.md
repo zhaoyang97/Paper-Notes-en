@@ -12,7 +12,7 @@ tags:
   - "prompt guidance"
   - "ultrasound imaging"
 date: 2026-05-08
-content_hash: 218cf19be34491e1
+content_hash: 01b83930136183b6
 ---
 
 # ProPL: Universal Semi-Supervised Ultrasound Image Segmentation via Prompt-Guided Pseudo-Labeling
@@ -25,45 +25,45 @@ content_hash: 218cf19be34491e1
 
 ## TL;DR
 
-ProPL is proposed as a framework that, for the first time, achieves universal semi-supervised ultrasound image segmentation via a shared visual encoder, prompt-guided dual decoders, and uncertainty-driven pseudo-label calibration. With only 1/16 labeled data across 5 organs and 8 tasks, it surpasses fully supervised methods by 5.18% mDice.
+ProPL tells the decoder what to segment with a text prompt, then lets two decoders learn from each other's filtered high-confidence pseudo-labels, reaching 80.35% mDice with only 1/16 of the data labeled across eight ultrasound segmentation tasks and five anatomical categories—0.97 percentage points above UniMatch, the strongest baseline in the table.
 
 ## Background & Motivation
 
-**Background**: Ultrasound image segmentation is critical for computer-aided diagnosis, yet existing methods are typically designed for specific organs or tasks, exhibiting poor generalizability.
+Speckle, acoustic shadows, and imaging artifacts can obscure tissue boundaries in ultrasound, making pixel-level annotation slow and hard to standardize. Training a separate model for each segmentation task also requires a separate set of annotations for each task. Universal frameworks such as DoDNet and UniSeg share a model across tasks but rely on labeled training data. Single-task semi-supervised methods can use unlabeled images, but do not address how one model should distinguish among multiple tasks.
 
-**Limitations of Prior Work**:
-- Fully supervised methods require large amounts of annotated data, which is particularly costly for ultrasound images due to speckle noise, acoustic shadowing, and tissue artifacts that blur boundaries.
-- Semi-supervised methods reduce annotation requirements but remain confined to single tasks.
-- Universal segmentation frameworks (e.g., DoDNet, UniSeg) support only fully supervised settings and are thus constrained by annotation availability.
-
-**Core Problem**: How to construct a universal ultrasound segmentation framework capable of handling multiple organs and tasks simultaneously while requiring only minimal annotations?
-
-**Key Insight**: Combining prompt learning for task adaptation with dual-decoder mutual learning to generate reliable pseudo-labels.
+Combining the two approaches raises separate questions. Which region should the shared visual features delineate for this task? And without a human-annotated mask, which of the model's own predictions are trustworthy enough for training? **ProPL uses natural-language prompts to distinguish segmentation targets and decoder disagreement to identify less reliable regions, so only higher-confidence pseudo-labels are passed between decoders as supervision.**
 
 ## Method
 
 ### Overall Architecture
 
-Input ultrasound images → shared ConvNeXt-Tiny encoder → dual decoders (standard decoder $\mathcal{G}_{sd}$ + prompt decoder $\mathcal{G}_{pd}$) → mutual pseudo-label supervision between decoders. Task prompts are encoded via BERT and injected into the prompt decoder.
+The shared ConvNeXt-Tiny encoder extracts visual features from an ultrasound image, and the standard decoder and prompt decoder make separate predictions. Prompting-upon-Decoding gives the second branch a BERT-encoded task description that conditions decoding on the target. During training, Uncertainty-driven Pseudo-Label Calibration compares both outputs and retains relatively trustworthy regions, allowing predictions from one branch to supervise the other after filtering.
+
+```mermaid
+%%{init: {'flowchart': {'rankSpacing': 24, 'nodeSpacing': 28, 'padding': 6, 'wrappingWidth': 400}}}%%
+flowchart TD
+    I["Ultrasound image"] --> E["Shared ConvNeXt-Tiny encoder"]
+    E --> S["Standard decoder prediction"]
+    E --> P["Prompting-upon-Decoding<br/>Prompt decoder prediction"]
+    T["BERT-encoded task text"] --> P
+    S --> U["Uncertainty-driven<br/>Pseudo-Label Calibration"]
+    P --> U
+    U --> M["High-confidence pseudo-labels<br/>Supervise the opposite branch"]
+```
 
 ### Key Designs
 
-1. **Prompting-upon-Decoding (PuD)**:
+**1. Prompting-upon-Decoding (PuD): Use the task description to select the target**
 
-    - **Function**: Injects task-specific textual prompts into the decoding process.
-    - **Mechanism**: Task descriptions are encoded via BERT to obtain $\bm{t}$, aligned in dimensionality through 1D convolution and linear projection, and then injected into decoding features via multi-head cross-attention: $\bm{h}_k = \bm{z}_k' + \alpha \cdot \text{MHCA}(Q=\bm{z}_k', K=\bm{\tau}, V=\bm{\tau})$
-    - **Design Motivation**: Unlike one-hot encodings or learnable prompts, textual prompts carry richer semantics and generalize to unseen tasks; the learnable scalar $\alpha$ controls the influence of the prompt.
+The shared encoder need not learn separate visual features for each task, but the prompt decoder still needs to know which region to delineate. BERT encodes the task description; a 1D convolution and a linear projection align its dimensions. Multi-head cross-attention uses the current decoding features as queries and the prompt as keys and values, then adds the result back to the visual features:
 
-2. **Uncertainty-driven Pseudo-Label Calibration (UPLC)**:
+$\bm{h}_k = \bm{z}_k' + \alpha \cdot \text{MHCA}(Q=\bm{z}_k', K=\bm{\tau}, V=\bm{\tau})$.
 
-    - **Function**: Filters and calibrates pseudo-labels based on prediction uncertainty.
-    - **Mechanism**: Each decoder independently generates predictions; regions of disagreement are treated as high-uncertainty, and only high-confidence regions are used for mutual pseudo-label supervision.
-    - **Design Motivation**: Raw pseudo-labels introduce noise; the divergence between the two decoders serves as an uncertainty signal for filtering unreliable predictions.
+The learnable coefficient $\alpha$ controls how much the prompt influences decoding. Unlike a one-hot task identifier, the description supplies semantic information that the decoder can match against visual features.
 
-3. **Universal Ultrasound Dataset**:
+**2. Uncertainty-driven Pseudo-Label Calibration (UPLC): Keep disagreement from becoming supervision**
 
-    - 6,400 images spanning 5 organs (breast, fetal, cardiac, ovary, thyroid) across 8 segmentation tasks.
-    - Labeled data partitions: 1/16, 1/8, and 1/4 settings.
+Without a human-annotated mask, training one branch directly on the other's predictions can propagate errors. ProPL treats disagreement between the two decoders at corresponding regions as a sign of uncertainty. It excludes lower-agreement regions and uses only the high-confidence regions that pass filtering for cross-branch pseudo-label supervision. This addresses unreliable pseudo-labels rather than a lack of task information; agreement is still not a guarantee of correctness.
 
 ## Key Experimental Results
 

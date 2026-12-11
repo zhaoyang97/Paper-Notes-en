@@ -141,7 +141,6 @@ A base model $\mathcal{M}$ and its fine-tuned counterpart $\mathcal{M}^\Delta$ s
 - Writing Quality: ⭐⭐⭐⭐⭐ — Clear correspondence between theory and experiments; each experiment is framed around a well-defined research question.
 - Value: ⭐⭐⭐⭐ — Provides a valuable geometric tool for LLM training monitoring, particularly meaningful in low-resource scenarios.
 
-## Key Experimental Results
 
 ## Highlights & Insights
 

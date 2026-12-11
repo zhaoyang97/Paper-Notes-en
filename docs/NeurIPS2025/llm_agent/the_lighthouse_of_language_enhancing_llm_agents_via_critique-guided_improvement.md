@@ -124,7 +124,6 @@ CGI outperforms Iterative SFT by +15.99% and GPT-4o by +28.74%.
 - Writing Quality: ⭐⭐⭐⭐ The structure is clear and the organization around three Findings is effective, though some notation definitions are scattered
 - Value: ⭐⭐⭐⭐ The Actor-Critic language feedback paradigm has practical value for agent training; the result that an 8B model surpasses GPT-4 is a practically significant conclusion
 
-## Key Experimental Results
 
 <!-- RELATED:START -->
 

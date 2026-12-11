@@ -153,21 +153,6 @@ As a workshop paper, no systematic ablation is included. However, the theoretica
 - **Practical Value**: ⭐⭐⭐ — Computationally efficient, but applicable scenarios require further exploration
 - **Overall**: ⭐⭐⭐⭐
 
-
-## Core Problem
-
-## Method
-
-## Key Experimental Results
-
-## Highlights & Insights
-
-## Limitations & Future Work
-
-## Related Work & Insights
-
-## Insights & Connections
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

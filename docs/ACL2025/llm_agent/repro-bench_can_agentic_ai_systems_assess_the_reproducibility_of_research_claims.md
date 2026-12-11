@@ -146,7 +146,7 @@ All agents perform best on papers with Score 4 (fully reproducible), but struggl
 - **Value** ⭐⭐⭐⭐⭐: Directly addresses real-world issues faced by the social science community, with the benchmark being publicly available, which has significant guiding value for agent development.
 - **Overall Rating** ⭐⭐⭐⭐ (4/5)
 
-## Related Papers
+## Additional References
 
 - Brodeur et al. (2024): Large-scale social science reproducibility experiments
 - SWE-Bench (Jimenez et al., 2024): Software engineering agent benchmark

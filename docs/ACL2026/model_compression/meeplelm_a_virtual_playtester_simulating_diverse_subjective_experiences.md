@@ -37,7 +37,7 @@ The authors develop a "virtual playtester" for board game designers. By providin
 
 **Key Insight**: The authors observe that the MDA framework (Hunicke 2004) is originally a causal model of "how mechanics trigger dynamics and how dynamics produce aesthetics." Using it as a CoT template allows the LLM to externalize implicit reasoning into three verifiable steps.
 
-**Core Idea**: `[Rule, Persona] -- MDA CoT --> Critique`. The persona is not a mere label but a full semantic profile written into the system prompt, forcing the model to use the persona as a contextual prior to modulate the Dynamics→Aesthetics transition.
+**Core Idea**: `[Rule, Persona] -- MDA CoT → Critique`. The persona is not a mere label but a full semantic profile written into the system prompt, forcing the model to use the persona as a contextual prior to modulate the Dynamics→Aesthetics transition.
 
 ## Method
 

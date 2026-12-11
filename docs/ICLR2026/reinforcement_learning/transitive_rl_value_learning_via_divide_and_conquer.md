@@ -9,6 +9,37 @@ tags:
 date: 2026-05-08
 content_hash: 504b43a11a92bf2e
 ---
+# Transitive RL: Value Learning via Divide and Conquer
+
+**Conference**: ICLR 2026
+**arXiv**: [2510.22512](https://arxiv.org/abs/2510.22512)<br>
+**Code**: None<br>
+**Area**: Reinforcement Learning / Goal-Conditioned RL
+**Keywords**: Divide and Conquer, Value Function Learning, Offline RL, Goal-Conditioned Reinforcement Learning, Triangle Inequality
+
+## TL;DR
+
+This paper proposes Transitive Reinforcement Learning (TRL), a novel value function learning algorithm based on the divide-and-conquer paradigm. By exploiting the triangle inequality structure inherent in goal-conditioned RL, TRL recursively decomposes value function updates into subproblems, achieving superior performance over TD learning and Monte Carlo methods on long-horizon tasks.
+
+## Background & Motivation
+
+Goal-Conditioned Reinforcement Learning (GCRL) addresses a fundamental question: **learning a policy that can reach any goal state from any starting state in the minimum number of steps**. This problem has broad applications in robotic navigation, manipulation planning, and related domains.
+
+Learning value functions in GCRL (which characterize the minimum number of steps required to reach a goal from a given state) relies on two classical paradigms:
+
+**Temporal Difference (TD) Learning**: Propagates value information through incremental single-step bootstrapping. It benefits from low variance (dynamic programming), but suffers from **bias accumulation**—for a trajectory of length $T$, $O(T)$ recursive updates are required to propagate complete information, and each update may introduce approximation errors that accumulate progressively.
+
+**Monte Carlo (MC) Methods**: Directly estimate the value function using returns from complete trajectories. These methods are unbiased but suffer from **high variance**—the variance of total returns grows with trajectory length.
+
+Both approaches have fundamental weaknesses, particularly in **long-horizon** tasks:
+
+- TD methods become increasingly inaccurate due to compounding bias
+- MC methods converge extremely slowly due to high variance
+
+The core insight of this paper is that GCRL problems exhibit a **triangle inequality structure**—the shortest distance from A to C does not exceed the sum of distances from A to B and from B to C. This structure can be exploited to design a value function learning algorithm superior to both TD and MC methods.
+
+## Method
+
 Taking $s_k$ from the same trajectory as $s_i, s_j$ as the intermediate subgoal $w$. TRL utilizes the **transitive Bellman update**:
 $$V(s, g) \leftarrow \max_{w}\, V(s, w)\,V(w, g)$$
 This rule converts the shortest path structure into a divide-and-conquer paradigm. By splitting a long trajectory into two segments, the recursive depth is reduced from $O(T)$ to $O(\log T)$, mitigating bias accumulation.
@@ -73,26 +104,11 @@ TRL significantly outperforms existing TD-based and MC-based GCRL methods on lon
 - Writing Quality: ⭐⭐⭐⭐⭐
 - Value: ⭐⭐⭐⭐
 
-## Related Papers
+## Additional References
 
 - [WGCSL (ICLR 2022)]: Weighted Goal-Conditioned Self-Imitation Learning.
 - [HPE (NeurIPS 2023)]: Hindsight Planner and Estimator.
 
-<!-- RELATED:START -->
-
-<div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[ICLR 2026\] Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models](divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul.md)
-- [\[ICML 2025\] Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning](../../ICML2025/reinforcement_learning/divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin.md)
-- [\[ICLR 2026\] ROMI: Model-based Offline RL via Robust Value-Aware Model Learning with Implicitly Differentiable Adaptive Weighting](model-based_offline_rl_via_robust_value-aware_model_learning_with_implicitly_dif.md)
-- [\[ICLR 2026\] Universal Value-Function Uncertainties](universal_value-function_uncertainties.md)
-- [\[ICLR 2026\] Relative Value Learning](relative_value_learning.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

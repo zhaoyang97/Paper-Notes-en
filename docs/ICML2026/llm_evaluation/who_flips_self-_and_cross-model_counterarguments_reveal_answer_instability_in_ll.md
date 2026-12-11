@@ -138,8 +138,6 @@ The most stable model (Qwen3.5-35B) still has a 17.5% flip rate, while Llama-3.1
 - Writing Quality: ⭐⭐⭐⭐ Clear definitions and findings, though high acronym density requires careful reading.
 - Value: ⭐⭐⭐⭐⭐ MaxFlip and the protocol provide reusable resources for evaluating adversarial robustness.
 
-<div class="related-papers" markdown="1">
-</div>
 
 
 <!-- RELATED:START -->

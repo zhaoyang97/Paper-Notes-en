@@ -27,7 +27,7 @@ content_hash: 6f7bd47b54a6112d
 
 This paper provides the first theoretical guarantees for the Birkhoff relaxation (the tightest convex relaxation of QAP) under the Gaussian Wigner model: when $\sigma = o(n^{-1})$, the relaxed solution approximates the true permutation; when $\sigma = \Omega(n^{-0.5})$, the relaxed solution is far from the true permutation, revealing a phase transition phenomenon.
 
-## Core Problem
+## Background & Motivation
 
 **Graph Alignment**: Given two undirected graphs $G_1, G_2$ each with $n$ vertices, find a vertex mapping that maximizes edge overlap. This is mathematically equivalent to the Quadratic Assignment Problem (QAP):
 

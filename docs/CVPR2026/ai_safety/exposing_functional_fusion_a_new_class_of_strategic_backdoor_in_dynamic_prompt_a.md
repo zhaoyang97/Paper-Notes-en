@@ -137,9 +137,7 @@ Computational overhead: VIPER uses only 2.30M trainable parameters (92.6% less t
 - Writing Quality: ⭐⭐⭐⭐⭐ 
 - Value: ⭐⭐⭐⭐⭐ 
 
-<div class="related-papers" markdown="1">
 
-</div>
 
 
 <!-- RELATED:START -->

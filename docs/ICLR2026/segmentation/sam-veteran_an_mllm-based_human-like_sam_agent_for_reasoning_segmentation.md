@@ -144,8 +144,6 @@ Removing $R^{SAM}$, $R^{DCS}$, or $R^\Delta$ results in performance drops to 71.
 - Writing Quality: ⭐⭐⭐⭐ Clear MDP modeling and intuitive reward design.
 - Value: ⭐⭐⭐⭐⭐ OOD SOTA achievements; the "tool-feedback-driven iteration" paradigm is highly applicable to other agent-based tasks.
 
-<div class="related-papers" markdown="1">
-</div>
 
 
 <!-- RELATED:START -->

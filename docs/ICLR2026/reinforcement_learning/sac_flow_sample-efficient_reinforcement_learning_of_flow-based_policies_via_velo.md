@@ -148,11 +148,9 @@ Evaluation was conducted across MuJoCo (from-scratch), OGBench (sparse-reward of
 - **Writing Quality**: ⭐⭐⭐⭐ (Clear logic and comprehensive appendices).
 - **Value**: ⭐⭐⭐⭐⭐ (Highly relevant for combining high-expressivity models with sample-efficient RL).
 
-<div class="related-papers" markdown="1">
 [1] Lipman et al., "Flow Matching for Generative Modeling", ICLR 2023.  
 [2] Haarnoja et al., "Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor", ICML 2018.  
 [3] Chi et al., "Diffusion Policy: Visuomotor Policy Learning via Action Diffusion", RSS 2023.
-</div>
 
 
 <!-- RELATED:START -->

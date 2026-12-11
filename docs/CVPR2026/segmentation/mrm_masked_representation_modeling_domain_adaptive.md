@@ -104,7 +104,6 @@ MIC+MRM reaches 77.5 mIoU, surpassing all Prev. SOTA methods at the time (e.g., 
 
 ## Related Papers
 
-<div class="related-papers" markdown="1">
 
 <!-- RELATED:START -->
 

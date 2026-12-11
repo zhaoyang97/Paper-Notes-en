@@ -114,13 +114,11 @@ Experiments verify three theoretical claims on $X=L^2(\mathbb{T}^2)$ using Hilbe
 - Writing Quality: ⭐⭐⭐⭐ 
 - Value: ⭐⭐⭐⭐⭐ 
 
-<div class="related-papers" markdown="1">
 
 - **Akyürek, E., et al. (2022).** What learning algorithm is in-context learning? Investigations with linear models.
 - **Cheng, S., et al. (2023).** Transformers as algorithms: Generalization and stability in in-context learning.
 - **Calvello, A., et al. (2024).** Continuum attention: A continuous-time view of transformers.
 
-</div>
 
 
 <!-- RELATED:START -->

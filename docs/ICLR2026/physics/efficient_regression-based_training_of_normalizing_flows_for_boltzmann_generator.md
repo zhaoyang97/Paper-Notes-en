@@ -141,9 +141,7 @@ In terms of inference efficiency (ALDP, 200k points likelihood): NSF dropped fro
 - Writing Quality: ⭐⭐⭐⭐⭐ Excellent motivation and intuitive explanations of why previous approaches fail.
 - Value: ⭐⭐⭐⭐⭐ Restores the utility of classic NFs for Boltzmann Generators with significant speedups.
 
-</div>
 
-<!-- RELATED:END -->
 
 
 <!-- RELATED:START -->

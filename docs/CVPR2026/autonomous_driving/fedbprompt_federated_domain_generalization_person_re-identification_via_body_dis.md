@@ -110,7 +110,7 @@ Training utilizes standard ReID objectives (Cross-Entropy + Triplet Loss). The f
 
 ## Key Experimental Results
 
-### Background
+### Experimental Setup
 
 - **Datasets**: CUHK02 (C2), CUHK03 (C3), Market1501 (M), MSMT17 (MS)
 - **Protocol-1**: Leave-One-Out (train on 3 domains, test on 1)

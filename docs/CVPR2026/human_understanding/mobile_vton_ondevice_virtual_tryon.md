@@ -112,7 +112,7 @@ Large CLIP visual encoders are too heavy for mobile devices. Light-Adapter repla
 - **vs CatVTON**: Both are mask-free and use latent concatenation. Mobile-VTON comprehensively outperforms CatVTON in LPIPS/SSIM (0.088 vs 0.161, 0.893 vs 0.872), showing that the TGT architecture + FGA distillation combination is far superior to simple concatenation.
 - **vs BooW-VTON**: BooW-VTON is the leading mask-free server baseline for FID/KID. Mobile-VTON surpasses its SSIM on DressCode (0.935 vs 0.928) and matches LPIPS closely (0.053 vs 0.051), but with 2.84GB vs 18.47GB memory usage.
 
-## Related Papers
+## Additional References
 - FGA distillation strategies (score-based + adversarial) are transferable to other diffusion tasks requiring edge deployment.
 - The TCG temporal consistency idea can be applied to video generation, 3D consistent generation, and other multi-view tasks.
 - The finding that "data quality is more important for lightweight models than for large models" warrants verification in other distillation research.

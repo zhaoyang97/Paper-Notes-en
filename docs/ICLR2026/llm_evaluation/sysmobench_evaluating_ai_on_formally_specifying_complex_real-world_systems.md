@@ -126,7 +126,7 @@ Additionally, qualitative assessment shows that while AI-generated models differ
 
 The authors acknowledge: The evaluation currently focuses on TLA+ (while support for Alloy and PAT was extended, current LLMs are less familiar with them, making TLA+ the practical choice); the trace learning agent was omitted due to failing runtime checks; consistency and invariant checks rely on LLM-aided mapping, which is a potential risk despite gold model validation. Regarding **training data contamination**—open-source system code used for evaluation is likely in LLM training sets. The authors argue this is intentional: similar to how human engineers learn system code before writing a formal model, the goal is to let the LLM invoke internalized system knowledge to write effective TLA+ models, and formal system-level TLA+ models for most artifacts (Asterinas locks, Redis Raft, Xline CURP) have never been made public; those in Etcd Raft/PGo repositories are protocol models, not system code models. Looking ahead, authors expect SysMoBench to inspire more advanced agents and domain-specific techniques for formal system modeling, much like SWE-bench did for software engineering.
 
-## Related Papers
+## Paper and Code
 - OpenReview: https://openreview.net/forum?id=SAeaTz8YoM
 - Code: https://github.com/specula-org/SysMoBench
 

@@ -122,8 +122,6 @@ BR-FedBiP uses probabilistic gradient estimation to achieve $O(\epsilon^{-1.5})$
 - Writing Quality: ⭐⭐⭐⭐
 - Value: ⭐⭐⭐⭐⭐
 
-<div class="related-papers" markdown="1">
-</div>
 
 
 <!-- RELATED:START -->

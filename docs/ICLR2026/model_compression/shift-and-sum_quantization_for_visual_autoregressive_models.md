@@ -170,8 +170,6 @@ Ablations on ImageNet (VAR-d16, 4/6 bit) show that both Shift-and-Sum and calibr
 - Writing Quality: ⭐⭐⭐⭐☆ Clear motivation and derivation; hardware efficiency results are primarily BOP-based.
 - Value: ⭐⭐⭐⭐⭐ Provides a practical, fine-grained PTQ path for deploying visual autoregressive generation models.
 
-<div class="related-papers" markdown="1">
-</div>
 
 
 <!-- RELATED:START -->

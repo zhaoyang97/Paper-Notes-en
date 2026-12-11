@@ -84,7 +84,7 @@ Hyperbolic operations are built on the gyro-algebra of the Lorentz model: gyroad
 
 ## Key Experimental Results
 
-### Background
+### Experimental Setup
 
 | Dataset | $\delta_{rel}$ Raw EEG | $\delta_{rel}$ Embedding Layer | Description |
 |---------|-----------------------|------------------------------|-------------|

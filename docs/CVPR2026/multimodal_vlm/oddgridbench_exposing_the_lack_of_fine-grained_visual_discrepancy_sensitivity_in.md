@@ -122,7 +122,7 @@ The training is based on GRPO reinforcement learning, with the optimization obje
 - **vs. Traditional Odd-One-Out**: Traditional methods are designed for visual encoders and are not applicable to MLLM architectures; this paper is the first to design a systematic perceptual discrepancy evaluation for MLLMs.
 - **vs. GRPO (DeepSeek-V3)**: Standard GRPO uses binary rewards; this paper extends it to continuous distance-aware rewards, providing finer-grained spatial supervision signals.
 
-## Related Papers
+## Additional References
 - DeepSeek-V3 (GRPO algorithm foundation)
 - Qwen2-VL (Visual perception capability baseline)
 

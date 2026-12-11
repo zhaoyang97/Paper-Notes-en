@@ -137,10 +137,8 @@ Generality was verified in PISA 2022 across 5 regions (East Asia, West Europe, S
 - Writing Quality: ⭐⭐⭐⭐ Clear mechanisms and a cohesive "fidelity gradient" conclusion.
 - Value: ⭐⭐⭐⭐ 1 million personas provided as public infrastructure for the educational LLM community.
 
-<div class="related-papers" markdown="1">
 - **Generative Agents**: https://arxiv.org/abs/2304.03442
 - **OECD Learning Compass 2030**: https://www.oecd.org/education/2030-project/teaching-and-learning/learning/
-</div>
 
 
 <!-- RELATED:START -->

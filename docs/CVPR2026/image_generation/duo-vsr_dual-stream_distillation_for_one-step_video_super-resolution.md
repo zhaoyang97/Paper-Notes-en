@@ -119,7 +119,7 @@ The fine-tuning stage further polishes perceptual quality. No additional discrim
 - **High Efficiency**: With only 1.3B parameters, DUO-VSR processes 21 frames of 1920×1080 video in 11.3s, approximately 8× faster than SeedVR2-7B (89.7s) and 85× faster than multi-step MGLD (956.7s).
 - **Complementary role of RFS-GAN**: While DMD is better at texture enhancement, RFS-GAN effectively suppresses artifacts and temporal inconsistencies (e.g., in tile regions and temporal profiles) caused by DMD's biased supervision.
 
-<h2>Highlights & Insights</h2>
+## Highlights & Insights
 - The **Dual-Stream Joint Optimization** design is highly effective—DMD ensures the stability of distribution alignment, while GAN introduces high-quality real-world signals to break the ceiling. The shared post-diffusion samples and stop-gradients ensure synergistic efficiency without mutual interference. This "stable stream + aggressive stream" paradigm is transferable to other distillation tasks.
 - The **diagnosis of the three DMD issues in VSR** (instability, biased supervision, insufficient supervision) is deep. The visualization of spatial offsets and artifacts in the real score model (Fig. 2) explains why VSR is more susceptible to biased supervision than unconditional generation due to strong spatial anchors from LR inputs.
 - **DPO Preference Fine-Tuning** serves as a low-cost "finishing touch" that requires no extra discriminators, using only candidate generation and quality ranking for alignment.

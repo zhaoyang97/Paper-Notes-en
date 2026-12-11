@@ -37,7 +37,7 @@ As LLMs are widely deployed for planning and decision-making, understanding thei
 2. Are logical forms (including modalities and argument forms) important additional predictors?
 3. What are the similarities and differences between LLM and human performance in logical reasoning?
 
-### Related Work & Insights
+## Related Work & Insights
 - Generally consistent with the probability hypotheses of Gonen et al. (2023) and McCoy et al. (2024), but **complements them with the key dimension of logical form**
 - Complementary to the study on categorical syllogisms by Eisape et al. (2024), this work focuses on **hypothetical syllogisms and disjunctive syllogisms**
 - First to introduce **modal logic** (necessity and possibility) into LLM benchmarks

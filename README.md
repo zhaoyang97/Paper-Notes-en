@@ -19,14 +19,12 @@
 
 ## 🌐 Read Online
 
-- **GitHub reading collection**: [NeurIPS 2026 · 948 highly cited paper notes](docs/NeurIPS2026/)
-
-- **Website**: [https://en.papernotes.org/](https://en.papernotes.org/)
+- **Website**: [https://en.papernotes.org/](https://en.papernotes.org/) (Featured conferences: [CVPR 2026](https://en.papernotes.org/CVPR2026/) · [NeurIPS 2026](https://en.papernotes.org/NeurIPS2026/) · [ICLR 2026](https://en.papernotes.org/ICLR2026/))
 - **Cross-Venue Top 100 by Topic**: [https://en.papernotes.org/topics/](https://en.papernotes.org/topics/) (Featured: [LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/))
 
-<p>
+<p align="center">
   <a href="https://en.papernotes.org/">
-    <img src="docs/assets/site-preview.png" alt="en.papernotes.org preview" width="100%">
+    <img src="docs/assets/site-preview.png" alt="en.papernotes.org preview" width="560">
   </a>
 </p>
 

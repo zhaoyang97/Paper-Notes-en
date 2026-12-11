@@ -11,6 +11,10 @@ content_hash: 02e01bffb558ba30
 ---
 # 3DGUT: Enabling Distorted Cameras and Secondary Rays in Gaussian Splatting
 
+## TL;DR
+
+Conventional Gaussian splatting relies on a local affine approximation that can break down with distorted lenses or rolling shutters. 3DGUT uses the unscented transform to propagate Gaussian distributions through nonlinear camera projections and also supports secondary rays. On TUM-RS and Unreal-RS, it improved PSNR by about 2–4 dB over baselines that ignored rolling shutter.
+
 ## Background & Motivation
 
 3D Gaussian Splatting (3DGS) has achieved remarkable success in novel view synthesis, but its core EWA splatting pipeline has fundamental limitations. EWA splatting requires projecting 3D Gaussians onto a 2D plane, a process that relies on **affine approximation** (first-order Taylor expansion), which assumes the projection is locally linear within the Gaussian's support. This assumption is severely violated in the following scenarios:

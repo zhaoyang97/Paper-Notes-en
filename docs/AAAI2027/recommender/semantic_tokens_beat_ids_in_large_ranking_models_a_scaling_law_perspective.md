@@ -22,8 +22,6 @@ content_hash: 689c0a94e9619b01
 
 TRM replaces item and query IDs with behavior-aligned semantic tokens and their frequent combinations, using token prediction to support behavior scoring; on video search logs, TRM-RankMixer improves click AUC by 0.65% relative to the 7M DLRM-MLP, with a reported 72% reduction in sparse storage.
 
-Acceptance is author-reported only; the methods and figures below follow arXiv v2.
-
 ## Background & Motivation
 
 In rankers such as DLRM, each item or query ID has its own trainable embedding. This design can memorize fine-grained feedback for popular content, but it does not explicitly transfer experience from one video to another similar one. Short videos continually enter and leave the catalog, and rare queries receive little feedback. Even if the dense network responsible for feature interactions grows, the sparse inputs keep changing, so extra capacity does not necessarily make better use of past experience.

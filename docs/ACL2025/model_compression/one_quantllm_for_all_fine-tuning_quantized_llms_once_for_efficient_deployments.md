@@ -22,6 +22,10 @@ content_hash: f28c226ba8c6264f
 - **Keywords**: LLM Quantization, Once-for-All, Mixed Precision, LoRA, Quantization-Aware Fine-Tuning
 - **TL;DR**: Proposes the LLM-QFA framework, which eliminates weight-sharing interference by assigning independent LoRA adapters to each quantization bit-width. It also introduces a non-parametric resource-balanced sampling scheduler, enabling one-time training to derive optimal mixed-precision quantized subnetworks for diverse deployment scenarios.
 
+## TL;DR
+
+Sharing trainable weights across quantization levels can cause optimization interference, whereas retraining for every device budget is expensive. LLM-QFA assigns separate LoRA adapters to different bit widths, trains one supernet with resource-balanced sampling, and then searches for a mixed-precision subnetwork per budget. At an average of 2.1 bits, it reached 45.0% accuracy on ARC-C.
+
 ## Background & Motivation
 
 - **Key Challenge**: LLM inference demands substantial GPU memory (e.g., LLaMA-70B requires at least 280GB). Quantization is the primary compression method, but different deployment scenarios (servers/PCs/edge devices) require quantized models with different bit-widths. Traditional methods require repeating computationally expensive quantization-aware training (QAT) for each scenario, causing deployment costs to scale linearly with the number of target scenarios.

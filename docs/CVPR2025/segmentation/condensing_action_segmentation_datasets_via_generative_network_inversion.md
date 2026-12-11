@@ -15,6 +15,10 @@ content_hash: 48fae9a8a67544d4
 **Institution**: National University of Singapore (NUS)  
 **Subject**: Dataset Distillation / Temporal Action Segmentation  
 
+## TL;DR
+
+Temporal action segmentation datasets are difficult to compress because selecting isolated frames loses action transitions. The paper uses generative network inversion and diversity-aware sampling to synthesize compact training sequences. On Breakfast, the reported storage went from about 28 GB to 44 MB, a roughly 636-fold reduction.
+
 ## Background & Motivation
 
 ### Background

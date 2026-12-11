@@ -22,6 +22,10 @@ content_hash: 3da5480c3c04234b
 - **Keywords**: Generative Retrieval, Cross-Modal Retrieval, Semantic Identifier, K-Means, RQ-VAE, Coarse-To-Fine
 - **TL;DR**: Proposes CART, the first generative cross-modal retrieval framework supporting text-to-image/audio/video, which constructs coarse-to-fine semantic identifiers via K-Means + RQ-VAE and combines feature fusion strategies to achieve an outstanding balance between retrieval performance and efficiency.
 
+## TL;DR
+
+CART retrieves images, audio, or video by generating their semantic identifiers from text rather than scoring each candidate individually. Clustering supplies a coarse identifier, residual quantization adds finer detail, and a final unique token resolves collisions. On Flickr30K, CART reached 81.78 R@1 versus 68.4 for GRACE with atomic IDs.
+
 ## Background & Motivation
 
 Cross-modal retrieval aims to search for semantically related instances through the interaction of multi-modal data. Existing methods primarily fall into two categories:

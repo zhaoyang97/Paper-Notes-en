@@ -11,6 +11,10 @@ content_hash: bd2c9f4f09139cd7
 ---
 # Audio-Visual Instance Segmentation
 
+## TL;DR
+
+Audio-visual instance segmentation must identify which objects are sounding, separate them with individual masks, and track their identities. AVISM combines audio and vision through cross-modal attention and a sound-consistency constraint, then links instances over time. In the reported comparison, it scored 42.78 FSLA and 61.73 HOTA; removing audio reduced FSLA to 32.14.
+
 ## Background & Motivation
 
 Humans naturally integrate auditory and visual information in daily life to locate and identify sound sources in their environment. For instance, when hearing a dog barking, we automatically focus our attention on the dog in the visual field and precisely perceive its contour. This capability of **joint audio-visual perception** holds significant application value in fields such as robot navigation, video editing, and autonomous driving.

@@ -22,6 +22,10 @@ content_hash: 0a4c54f0e0ad3b5c
 **Area**: LLM Alignment  
 **Keywords**: personalization, DPO, persona inference, abductive reasoning, preference tuning
 
+## TL;DR
+
+Standard preference tuning treats response pairs as good versus bad even when each answer may suit a different user. This paper infers the personas that would favor each answer, then uses those personas to condition responses. On 600 persona-inference inputs, LLaMA-405B achieved 91% inference accuracy, and adding personas improved personalization with few-shot prompting, SFT, and DPO.
+
 ## Background & Motivation
 
 Standard preference learning assumes a strong default hypothesis: if response A is selected and response B is rejected under the same prompt, then A is better than B.

@@ -18,8 +18,8 @@ content_hash: b5c906ad83646344
 **Area**: Multilingual Generation / Machine Translation / LLM Alignment  
 **Keywords**: Language confusion, token-level optimization, multilingual alignment, PPO, local error correction
 
-## TL/DR
-TLPO treats language confusion in multilingual LLMs as locatable local token errors. By performing policy optimization only on high-probability candidate tokens at the first position of confusion, it significantly improves target language consistency while preserving the model's original reasoning and knowledge capabilities.
+## TL;DR
+TLPO targets the first token where an otherwise appropriate multilingual response switches into the wrong language. It optimizes a small set of alternatives at that position instead of applying the same correction to the whole response. In the English-Neutral setting, average response purity rose from 96.68 to 99.19, while average task accuracy moved from 58.35 to 58.08.
 
 ## Background & Motivation
 **Background**: Multilingual LLMs often experience "language confusion" in cross-lingual instructions, target language responses, and mixed code/math contexts, where non-target languages are interspersed when the target language should be used. Common correction methods include Supervised Fine-Tuning (SFT), preference optimization like DPO/ORPO, or reinforcement learning alignment using sequence-level rewards.

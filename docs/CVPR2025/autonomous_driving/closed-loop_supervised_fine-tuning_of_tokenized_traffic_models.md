@@ -11,6 +11,10 @@ content_hash: 6e97b0fe87921e0f
 ---
 # Closed-Loop Supervised Fine-Tuning of Tokenized Traffic Models
 
+## TL;DR
+
+Traffic models trained only on expert trajectories face unfamiliar states when their own predictions drive a simulation. CAT-K selects the closest-to-expert token from the model's top candidates to construct approximate closed-loop rollouts for supervised fine-tuning. On WOSAC, fine-tuned SMART-7M reached 0.7702 RMM versus 0.7614 for SMART-102M.
+
 ## Background & Motivation
 
 **Traffic simulation** in autonomous driving serves as a core tool for evaluating the safety of planning algorithms. High-quality traffic simulation requires generating realistic, diverse, and physically compliant behavioral trajectories for traffic participants.

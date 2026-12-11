@@ -18,6 +18,10 @@ content_hash: 710ea93015521aba
 **Area**: LLM/NLP  
 **Keywords**: EMG-to-Text, Silent Speech Interface, Biological Signal Understanding, Frozen LLM, Personalized Modeling
 
+## TL;DR
+
+Silent articulation provides no audio for conventional speech recognition. The paper maps electromyography (EMG) signals to continuous embeddings with a small trainable adapter and transcribes them with a frozen LLaMA model. On a single-speaker, 67-word closed-vocabulary dataset, the best raw-EMG LLM setup had a 52% word error rate, versus 75% for the specialized model; the result does not establish open-vocabulary performance.
+
 ## Background & Motivation
 
 This paper addresses a highly specific yet socially significant problem: whether it is possible to reconstruct intended speech into text relying solely on silent electromyography (EMG) signals.  

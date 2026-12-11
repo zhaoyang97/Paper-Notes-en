@@ -15,6 +15,10 @@ content_hash: 052c800c920ce175
 **Institution**: KU Leuven  
 **Conference**: CVPR 2025  
 
+## TL;DR
+
+Resizing every image to a small square loses composition and fine details, but processing high-resolution images directly is expensive. CHARM uses coarse and fine visual tokens for global composition and local detail while preserving aspect-ratio information. At 448×448, the reported token count was 77.7% lower than for the original high-resolution ViT.
+
 ## Background & Motivation
 
 Image Aesthetic Assessment (IAA) aims to assess the aesthetic quality of images automatically and is widely utilized in scenarios such as photo recommendation, automatic cropping, and image enhancement. While Vision Transformers (ViTs) perform exceptionally well on IAA tasks, they face the following core challenges:

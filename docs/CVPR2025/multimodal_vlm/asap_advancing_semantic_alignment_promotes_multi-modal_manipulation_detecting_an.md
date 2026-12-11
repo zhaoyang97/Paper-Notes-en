@@ -15,6 +15,10 @@ content_hash: 8d3d31dbaf5a905f
 **Institution**: Hefei University of Technology  
 **Keywords**: Multimodal Manipulation Detection, Semantic Alignment, LLM-Assisted, Cross-Attention  
 
+## TL;DR
+
+An image and its caption can look consistent overall even when only a few words or patches have been manipulated. ASAP aligns image and text at the global, suspicious-region, and patch levels to support both detection and localization. In the reported ablation, large-model-assisted global alignment improved AUC by 2.13 points.
+
 ## Background & Motivation
 
 With the rapid development of AI-generated content (AIGC) technologies, multimodal misinformation has become a severe societal challenge. Unlike traditional single-modal manipulation (e.g., only image editing or only text fabrication), modern misinformation often involves joint manipulation of both images and texts:

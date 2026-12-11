@@ -15,6 +15,10 @@ content_hash: ade2db5d9eb5b683
 **Affiliations**: NTU / A*STAR / UT Austin  
 **Conference**: CVPR 2025  
 
+## TL;DR
+
+Producing an editable CAD program from one image is different from reconstructing a visually similar mesh. CADCrafter conditions latent diffusion on depth, normals, and visual features, then uses CAD compiler feedback to construct preference data. On DeepCAD, command accuracy reached 83.23% and the invalid-program rate was 4.2%, versus 9.8% for SkexGen.
+
 ## Background & Motivation
 
 Generating editable CAD models from a single image is a long-standing goal in computer vision and computer graphics. Existing methods typically rely on parametric surface fitting or template-based retrieval, but these approaches face severe limitations:

@@ -22,6 +22,10 @@ content_hash: 0002c50b0b8ead3c
 - **Keywords**: In-Context Learning, Contrastive Decoding, Input-Label Mapping, NLU, LLM
 - **TL;DR**: Proposes ICCD (In-Context Contrastive Decoding), which enhances LLM's utilization of input-label mapping information in ICL by contrasting the output distributions of positive and negative in-context examples, yielding consistent and significant performance improvements across 7 NLU tasks without requiring training.
 
+## TL;DR
+
+In-context classifiers may rely on label priors instead of learning the mappings shown in demonstrations. ICCD contrasts the output distributions under positive and negative demonstrations at inference time to amplify evidence for the actual mapping, without updating model weights. Among the tasks tested, the benefits were especially marked on TREC and DBpedia, which have more labels.
+
 ## Background & Motivation
 
 In-Context Learning (ICL) is a core capability that allows LLMs to adapt to new tasks using a few examples. Existing research identifies two key factors that contribute to the success of ICL:

@@ -11,6 +11,10 @@ content_hash: c0adfa8de2282d1b
 ---
 # AniDoc: Animation Creation Made Easier
 
+## TL;DR
+
+Colorizing sketches frame by frame can mismatch reference colors and produce flicker. Given color reference frames and a grayscale sketch sequence, AniDoc guides video diffusion with explicit correspondences and uses sparse-sketch training to handle practical inputs. In ablation, correspondence guidance reduced FID from 75.91 to 54.33.
+
 ## Background & Motivation
 
 Animation creation is a highly labor-intensive industry. In traditional animation workflows, **colorization** is one of the most time-consuming stages. A standard animated film consists of tens of thousands of frames, where the coloring of each frame must be done manually by professional artists. This is not only extremely costly but also highly dependent on human resources.

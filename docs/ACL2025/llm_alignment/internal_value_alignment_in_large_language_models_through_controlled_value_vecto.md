@@ -24,9 +24,7 @@ content_hash: 37e258252f9f65b7
 **Keywords**: Value Alignment, Activation Engineering, Value Vector, Schwartz Theory of Basic Human Values, Interpretability
 
 ## TL;DR
-This work proposes the ConVA (Controlled Value Vector Activation) framework, which accurately identifies value vectors in the LLM's latent space using context-controlled datasets, and activates target values at inference time using a gated minimal perturbation mechanism. It achieves an average 29.6% increase in control success rate across the 10 Schwartz basic values while maintaining 97%+ of text fluency and general capabilities.
-
-ConVA locates and modifies the value encoding direction directly in the latent space of LLMs through context-controlled value vector identification and gated activation, achieving internal value alignment without fine-tuning.
+This work proposes the ConVA (Controlled Value Vector Activation) framework, which accurately identifies value vectors in the LLM's latent space using context-controlled datasets, and activates target values at inference time using a gated minimal perturbation mechanism. It achieves an average 29.6% increase in control success rate across the 10 Schwartz basic values while maintaining 97%+ of text fluency and general capabilities. The intervention does not require fine-tuning.
 
 ## Background & Motivation
 

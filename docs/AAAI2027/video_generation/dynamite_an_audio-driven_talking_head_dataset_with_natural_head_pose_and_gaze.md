@@ -20,8 +20,6 @@ content_hash: 94822065e10f9256
 **Area**: Video Generation  
 **Keywords**: audio-driven talking heads, natural conversation, multiview dataset, gaze direction, pose-invariant evaluation  
 
-Conference acceptance is author-reported and has not been verified against an official list. This note covers arXiv v1.
-
 ## TL;DR
 
 DYNAMITE uses synchronized multiview recordings and frame-level annotations to capture a wider range of head poses and gaze directions in unscripted conversation, and introduces PI-LMD to evaluate facial landmark discrepancies separately from rigid head pose differences.

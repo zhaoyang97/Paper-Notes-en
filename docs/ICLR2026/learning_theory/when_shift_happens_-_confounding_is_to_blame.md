@@ -2,14 +2,98 @@
 title: >-
   [Paper Note] When Shift Happens - Confounding is to Blame
 description: >-
-  [ICLR 2026][learning_theory][Paper Note] Academic paper note for When Shift Happens - Confounding is to Blame.
+  [ICLR 2026][Learning Theory][Hidden Confounding] A predictive-information decomposition explains how hidden confounding shift makes environment-specific relationships and informative proxy covariates useful for OOD generalization.
 tags:
   - ICLR 2026
   - learning_theory
 date: 2026-05-08
 content_hash: 602cd15a89dae6d2
 ---
-only XGB achieves a CI consistency of 0.92, corresponding to its significant lead in OOD performance (72.90% on subset A vs 62.75% for IRM). This perfectly matches the "maximize conditional information amount" target of Theorem 4.2.
+
+# When Shift Happens - Confounding is to Blame
+
+**Conference**: ICLR 2026<br>
+**Paper**: [OpenReview](https://openreview.net/forum?id=sFjxg8cyJS)<br>
+**Code**: [Confounding_is_to_Blame](https://github.com/gautam0707/Confounding_is_to_Blame)<br>
+**Area**: Learning Theory / OOD Generalization<br>
+**Keywords**: Distribution shift, hidden confounding, causal invariance, predictive information decomposition, covariate selection
+
+## TL;DR
+
+The paper uses causal graphs and information theory to explain why, under hidden confounding shift, predicting well can require learning environment-specific relationships rather than enforcing invariance. The analysis accounts for why ERM can outperform specialized OOD methods and why adding informative noncausal covariates can help; experiments on eight tabular datasets and synthetic data illustrate these findings.
+
+## Background & Motivation
+
+Many methods for out-of-distribution (OOD) generalization, such as IRM, VREX, and Group DRO, seek to exploit statistical relationships that hold across environments. Classical shift assumptions provide examples of what can remain stable: under label shift, $P(X\mid Y)$ stays fixed; under covariate shift, $P(Y\mid X)$ stays fixed. If a truly invariant relationship can be identified, it can support prediction in a new environment.
+
+Empirical results complicate this picture. With careful model selection, ordinary empirical risk minimization (ERM) often matches or beats specialized OOD methods. Nastl and Hardt (2024) also found that training on all available covariates, rather than only the causal subset, often improved generalization across 16 real tabular datasets. Why would an ostensibly less stable feature set help?
+
+A hidden confounder changes the problem. If an unobserved variable $U$ affects both inputs $X$ and targets $Y$, and $P(U)$ changes across environments, several kinds of shift can occur together. Neither a fixed $P(X\mid Y)$ nor a fixed $P(Y\mid X)$ can then be taken for granted. Instead of proposing another algorithm, the authors decompose the information that the prediction $\hat Y$ carries about the label $Y$, then use causal graphs and d-separation to study which terms matter when the shift is driven by $U$.
+
+## Method
+
+### Overall Architecture
+
+This is an explanatory framework, not a trainable pipeline. Theorem 4.1 decomposes predictive information into six terms and relates existing OOD methods to the terms they target. Theorem 4.2 specializes that decomposition to hidden confounding and clarifies the role of environment-specific information. Proposition 4.1 then tracks what changes when the input includes informative proxy covariates.
+
+Write $\hat Y=(f\circ\phi)(X)$, where $\phi$ is a feature map and $f$ a classifier. The environment variable $E$ indexes changes in $P(U)$. Mutual information links the graph to distributional differences: $I(X;E)$ measures marginal covariate shift, $I(Y;E)$ label shift, $I(X;E\mid Y)$ conditional covariate shift, and $I(Y;E\mid X)$ concept shift.
+
+### Key Designs
+
+**1. Decompose predictive information to compare OOD objectives**
+
+In the general setting, covariates may include both causes and effects of $Y$. Theorem 4.1 gives the following decomposition:
+
+$$I(Y;\hat Y)=\underbrace{I(\phi(X);Y\mid E)}_{\text{conditional information}}-\frac{\overbrace{I(\phi(X);E\mid Y)}^{\text{variation}}}{2}+\frac{\overbrace{I(Y;E)}^{\text{label shift}}}{2}+\frac{\overbrace{I(\phi(X);E)}^{\text{feature shift}}}{2}-\frac{\overbrace{I(Y;E\mid \phi(X))}^{\text{concept shift}}}{2}-\underbrace{I(\phi(X);Y\mid \hat Y)}_{\text{residual}}$$
+
+The terms provide a common vocabulary for methods with different training objectives. In the paper's interpretation, IRM targets variation, DANN suppresses feature shift by hiding domain information from the representation, and CDAN aligns feature–label distributions across domains. The feature-shift term has a positive sign, so erasing environment information is not, on its own, a guarantee of better prediction. These terms need not change independently.
+
+**2. Under hidden confounding, retain information that helps within environments**
+
+The paper considers a common cause $U\to X$ and $U\to Y$, separately analyzing the cases $X\to Y$ and $Y\to X$. Conditioning can open or block different paths; for example, conditioning on $Y$ can open the collider path $\phi(X)\leftarrow X\to Y\leftarrow U\leftarrow E$. Under the structural assumptions of Theorem 4.2, the shift terms cancel in aggregate, yielding:
+
+$$I(Y;\hat Y)=\underbrace{I(\phi(X);Y\mid E)}_{\text{conditional information}}-\underbrace{I(\phi(X);Y\mid \hat Y)}_{\text{residual}}$$
+
+The first term measures how informative the representation is about the label within each environment; the second measures label information left unused by the prediction. The distinction helps explain the example in Fig. 2: pooling the data can yield a trend opposite to the one within environments, whereas environment-specific statistics can act as proxies for the hidden confounder and recover the relationship useful for prediction. It also motivates the comparison to a mixture of experts that assigns an expert to each confounder value under suitable proxy and support assumptions.
+
+**3. Use informative noncausal covariates as proxies, not as presumed causes**
+
+The paper calls $X_I$ informative when it is neither an ancestor nor a descendant of $Y$ but remains associated with $Y$ conditional on the other covariates $X$ and environment $E$: $Y\not\perp X_I\mid X,E$. For instance, a variable that carries information about $U$ can help predict $Y$ even if intervening on that variable would not change $Y$.
+
+Under the conditions of Proposition 4.1, adding an informative covariate raises conditional information and feature shift and lowers concept shift, but it can also amplify variation. The practical implication is to seek proxies that carry predictive information, not to assume every extra variable helps. The experiments below show both improvements and cases where the gain levels off or reverses.
+
+## Key Experimental Results
+
+The evaluation uses eight real tabular datasets from TableShift—Food Stamps, Readmission, Income, Public Coverage, Unemployment, Diabetes, Hypertension, and ASSISTments—and synthetic data. Mutual information is estimated with the KSG estimator in NPEET. The comparison includes ERM models (XGBoost and MLP), domain-generalization methods (IRM and VREX), and Group DRO.
+
+### Main Results
+
+The reported estimates show multiple types of shift occurring together; the study uses one-sample tests against zero. Selected datasets are shown below.
+
+| Dataset | Conditional covariate shift $I(X;E\mid Y)$ | Label shift $I(Y;E)$ | Covariate shift $I(X;E)$ | Concept shift $I(Y;E\mid X)$ |
+|---|---:|---:|---:|---:|
+| Readmission | 0.107 | 0.068 | 0.097 | 2.032 |
+| Food Stamps | 0.126 | 0.030 | 0.108 | 2.118 |
+| Public Coverage | 0.231 | 0.412 | 0.222 | 1.945 |
+| ASSISTments | 0.293 | 0.260 | 0.306 | 0.367 |
+
+Across five methods and eight datasets, the Spearman correlation between conditional information minus the residual and test accuracy was $\rho=0.93$ in distribution and $\rho=0.80$ out of distribution.
+
+### Ablation Study
+
+Following Nastl and Hardt (2024), the paper compares three nested sets: causal (C), arguably causal (AC), and all (A). Sign consistency measures how often a term moves in the expected beneficial direction as accuracy improves: upward for conditional information (CI), downward for concept shift (CS).
+
+| Method | CI consistency | CS consistency | OOD test (C), % | OOD test (AC), % | OOD test (A), % |
+|---|---:|---:|---:|---:|---:|
+| XGBoost | 0.92 | 0.79 | 64.35 | 72.80 | 72.90 |
+| MLP | 0.65 | 0.85 | 62.03 | 67.92 | 66.93 |
+| Group DRO | 0.69 | 0.90 | 61.95 | 66.64 | 65.87 |
+| IRM | 0.71 | 0.88 | 61.14 | 61.18 | 62.75 |
+| VREX | 0.52 | 0.85 | 60.40 | 65.57 | 65.21 |
+
+### Key Findings
+
+- **Conditional information differentiates the methods**: Concept-shift sign consistency is relatively high across models, but XGBoost has the highest conditional-information consistency (0.92) and the strongest OOD accuracy with all covariates (72.90% versus 62.75% for IRM). This is consistent with the emphasis on conditional information in Theorem 4.2.
 - **Adding Covariates is Generally Beneficial, but Gains Diminish/Occasional Regression**: From C $\to$ AC $\to$ A, OOD accuracy increases for most methods (e.g., XGB 64.35 $\to$ 72.80 $\to$ 72.90), validating Proposition 4.1; however, MLP/GDRO show slight regression on A, indicating the side effect of amplified variation may manifest in some methods.
 - **Invariance Methods Lose Out Significantly**: IRM's ID/OOD accuracy is lower across the board (OOD at only 61.14% on subset C), consistent with the theoretical judgment that pure invariance is sub-optimal under hidden confounding.
 - **Synthetic Data Validation**: Under the known causal structure $U\to X, U\to Y, X\to Y, U\to X_I$, as the number of proxy variables $|X_I|$ increases, MSE decreases, conditional information amount and feature shift increase, and concept shift decreases (Fig. 4), consistent with the theory.

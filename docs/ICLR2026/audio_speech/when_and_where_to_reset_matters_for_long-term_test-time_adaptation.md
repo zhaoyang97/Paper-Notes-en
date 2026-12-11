@@ -126,11 +126,6 @@ Ours improves over SOTA by **44.12%** on CCC-Hard.
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear motivation (very intuitive Fig.1), clear methodology (Fig.2), and rigorous statistics.
 - Value: ⭐⭐⭐⭐⭐ The 44.12% improvement on CCC-Hard is a substantial breakthrough; the plug-and-play design is highly applicable.
 
-<div class="related-papers" markdown="1">
-
-<!-- RELATED:END -->
-
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -15,6 +15,10 @@ content_hash: be53ec85f16c138a
 **Institutions**: École des Ponts ParisTech / Inria / Google DeepMind  
 **Conference**: CVPR 2025  
 
+## TL;DR
+
+Chaptering an hour-long video does not require feeding the model a dense, uniformly sampled stream. Chapter-Llama uses semantic transitions in the speech transcript to select frames and combines them with transcript information to generate chapter boundaries and titles. In the reported evaluation it processed about 10 frames on average and scored 3.1 F1 points above zero-shot Gemini-1.5-Pro.
+
 ## Background & Motivation
 
 Video chaptering is the task of automatically segmenting long videos into semantically coherent chapters and generating chapter titles, which is crucial for video browsing, search, and understanding. With the explosive growth of long video content (1 hour+) on platforms like YouTube and Bilibili, the demand for automatic chaptering has become increasingly urgent:

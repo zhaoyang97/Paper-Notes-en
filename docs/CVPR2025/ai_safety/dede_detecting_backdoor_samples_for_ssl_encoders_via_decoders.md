@@ -16,6 +16,10 @@ content_hash: 385b012788bddff2
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/tardisblue9/DeDe](https://github.com/tardisblue9/DeDe)  
 
+## TL;DR
+
+DeDe screens inputs to deployed self-supervised vision encoders for signs of backdoor activation by checking reconstruction consistency, without requiring internal encoder weights. In the reported BadEncoder evaluation, it detected 93.1% of affected inputs at a 3.2% false-positive rate.
+
 ## Background & Motivation
 
 Self-Supervised Learning (SSL) pre-trained encoders have become the infrastructure of modern computer vision. However, SSL encoders face severe backdoor attack threats:

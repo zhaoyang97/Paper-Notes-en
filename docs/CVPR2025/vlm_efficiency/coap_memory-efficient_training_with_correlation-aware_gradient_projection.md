@@ -11,6 +11,10 @@ content_hash: 2bc9e9d40f6841a4
 ---
 # COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection
 
+## TL;DR
+
+Low-rank gradient projection saves optimizer memory, but repeatedly refreshing the subspace with SVD is expensive. COAP exploits correlation between successive projection matrices by combining frequent incremental updates with occasional warm-started SVD. In the reported LLaVA-7B fine-tuning comparison, runtime fell from 47.1 to 7.6 hours while accuracy rose from 82.4% to 92.3%.
+
 ## Background & Motivation
 
 Training large language models (LLMs) faces severe memory bottlenecks. Taking LLaMA-7B as an example, the model parameters themselves occupy approximately 14GB (FP16), but the Adam optimizer needs to maintain two sets of state variables of the same size as the parameters (momentum and variance), resulting in an additional 28GB of VRAM being consumed by optimizer states. This makes training medium-to-large models on a single consumer-grade GPU (such as RTX 4090, 24GB) almost impossible.

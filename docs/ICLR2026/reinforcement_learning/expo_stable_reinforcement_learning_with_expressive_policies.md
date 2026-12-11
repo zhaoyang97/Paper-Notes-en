@@ -25,9 +25,7 @@ content_hash: 88c56f62e9af1bf0
 **Keywords**: expressive policies, diffusion policy, online RL fine-tuning, Offline-to-Online, value maximization, action editing  
 
 ## TL;DR
-EXPO bypasses the instability of backpropagating value gradients through diffusion/flow-matching chains by combining "imitation learning for the base expressive policy + lightweight Gaussian editing for Q-value maximization + on-the-fly selection of the highest-value action," achieving a 2-3x improvement in online RL fine-tuning sample efficiency.
-
-The problem focus is specific: given an **offline dataset** and (optionally) a **pre-trained expressive policy**, how to continue improving it efficiently via online RL without being hindered by the gradient stability issues of the denoising chain.
+Starting from offline data and optionally a pretrained expressive policy, EXPO trains the base policy by imitation, uses a lightweight Gaussian policy to edit actions for higher Q-values, and selects the highest-value candidate at runtime. This avoids backpropagating value gradients through the diffusion or flow-matching denoising chain and improves sample efficiency in online RL fine-tuning by 2–3×.
 
 ## Background & Motivation
 - **Background**: Significant progress has been made in robotics by training **expressive policies** (diffusion policy, flow-matching policy) via imitation learning on large datasets. However, imitation learning often falls short of the reliability required for real-world deployment; the natural next step is self-improvement fine-tuning using online RL.

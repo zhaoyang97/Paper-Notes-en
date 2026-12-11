@@ -19,8 +19,6 @@ content_hash: b441fa20683613fc
 **Area**: VLM Reasoning  
 **Keywords**: multimodal reasoning, active perception, 3D affordance, working memory  
 
-Acceptance is stated by the authors in the preprint and has not been independently verified.
-
 ## TL;DR
 
 AffordHarness lets a frozen multimodal large language model (MLLM) acquire new viewpoints around unresolved candidate parts and revise its judgments using accumulated views, reaching 29.33 mAP and 23.72 mIoU on SceneFun3D validation.

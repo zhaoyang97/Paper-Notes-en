@@ -11,6 +11,10 @@ content_hash: 8dfe784060e9730c
 ---
 # BiM-VFI: Bidirectional Motion Field-Guided Frame Interpolation for Video with Non-uniform Motions
 
+## TL;DR
+
+Non-uniform motion breaks the simple symmetry between forward and backward optical flow. BiM-VFI uses a magnitude ratio and angular deviation to guide intermediate-flow estimation, applies content-aware upsampling to recover details, and uses distillation to keep the model small. In the reported comparison, the 6.88M-parameter model reached 36.01 dB PSNR on Vimeo90K and 30.12 dB on the non-uniform-motion X-TEST benchmark, versus 29.34 dB for EMA-VFI on X-TEST.
+
 ## Background & Motivation
 
 Video Frame Interpolation (VFI) aims to synthesize intermediate frames between two given frames, which is widely applied in slow-motion generation, video coding, and frame rate up-conversion. Existing methods are mostly based on **optical flow estimation**: they first estimate forward and backward optical flows, and then synthesize the intermediate frames through warping.

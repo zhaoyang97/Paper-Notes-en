@@ -16,6 +16,10 @@ content_hash: a46d5662c7319416
 **Conference**: CVPR 2025  
 **Code**: [https://github.com/yulu919/EQ-REG](https://github.com/yulu919/EQ-REG)  
 
+## TL;DR
+
+Restoration networks can be sensitive to transformations even when image structure is unchanged. EQ-Reg adds spatial rotation and cyclic channel-shift equivariance losses at intermediate layers without changing inference. In the reported experiments, PSNR rose from 41.03 to 42.07 for CT artifact removal and from 39.68 to 40.33 for Rain100L deraining.
+
 ## Background & Motivation
 
 Image restoration is a classic problem in low-level vision, encompassing tasks such as denoising, deraining, deblurring, super-resolution, and CT artifact removal. Although modern deep learning methods have achieved remarkable progress, they still suffer from the following fundamental limitations:

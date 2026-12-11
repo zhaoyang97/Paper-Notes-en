@@ -11,6 +11,10 @@ content_hash: bdc9ded733061529
 ---
 # ChatGarment: Garment Estimation, Generation and Editing via Large Language Models
 
+## TL;DR
+
+ChatGarment represents 3D garments as editable parametric code so a vision-language model can infer garments from images and modify them from natural-language instructions. It compresses the code from about 900 to about 350 tokens to shorten generation. On Dress4D, Chamfer distance was 3.12 mm versus 27.06 mm for SewFormer.
+
 ## Background & Motivation
 
 3D garment modeling holds significant application value in virtual try-on, digital humans, gaming, and film production. Traditional 3D garment modeling relies on professional CAD software and fashion designers, resulting in an extremely high barrier to entry. In recent years, deep learning-based methods have attempted to directly predict 3D garment shapes from images, but they face the following challenges:

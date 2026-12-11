@@ -28,8 +28,6 @@ content_hash: e0e8a222e9bbce98
 
 Introduces CleverBirds—the largest visual knowledge tracing benchmark to date, collecting 17M+ multiple-choice bird species identification questions answered by 40,000+ participants via the eBird citizen-science platform (covering 10,000+ species), systematically evaluating diverse knowledge tracing and classification methods, and revealing core challenges in fine-grained visual knowledge modeling, particularly in predicting learners' incorrect answer choices.
 
-This paper proposes CleverBirds, the largest visual knowledge tracing benchmark to date. By collecting over 17 million multiple-choice bird species identification questions and answers completed by more than 40,000 participants (covering over 10,000 species) via the eBird citizen science platform, it systematically evaluates various knowledge tracing and classification methods, revealing the core challenges in fine-grained visual knowledge modeling, particularly in predicting learners' incorrect choices.
-
 ## Background & Motivation
 
 ### Key Challenges in Knowledge Tracing

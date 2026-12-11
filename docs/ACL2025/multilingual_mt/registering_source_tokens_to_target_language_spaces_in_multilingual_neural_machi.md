@@ -149,8 +149,6 @@ With only 913M parameters, MITRE-913M outperforms NLLB-3.3B (+1.14) and GPT-3.5 
 
 ## Insights & Connections
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

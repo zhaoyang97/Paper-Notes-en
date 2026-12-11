@@ -136,17 +136,6 @@ Comparing the "Strong vs. Weak" gap across MTL use cases (Variance AUC on Stack 
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear, reproducible, and provides strong theoretical-empirical alignment.
 - Value: ⭐⭐⭐⭐⭐ Directly challenges the safety of shared representations in federated and personalized deployments.
 
-## Related Papers
-
-- [\[ICLR 2026\] Traceable Black-box Watermarks for Federated Learning](traceable_black-box_watermarks_for_federated_learning.md)
-- [\[ICLR 2026\] A General Framework for Black-Box Attacks Under Cost Asymmetry](a_general_framework_for_black-box_attacks_under_cost_asymmetry.md)
-- [\[CVPR 2026\] SEBA: Sample-Efficient Black-Box Attacks on Visual Reinforcement Learning](../../CVPR2026/ai_safety/seba_sample-efficient_black-box_attacks_on_visual_reinforcement_learning.md)
-- [\[ICLR 2026\] SeRI: Gradient-Free Sensitive Region Identification in Decision-Based Black-Box Attacks](seri_gradient-free_sensitive_region_identification_in_decision-based_black-box_a.md)
-- [\[CVPR 2026\] What Your Features Reveal: Data-Efficient Black-Box Feature Inversion Attack for Split DNNs](../../CVPR2026/ai_safety/what_your_features_reveal_data-efficient_black-box_feature_inversion_attack_for_.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

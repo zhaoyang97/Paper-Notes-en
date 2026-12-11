@@ -46,8 +46,6 @@ Existing representation drift regularization methods (e.g., $\tau$Jp) effectivel
 
 Proposed TAK (Task Arithmetic with KFAC regularization): Under a linearized fine-tuning framework, representation drift regularization is transformed into a quadratic form of the Jacobian Gramian, which is a specific instance of the Generalized Gauss-Newton (GGN) matrix. Leveraging KFAC to approximate GGN, pre-computed Kronecker factors can be used as a data-free regularization term. Furthermore, an accumulative regularization strategy is proposed to merge multi-task KFAC factors into a single proxy, achieving $O(1)$ complexity relative to the number of tasks.
 
----
-
 ## Method
 
 ### Overall Architecture

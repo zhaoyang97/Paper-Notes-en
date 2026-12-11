@@ -148,19 +148,10 @@ Averaged across 5000 samples for 4 seeds:
 - Writing Quality: ⭐⭐⭐⭐ (Clear problem formulation and mapping to theory)
 - Value: ⭐⭐⭐⭐⭐ (Practical drop-in tool for data-scarce antibody optimization)
 
-<div class="related-papers" markdown="1"></div>
-
-## Related Papers
-
-- [\[ICLR 2026\] One Protein Is All You Need](one_protein_is_all_you_need.md)
-- [\[ICML 2026\] Towards A Generative Protein Evolution Machine with DPLM-Evo](../../ICML2026/computational_biology/towards_a_generative_protein_evolution_machine_with_dplm-evo.md)
-- [\[ICML 2026\] TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation](../../ICML2026/computational_biology/td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation.md)
-- [\[ICLR 2026\] Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction](extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda.md)
-- [\[AAAI 2026\] On the Information Processing of One-Dimensional Wasserstein Distances with Finite Samples](../../AAAI2026/computational_biology/on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini.md)
+<div class="related-papers" markdown="1">
 
 </div>
 
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

@@ -153,8 +153,6 @@ Each firm maintains **5 evolvable parameters**:
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

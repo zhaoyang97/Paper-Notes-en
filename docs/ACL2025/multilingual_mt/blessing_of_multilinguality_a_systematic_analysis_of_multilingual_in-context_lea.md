@@ -187,12 +187,6 @@ Core control variable: Demonstrations of the same index are semantically equival
 - **vs. Shi et al. (2023)**: They were the first to identify that multilingual ICL is effective on PaLM; this paper systematically verifies it across eight MLLMs and introduces irrelevant language ablation setups.
 - **vs. Translate-Test (Ahuja et al., 2023)**: Translate-test strategies are unfeasible for extremely low-resource languages, whereas multilingual ICL does not rely on intermediate translation steps.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ The discovery that "irrelevant foreign languages also help" is novel, though multilingual ICL itself is not a new concept.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ 8 MLLMs × 4 benchmarks × 4 modes + multiple ablations + statistical testing.
-- Writing Quality: ⭐⭐⭐⭐ Exquisitely designed control experiments with clear, well-supported conclusions.
-- Value: ⭐⭐⭐⭐ Offers direct guidance for multilingual LLM deployment, showing maximum benefits in LRL scenarios.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

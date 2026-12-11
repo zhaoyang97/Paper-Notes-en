@@ -115,12 +115,6 @@ This work is purely theoretical with no numerical experiments. The main results 
 - Value: ⭐⭐⭐⭐ Significantly advances both MARL and min-max optimization theory, opening up new avenues for research into cMG algorithms.
 - Overall: ⭐⭐⭐⭐ Solid theoretical contributions, laying the foundation for subsequent empirical studies of cMGs.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

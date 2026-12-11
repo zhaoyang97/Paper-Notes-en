@@ -151,17 +151,6 @@ CountsDiff matches or outperforms SOTA specialized imputation methods.
 
 ## Related Papers
 
-- [\[ICLR 2026\] Count Bridges enable Modeling and Deconvolving Transcriptomic Data](../../ICLR2026/computational_biology/count_bridges_enable_modeling_and_deconvolving_transcriptomic_data.md)
-- [\[ICLR 2026\] Controllable Diffusion-based Generation for Multi-channel Biological Data](../../ICLR2026/computational_biology/controllable_diffusion-based_generation_for_multi-channel_biological_data.md)
-- [\[CVPR 2026\] MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation](../../CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_.md)
-- [\[ICLR 2026\] A Diffusion Model to Shrink Proteins While Maintaining Their Function](../../ICLR2026/computational_biology/a_diffusion_model_to_shrink_proteins_while_maintaining_their_function.md)
-- [\[ICLR 2026\] HEIST: A Graph Foundation Model for Spatial Transcriptomics and Proteomics Data](../../ICLR2026/computational_biology/heist_a_graph_foundation_model_for_spatial_transcriptomics_and_proteomics_data.md)
-
-</div>
-
-<!-- RELATED:END -->
-## Related Papers
-
 - [\[CVPR 2026\] MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation](../../CVPR2026/computational_biology/mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_.md)
 - [\[ICML 2026\] TD3B: Transition-Directed Discrete Diffusion for Allosteric Binder Generation](td3b_transition-directed_discrete_diffusion_for_allosteric_binder_generation.md)
 - [\[ICML 2026\] Scalable Single-Cell Gene Expression Generation with Latent Diffusion Models](scalable_single-cell_gene_expression_generation_with_latent_diffusion_models.md)

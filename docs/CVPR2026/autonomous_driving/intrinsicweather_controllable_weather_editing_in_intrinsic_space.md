@@ -15,8 +15,6 @@ date: 2026-05-08
 content_hash: dc780d682f59a2c7
 ---
 
-Markdown
-
 # IntrinsicWeather: Controllable Weather Editing in Intrinsic Space
 
 **Conference**: CVPR 2026  

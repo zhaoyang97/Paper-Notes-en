@@ -133,14 +133,3 @@ Removing residuals leads to a drop of 1.1%–11.51%. Removing HLF causes the lar
 </div>
 
 <!-- RELATED:END -->
-## Related Papers
-
-- [\[ICLR 2026\] Secret-Protected Evolution for Differentially Private Synthetic Text Generation](secret-protected_evolution_for_differentially_private_synthetic_text_generation.md)
-- [\[NeurIPS 2025\] On the Sample Complexity of Differentially Private Policy Optimization](../../NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization.md)
-- [\[ACL 2026\] Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)](../../ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat.md)
-- [\[ACL 2026\] TrajGuard: Streaming Hidden-state Trajectory Detection for Decoding-time Jailbreak Defense](../../ACL2026/llm_safety/trajguard_streaming_hidden-state_trajectory_detection_for_decoding-time_jailbrea.md)
-- [\[ICLR 2026\] DP-Fusion: Token-Level Differentially Private Inference for Large Language Models](dp-fusion_token-level_differentially_private_inference_for_large_language_models.md)
-
-</div>
-
-<!-- RELATED:END -->

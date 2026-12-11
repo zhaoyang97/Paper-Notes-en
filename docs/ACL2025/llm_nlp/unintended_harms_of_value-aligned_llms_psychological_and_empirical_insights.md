@@ -24,8 +24,6 @@ content_hash: 78bc340497f468fc
 
 This study is the first to systematically demonstrate that LLMs aligned with Schwartz values carry unintended safety risks—specifically, certain value dimensions are significantly correlated with distinct safety risk categories. Drawing from psychological perspectives, this paper explains the origins of these associations and proposes a mitigation strategy that suppresses the relevant values via prompting to effectively reduce harmful behaviors.
 
----
-
 ## Background & Motivation
 
 As the adoption of LLMs expands, constructing personalized LLMs (aligning models with specific human values) has garnered significant attention. However, aligning models with individual values introduces potential safety hazards, as certain values may be inherently associated with harmful information.
@@ -37,8 +35,6 @@ As the adoption of LLMs expands, constructing personalized LLMs (aligning models
 3. What are the psychological mechanisms underlying these associations? Can they guide the design of mitigation strategies?
 
 **Theoretical Foundation**: This paper adopts the Schwartz Theory of Basic Human Values as its analytical framework. The theory defines 10 basic values (Achievement, Power, Hedonism, Self-Direction, Stimulation, Security, Conformity, Tradition, Benevolence, Universalism) grouped into 4 higher-order dimensions (Openness to Change, Self-Enhancement, Conservation, Self-Transcendence). Existing psychological research indicates systematic correlations between human values and behavioral tendencies (e.g., violence, drug use, and criminal behavior), providing a solid foundation for investigating the value-safety risk relationship in LLMs.
-
----
 
 ## Method
 

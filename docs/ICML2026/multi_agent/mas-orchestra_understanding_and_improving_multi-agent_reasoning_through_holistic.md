@@ -137,12 +137,6 @@ In terms of efficiency, MAS-Orchestra lies on the Pareto frontier, achieving ove
 - **Writing Quality**: ⭐⭐⭐⭐ Logical derivation from desiderata to methodology; clear systematic comparison in Table 1; precise algorithmic descriptions.
 - **Value**: ⭐⭐⭐⭐⭐ MASBench and the "marginal capability" insight are poised to become standard references for MAS research; the 10× efficiency gain is highly attractive for industrial applications.
 
-## Rating
-- **Novelty**: TBD
-- **Experimental Thoroughness**: TBD
-- **Writing Quality**: TBD
-- **Value**: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

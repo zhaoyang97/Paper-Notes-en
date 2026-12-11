@@ -17,16 +17,6 @@ date: 2026-05-08
 content_hash: f04f60242a79d9f2
 ---
 
-tags:
-  - ICML 2025
-  - Recommender Systems
-  - DPO
-  - on-policy
-  - off-policy
-  - RLHF
-date: 2026-05-08
-content_hash: 54f64f6cc05ae373
----
 # SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning
 
 **Conference**: ICML 2025
@@ -44,8 +34,6 @@ content_hash: 54f64f6cc05ae373
 ## TL;DR
 
 SIMPLEMIX finds that on-policy data excels at reasoning tasks while off-policy data excels at open-ended tasks. By simply mixing the two types of data sources, it achieves an average improvement of 6.03% on Alpaca Eval 2.0, outperforming complex methods such as HyPO by 3.05%.
-
----
 
 ## Background & Motivation
 
@@ -72,8 +60,6 @@ This contradiction indicates a need to systematically study the interaction betw
 - Existing methods such as **HyPO** and **DPO-Mix-P** attempt to combine both types of data, but their designs are complex.
 - Is there a simpler mixing strategy that can achieve better results?
 - Can the complementarity of the two data sources on different task types be quantitatively verified?
-
----
 
 ## Method
 

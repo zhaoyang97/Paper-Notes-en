@@ -28,8 +28,6 @@ content_hash: 21f2e9fb735f5614
 
 Ours proposes the **Lattice Representation Hypothesis (LRH)** for LLMs: by unifying the Linear Representation Hypothesis (LRH) with Formal Concept Analysis (FCA), it proves that attribute directions in LLM embedding spaces implicitly encode a **concept lattice** through intersections of half-spaces, thereby bridging continuous geometry with symbolic abstraction.
 
----
-
 ## Background & Motivation
 
 **The Mystery of Conceptual Knowledge in LLMs**: While LLMs excel at capturing conceptual knowledge and performing logical reasoning, a systematic theoretical explanation is still lacking regarding how these symbolic conceptual hierarchies are encoded within continuous geometric embedding spaces.
@@ -43,8 +41,6 @@ Ours proposes the **Lattice Representation Hypothesis (LRH)** for LLMs: by unify
 **Needs for AI Safety and Controllability**: Understanding the hidden geometric structures of LLMs is crucial for reliably controlling and guiding model reasoning behavior, serving as a foundational step for advancing AI safety.
 
 **Theoretical Unification Gap**: A systematic theoretical bridge between the Linear Representation Hypothesis and Formal Concept Analysis in symbolic AI has been missing. This work fills that gap.
-
----
 
 ## Method
 

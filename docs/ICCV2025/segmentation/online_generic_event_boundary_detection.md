@@ -178,12 +178,6 @@ ESTimator achieves state-of-the-art performance while maintaining real-time proc
 - Writing Quality: ⭐⭐⭐⭐⭐ Problem definition is clear, method derivation is coherent, and illustrations are intuitive
 - Value: ⭐⭐⭐⭐ Opens a new direction in On-GEBD with significant implications for streaming video understanding
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

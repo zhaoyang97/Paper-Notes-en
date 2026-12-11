@@ -119,8 +119,6 @@ Four-stage dataset construction (GenS-Video-150K) $\rightarrow$ Training the Gen
 - Writing Quality: ⭐⭐⭐⭐ Well-structured and clear.
 - Value: ⭐⭐⭐⭐⭐ A plug-and-play, general-purpose solution with direct practical value for long video understanding.
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

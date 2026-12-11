@@ -175,12 +175,6 @@ ExLM achieves the best performance in 5 out of 7 datasets, with an average score
 - Writing Quality: ⭐⭐⭐⭐⭐ — Clear logic from analysis to methodology, with high-quality tables and figures.
 - Value: ⭐⭐⭐⭐ — Provides deep insights into MLM pre-training, though somewhat limited by the current popularity of the encoder-only paradigm.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

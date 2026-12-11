@@ -25,8 +25,8 @@ content_hash: 01b0c9dafb3be5ad
 **Keywords**: 3D Object Detection, Prediction-as-Perception Framework, Multi-Object Tracking, Bionic Design, Query Cycle, End-to-End Perception
 
 ## TL;DR
-Inspired by the brain's "predictive perception," PAP uses the trajectory prediction results of the previous frame as query inputs for the perception module of the current frame to replace some random queries. This achieves a 10% improvement in AMOTA (0.359 to 0.395), a 15% increase in inference speed (14 to 16 FPS), and a 14% reduction in training time on UniAD.
-The key insight of this framework is that predicted future locations are closer to the ground truth targets than random initializations, thereby reducing inefficient search.
+
+Inspired by the brain's "predictive perception," PAP uses the trajectory prediction results of the previous frame as query inputs for the perception module of the current frame to replace some random queries. This achieves a 10% improvement in AMOTA (0.359 to 0.395), a 15% increase in inference speed (14 to 16 FPS), and a 14% reduction in training time on UniAD. The key insight of this framework is that predicted future locations are closer to the ground truth targets than random initializations, thereby reducing inefficient search.
 
 ## Background & Motivation
 **Background**: Attention-based 3D perception models (DETR3D, StreamPETR, Sparse4D) use queries for object detection and tracking, while end-to-end models like UniAD unify perception, prediction, and planning.

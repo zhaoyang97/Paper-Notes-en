@@ -126,12 +126,6 @@ Average QWK for each model across the 8 prompts in the LAILA dataset:
 - Writing Quality: ⭐⭐⭐⭐ (Detailed description of system design and clear workflow visualization)
 - Value: ⭐⭐⭐⭐ (Significant practical deployment value for the field of Arabic educational technology)
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

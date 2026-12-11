@@ -28,8 +28,6 @@ content_hash: ca5f0370ebcc3609
 
 A Multi-modal 3D Scene Graph (M3DSG) is proposed, utilizing dynamically allocated image edges instead of traditional text relation edges to preserve visual information. Based on this, a zero-shot navigation system, MSGNav, is constructed. A Visibility Viewpoint Decision (VVD) module is introduced to address the "last-mile" problem in navigation, achieving SOTA performance on GOAT-Bench and HM3D-ObjNav.
 
----
-
 ## Background & Motivation
 
 Embodied Navigation requires agents to autonomously explore and navigate in unknown environments based on targets (category/language description/reference image). Traditional RL methods suffer from poor generalization and a significant sim-to-real gap, while zero-shot methods are more suitable for real-world deployment as they require no training or fine-tuning.
@@ -45,8 +43,6 @@ Recent zero-shot navigation methods based on explicit 3D scene graphs and LLM re
 Furthermore, the authors identify an overlooked "last-mile" problem: **knowing the target location does not equate to finding an appropriate navigation endpoint perspective**. Existing methods typically select the nearest traversable point as the target, but viewpoints that are too close or occluded lead to task failure—statistics show many 3D-Mem failure cases stop 0.25m to 1.0m from the target.
 
 **Core Problem**: Visual information is indispensable for real-world navigation. The information bottleneck in traditional text scene graphs and the blind spots in viewpoint selection are two major obstacles to current performance improvement.
-
----
 
 ## Method
 

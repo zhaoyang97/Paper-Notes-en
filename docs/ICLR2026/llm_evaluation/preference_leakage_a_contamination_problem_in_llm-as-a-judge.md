@@ -27,8 +27,6 @@ content_hash: f5c1319730d56c12
 
 This paper defines and systematically investigates **Preference Leakage (PL)** in LLM-as-a-Judge—a phenomenon where judge $M_J$ systematically favors "related student models" when the synthetic data generator $M_G$ is associated with $M_J$ (same model, inheritance, or same family). In same-model scenarios, the PLS reaches 28.7% (Arena-Hard), and this bias is more insidious and harder to detect than egocentric bias.
 
----
-
 ## Background & Motivation
 
 **LLM-as-a-Judge as the dominant paradigm**: Traditional n-gram matching (BLEU/ROUGE) fails to effectively evaluate the open-ended long-form generation of LLMs. Consequently, the community has shifted toward using powerful LLMs as judges for scoring, a method widely adopted by leaderboards like AlpacaEval 2.0 and Arena-Hard.
@@ -42,8 +40,6 @@ This paper defines and systematically investigates **Preference Leakage (PL)** i
 **Detection is extremely difficult**: Most LLMs do not disclose their training data, and distillation relationships are hard to quantify, making preference leakage more difficult to discover than standard data contamination.
 
 **Core Problem**: This study revolves around three RQs—(RQ1) Does preference leakage introduce systematic bias? (RQ2) What is the severity of preference leakage across different scenarios? (RQ3) What is the underlying mechanism of preference leakage?
-
----
 
 ## Method
 

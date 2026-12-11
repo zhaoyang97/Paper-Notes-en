@@ -27,8 +27,6 @@ content_hash: 5de9c53d3ba029ec
 
 This paper proposes Learning-from-the-Undesirable (LfU), a regularization method for SFT that simulates "undesirable behavior" by applying gradient ascent to an auxiliary model, then enforces representation-level consistency between the original and auxiliary models via an MSE loss. This effectively mitigates overfitting, catastrophic forgetting, and adversarial fragility in limited-data fine-tuning.
 
----
-
 ## Background & Motivation
 
 **Severe SFT Overfitting**: When fine-tuning language models on limited data, models tend to rely on spurious patterns, resulting in poor in-domain generalization and significant degradation of out-of-domain capabilities.
@@ -42,8 +40,6 @@ This paper proposes Learning-from-the-Undesirable (LfU), a regularization method
 **Limitations of Prior Work**: NEFTune only injects Gaussian noise into input embeddings with limited gains; Instruction Modelling extends the loss to instruction tokens with marginal improvement; GEM maintains output diversity via entropy maximization but yields limited improvement both in- and out-of-domain; SDFT requires an already instruction-tuned model to rewrite training outputs and is incompatible with unadapted base models.
 
 **Core Insight**: Overfitting is fundamentally a form of memorization over limited data—data augmentation can alleviate this. The authors propose performing data augmentation at the **representation level**: by simulating one-step parameter updates in an "undesirable direction" to generate diverse internal representations, then applying consistency regularization to enforce model stability against such perturbations.
-
----
 
 ## Method
 

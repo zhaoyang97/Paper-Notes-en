@@ -120,12 +120,6 @@ GLUE benchmark (RoBERTa-base, 0.3M parameters):
 | Clarity | 7 |
 | Experimental Thoroughness | 8 |
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

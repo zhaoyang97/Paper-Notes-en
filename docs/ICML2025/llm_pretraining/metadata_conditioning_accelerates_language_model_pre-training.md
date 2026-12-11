@@ -175,12 +175,6 @@ Comparison of data mixing strategies (1.6B, DCLM 160B tokens):
 | Writing Quality | 4 | Clear structure, rich diagrams, and core information is well-conveyed |
 | **Overall** | **4.2** | Simple and efficient method with high engineering value, worth trying in any pre-training pipeline |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

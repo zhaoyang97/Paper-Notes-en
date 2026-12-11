@@ -128,12 +128,6 @@ Base Training runs for 15 epochs $\rightarrow$ CMC linearly ramps up over 5 epoc
 - Value: ⭐⭐⭐⭐⭐ Highly practical, providing a significant boost to weakly-supervised segmentation.
 - **vs Pure 2D Weakly-Supervised**: Lacks spatial constraints; Rewis3d provides additional geometric priors through 3D reconstruction.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Novel approach of auxiliary weakly-supervised learning via reconstruction.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Three datasets with extensive ablations.
-- Writing Quality: ⭐⭐⭐⭐ Clear.
-- Value: ⭐⭐⭐⭐ Introduces a new weakly-supervised paradigm.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -176,8 +176,6 @@ Ablation study of transport and refinement:
 - **InfEdit**: Best background preservation among few-step methods (PSNR 24.14), but still requires 4 inference steps.
 - **Dynamic OT Inspiration**: Applying the Benamou-Brenier framework to generative model editing is a novel perspective that may inspire more OT-guided generative control methods.
 
-## Rating
-
 ⭐⭐⭐⭐ — Solid and elegant theoretical derivation, minimalist and efficient method, and strong model agnosticism make this a major breakthrough in one-step image editing. High LPIPS and limited edit strength are the main weaknesses, but the core contribution (theoretical guarantees for low-energy transport fields + real-time performance) is highly valuable.
 
 ## Rating

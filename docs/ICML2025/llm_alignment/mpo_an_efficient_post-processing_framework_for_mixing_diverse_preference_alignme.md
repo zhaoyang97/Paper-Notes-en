@@ -158,12 +158,6 @@ Removing any single-objective policy leads to a significant drop or negative rew
 - Writing Quality: ⭐⭐⭐⭐⭐ (The theoretical derivations are clear, the structure is complete, and the figures/tables are comprehensive)
 - Value: ⭐⭐⭐⭐ (Provides a practical, lightweight solution for multi-preference alignment, though memory constraints may affect large-scale model scenarios)
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

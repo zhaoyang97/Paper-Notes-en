@@ -268,13 +268,6 @@ On Qwen-2.5-VL, EOD is reduced by 15.7%, and the maximum F1 gap is reduced by 28
 - **Insight**: The concept of clustering via reward vectors can be generalized to other RL scenarios requiring the discovery of latent subgroups.
 - **Key Insight**: During RL training, the fairness of standard methods (GRPO/RLOO) deteriorates as training progresses, whereas FairGRPO ensures continuous improvement.
 
-## Rating
-
-- Novelty: ⭐⭐⭐⭐ (First fair RL method for VLLMs, with an ingenious implicit group discovery design)
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ (7 datasets across 5 modalities, 2 VLLM architectures, multi-dimensional fairness metrics)
-- Writing Quality: ⭐⭐⭐⭐ (Clear structure, logical flow from motivation to method and experiments)
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

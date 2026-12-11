@@ -128,8 +128,6 @@ This is a purely theoretical work with no experiments. The core results are summ
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

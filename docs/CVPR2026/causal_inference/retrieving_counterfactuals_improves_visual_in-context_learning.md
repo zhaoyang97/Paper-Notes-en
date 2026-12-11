@@ -15,17 +15,6 @@ date: 2026-05-08
 content_hash: 47c79145fd0b3394
 ---
 
-tags:
-  - CVPR 2026
-  - Causal Inference
-  - visual in-context learning
-  - counterfactual reasoning
-  - composed image retrieval
-  - vision-language models
-  - demonstration selection
-date: 2026-05-08
-content_hash: d65781d93c506ebf
----
 # Retrieving Counterfactuals Improves Visual In-Context Learning
 
 **Conference**: CVPR 2026  
@@ -37,8 +26,6 @@ content_hash: d65781d93c506ebf
 ## TL;DR
 
 The CIRCLES framework is proposed to retrieve counterfactual examples through attribute-guided composed image retrieval, constructing a dual-channel in-context demonstration of "causality + correlation" to significantly enhance the fine-grained visual reasoning capabilities of VLMs.
-
----
 
 ## Background & Motivation
 
@@ -53,8 +40,6 @@ The CIRCLES framework is proposed to retrieve counterfactual examples through at
 **Fragility in Information-Scarce Scenarios**: When relevant samples in the training set are limited, the performance of pure similarity retrieval drops sharply, lacking robustness.
 
 **New Application Opportunities for CIR Technology**: Composed Image Retrieval was originally used for retrieval tasks themselves. This paper is the first to utilize it as a causal intervention tool to construct counterfactual examples for ICL.
-
----
 
 ## Method
 

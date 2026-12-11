@@ -115,12 +115,6 @@ The exploratory agent algorithm (Algorithm 5) incorporates probability amplifica
 - Value: ⭐⭐⭐⭐ An important advancement in principal-agent bandit problems, moving closer to practical application scenarios.
 - Overall: ⭐⭐⭐⭐ Solid theoretical contributions; the significant improvement in the regret bound is of high importance.
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

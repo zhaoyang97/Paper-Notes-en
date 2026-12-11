@@ -188,12 +188,6 @@ Performance on VisA multi-class anomaly detection (Image AUROC / Pixel AUROC):
 | Writing Quality | ⭐⭐⭐⭐ | Clear arguments, rich figures and tables, well-articulated motivation |
 | Overall | ⭐⭐⭐⭐ | A solid ICML-level paper presenting an elegant solution to an overlooked problem |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

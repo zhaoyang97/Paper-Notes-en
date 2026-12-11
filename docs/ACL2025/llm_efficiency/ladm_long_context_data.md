@@ -27,8 +27,6 @@ content_hash: a22db300b44c42f9
 
 LADM proposes an attention-based long-context training data selection framework. By training a small-scale Long Attention Calculator to compute attention dependency scores between spans (PFS → AFS → CDS), it efficiently screens high-quality samples with strong long-range dependency from large-scale corpora for continual pre-training. Using only 1B tokens, it significantly enhances the long-context capabilities of LLMs.
 
----
-
 ## Background & Motivation
 
 **Background:** Long-context modeling is a hot topic in the LLM field, with GPT-4 supporting 128K and Gemini 1.5 supporting 1M tokens. Continual pre-training on long-context data is the standard approach to endow LLMs with long-input processing capabilities. However, measuring the quality of training data has not received sufficient attention.
@@ -36,8 +34,6 @@ LADM proposes an attention-based long-context training data selection framework.
 **Limitations of Prior Work:** (1) Simple concatenation of short texts results in a lack of cross-segment dependencies within samples, causing models to ignore long-range information; (2) ProLong (Chen et al., 2024a) segments samples to compute delta perplexity but ignores the intrinsic structures and relationships in the full context; (3) Similarity-based document aggregation methods (Staniszewski et al., 2023) cannot accurately measure the dependency strength within existing samples.
 
 **Core Motivation:** The attention mechanism itself possesses an inherent retrieval capability—assigning higher weights to historical tokens that are more relevant to the current token. Leveraging this characteristic can accurately measure the cross-segment dependency relationships in long contexts.
-
----
 
 ## Method
 

@@ -116,21 +116,6 @@ The first stage jointly trains the autoencoder and the codebook. The total loss 
 - Writing Quality: ⭐⭐⭐⭐ Mathematically rigorous and clear in process.
 - Value: ⭐⭐⭐⭐ Opens new directions for non-Euclidean geometry in generative models.
 
-<!-- RELATED:START -->
-
-<div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[ICLR 2026\] PolyGraph Discrepancy: a classifier-based metric for graph generation](polygraph_discrepancy_a_classifier-based_metric_for_graph_generation.md)
-- [\[ICLR 2026\] Verification of the Implicit World Model in a Generative Model via Adversarial Sequences](verification_of_the_implicit_world_model_in_a_generative_model_via_adversarial_s.md)
-- [\[ICLR 2026\] HOG-Diff: Higher-Order Guided Diffusion for Graph Generation](hog-diff_higher-order_guided_diffusion_for_graph_generation.md)
-- [\[ICLR 2026\] Enhanced Generative Model Evaluation with Clipped Density and Coverage](enhanced_generative_model_evaluation_with_clipped_density_and_coverage.md)
-- [\[ICLR 2026\] Continuously Augmented Discrete Diffusion model for Categorical Generative Modeling](continuously_augmented_discrete_diffusion_model_for_categorical_generative_model.md)
-
-</div>
-
-<!-- RELATED:END -->
 ## Related Papers
 
 - [\[ICLR 2026\] PolyGraph Discrepancy: a classifier-based metric for graph generation](polygraph_discrepancy_a_classifier-based_metric_for_graph_generation.md)

@@ -182,12 +182,6 @@ Evaluating three categories of tasks: single-hop QA (factual memory), multi-hop 
 | Value | 4 | Open-source code that can be directly integrated into existing RAG systems, though computational cost remains a barrier for practical deployment |
 | Total Score | 4.25 | Represents a systematic and comprehensive upgrade in the RAG field; the experimental design is highly noteworthy |
 
-## Rating
-- Novelty: Pending Review
-- Experimental Thoroughness: Pending Review
-- Writing Quality: Pending Review
-- Value: Pending Review
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

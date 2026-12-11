@@ -175,12 +175,6 @@ Comparison of different backbones:
 - Writing Quality: ⭐⭐⭐⭐⭐ — Clear and structured with detailed method descriptions and an extremely complete Related Work comparison table.
 - Value: ⭐⭐⭐⭐ — High practical value, but reliance on commercial APIs (GPT-4o, Serper, Google Vision) limits openness.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

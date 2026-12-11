@@ -214,12 +214,6 @@ Unlike methods based on Laplacian solvers, this work **uses random sampling only
 | Writing Quality | ⭐⭐⭐⭐ | Well-structured, with rigorous definitions and theorem statements. |
 | **Overall Rating** | **⭐⭐⭐⭐** | A solid theoretical work with clear practical value. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

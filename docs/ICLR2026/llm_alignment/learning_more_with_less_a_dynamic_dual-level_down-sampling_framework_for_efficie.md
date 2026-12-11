@@ -144,7 +144,7 @@ At $p=0$, aggressive settings (few samples/tokens) enable fast learning. As $p \
 - **Writing Quality**: ⭐⭐⭐⭐ — Clear logic from theory to method, intuitive visualizations, and detailed proofs.
 - **Value**: ⭐⭐⭐⭐ — Strong practical utility as a plug-and-play module for RLHF efficiency optimization.
 
-## Summary
+## Additional Summary
 
 The D3S framework selects the most valuable training data through sample-level advantage variance maximization and token-level entropy-advantage weighted selection, balanced by a dynamic schedule. Theoretical analysis establishes a positive correlation between advantage variance and the gradient norm upper bound. Experimental results across seven mathematical reasoning benchmarks demonstrate consistent performance gains and significant training acceleration (up to 5.51×). D3S provides a systematic solution for data utilization efficiency in RLHF.
 

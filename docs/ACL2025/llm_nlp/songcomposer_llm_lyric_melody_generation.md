@@ -27,8 +27,6 @@ content_hash: 20e2c21282bd2286
 
 SongComposer is the first music-specific Large Language Model capable of simultaneously generating lyrics and melodies. Utilizing a word-level aligned tuple format, a music-knowledge-based scalar pitch initialization, and progressive structure-aware training (motif -> independent song -> phrase-level pairing), it comprehensively outperforms GPT-4 on tasks including lyric-to-melody, melody-to-lyric, song continuation, and text-to-song generation.
 
----
-
 ## Background & Motivation
 
 **Background:** Symbolic song composition aims to generate vocal tracks consisting of lyrics and melodies as symbolic sequences, serving as a core task of song generation. While subtasks such as lyric generation, melody generation, lyric-to-melody, and melody-to-lyric have recently progressed individually, there is a lack of a unified framework capable of handling both lyrics and melodies simultaneously.
@@ -36,8 +34,6 @@ SongComposer is the first music-specific Large Language Model capable of simulta
 **Limitations of Prior Work:** (1) Traditional models like SongMASS and TeleMelody can only handle a single subtask, failing to cover all composition needs within a single model; (2) Directly using LLMs for song composition faces three major challenges: unexplored alignment methods for lyrics and melodies, difficulty in modeling hierarchical structures (motifs and phrases) of songs, and scarcity of high-quality paired datasets.
 
 **Design Motivation:** The symbolic representation of songs shares structural similarities with natural language, and the instruction-following capabilities of LLMs allow the integration of multiple subtasks into a single model. However, three key technical challenges must be addressed: symbolic representation design, pitch understanding, and structural modeling.
-
----
 
 ## Method
 

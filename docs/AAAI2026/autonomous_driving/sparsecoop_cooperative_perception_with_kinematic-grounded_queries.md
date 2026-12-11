@@ -35,18 +35,18 @@ Single-vehicle systems are inherently constrained by sensor field-of-view limita
 
 ### Three Core Challenges in Existing Approaches
 
-#### 1. Fundamental Flaws of Dense BEV Features
+### 1. Fundamental Flaws of Dense BEV Features
 Mainstream methods share dense BEV feature maps to provide a unified spatial grid, but suffer from:
 - **Communication and computation costs that scale quadratically with perception range**
 - **Abstract scene-level features that are difficult to align precisely across agents** (especially under temporal asynchrony and viewpoint discrepancies)
 
-#### 2. New Problems in Sparse Query Methods
+### 2. New Problems in Sparse Query Methods
 Emerging sparse query methods are more efficient but face:
 - **Insufficient geometric representation**: queries are typically anchored by a single reference point, which cannot handle large viewpoint rotations and temporal offsets
 - **Suboptimal fusion strategies**: simple linear networks (limited expressiveness) or global attention (ignoring fine-grained context from ego-vehicle sensor data)
 - **Training instability**: sparse co-observed objects across different agent viewpoints and occlusion patterns lead to insufficient positive training samples
 
-#### 3. Limitations of Pseudo-Sparse Methods
+### 3. Limitations of Pseudo-Sparse Methods
 Many "sparse" methods still rely on dense BEV components, inheriting the associated computational scaling issues.
 
 ## Method

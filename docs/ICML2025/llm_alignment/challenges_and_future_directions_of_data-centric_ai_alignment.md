@@ -41,8 +41,6 @@ This paper is a position paper advocating for shifting the research focus of AI 
 
 **Core Idea**: AI alignment needs to shift from "algorithm-centric" to "data-centric", where data quality and representation are as important as, if not more critical than, algorithm design.
 
----
-
 ## Method
 
 ### Overall Architecture

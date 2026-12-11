@@ -113,12 +113,6 @@ Target domain $\mathcal{M}_0$, $K$ source domains, $D(P_0, P_k) \leq \Gamma$. Fo
 - Writing Quality: ⭐⭐⭐⭐ Clear motivation, progressively advancing theoretical development
 - Value: ⭐⭐⭐⭐ Provides a theoretically guaranteed framework for transfer RL
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

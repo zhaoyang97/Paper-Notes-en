@@ -172,12 +172,6 @@ Over time, the overlap rate with the Numina training set steadily declines, vali
 | Writing Quality | ⭐⭐⭐⭐ | Clear structure and rich visualizations. |
 | **Overall** | **⭐⭐⭐⭐** | **A solid dataset contribution, with key strengths in contamination-resistant evaluation and open-sourcing high-quality Olympiad data.** |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

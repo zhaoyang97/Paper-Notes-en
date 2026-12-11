@@ -147,8 +147,6 @@ In practice, $\epsilon = \alpha \bar{\epsilon}$ where $\alpha$ is the quantizati
 
 ## Related Work & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

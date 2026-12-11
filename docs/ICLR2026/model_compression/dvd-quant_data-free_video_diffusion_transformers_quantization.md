@@ -130,17 +130,6 @@ BGR and ARQ are both essential; their synergy achieves optimal results. Particul
 - **Writing Quality**: ⭐⭐⭐⭐ — Clear mapping from observations to designs; includes complete formulas and persuasive visualizations.
 - **Value**: ⭐⭐⭐⭐⭐ — Addresses the major pain point of video generation deployment costs. 2× acceleration, W4A4 quality preservation, and data-free plug-and-play utility offer high engineering value.
 
-## Related Papers
-
-- [\[ICLR 2026\] Quant-dLLM: Post-Training Extreme Low-Bit Quantization for Diffusion Large Language Models](quant-dllm_post-training_extreme_low-bit_quantization_for_diffusion_large_langua.md)
-- [\[ICML 2026\] Selective Coupling of Decoupled Informative Regions: Masked Attention Alignment for Data-Free Quantization of Vision Transformers](../../ICML2026/model_compression/selective_coupling_of_decoupled_informative_regions_masked_attention_alignment_f.md)
-- [\[ICLR 2026\] DiffVax: Optimization-Free Image Immunization Against Diffusion-Based Editing](diffvax_optimization-free_image_immunization_against_diffusion-based_editing.md)
-- [\[ICLR 2026\] Post-Training Quantization for Video Matting](post-training_quantization_for_video_matting.md)
-- [\[CVPR 2025\] Q-DiT: Accurate Post-Training Quantization for Diffusion Transformers](../../CVPR2025/model_compression/q-dit_accurate_post-training_quantization_for_diffusion_transformers.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

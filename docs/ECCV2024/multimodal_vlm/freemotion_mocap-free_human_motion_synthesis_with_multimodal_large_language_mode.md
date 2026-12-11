@@ -16,13 +16,6 @@ date: 2026-05-08
 content_hash: 7da9a512134d23c0
 ---
 
-tags:
-  - ECCV 2024
-  - Multimodal VLM
-  - GPT-4V
-date: 2026-05-08
-content_hash: 856baf5bd6994af9
----
 # FreeMotion: MoCap-Free Human Motion Synthesis with Multimodal Large Language Models
 
 **Conference**: ECCV2024  
@@ -34,8 +27,6 @@ content_hash: 856baf5bd6994af9
 ## TL;DR
 
 This work achieves open-set human motion synthesis without **using any motion capture (MoCap) data** for the first time by leveraging an MLLM (GPT-4V) as a keyframe designer and animator combined with physics-based motion tracking.
-
----
 
 ## Background & Motivation
 
@@ -58,8 +49,6 @@ Multimodal Large Language Models (MLLMs) are trained on internet-scale vision-la
 - **Reward-function-based methods** (e.g., Eureka, Language2Reward): Can only handle a limited range of actions that can be represented by reward functions.
 - **CLIP-based methods** (e.g., MotionCLIP, AvatarCLIP): Offer limited zero-shot capability, fail to understand complex action combinations and sequences, and suffer from poor physical constraints.
 - **Ours**: Leverages MLLM for the first time to achieve MoCap-free open-set motion synthesis.
-
----
 
 ## Method
 

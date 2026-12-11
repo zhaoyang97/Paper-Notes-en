@@ -27,8 +27,6 @@ content_hash: f8b43c745d45629f
 
 This paper proposes the Tree-of-Claims (ToC) framework, which models patent claim editing as a structured search problem. Through MCTS combined with EditorAgent/ExaminerAgent multi-agent collaboration, ToC jointly optimizes novelty, scope preservation, and semantic consistency, achieving an average improvement of approximately 8% in overall score over zero/few-shot LLM baselines.
 
----
-
 ## Background & Motivation
 
 **Task Importance**: Drafting and revising patent claims directly determines the legal scope, technical breadth, and commercial value of intellectual property, making it a high-stakes legal-technical task requiring high precision.
@@ -42,8 +40,6 @@ This paper proposes the Tree-of-Claims (ToC) framework, which models patent clai
 **Potential of Search Methods**: MCTS has demonstrated value for exploring multiple reasoning paths in complex tasks (e.g., Tree-of-Thoughts), yet its direct application to legal text presents unique challenges around coherence, compliance, and scope preservation.
 
 **Core Insight**: The authors observe that real-world patent revision workflows inherently involve two roles—"proposing legally valid edits" and "evaluating edits against novelty and examination standards"—which map naturally onto an Editor–Examiner dual-agent collaboration managed by MCTS over the large edit space.
-
----
 
 ## Method
 

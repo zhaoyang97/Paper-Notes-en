@@ -167,22 +167,10 @@ Cross-domain evaluations further support the argument: a value function that lea
 - Writing Quality: ⭐⭐⭐⭐☆ Clear relationship between motivation and method, though main tables require careful cross-referencing for some variants.
 - Value: ⭐⭐⭐⭐☆ Highly relevant for reducing alignment costs and studying test-time control and preference modeling.
 
+
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[ACL 2025\] RISE: Subtle Errors in Reasoning: Preference Learning via Error-injected Self-editing](../../ACL2025/llm_alignment/rise_error_inject_preference.md)
-- [\[ICLR 2026\] Verification and Co-Alignment via Heterogeneous Consistency for Preference-Aligned LLM Annotations](../../ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align.md)
-- [\[ICLR 2026\] BIRD: Behavior Induction via Representation-structure Distillation](../../ICLR2026/llm_alignment/bird_behavior_induction_via_representation-structure_distillation.md)
-- [\[ACL 2026\] Teaching LLM to be Persuasive: Reward-Enhanced Policy Optimization for Alignment from Heterogeneous Rewards](teaching_llm_to_be_persuasive_reward-enhanced_policy_optimization_for_alignment_.md)
-- [\[ACL 2025\] Curiosity-Driven Reinforcement Learning from Human Feedback](../../ACL2025/llm_alignment/curiosity_driven_rlhf.md)
-
-</div>
-
-<!-- RELATED:END -->
-</div>
 
 ## Related Papers
 

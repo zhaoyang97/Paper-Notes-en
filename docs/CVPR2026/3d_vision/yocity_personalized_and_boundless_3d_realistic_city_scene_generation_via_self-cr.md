@@ -28,8 +28,6 @@ content_hash: c9dcb82ed6703df3
 
 The Yo'City multi-agent framework is proposed, achieving personalized text-driven boundless 3D city generation through a "City–District–Grid" hierarchical planning, a "Produce–Refine–Evaluate" isometric image synthesis loop, and a scene graph-guided expansion mechanism. The method comprehensively outperforms existing approaches like SynCity in semantic consistency and visual quality.
 
----
-
 ## Background & Motivation
 
 **High demand for 3D city models**: Applications in virtual reality, gaming, urban planning, digital twins, and robotic simulation rely heavily on high-quality 3D city models, yet manual modeling is extremely time-consuming.
@@ -41,8 +39,6 @@ The Yo'City multi-agent framework is proposed, achieving personalized text-drive
 **Opportunities in LLM/VLM**: The world knowledge and reasoning capabilities of Large Language Models (LLMs) offer new possibilities for urban planning, yet agentic 3D city generation remains largely unexplored.
 
 **Key Challenge**: Cities are open, large-scale, and highly structured spaces. The diversity of objects and spatial density far exceed those of indoor scenes, requiring sophisticated hierarchical reasoning and expansion mechanisms.
-
----
 
 ## Method
 

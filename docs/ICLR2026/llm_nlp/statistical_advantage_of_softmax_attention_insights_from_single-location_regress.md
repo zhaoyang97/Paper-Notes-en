@@ -29,8 +29,6 @@ content_hash: 1dfee651aaf623d3
 
 By proposing the "Single-Location Regression" (SLR) theoretical framework and employing the order parameter method from statistical physics, this work rigorously proves that softmax attention reaches the Bayes risk at the population level in the high-dimensional limit, whereas linear attention fundamentally cannot. Furthermore, it confirms that softmax consistently outperforms linear attention in finite-sample scenarios, providing the first principled explanation for the superiority of softmax in retrieval tasks.
 
----
-
 ## Background & Motivation
 
 **Practical Dominance of Softmax**: The core of current Large Language Models (LLMs) is the softmax attention in the Transformer architecture. However, the quadratic complexity of softmax has prompted numerous alternatives (linear attention, kernelized attention, SSMs, etc.).
@@ -44,8 +42,6 @@ By proposing the "Single-Location Regression" (SLR) theoretical framework and em
 **Formal Requirements for Retrieval Tasks**: Classic tasks such as Needle-in-a-Haystack, Associative Recall (AR), and Multi-Query AR (MQAR) lack a unified mathematical framework for theoretical analysis.
 
 **Bridging the Gap Between Expressivity and Statistical/Computational Advantages**: While prior work (Arora et al., 2024) explained SSM deficiencies from an expressivity perspective, this study delves deeper into the **statistical** level (finite samples) and **computational** level (SGD convergence) to provide a more complete picture.
-
----
 
 ## Method
 

@@ -129,13 +129,6 @@ Answer diversity (lower cosine similarity) positively correlates with task accur
 - **Decision Theory & Voting Mechanisms**: Social choice theory (List 2022), consensus vs. voting (Jones 1994), Yang et al. 2024 (multi-voting protocol comparison of LLMs).
 - **MALLM Framework**: Becker et al. 2025 proposes a multi-agent LLM collaborative framework.
 
-## Rating
-
-- **Novelty**: ⭐⭐⭐⭐ — First systematic comparison using controlled variables; solid methodological contribution.
-- **Value**: ⭐⭐⭐⭐⭐ — Provides clear task-protocol selection guidelines; high practical value.
-- **Experimental Thoroughness**: ⭐⭐⭐⭐ — Multiple experimental runs with reported standard deviations, though evaluations are on dataset subsets.
-- **Overall**: ⭐⭐⭐⭐
-
 <!-- Systematic comparison of voting vs consensus decision protocols in multi-agent LLM debates -->
 
 <!-- RELATED:START -->

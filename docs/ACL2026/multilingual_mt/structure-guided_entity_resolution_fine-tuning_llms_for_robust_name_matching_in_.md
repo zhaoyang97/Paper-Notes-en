@@ -112,12 +112,6 @@ Comparison on an independent test set of 50,000 pairs (ensuring no name-level ov
 | Writing Quality | 9 |
 | Experimental Thoroughness | 7 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

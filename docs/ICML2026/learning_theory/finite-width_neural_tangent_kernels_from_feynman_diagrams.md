@@ -124,17 +124,6 @@ Numerical solutions of the recursions were compared against statistics from samp
 
 ## Related Papers
 
-- [\[ICLR 2026\] Training-Free Determination of Network Width via Neural Tangent Kernel](../../ICLR2026/learning_theory/training-free_determination_of_network_width_via_neural_tangent_kernel.md)
-- [\[ICLR 2026\] Understanding the Dynamics of Forgetting and Generalization in Continual Learning via the Neural Tangent Kernel](../../ICLR2026/learning_theory/understanding_the_dynamics_of_forgetting_and_generalization_in_continual_learnin.md)
-- [\[ICLR 2026\] UniCon: Unified Framework for Efficient Contrastive Alignment via Kernels](../../ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels.md)
-- [\[ICLR 2026\] Persistence Spheres: Bi-Continuous Representations of Persistence Diagrams](../../ICLR2026/learning_theory/persistence_spheres_bi-continuous_representations_of_persistence_diagrams.md)
-- [\[ICLR 2026\] Transfer Learning in Infinite Width Feature Learning Networks](../../ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks.md)
-
-</div>
-
-<!-- RELATED:END -->
-## Related Papers
-
 - [\[ICLR 2026\] Function Spaces Without Kernels: Learning Compact Hilbert Space Representations](../../ICLR2026/learning_theory/function_spaces_without_kernels_learning_compact_hilbert_space_representations.md)
 - [\[ICLR 2026\] A Statistical Learning Perspective on Semi-dual Adversarial Neural Optimal Transport Solvers](../../ICLR2026/learning_theory/a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans.md)
 - [\[NeurIPS 2025\] Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds](../../NeurIPS2025/learning_theory/finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema.md)

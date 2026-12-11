@@ -25,8 +25,8 @@ content_hash: 39a6c2c6b0267a48
 **Authors**: Jiajun Deng, Tianyu He, Li Jiang, Tianyu Wang, Feras Dayoub, Ian Reid
 
 ## TL;DR
-This work proposes 3D-LLaVA, a general-purpose 3D Large Multimodal Model (LMM) with a minimalist architecture. The core is the **Omni Superpoint Transformer (OST)** acting as a versatile visual connector. It simultaneously serves as a visual feature selector, a visual prompt encoder, and a segmentation mask decoder. Using only point cloud inputs, it fully achieves state-of-the-art (SOTA) performance across five benchmarks, including ScanQA (92.6 CiDEr) and ScanRefer (43.3 mIoU). 
-The architecture follows the minimalist design philosophy of 2D LLaVA, assembling a 3D encoder, a visual connector, and an LLM into a unified pipeline.
+
+This work proposes 3D-LLaVA, a general-purpose 3D Large Multimodal Model (LMM) with a minimalist architecture. The core is the **Omni Superpoint Transformer (OST)** acting as a versatile visual connector. It simultaneously serves as a visual feature selector, a visual prompt encoder, and a segmentation mask decoder. Using only point cloud inputs, it fully achieves state-of-the-art (SOTA) performance across five benchmarks, including ScanQA (92.6 CiDEr) and ScanRefer (43.3 mIoU). The architecture follows the minimalist design philosophy of 2D LLaVA, assembling a 3D encoder, a visual connector, and an LLM into a unified pipeline.
 
 ## Background & Motivation
 Existing 3D LMMs suffer from three key limitations: (1) Reliance on complex pipelines, such as offline multi-view feature extraction (e.g., Chat-Scene requires pre-extracting 2D+3D instance features) or additional task-specific heads; (2) Single-functional visual connectors, where MLP projections or Q-Formers only perform feature conversion and cannot handle visual prompts or segmentation; (3) Inability to ground language to 3D masks, as most 3D LMMs can only generate text. While the 2D LMM domain has a clean paradigm like LLaVA, the 3D domain lacks an equally simple yet powerful baseline. Furthermore, existing methods often require separate fine-tuning for different tasks, lacking a truly unified training scheme.

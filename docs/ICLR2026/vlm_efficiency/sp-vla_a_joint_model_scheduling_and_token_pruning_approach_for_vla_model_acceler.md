@@ -114,17 +114,6 @@ The core insight of SP-VLA is to truly utilize the "sequential decision-making" 
 
 More importantly, the discovery of VLA's sensitivity to spatial token ordering via dual-perceptive pruning—where simply rearranging token order leads to task failure—reveals a fundamental difference between VLA and VLM inference mechanisms. While VLMs focus on semantics, VLAs also rely on token positional topology for spatial reasoning. This conclusion is highly valuable for any future work attempting to migrate VLM token compression techniques to robotic control scenarios and suggests that future VLA architectures should consider explicitly introducing robustness for spatial position encoding.
 
-## Related Papers
-
-- [\[CVPR 2026\] TransPrune: Token Transition Pruning for Efficient Large Vision-Language Model](../../CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model.md)
-- [\[ICCV 2025\] Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration](../../ICCV2025/vlm_efficiency/feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a.md)
-- [\[ICLR 2026\] VisionTrim: Unified Vision Token Compression for Training-Free MLLM Acceleration](visiontrim_unified_vision_token_compression_for_training-free_mllm_acceleration.md)
-- [\[ICLR 2026\] Tiny but Mighty: A Software-Hardware Co-Design Approach for Efficient Multimodal Inference on Battery-Powered Small Devices](tiny_but_mighty_a_software-hardware_co-design_approach_for_efficient_multimodal_.md)
-- [\[ICLR 2026\] Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models](mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

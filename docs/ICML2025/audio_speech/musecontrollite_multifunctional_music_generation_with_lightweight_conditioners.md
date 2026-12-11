@@ -29,8 +29,6 @@ content_hash: 97e6daf4ebbbe485
 
 This work proposes MuseControlLite, which introduces Rotary Position Embedding (RoPE) into decoupled cross-attention layers. This enables precise time-varying conditional control for text-to-music generation with only 85M trainable parameters (6.75x fewer than ControlNet), while pioneering unified support for both music attribute control and audio inpainting/outpainting.
 
----
-
 ## Background & Motivation
 
 **Background**: Text-to-music generation models have made significant progress, but there is an increasing user demand for fine-grained control beyond text prompts—specifically, the ability to precisely manipulate time-varying music attributes such as melody, rhythm, and loudness dynamics. Methods like Music ControlNet, JASCO, and DITTO have begun to explore this direction.

@@ -201,12 +201,6 @@ Pre-training evaluation setup on PDEBench+ (16 PDEs including Navier-Stokes, dif
 | Writing Quality | 8 | Clear architectural design motivations, intuitive illustrations |
 | **Overall** | **8** | Solid work on Transformer architecture design for physical simulations |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

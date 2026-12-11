@@ -161,12 +161,6 @@ Median score on HPDv2 test set. SmPO-SDXL achieves an 86.7% win-rate against DPO
 - **Writing Quality**: ⭐⭐⭐⭐ — Clear motivation, complete derivations, and standardized mathematical notation.
 - **Value**: ⭐⭐⭐⭐⭐ — 5-26$\times$ training efficiency improvement + SOTA performance, highly valuable for practical applications.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

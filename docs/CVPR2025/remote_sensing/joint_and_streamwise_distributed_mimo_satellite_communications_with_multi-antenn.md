@@ -49,7 +49,6 @@ This paper investigates distributed MIMO downlink communications where multiple 
 
 **Additional Remarks**: Most existing studies assume **single-antenna ground users**, which fails to exploit the spatial degrees of freedom at the receiver.
 
-#
 
 ## Method
 

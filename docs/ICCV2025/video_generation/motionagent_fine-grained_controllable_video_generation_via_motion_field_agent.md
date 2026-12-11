@@ -169,12 +169,6 @@ Performance variation across different LLM backends is minimal, demonstrating th
 | Writing Quality | ⭐⭐⭐⭐ | Well-structured with detailed pipeline illustrations |
 | Overall | ⭐⭐⭐⭐ | Addresses an important problem with a novel approach and solid experiments; a strong contribution to controllable I2V generation |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

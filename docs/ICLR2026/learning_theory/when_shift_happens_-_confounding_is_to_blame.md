@@ -63,6 +63,10 @@ graph TD
 
 <!-- RELATED:END -->
 
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
 ## Related Papers
 
 - [\[ICLR 2026\] When Bias Meets Trainability: Connecting Theories of Initialization](when_bias_meets_trainability_connecting_theories_of_initialization.md)

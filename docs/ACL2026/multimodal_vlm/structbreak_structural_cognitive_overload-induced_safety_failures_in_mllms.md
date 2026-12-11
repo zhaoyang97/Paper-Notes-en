@@ -115,15 +115,6 @@ Attack Success Rate (ASR) across 6 frontier MLLMs:
 - **Talking-head Attention** (Shazeer et al., 2020): Information exchange between independent components can significantly improve stability; this paper reveals the opposite effect from an adversarial perspective.
 
 ## Rating
-
-| Dimension | Score (1-10) |
-|---|---|
-| Novelty | 9 |
-| Value | 8 |
-| Clarity | 8 |
-| Experimental Thoroughness | 9 |
-
-## Rating
 - Novelty: To be evaluated
 - Experimental Thoroughness: To be evaluated
 - Writing Quality: To be evaluated

@@ -123,13 +123,6 @@ Across all datasets, MSE and MAE on unseen frequency bands are consistently high
 - **Writing Quality**: ⭐⭐⭐⭐ Logical and well-structured; the narrative arc from industrial observation to hypothesis to validation is smooth.
 - **Value**: ⭐⭐⭐⭐ Offers significant practical guidance for TSFM deployment and serves as a timely warning to the community that "benchmark performance ≠ real-world performance."
 
-## Related Papers
-
-- [\[NeurIPS 2025\] SEMPO: Lightweight Foundation Models for Time Series Forecasting](sempo_lightweight_foundation_models_for_time_series_forecasting.md)
-- [\[NeurIPS 2025\] How Foundational are Foundation Models for Time Series Forecasting?](how_foundational_are_foundation_models_for_time_series_forecasting.md)
-- [\[NeurIPS 2025\] Multi-Scale Finetuning for Encoder-based Time Series Foundation Models](multi-scale_finetuning_for_encoder-based_time_series_foundation_models.md)
-- [\[NeurIPS 2025\] Less is More: Unlocking Specialization of Time Series Foundation Models via Structured Pruning](less_is_more_unlocking_specialization_of_time_series_foundation_models_via_struc.md)
-- [\[ICML 2025\] When Will It Fail?: Anomaly to Prompt for Forecasting Future Anomalies in Time Series](../../ICML2025/time_series/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser.md)
 
 <!-- RELATED:START -->
 

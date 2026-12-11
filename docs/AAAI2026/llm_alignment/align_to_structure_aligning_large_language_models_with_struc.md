@@ -110,12 +110,6 @@ In addition, a dense reward mechanism and length-penalty normalization are intro
 - Writing Quality: ⭐⭐⭐⭐ The paper is clearly structured, method descriptions are detailed, and the linguistic motivation is thoroughly articulated.
 - Value: ⭐⭐⭐⭐ Proposes a new paradigm shifting from "preference alignment" to "structure alignment"; the dense reward design is reusable, though practical impact is constrained by model scale and scenario coverage.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Incorporating RST discourse structure into LLM alignment represents cross-domain innovation; the structure-aware preference data construction approach is novel.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Two tasks (essay writing and summarization) with comprehensive coverage via both automatic and human evaluation.
-- Writing Quality: ⭐⭐⭐⭐ The integration of linguistic theory and NLP methodology is clearly articulated.
-- Value to Me: ⭐⭐⭐ Structure-aware writing alignment offers reference value, though the application scope is relatively narrow.
-
 ## Additional Notes
 - This work offers inspiration for aligning structured output tasks (e.g., JSON/XML/code generation), and could be combined with tree-structure constraints for finer-grained format control.
 

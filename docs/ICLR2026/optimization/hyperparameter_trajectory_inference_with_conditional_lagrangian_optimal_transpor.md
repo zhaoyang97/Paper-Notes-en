@@ -198,17 +198,6 @@ The synthetic semi-circle experiment clearly disentangles the two inductive bias
 - Writing Quality: ⭐⭐⭐⭐ Clear mathematical narrative with sufficient detail in algorithms and appendices; however, nested optimization makes initial reading challenging.
 - Value: ⭐⭐⭐⭐⭐ Highly insightful for scenarios requiring inference-time adjustment of model behavior, especially in applications with high retraining costs like medical policies and control systems.
 
-## Related Papers
-
-- [\[ICLR 2026\] Neural Optimal Transport Meets Multivariate Conformal Prediction](neural_optimal_transport_meets_multivariate_conformal_prediction.md)
-- [\[ICLR 2026\] HOTA: Hamiltonian Framework for Optimal Transport Advection](hota_hamiltonian_framework_for_optimal_transport_advection.md)
-- [\[ICLR 2026\] Elastic Optimal Transport: Theory, Application, and Empirical Evaluation](elastic_optimal_transport_theory_application_and_empirical_evaluation.md)
-- [\[ICLR 2026\] Neural Hamilton–Jacobi Characteristic Flows for Optimal Transport](neural_hamilton--jacobi_characteristic_flows_for_optimal_transport.md)
-- [\[ICLR 2026\] Sobolev Gradient Ascent for Optimal Transport: Barycenter Optimization and Convergence Analysis](sobolev_gradient_ascent_for_optimal_transport_barycenter_optimization_and_conver.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

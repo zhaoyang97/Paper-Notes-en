@@ -29,8 +29,6 @@ content_hash: 1476c0e0c3c24891
 
 This paper systematically investigates the convergence behavior of incremental gradient descent (IGD) in the small epoch regime ($K \lesssim \kappa$). It proves that IGD is at least $n$ times slower than SGD with replacement in this regime, and its convergence rate catastrophically deteriorates to an exponential rate when the component functions are non-convex.
 
----
-
 ## Background & Motivation
 
 **Background**: Finite-sum optimization $\min_x F(x) = \frac{1}{n}\sum_{i=1}^n f_i(x)$ is core to machine learning. Permutation-based SGD (such as Random Reshuffling) is widely used due to its superior practical performance compared to SGD with replacement. Recent theoretical works have proven that RR achieves a convergence rate of $\mathcal{O}(1/nK^2)$ under smooth strongly convex objectives, outperforming the $\mathcal{O}(1/nK)$ rate of SGD with replacement.

@@ -21,8 +21,7 @@ content_hash: 802e5fb9639830a5
 
 ## TL;DR
 
-In controlled text retrieval-augmented generation benchmarks, synthetic markers appeared when retrieval was enabled,
-and the evaluated generation-stage defenses did not eliminate residual corpus exposure.
+In controlled text retrieval-augmented generation benchmarks, synthetic markers appeared when retrieval was enabled, and the evaluated generation-stage defenses did not eliminate residual corpus exposure.
 
 ## Background & Motivation
 

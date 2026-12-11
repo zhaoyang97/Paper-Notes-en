@@ -127,12 +127,6 @@ Ablation experiments remove segments containing these behaviors from the CoT and
 - **vs. Consistency-based sampling (Self-CheckGPT et al.)**: Multiple sampling incurs high computational cost (N× inference overhead); the present approach achieves better calibration with a single inference pass
 - **vs. Concurrent work (Zhang et al., reasoning probes)**: Their approach trains probes from hidden states to optimize CoT generation, whereas this paper focuses on analyzing why slow thinking naturally improves calibration; the two works are complementary
 
-## Rating
-- **Novelty**: ⭐⭐⭐⭐ — First systematic demonstration of reasoning models' calibration advantage, with attribution to slow-thinking mechanisms
-- **Experimental Thoroughness**: ⭐⭐⭐⭐⭐ — 6 models × 6 datasets × multi-dimensional ablation + ICL validation; highly comprehensive
-- **Writing Quality**: ⭐⭐⭐⭐⭐ — Clear logical flow (phenomenon → attribution → ablation → validation); figures and tables are well-designed
-- **Value**: ⭐⭐⭐⭐ — Direct guidance for reliability assessment and deployment of reasoning models
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

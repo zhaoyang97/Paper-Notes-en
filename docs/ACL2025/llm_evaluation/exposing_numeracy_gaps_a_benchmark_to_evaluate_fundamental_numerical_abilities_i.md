@@ -166,12 +166,6 @@ These studies prove that LLMs rely on pattern matching rather than genuine under
 - **vs GSM8K**: GSM8K tests mathematical reasoning, while NumericBench tests more fundamental numerical operations
 - **vs CUTE/EXECUTE**: They evaluate character understanding, whereas NumericBench evaluates numerical understanding—representing complementary directions
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Systematic evaluation of six abilities + root-cause analysis
-- Experimental Thoroughness: ⭐⭐⭐⭐ Multiple models $\times$ 6 datasets $\times$ real + synthetic
-- Writing Quality: ⭐⭐⭐⭐ Clear taxonomy
-- Value: ⭐⭐⭐⭐ Provides direct guidance for developing number-aware LLMs
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

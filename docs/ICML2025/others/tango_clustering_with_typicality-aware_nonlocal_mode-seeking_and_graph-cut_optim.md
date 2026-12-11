@@ -240,13 +240,6 @@ Only needs to set the number of neighbors $k$ (search range 2~100, step size 1),
 - **LDP-SC / DCDP-ASC** → Both belong to the "over-segmentation followed by aggregation" paradigm, but TANGO innovates in mode detection and path similarity.
 - **PageRank** → The theoretical foundation of typicality. Insight: Information propagation on graphs + density estimation can yield powerful global indicators.
 
-## Rating
-
-- Novelty: ⭐⭐⭐⭐ (Novel typicality concept, elevating mode-seeking from a local to a global perspective)
-- Experimental Thoroughness: ⭐⭐⭐⭐ (16 datasets + 10 comparison methods + statistical tests + ablation + image segmentation)
-- Writing Quality: ⭐⭐⭐⭐ (Clear structure with definitions, theorems, and algorithms, intuitive illustrations)
-- Value: ⭐⭐⭐⭐ (Addresses the key pain point of density clustering relying on manual intervention for mode detection)
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

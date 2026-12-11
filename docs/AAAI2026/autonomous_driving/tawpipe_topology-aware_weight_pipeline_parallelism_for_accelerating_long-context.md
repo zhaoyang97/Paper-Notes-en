@@ -37,16 +37,16 @@ This paper proposes TawPipe—a topology-aware weight pipeline parallelism frame
 
 ### Limitations of Prior Work
 
-#### Traditional Pipeline Parallelism (Activation-Passing PP)
+### Traditional Pipeline Parallelism (Activation-Passing PP)
 Methods such as GPipe, 1F1B, and Zero-Bubble partition the model into pipeline stages and pass intermediate activations between stages. The communication cost per layer is $BSH$ ($B$=micro-batch size, $S$=sequence length, $H$=hidden dimension). **In long-context training (large $S$), activation communication becomes the primary bottleneck.**
 
-#### Weight-Passing Pipeline Parallelism (WeiPipe)
+### Weight-Passing Pipeline Parallelism (WeiPipe)
 Rather than passing activations, WeiPipe passes model weights, decoupling communication volume from sequence length and batch size. However, practical inefficiencies remain:
 - **Ignores bandwidth asymmetry**: intra-node NVLink high bandwidth and inter-node Ethernet low bandwidth are not utilized differentially.
 - **Redundant data transfer**: ring-based communication requires two full transmission rounds per iteration.
 - **High memory overhead**: each device must maintain two weight buffers.
 
-#### FSDP (ZeRO-3)
+### FSDP (ZeRO-3)
 A globally sharded data parallelism approach that relies on global collective communications (AllGather/ReduceScatter), limiting scalability in bandwidth-constrained environments.
 
 ### Core Insight

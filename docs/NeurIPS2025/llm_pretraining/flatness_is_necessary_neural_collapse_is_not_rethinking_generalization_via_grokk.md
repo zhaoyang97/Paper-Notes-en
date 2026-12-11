@@ -29,8 +29,6 @@ content_hash: d45a162306c73d1b
 
 Using grokking (delayed generalization) as a causal probe, this paper demonstrates that **relative flatness is a (potentially) necessary condition for generalization**, whereas neural collapse, despite frequently co-occurring with generalization, is not necessary — it is merely one pathway toward flatness.
 
----
-
 ## Background & Motivation
 
 ### Core Puzzle
@@ -52,8 +50,6 @@ Both phenomena emerge in the terminal phase of training and correlate with gener
 ### Key Insight: Grokking as a Causal Probe
 
 **Grokking** refers to the phenomenon where a network generalizes suddenly, long after it has fully memorized the training set (Power et al., 2022). This phenomenon **temporally separates memorization from generalization**, enabling causal inference by tracking when NC and flatness each emerge — this constitutes the paper's central methodological innovation.
-
----
 
 ## Method
 

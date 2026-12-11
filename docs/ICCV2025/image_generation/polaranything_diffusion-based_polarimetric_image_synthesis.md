@@ -152,12 +152,6 @@ Augmenting the training set with 300 PolarAnything-synthesized images (PolarStan
 | Writing Quality | 4 | Well-structured, with a smooth motivation narrative and carefully designed figures and tables. |
 | **Overall** | **4.0** | A solid application-driven work; the encoding strategy is the core contribution, establishing a new paradigm for polarimetric data synthesis. |
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

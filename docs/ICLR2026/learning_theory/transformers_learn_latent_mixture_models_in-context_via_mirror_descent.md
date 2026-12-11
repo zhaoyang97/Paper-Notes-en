@@ -136,21 +136,12 @@ The authors emphasize this is a **performance comparison rather than an optimali
 - **Novelty**: ⭐⭐⭐⭐⭐ First precise construction of "transformer = one-step MD" for discrete latent variable tasks.
 - **Experimental Thoroughness**: ⭐⭐⭐⭐ Solid validation on synthetic tasks across multiple metrics, though limited to known $\pi^\star$.
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Clear progression from motivation to theoretical construction and empirical verification.
-- **Value**: ⭐⭐⭐⭐⭐ Provides a new algorithmic perspective on latent variable inference in attention mechanisms.</div>
-
-<!-- RELATED:END -->
-
-## Related Papers
-
-- [\[ICLR 2026\] In-Context Algorithm Emulation in Fixed-Weight Transformers](in-context_algorithm_emulation_in_fixed-weight_transformers.md)
-- [\[ICLR 2026\] Continuum Transformers Perform In-Context Learning by Operator Gradient Descent](continuum_transformers_perform_in-context_learning_by_operator_gradient_descent.md)
-- [\[ICLR 2026\] Transformers with Endogenous In-Context Learning: Bias Characterization and Mitigation](transformers_with_endogenous_in-context_learning_bias_characterization_and_mitig.md)
-- [\[ICLR 2026\] Adversarially Pretrained Transformers May Be Universally Robust In-Context Learners](adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn.md)
-- [\[ICLR 2026\] Critical Attention Scaling in Long-Context Transformers](critical_attention_scaling_in_long-context_transformers.md)
+- **Value**: ⭐⭐⭐⭐⭐ Provides a new algorithmic perspective on latent variable inference in attention mechanisms.
 
 </div>
 
 <!-- RELATED:END -->
+
 
 <!-- RELATED:START -->
 

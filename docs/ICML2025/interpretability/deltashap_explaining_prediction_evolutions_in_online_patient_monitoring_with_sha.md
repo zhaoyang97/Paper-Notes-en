@@ -21,8 +21,6 @@ content_hash: 3a414f6fe6cbd308
 
 DeltaSHAP is an explainable AI algorithm designed specifically for online patient monitoring systems. By adapting Shapley values to temporal scenarios, it explains the **evolution (change)** between consecutive predictions rather than absolute prediction values. It provides both the **direction and magnitude** of feature attributions, achieving a 62% improvement in explanation quality and a 33% reduction in computation time on the MIMIC-III benchmark.
 
----
-
 ## Background & Motivation
 
 ### Clinical Scenario Needs
@@ -51,8 +49,6 @@ Therefore, clinical XAI methods must satisfy three key requirements:
 - FIT quantifies feature attribution based on a KL divergence framework, but **only provides attribution magnitude without direction**.
 - WinIT extends this to model delayed influences but similarly lacks directional information.
 - Both rely on conditional generative models to generate counterfactual samples, making them **computationally expensive** and unsuitable for time-sensitive clinical scenarios.
-
----
 
 ## Method
 

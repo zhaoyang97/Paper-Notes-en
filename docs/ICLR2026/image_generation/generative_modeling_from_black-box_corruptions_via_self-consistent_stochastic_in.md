@@ -132,17 +132,6 @@ For generative modeling, training a diffusion model on SCSI-recovered samples ac
 - **Writing Quality**: ⭐⭐⭐⭐ Theoretically sound with clear problem formulation, though some mathematical assumptions are abstract.
 - **Value**: ⭐⭐⭐⭐⭐ Highly impactful for scientific ML where accurate simulators exist but clean ground-truth samples are unattainable.
 
-## Related Papers
-
-- [\[ICLR 2026\] Latent Stochastic Interpolants](latent_stochastic_interpolants.md)
-- [\[ICLR 2026\] Stochastic Self-Guidance for Training-Free Enhancement of Diffusion Models](stochastic_self-guidance_for_training-free_enhancement_of_diffusion_models.md)
-- [\[ICLR 2026\] BézierFlow: Learning Bézier Stochastic Interpolant Schedulers for Few-Step Generation](bézierflow_learning_bézier_stochastic_interpolant_schedulers_for_few-step_genera.md)
-- [\[NeurIPS 2025\] BoltzNCE: Learning Likelihoods for Boltzmann Generation with Stochastic Interpolants](../../NeurIPS2025/image_generation/boltznce_learning_likelihoods_for_boltzmann_generation_with_stochastic_interpola.md)
-- [\[ICML 2026\] Support-Proximity Augmented Diffusion Estimation for Offline Black-Box Optimization](../../ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

@@ -122,12 +122,6 @@ The statistics for $|\mathcal{S}_U|$ and $|\mathcal{S}_L|$ based on the intersec
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Clear progression from empirical phenomenon to theoretical model to practical metric.
 - **Value**: ⭐⭐⭐⭐⭐ Provides a nearly zero-cost a priori teacher screening criterion for AD practitioners.
 
-## Rating
-- **Novelty**: TBD
-- **Experimental Thoroughness**: TBD
-- **Writing Quality**: TBD
-- **Value**: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

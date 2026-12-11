@@ -151,12 +151,6 @@ HHS sequentially searches for details across 4 hierarchical levels. Within each 
 - **vs. SciMON/AI Scientist**: End-to-end scientific discovery systems. This work focuses on hypothesis refinement in the pre-experiment stage.
 - **vs. Combinatorial Optimization Literature**: HHS resembles dynamic programming—exploiting optimal substructure.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐ First formalization of fine-grained hypothesis discovery as combinatorial optimization + hierarchical search framework.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Expert-annotated benchmark + dual LLM/expert evaluation + 4 research questions.
-- Writing Quality: ⭐⭐⭐⭐⭐ Problem formalization is clear; research questions are progressively developed.
-- Value: ⭐⭐⭐⭐ Significant contribution to AI for Science.
-
 ### Supplementary Technical Details
 - Hierarchical structure designed by chemistry PhD experts: Level 1 core mechanism → Level 2 materials/reagents → Level 3 reaction conditions → Level 4 experimental parameters.
 - 3 independent searches + recombination interpolation per level = analogous to population diversity in evolutionary algorithms.

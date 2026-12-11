@@ -28,8 +28,6 @@ content_hash: ab0a1b39d47ee419
 
 Concerto combines intra-modal 3D point cloud self-distillation with cross-modal 2D-3D joint embedding prediction. Through a minimalist design, a single point cloud encoder (PTv3) emerges spatial representations that surpass both 2D/3D unimodal methods and their naive concatenation, achieving state-of-the-art performance on multiple 3D scene understanding benchmarks (ScanNet semantic segmentation: 80.7% mIoU).
 
----
-
 ## Background & Motivation
 
 **2D and 3D self-supervised learning are complementary yet siloed**: DINOv2 excels at texture and semantics, while Sonata specializes in geometric structure. Simply concatenating their features yields significant linear probing gains (ScanNet mIoU: 72.5→75.9), indicating that unimodal learning leaves substantial information gaps.
@@ -43,8 +41,6 @@ Concerto combines intra-modal 3D point cloud self-distillation with cross-modal 
 **Language alignment as a higher-order diagnostic**: The authors propose linearly projecting self-supervised representations into the CLIP language space as a diagnostic indicator of whether representations reach concept-level abstraction.
 
 **Data scalability**: Training uses 40k raw point clouds and 300k images (ScanNet/ScanNet++/S3DIS/Structured3D, etc.), and supports point clouds without paired images participating in intra-modal distillation alone, preserving scalability.
-
----
 
 ## Method
 

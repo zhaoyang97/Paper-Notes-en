@@ -148,8 +148,6 @@ Thirty participants were evaluated in Minigrid under three conditions: no tutori
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

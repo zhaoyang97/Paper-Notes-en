@@ -151,17 +151,6 @@ Incremental gains for Relation Transformer (P&ID):
 
 ## Related Papers
 
-- [\[ICLR 2026\] Muon Outperforms Adam in Tail-End Associative Memory Learning](../../ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning.md)
-- [\[ICLR 2026\] DNT: a Deeply Normalized Transformer that can be trained by Momentum SGD](../../ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd.md)
-- [\[ICLR 2026\] Taming Curvature: Architecture Warm-up for Stable Transformer Training](../../ICLR2026/optimization/taming_curvature_architecture_warm-up_for_stable_transformer_training.md)
-- [\[AAAI 2026\] Instance Generation for Meta-Black-Box Optimization through Latent Space Reverse Engineering](../../AAAI2026/optimization/instance_generation_for_meta-black-box_optimization_through_latent_space_reverse.md)
-- [\[NeurIPS 2025\] Set Smoothness Unlocks Clarke Hyper-stationarity in Bilevel Optimization](../../NeurIPS2025/optimization/set_smoothness_unlocks_clarke_hyper-stationarity_in_bilevel_optimization.md)
-
-</div>
-
-<!-- RELATED:END -->
-## Related Papers
-
 - [\[CVPR 2026\] Bias at the End of the Score](bias_at_the_end_of_the_score.md)
 - [\[ICML 2026\] CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities](../../ICML2026/others/cybergym-e2e_scalable_real-world_benchmark_for_ai_agents_end-to-end_cybersecurit.md)
 - [\[ACL 2025\] Behavioural vs. Representational Systematicity in End-to-End Models: An Opinionated Survey](../../ACL2025/others/behavioural_vs_representational_systematicity_in_end-to-end_models_an_opinionate.md)

@@ -27,8 +27,6 @@ content_hash: af068c0be1ea196b
 
 Ours proposes the Pseudo-Random Bayesian Inference (PRBI) framework for collaborative perception scenarios where **all vehicles are untrusted**. By utilizing inter-frame temporal consistency as a self-reference signal through pseudo-random grouping and Bayesian inference, the system efficiently identifies and excludes malicious vehicles with an average of only 2.5 verifications per frame, restoring detection accuracy to 79.4%–86.9% of pre-attack levels.
 
----
-
 ## Background & Motivation
 
 **Security risks of Collaborative Perception (CP)**: Multiple vehicles share feature maps via V2V communication to expand their perception range. However, feature fusion mechanisms are inherently exposed to adversarial attacks—malicious vehicles can inject perturbations into shared features, leading to severe perception misalignment for the ego vehicle.
@@ -42,8 +40,6 @@ Ours proposes the Pseudo-Random Bayesian Inference (PRBI) framework for collabor
 **Detection delay in random sampling**: Pure randomized sampling may require many frames to converge to the complete set of attackers, creating continuous risk exposure.
 
 **Goal (Zero-trust and low-overhead defense)**: The ideal solution should neither assume any vehicle is trusted nor require prior knowledge of the number or proportion of attackers, while maintaining a constant per-frame verification cost.
-
----
 
 ## Method
 

@@ -15,17 +15,6 @@ date: 2026-05-08
 content_hash: 8797e6a2423dc1d4
 ---
 
-tags:
-  - ACL 2025
-  - LLM Safety
-  - Backdoor Attack
-  - LLM Security
-  - Benchmark
-  - PEFT Attack
-  - In-Context Learning Attack
-date: 2026-05-08
-content_hash: 2b8e81d54b00e030
----
 # ELBA-Bench: An Efficient Learning Backdoor Attacks Benchmark for Large Language Models
 
 **Conference**: ACL 2025  
@@ -37,8 +26,6 @@ content_hash: 2b8e81d54b00e030
 ## TL;DR
 
 This work establishes ELBA-Bench, a comprehensive backdoor attack benchmark covering 12 attack methods, 18 datasets, and 12 LLMs, to systematically evaluate the effectiveness and stealthiness of LLM backdoor attacks under Parameter-Efficient Fine-Tuning (PEFT) and tuning-free paradigms.
-
----
 
 ## Background & Motivation
 
@@ -57,8 +44,6 @@ Generative Large Language Models (LLMs) have made tremendous progress in NLP tas
 
 ### Design Motivation
 To construct a comprehensive, unified evaluation framework for LLM backdoor attacks, focusing on practically feasible attack strategies (PEFT and tuning-free), while providing multi-dimensional evaluation metrics and in-depth analyses.
-
----
 
 ## Method
 

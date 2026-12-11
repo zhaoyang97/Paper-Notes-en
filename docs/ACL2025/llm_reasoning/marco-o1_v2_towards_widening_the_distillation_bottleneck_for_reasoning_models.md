@@ -27,8 +27,6 @@ content_hash: 7dbac5e643c2ab03
 
 Reveals the bottleneck of "formalistic long-time thinking" when directly distilling long CoT data from large reasoning models (e.g., DeepSeek-R1) to smaller models, and proposes reconstructing tree-structured CoT data from scratch using MCTS, combined with thoughts length balance, fine-grained DPO, and a joint training objective to alleviate this issue.
 
----
-
 ## Background & Motivation
 
 ### Background
@@ -50,8 +48,6 @@ The authors discovered that smaller distilled models often exhibit **Formalistic
 
 ### Research Questions
 How can long CoT reasoning be effectively transferred to smaller models through data construction, SFT, and RL methods?
-
----
 
 ## Method
 

@@ -126,12 +126,6 @@ Experiments use 6 prompt designs (Naive, Self-CoT, PS-CoT, w/ Hint, Few-Shot, Si
 - **CoT's Effectiveness on Structural Reasoning is Questionable**: In complex structural tasks, Self-CoT actually degrades performance, indicating that structural reasoning might require prompting strategies distinct from semantic reasoning.
 - **The Design Paradigm of Complexity-Controlled Benchmarks is Worth Imitating**: Implementing controllable difficulty and leakage prevention via parameterized generation represents a methodology that can be generalized to other evaluation scenarios.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ The perspective of semantic-free structural reasoning evaluation is unique and the automatic generation method is elegant, but the paradigm for benchmark-style work itself is relatively mature.
-- Experimental Thoroughness: ⭐⭐⭐⭐ A systematic evaluation of 12 models, 6 prompt strategies, and 8 languages $\times$ 29 tasks, though lacking systematic fine-tuning experiments and more recent models (e.g., Claude, Gemini Ultra).
-- Writing Quality: ⭐⭐⭐⭐ The structure is clear, and the taxonomy and experimental setups are described in detail, but the sheer volume of data in some tables reduces readability.
-- Value to Me: ⭐⭐⭐ The evaluation methodology (controllable complexity + leakage-proof generation) is valuable for reference; it exposes LLM structural reasoning weaknesses; however, it offers limited direct inspiration for non-benchmark research directions.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

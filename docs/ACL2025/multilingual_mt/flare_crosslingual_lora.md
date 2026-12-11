@@ -141,11 +141,6 @@ FLARE ranks first on average across all models.
 ## Related Work & Insights
 - Refer to the Related Work section of the original paper for detailed comparisons.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Language fusion within LoRA.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Multi-task and multi-model.
-- Value: ⭐⭐⭐⭐ Practical parameter-efficient cross-lingual method.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -163,12 +163,6 @@ On MNIST, ContinualFlow's Forget Rate (0.0005) and Leakage (0.0015) are far supe
 - Writing Quality: ⭐⭐⭐⭐ - Clear theoretical derivations, intuitive visualizations, and well-structured overall presentation.
 - Value: ⭐⭐⭐⭐ - Establishes a theoretical foundation for unlearning in Flow Matching, providing valuable inspiration for future research.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

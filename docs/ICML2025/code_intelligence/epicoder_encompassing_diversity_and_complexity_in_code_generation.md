@@ -160,12 +160,6 @@ Given the same volume of data, EpiCoder improves upon Magicoder and WaveCoder by
 | Value | ⭐⭐⭐⭐ | Open-sourced code; the method can be directly applied to data synthesis for code LLMs. |
 | Overall Rating | ⭐⭐⭐⭐ | Solid work that takes a significant step forward in the field of code data synthesis. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

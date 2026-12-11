@@ -161,12 +161,6 @@ Flat-LoRA can be combined in a plug-and-play manner with DoRA, PiSSA, LoRA-GA, e
 | Writing Quality | 4 | Clearly structured, with Figure 1 being highly intuitive and easy to understand. |
 | **Total Score** | **4.2** | High-quality work with outstanding practical value. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

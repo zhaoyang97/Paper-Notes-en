@@ -10,7 +10,7 @@ tags:
 date: 2026-05-08
 content_hash: d5878fcefa370ca9
 ---
-**A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization**
+# A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.08916](https://arxiv.org/abs/2510.08916)  
@@ -140,6 +140,10 @@ The objective is the penalized least-squares loss plus an RKHS regularization te
 </div>
 
 <!-- RELATED:END -->
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
 ## Related Papers
 
 - [\[CVPR 2025\] PLeaS: Merging Models with Permutations and Least Squares](../../CVPR2025/others/pleas_-_merging_models_with_permutations_and_least_squares.md)

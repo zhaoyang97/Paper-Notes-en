@@ -21,8 +21,7 @@ content_hash: 385b034403893a00
 
 ## TL;DR
 
-In an authorized internal evaluation, approximate unlearning checkpoints retained strong cohort-level separation on two benchmarks,
-while the comparison between retain-only retraining runs was near chance on TOFU.
+In an authorized internal evaluation, approximate unlearning checkpoints retained strong cohort-level separation on two benchmarks, while the comparison between retain-only retraining runs was near chance on TOFU.
 
 ## Background & Motivation
 

@@ -168,12 +168,6 @@ Two-stage training + three-step inference:
 - **vs ATINTER**: ATINTER rewrites adversarial text using T5, whereas DiffuseDef directly operates in the representation space, making it more efficient.
 - **vs DiffPure in CV**: DiffPure performs diffusion purification on the entire input image, whereas DiffuseDef operates only on the final hidden state.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Novel idea of applying diffusion denoising to NLP adversarial defense.
-- Experimental Thoroughness: ⭐⭐⭐⭐ 3 datasets + 5 attack types + multiple baselines + white-box + efficiency analysis.
-- Writing Quality: ⭐⭐⭐⭐ Clear description of the methodology, intuitive algorithm framework.
-- Value: ⭐⭐⭐⭐ Plug-and-play defense method with high practical value.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

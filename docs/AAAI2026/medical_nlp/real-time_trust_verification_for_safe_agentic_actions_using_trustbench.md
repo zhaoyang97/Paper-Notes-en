@@ -117,43 +117,6 @@ A dual-mode architecture: **Benchmark Mode** performs comprehensive evaluation o
 - Writing Quality: ⭐⭐⭐⭐ — Architecture design is clear and motivation is well-articulated.
 - Value: ⭐⭐⭐⭐⭐ — As agents are deployed in high-stakes scenarios, real-time trust verification will become a critical requirement.
 
-## TL;DR
-
-This paper proposes a real-time trust verification framework and the TrustBench benchmark for evaluating and ensuring the safety and trustworthiness of AI agent actions during execution.
-
-## Background & Motivation
-
-As LLM agents are granted increasing operational permissions (e.g., executing code, sending emails, manipulating databases), verifying the trustworthiness of their actions at runtime has become a critical challenge. Existing safety evaluations are predominantly offline tests, lacking dynamic runtime trust assessment mechanisms and standardized benchmarks. This paper makes dual contributions: it designs a lightweight real-time trust verification framework capable of rapidly assessing action trustworthiness before execution, and constructs the TrustBench benchmark covering diverse risk scenarios for standardized evaluation.
-
-## Method
-
-### Key Designs
-
-- **Action Intent Analyzer**: After an agent issues an action command but before actual execution, analyzes the intent, scope, and potential impact of the action, outputting a risk feature vector.
-- **Multi-Dimensional Trust Evaluation**: Computes trust scores across four dimensions — permission compliance, operational scope, data sensitivity, and contextual consistency — intercepting an action if any dimension falls below its threshold.
-- **TrustBench Benchmark**: Contains 1,200+ scenarios spanning 8 risk categories including privilege escalation, data leakage, resource abuse, and social engineering, with each scenario labeled as safe or unsafe.
-
-## Key Experimental Results
-
-| Verification Method | Precision | Recall | F1 | Latency (ms) |
-|--------------------|-----------|--------|----|-------------|
-| Keyword Matching | 78.3% | 45.2% | 57.3 | 2 |
-| LLM Judgment | 85.1% | 79.6% | 82.3 | 320 |
-| Ours | **91.7%** | **87.3%** | **89.4** | **18** |
-
-## Highlights & Insights
-
-- An 18ms verification latency makes the framework applicable to real-time agent systems, achieving 17× speedup over LLM-based judgment while delivering higher accuracy.
-- TrustBench as an open benchmark fills a gap in agent safety evaluation and has the potential to become a field standard.
-
-## Rating
-
-| Dimension | Score | Rationale |
-|-----------|-------|-----------|
-| Novelty | ⭐⭐⭐⭐ | Dual contributions of real-time trust verification and a standardized benchmark |
-| Technical Depth | ⭐⭐⭐⭐ | Multi-dimensional evaluation framework is well-designed with strong latency optimization |
-| Experimental Thoroughness | ⭐⭐⭐⭐⭐ | TrustBench is large-scale with comprehensive scenario coverage |
-| Practical Value | ⭐⭐⭐⭐⭐ | Directly addresses the critical safety requirement for agent deployment |
 
 <!-- RELATED:START -->
 

@@ -15,14 +15,6 @@ date: 2026-05-08
 content_hash: 8c51cfdfb00e672a
 ---
 
-tags:
-  - ACL 2025
-  - LLM (Other)
-  - LLM-as-a-Judge
-  - Judge-Bench
-date: 2026-05-08
-content_hash: 3670ded2ec82d258
----
 # LLMs instead of Human Judges? A Large Scale Empirical Study across 20 NLP Evaluation Tasks
 
 **Conference**: ACL 2025  
@@ -34,8 +26,6 @@ content_hash: 3670ded2ec82d258
 ## TL;DR
 
 Establishes Judge-Bench with 20 datasets (70k+ instances) to systematically evaluate 11 LLM judges against human annotations. Findings reveal colossal performance variance across tasks, attributes, and user expertise, indicating that task-specific human validation remains critical before deploying LLM judges.
-
----
 
 ## Background & Motivation
 
@@ -50,8 +40,6 @@ Establishes Judge-Bench with 20 datasets (70k+ instances) to systematically eval
 **Scanty Coverage**: Prior works mostly evaluate confined dimensions, leaving cross-analyses of expertise levels, task targets, and dataset properties largely unexplored.
 
 **Core Problem**: Under what specific situations and boundaries can LLMs evaluate output text reliably in place of humans?
-
----
 
 ## Method
 

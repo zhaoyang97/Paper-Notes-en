@@ -89,20 +89,14 @@ Purely evaluation benchmark without training. Evaluates 72 LLMs (ranging from 1B
 - **vs CodeReviewer/CodeReview-New**: Prior works use text-matching metrics, lack data contamination protection, and lack human verification. CodeReviewQA brings comprehensive improvements.
 - **vs HumanEval/SWE-bench**: HumanEval assesses code generation and SWE-bench evaluates issue resolving, whereas CodeReviewQA uniquely focuses on understanding human communication intent.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ — Reasoning decomposition + MCQA to combat data contamination is a novel approach.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ — Covers 72 models, 9 languages, with fully human-verified data.
-- Writing Quality: ⭐⭐⭐⭐ — Clear layout with complete formalizations.
-- Value: ⭐⭐⭐⭐ — Fills the gap in fine-grained evaluation of code reviews.
-
 **Area**: LLM NLP  
 **Keywords**: Code Review, Automated Code Refinement, Multiple-Choice Probing, Data Contamination, LLM Evaluation
 
-## TL;DR
+## Additional Summary
 
 The CodeReviewQA benchmark is proposed, decomposing code review comprehension into three reasoning steps: change type recognition, change localization, and solution identification. It provides fine-grained feedback and mitigates data contamination risk via multiple-choice probing, systematically evaluating the code review comprehension capabilities of 72 LLMs.
 
-## Background & Motivation
+## Additional Background
 
 1. **Background**: LLMs exhibit strong performance in code generation but remain limited in collaborative software engineering tasks (such as code reviews). Code review comments are frequently implicit, ambiguous, and colloquial, requiring models to understand code alongside human intentions. Automated Code Refinement (ACR) serves as the core task in this domain.
 2. **Limitations of Prior Work**: (a) Current evaluations rely on lexical-matching metrics like exact match and BLEU, which only capture surface-level similarities and fail to expose specific drawbacks in intermediate reasoning steps. (b) Evaluation benchmarks using popular GitHub projects are subject to severe training data contamination. (c) Prior benchmarks built through large-scale automated mining contain a substantial number of noisy samples.

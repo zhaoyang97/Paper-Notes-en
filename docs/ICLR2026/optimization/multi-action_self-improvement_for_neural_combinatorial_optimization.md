@@ -116,17 +116,6 @@ MACSIM consistently outperforms neural baselines across all problems and scales.
 - **Writing Quality**: ⭐⭐⭐⭐ The motivation (the contradiction of symmetry) is explained thoroughly, and the derivation of the loss from NLL to PL to CE is progressive and clear.
 - **Value**: ⭐⭐⭐⭐ Simultaneously improves solution quality and generation latency for multi-agent CO, which is of direct significance for practical scheduling and routing scenarios; code is open-sourced.
 
-## Related Papers
-
-- [\[ICLR 2026\] Provable and Practical In-Context Policy Optimization for Self-Improvement](provable_and_practical_in-context_policy_optimization_for_self-improvement.md)
-- [\[ICLR 2026\] Neural Multi-Objective Combinatorial Optimization for Flexible Job Shop Scheduling Problems](neural_multi-objective_combinatorial_optimization_for_flexible_job_shop_scheduli.md)
-- [\[ICLR 2026\] Toward Principled Flexible Scaling for Self-Gated Neural Activation](toward_principled_flexible_scaling_for_self-gated_neural_activation.md)
-- [\[NeurIPS 2025\] Probing Neural Combinatorial Optimization Models](../../NeurIPS2025/optimization/probing_neural_combinatorial_optimization_models.md)
-- [\[ICLR 2026\] NExCO: Native Solution Expansion for Diffusion-based Combinatorial Optimization](nexco_native_solution_expansion_for_diffusion-based_combinatorial_optimization.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

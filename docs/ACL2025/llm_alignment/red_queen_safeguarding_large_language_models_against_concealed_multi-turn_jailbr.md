@@ -203,13 +203,6 @@ Red Queen outperforms all baselines on **9 out of 10 models**, representing a 2%
 - Comparison with CoSafe (Yu et al., 2024): The latter is multi-turn but unconcealed, resulting in an ASR significantly lower than Red Queen.
 - Insight: ToM capability is a critical gap in LLM safety—enhancing the model's intent inference capability may prove more effective than more RLHF data.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐ (The first ToM + multi-turn concealed jailbreak framework)
-- Theoretical Depth: ⭐⭐⭐⭐ (Clear ToM formalization, comprehensive factor analysis)
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ (10 models $\times$ 4 families $\times$ multi-turn variants, comparison with 5+ prior methods)
-- Practical Value: ⭐⭐⭐⭐⭐ (Attack dataset + defense strategy, offering both offense and defense abilities)
-- Overall Recommendation: ⭐⭐⭐⭐⭐ (A major contribution to the field of LLM safety)
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

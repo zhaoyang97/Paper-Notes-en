@@ -144,8 +144,6 @@ On **Llama-2-7B** (7 billion parameters) + C4 dataset:
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

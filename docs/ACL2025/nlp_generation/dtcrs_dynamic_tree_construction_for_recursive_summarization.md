@@ -15,17 +15,6 @@ date: 2026-05-08
 content_hash: 1fe73cf6f62fd1bf
 ---
 
-tags:
-  - ACL 2025
-  - Text Generation
-  - Recursive Summarization
-  - RAG
-  - Summary Tree
-  - Question Decomposition
-  - GMM Clustering
-date: 2026-05-08
-content_hash: 40eccd77d50c56d5
----
 # DTCRS: Dynamic Tree Construction for Recursive Summarization
 
 **Conference**: ACL 2025  
@@ -37,8 +26,6 @@ content_hash: 40eccd77d50c56d5
 ## TL;DR
 
 DTCRS is proposed to dynamically construct summary trees based on document structure and query semantics. By using question decomposition and sub-question guided clustering, it reduces redundant summary nodes and significantly outperforms the static summary tree method RAPTOR on three QA datasets.
-
----
 
 ## Background & Motivation
 
@@ -55,8 +42,6 @@ Retrieval-Augmented Generation (RAG) mitigates hallucination issues in Large Lan
 
 ### Design Motivation
 To design a dynamic summary tree construction method that can build summary trees on-demand based on document structure and query semantics, enhancing the relevance of summaries to questions while reducing redundant nodes and construction time.
-
----
 
 ## Method
 

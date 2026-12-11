@@ -25,8 +25,6 @@ content_hash: b3958c07276f930d
 
 This paper proposes AIM (Active Inference Modeling), a framework for decentralized multi-agent reinforcement learning that models teammates' active inference processes — as perception–belief–action triple portraits — based solely on local observations without any communication. A dual filtering mechanism based on accuracy and relevance selectively integrates teammate belief portraits to assist decision-making. AIM achieves state-of-the-art or near-state-of-the-art performance across four benchmarks: SMAC, SMACv2, MPE, and GRF.
 
----
-
 ## Background & Motivation
 
 **Coordination challenges in decentralized settings**: In decentralized multi-agent systems, agents lack awareness of teammates' decision logic, which easily leads to miscoordination and suboptimal policies.
@@ -39,8 +37,6 @@ This paper proposes AIM (Active Inference Modeling), a framework for decentraliz
 - Existing methods model only partial decision components (behavior or intent), ignoring the complete decision process and creating a gap between the model and reality.
 
 **Core insight**: Rather than telling agents what their teammates do (Tell), agents should think about how their teammates reason (Think). Inspired by human cognitive decision-making and active inference theory, this work models the teammate decision process as a perception–belief–action active inference pipeline.
-
----
 
 ## Method
 

@@ -31,8 +31,6 @@ content_hash: cc5de73b550260c0
 
 This paper proposes RawMed — the first framework to synthesize multi-table time series EHR data from raw records with minimal lossy preprocessing: events are textualized → compressed into a discrete latent space via Residual Quantization → temporal dynamics are modeled with an autoregressive Transformer. RawMed comprehensively outperforms existing baselines in fidelity, clinical utility, and privacy protection.
 
----
-
 ## Background & Motivation
 
 ### Problem Background
@@ -56,8 +54,6 @@ Electronic Health Records (EHRs) are inherently **multi-table relational time se
 | **RawMed** | **333,524** | **243** | **✓** | **✓** |
 
 RawMed handles approximately **62×** more features than the closest competitor FLEXGEN-EHR, and is the first to simultaneously retain all columns and raw numerical values.
-
----
 
 ## Method
 

@@ -132,8 +132,6 @@ Three categories of models are evaluated: (1) **LLMs** (scene graph as text inpu
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

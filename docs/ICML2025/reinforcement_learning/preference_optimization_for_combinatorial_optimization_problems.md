@@ -165,12 +165,6 @@ The PO (Preference Optimization) framework comprises three core modules: (1) Pre
 - Writing Quality: ⭐⭐⭐⭐⭐ (Clear theoretical derivations, comprehensive experimental results)
 - Value: ⭐⭐⭐⭐ (A universal framework with consistent improvements, though mainly focused on training efficiency rather than breakthrough results)
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

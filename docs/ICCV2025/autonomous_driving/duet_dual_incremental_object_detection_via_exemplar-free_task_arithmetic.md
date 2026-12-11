@@ -231,12 +231,6 @@ $$\text{RAI} = \frac{\text{Avg RI} + \text{Avg GI}}{2}$$
 | Writing Quality | ⭐⭐⭐⭐ | Clear structure with informative figures |
 | Overall | ⭐⭐⭐⭐ | Strong problem formulation, concise and effective method, solid experiments |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

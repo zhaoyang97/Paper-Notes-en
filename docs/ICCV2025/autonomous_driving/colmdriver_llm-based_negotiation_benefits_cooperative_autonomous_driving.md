@@ -192,12 +192,6 @@ CoLMDriver substantially outperforms all methods in high-interaction V2V scenari
 | Practical Value | ⭐⭐⭐ | Simulation results are convincing, but substantial work remains for real-world deployment |
 | **Overall** | **⭐⭐⭐⭐** | **An important contribution to cooperative driving and a valuable exploration of LLM integration with autonomous driving** |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -128,12 +128,6 @@ Kernel Compatibility Verification (40% pruning ratio):
 | Value | 8 |
 | Total Score | 8.5 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

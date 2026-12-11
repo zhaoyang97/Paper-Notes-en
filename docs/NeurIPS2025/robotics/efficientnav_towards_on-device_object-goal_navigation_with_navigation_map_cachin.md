@@ -108,12 +108,6 @@ A small–large model collaboration paradigm: CLIP handles simple group selectio
 - **vs. General KV cache compression**: General methods (quantization/distillation/pruning) do not exploit the semantic structure of navigation maps; EfficientNav leverages map semantics for targeted optimization.
 - **Inspiration**: The three-tier optimization paradigm (group-wise caching + semantic clustering + adaptive retrieval) generalizes to all on-device LLM scenarios requiring long context and incremental updates.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ The combined three-tier KV cache optimization design is clever; the knapsack formulation is novel.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Complete comparisons on HM3D with latency analysis and ablation studies, though additional scenario validation is lacking.
-- Writing Quality: ⭐⭐⭐⭐ Problem analysis is clear; system design is well-structured.
-- Value: ⭐⭐⭐⭐⭐ The first on-device LLM ObjNav system, serving as a benchmark for on-device AI agents.
-
 **Approach**:
 - A lightweight CLIP model (~100M parameters) encodes group information and target objects, computing semantic similarity scores.
 - Group selection is formulated as a **knapsack problem**: maximize the total relevance of selected groups to the target, subject to device memory budget constraints.

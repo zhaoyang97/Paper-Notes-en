@@ -134,8 +134,6 @@ Uformer trained on FlareX achieves a **+1.84 dB PSNR** improvement over Flare7K+
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

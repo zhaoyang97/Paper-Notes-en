@@ -153,8 +153,6 @@ Key insight: On heterogeneous loss landscapes, the variance term $\sigma_k^2$ ta
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -126,12 +126,6 @@ N=3 is the optimal balance point—N=1 lacks diversity, while N=5 may exceed the
 | Writing Quality | 8 |
 | Experimental Thoroughness | 9 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -43,14 +43,14 @@ Graph-based methods are further divided into fixed graph methods (e.g., adaptive
 
 The authors identify two fundamental issues in conventional graph construction methods (especially ball query):
 
-#### 1. Sparse Connections at Boundary Points
+### 1. Sparse Connections at Boundary Points
 
 The spatial distribution of points around boundary points (high-curvature regions or structural edges) is sparse, with far fewer neighbors within the search radius $r$ compared to interior points. This leads to:
 - Out-degree $d_i^{(out)} \leq d_i^{(in)} \leq k$
 - The difficulty of propagating boundary geometric features to neighboring regions
 - Degradation in the model's ability to extract discriminative geometric features
 
-#### 2. Noisy Connections in Intersection Areas
+### 2. Noisy Connections in Intersection Areas
 
 Intersection points (where different instances meet) exhibit high local point density, and different instances are spatially close in Euclidean distance. Since ball query relies solely on Euclidean distance, it incorporates points from different instances into the same neighborhood, creating cross-instance noisy connections. For example, points on the fuselage might erroneously include points on the wings in their neighborhood.
 

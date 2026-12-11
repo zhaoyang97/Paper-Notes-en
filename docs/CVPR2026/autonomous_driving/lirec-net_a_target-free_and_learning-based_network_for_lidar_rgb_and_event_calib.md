@@ -182,12 +182,6 @@ Training details: Adam optimizer, lr=3e-4 with milestone decay (×0.5); 150 epoc
 - **Writing Quality**: ⭐⭐⭐⭐ Clear structure, rigorous formulation, and intuitive charts.
 - **Value**: ⭐⭐⭐⭐ Directly applicable to multi-sensor autonomous driving systems; establishes useful tri-modal baselines.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

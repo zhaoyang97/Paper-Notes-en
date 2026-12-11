@@ -150,13 +150,6 @@ Evaluate political bias classification performance on two large-scale news datas
 - **Domain-Specific Embeddings**: Specialized models have been developed for domains like biomedicine (Lee et al., 2020), finance, and science. POLITICS (Liu et al., 2022) fine-tunes RoBERTa for political texts.
 - **Interpretable Embeddings**: Projects like CQG-MBQA (Sun et al., 2025) use Q&A pairs as dimensions, but are poorly suited to the complex subjectivity of political bias.
 
-## Rating
-
-- **Novelty**: ⭐⭐⭐⭐⭐ — Pioneeringly defines the political bias embedding task with a novel and systematic framework design.
-- **Value**: ⭐⭐⭐⭐ — Directly applicable to news bias detection and diverse recommendation systems.
-- **Experimental Thoroughness**: ⭐⭐⭐⭐ — Evaluated across two large-scale datasets on both classification and retrieval tasks.
-- **Writing Quality**: ⭐⭐⭐⭐⭐ — Highly rigorous logic in problem motivation, technical solutions, and interpretability discussions.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

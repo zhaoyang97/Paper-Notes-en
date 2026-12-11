@@ -114,51 +114,6 @@ Three stages: Base Training $\rightarrow$ Scene Contextualisation (IPB Construct
 **Area**: 3D Vision  
 **Keywords**: Incremental Few-Shot 3D Segmentation, Prototype Network, Background Mining, Catastrophic Forgetting, Point Cloud Segmentation
 
-## TL;DR
-SCOPE proposes a background-guided prototype enrichment framework for incremental few-shot 3D segmentation. By mining pseudo-instances from background regions and storing them in an Instance Prototype Bank (IPB), it utilizes Contextual Prototype Retrieval (CPR) and Attention-Based Prototype Enrichment (APE) to fuse context with few-shot prototypes. Without retraining the backbone, it achieves a +6.98% novel class IoU and a +2.25% mean IoU improvement on ScanNet.
-
-## Background & Motivation
-1. **Background**: Few-shot 3D segmentation requires learning new classes from extremely sparse annotations.
-2. **Limitations of Prior Work**: Incremental learning of new classes easily suffers from catastrophic forgetting of old classes.
-3. **Key Challenge**: Few-shot prototype information is insufficient to accurately represent novel classes, but background regions contain transferable contextual clues.
-4. **Goal**: How to improve the quality of few-shot prototypes using scene context without retraining the backbone?
-5. **Key Insight**: Class-agnostic segmentation results in background regions can be extracted as pseudo-instance prototypes to enrich the contextual information of few-shot prototypes.
-6. **Core Idea**: Mine pseudo-instances from background $\rightarrow$ Instance Prototype Bank $\rightarrow$ Contextual retrieval + Attention fusion $\rightarrow$ Enriched few-shot prototypes.
-
-## Method
-
-### Key Designs
-1. **Instance Prototype Bank (IPB)**: Extract pseudo-instances from background regions using class-agnostic segmentation, and store their features as contextual prototypes.
-2. **Contextual Prototype Retrieval (CPR)**: Retrieve semantically aligned prototypes from the IPB based on few-shot prototypes.
-3. **Attention-Based Prototype Enrichment (APE)**: Fuse retrieved contextual prototypes with few-shot prototypes without additional parameters.
-
-## Key Experimental Results
-
-| Dataset | Novel IoU Gain | Mean IoU Gain | Description |
-|--------|-------------|-------------|------|
-| ScanNet | +6.98% | +2.25% | Low forgetting |
-| S3DIS | +3.61% | +1.70% | Cross-scene generalization |
-
-### Key Findings
-- Pseudo-instances in background regions serve as effective sources of contextual signals.
-- Prototype manipulation alone can yield improvements without retraining the backbone.
-
-## Highlights & Insights
-- **Background is a resource, not waste**: Moving away from the "background = useless" assumption, this work systematically mines transferable knowledge from the background.
-- **Practicality of training-free adaptation**: The backbone is kept frozen, and APE relies purely on attention without adding parameters.
-
-## Limitations & Future Work
-- Assumes the background contains meaningful structures for future classes—which may not hold in simple scenes.
-- The effectiveness of the IPB is affected by the quality of the class-agnostic segmentation.
-
-## Related Work & Insights
-- **vs Standard Prototype Networks**: They generate prototypes only from the support set, leading to insufficient context. SCOPE enriches prototypes through background mining.
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ The idea of background mining and prototype enrichment is novel.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Thorough ablation on two datasets.
-- Writing Quality: ⭐⭐⭐⭐ Clear description of the methodology.
-- Value: ⭐⭐⭐⭐ Practical value for 3D incremental few-shot learning.
 
 <!-- RELATED:START -->
 

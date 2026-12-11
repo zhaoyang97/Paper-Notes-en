@@ -135,12 +135,6 @@ Quantifies task complexity and validates the causal relationship between the beh
 - **vs. Shaikh et al. (grounding analysis)**: They evaluate only a single dimension (grounding), whereas this work provides a comprehensive three-dimensional analysis.
 - **vs. FED (Mehri et al.)**: FED targets generation quality, whereas this work evaluates behavioral alignment, representing a distinct perspective.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ The behavior gap evaluation framework is a novel contribution, featuring a systematic three-dimensional analysis.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Comprises three datasets + three models + causal validation + complexity analysis.
-- Writing Quality: ⭐⭐⭐⭐ The framework description is clear, and the experimental analysis is well-structured.
-- Value: ⭐⭐⭐⭐⭐ Provides actionable diagnostic and analytical tools for improving LLM agents.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -201,8 +201,6 @@ where $\lambda_1 = 0.9$. A DDIM scheduler ensures deterministic denoising paths.
 - vs. Rule-based methods (PDM-Closed): substantial lead in long-tail scenarios with improvements in common scenarios as well.
 - The inference-stage reflection/correction paradigm is generalizable to other safety-critical generative tasks (medical image generation, chemical molecule design, etc.).
 
-## Rating
-
 ⭐⭐⭐⭐⭐ (5/5)
 The method demonstrates strong novelty (first application of reflection mechanism to trajectory planning), with an elegant and practical architecture-agnostic plug-and-play design. nuPlan experiments are comprehensive, with significant improvements in long-tail safety-critical scenarios. The work directly serves safety-critical requirements in autonomous driving.
 

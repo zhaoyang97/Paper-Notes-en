@@ -168,12 +168,6 @@ Compared to zero-shot baselines (GPT-4o, Gemini), which struggle with multiple o
 - Writing Quality: ⭐⭐⭐⭐ (Clear motivation and framework logic).
 - Value: ⭐⭐⭐⭐ (Significant for complex editing and task decomposition in generative models).
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

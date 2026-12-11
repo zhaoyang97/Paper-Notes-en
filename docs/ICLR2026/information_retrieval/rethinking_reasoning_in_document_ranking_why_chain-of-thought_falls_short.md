@@ -127,17 +127,6 @@ Direct variants even outperform existing reasoning-enhanced SOTAs: On BRIGHT, Di
 - Writing Quality: ⭐⭐⭐⭐ Clear logic; failure mechanisms are well-explained.
 - Value: ⭐⭐⭐⭐⭐ Corrects the "reasoning is always beneficial" assumption and identifies true bottlenecks (calibration/alignment).
 
-## Related Papers
-
-- [\[ICLR 2026\] Long-Document QA with Chain-of-Structured-Thought and Fine-Tuned SLMs](long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms.md)
-- [\[ICLR 2026\] Retro*: Optimizing LLMs for Reasoning-Intensive Document Retrieval](retro_optimizing_llms_for_reasoning-intensive_document_retrieval.md)
-- [\[ICLR 2026\] Tools Are Under-Documented: Simple Document Expansion Boosts Tool Retrieval](tools_are_under-documented_simple_document_expansion_boosts_tool_retrieval.md)
-- [\[ICLR 2026\] G-reasoner: Foundation Models for Unified Reasoning over Graph-structured Knowledge](g-reasoner_foundation_models_for_unified_reasoning_over_graph-structured_knowled.md)
-- [\[ICLR 2026\] RefTool: Reference-Guided Tool Creation for Knowledge-Intensive Reasoning](reftool_reference-guided_tool_creation_for_knowledge-intensive_reasoning.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

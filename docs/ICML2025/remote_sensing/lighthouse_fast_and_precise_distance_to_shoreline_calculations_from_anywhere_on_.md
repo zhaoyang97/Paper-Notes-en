@@ -165,12 +165,6 @@ Resolution improvement: Lighthouse achieves an **~185x** resolution improvement 
 | Reproducibility | 10 | Fully open-sourced code and data |
 | **Overall** | **7.5** | A typical work epitomizing "doing the right thing is more important than doing the hard thing" |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

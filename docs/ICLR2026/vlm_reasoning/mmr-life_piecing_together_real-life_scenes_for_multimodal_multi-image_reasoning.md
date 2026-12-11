@@ -153,7 +153,7 @@ This paper presents an evaluation benchmark rather than a new model; therefore, 
 4. ⭐ **Image diversity**: A high proportion of video frames and surveillance captures may not fully represent daily handheld photography.
 5. ⭐ **Lack of training signals**: As an evaluation benchmark, it does not provide a training set to guide model improvement on weak reasoning types.
 
-## Summary
+## Additional Summary
 
 MMR-Life is the first multimodal multi-image reasoning benchmark oriented toward real-life scenes, systematically covering 7 reasoning types and 21 tasks. Large-scale evaluation of 37 MLLMs reveals significant bottlenecks in spatial, temporal, and causal reasoning (GPT-5 achieves 58.69% vs. human 72.28%). Key insights include the failure of reasoning enhancement methods on large models and the insufficient generalization of open-source thinking models. This benchmark provides a foundation for evaluating and improving next-generation multimodal reasoning systems.
 

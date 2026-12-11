@@ -119,17 +119,6 @@ where $\theta_\tau$ is the forget-teacher and $\theta$ is the student. To mainta
 4. **Simplicity and Practicality**: By introducing only one hyperparameter $\tau$ and requiring no external models, ASU is easily integrated into existing LLM pipelines.
 5. **Limitations**: While $\tau$ is stable, it may still require tuning for specific tasks. The robustness against adversarial prompts (e.g., jailbreaking unlearned facts) remains an area for future investigation.
 
-## Related Papers
-
-- [\[ICLR 2026\] Train Once, Answer All: Many Pretraining Experiments for the Cost of One](train_once_answer_all_many_pretraining_experiments_for_the_cost_of_one.md)
-- [\[ICLR 2026\] All Code, No Thought: Language Models Struggle to Reason in Ciphered Language](all_code_no_thought_language_models_struggle_to_reason_in_ciphered_language.md)
-- [\[ICLR 2026\] Understanding Sensitivity of Differential Attention through the Lens of Adversarial Robustness](understanding_sensitivity_of_differential_attention_through_the_lens_of_adversar.md)
-- [\[CVPR 2025\] Towards All-in-One Medical Image Re-Identification](../../CVPR2025/llm_safety/towards_all-in-one_medical_image_re-identification.md)
-- [\[ICLR 2026\] Multi-Feature Quantized Self-Attention for Fair Large Language Models](multi-feature_quantized_self-attention_for_fair_large_language_models.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

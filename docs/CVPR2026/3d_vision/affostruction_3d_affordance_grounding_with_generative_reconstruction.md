@@ -129,17 +129,6 @@ The reconstruction stage employs the Conditional Flow Matching (CFM) loss of Rec
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Clear problem definition, modular methodology, and honest failure analysis.
 - **Value**: ⭐⭐⭐⭐⭐ Highly applicable to robot manipulation and affordance understanding.
 
-## Related Papers
-
-- [\[CVPR 2026\] HAMMER: Harnessing MLLMs via Cross-Modal Integration for Intention-Driven 3D Affordance Grounding](hammer_harnessing_mllms_via_cross-modal_integration_for_intention-driven_3d_affo.md)
-- [\[CVPR 2026\] AffordMatcher: Affordance Learning in 3D Scenes from Visual Signifiers](affordmatcher_affordance_learning_in_3d_scenes_from_visual_signifiers.md)
-- [\[CVPR 2026\] Scene Grounding In the Wild](scene_grounding_in_the_wild.md)
-- [\[CVPR 2025\] Grounding 3D Object Affordance with Language Instructions, Visual Observations and Interactions](../../CVPR2025/3d_vision/grounding_3d_object_affordance_with_language_instructions_visual_observations_an.md)
-- [\[CVPR 2026\] ORD: Object-Relation Decoupling for Generalized 3D Visual Grounding](ord_object-relation_decoupling_for_generalized_3d_visual_grounding.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

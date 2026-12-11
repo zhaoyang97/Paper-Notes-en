@@ -141,17 +141,6 @@ Based on WAFT-DAv2-a1, zero-shot results on Sintel(train) / Spring(sub-val):
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear logic from motivation to solution; targeted ablations.
 - Value: ⭐⭐⭐⭐⭐ A simpler, memory-efficient SOTA meta-architecture with paradigm-shifting potential for optical flow and dense matching tasks.
 
-## Related Papers
-
-- [\[CVPR 2026\] Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics](../../CVPR2026/3d_vision/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics.md)
-- [\[ICLR 2026\] RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo](robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene.md)
-- [\[CVPR 2026\] Flow4DGS-SLAM: Optical Flow-Guided 4D Gaussian Splatting SLAM](../../CVPR2026/3d_vision/flow4dgs-slam_optical_flow-guided_4d_gaussian_splatting_slam.md)
-- [\[ICLR 2026\] Positional Encoding Field](positional_encoding_field.md)
-- [\[NeurIPS 2025\] E-MoFlow: Learning Egomotion and Optical Flow from Event Data via Implicit Regularization](../../NeurIPS2025/3d_vision/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

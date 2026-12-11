@@ -143,22 +143,10 @@ Physical consistency diagnostics show MeshFT-Net ranks first across wave speed e
 - Writing Quality: ⭐⭐⭐⭐ Clear theorem formulations and reproducible Algorithm 1.
 - Value: ⭐⭐⭐⭐ Provides a theorem-driven design paradigm for the learned simulator community.
 
+
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[ICML 2026\] Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics](understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics.md)
-- [\[NeurIPS 2025\] High-order Equivariant Flow Matching for Density Functional Theory Hamiltonian Prediction](../../NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p.md)
-- [\[ICLR 2026\] Generalized Spherical Neural Operators: Green's Function Formulation](../../ICLR2026/physics/generalized_spherical_neural_operators_greens_function_formulation.md)
-- [\[ICLR 2026\] Towards a Transferable Acceleration Method for Density Functional Theory](../../ICLR2026/physics/towards_a_transferable_acceleration_method_for_density_functional_theory.md)
-- [\[NeurIPS 2025\] Hamiltonian Neural PDE Solvers through Functional Approximation](../../NeurIPS2025/physics/hamiltonian_neural_pde_solvers_through_functional_approximation.md)
-
-</div>
-
-<!-- RELATED:END -->
-</div>
 
 ## Related Papers
 

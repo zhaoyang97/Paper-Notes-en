@@ -147,12 +147,6 @@ Image quality improves with resolution (PSNR reaching up to 48 dB), as the water
 - Writing Quality: ⭐⭐⭐⭐ Mathematical derivations are thorough, though notation is dense; the overall structure is clear.
 - Value: ⭐⭐⭐⭐ Achieves comprehensive improvements over SOTA in the watermarking domain with high practical utility.
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

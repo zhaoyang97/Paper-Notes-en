@@ -27,8 +27,6 @@ content_hash: d0ded5286b23289b
 
 This paper introduces KL-Calibration as a stronger calibration measure, establishes its equivalence to the swap regret of log loss, and achieves a simultaneous swap regret bound of $\tilde{\mathcal{O}}(T^{1/3})$ via non-uniform discretization and a novel randomized rounding scheme, covering a broader class of proper losses than prior work.
 
----
-
 ## Background & Motivation
 
 Online calibration is a central problem in sequential probability forecasting: a forecaster issues probability predictions $p_t \in [0,1]$ at each time step while an adversary selects binary labels $y_t \in \{0,1\}$, with the goal of making the empirical conditional distribution of predictions as close as possible to the true conditional distribution. Classical $\ell_1$-Calibration is known to admit a lower bound of $\Omega(T^{0.54})$, precluding the ideal $O(\sqrt{T})$ rate, whereas $\ell_2$-Calibration is achievable at $\tilde{O}(T^{1/3})$.

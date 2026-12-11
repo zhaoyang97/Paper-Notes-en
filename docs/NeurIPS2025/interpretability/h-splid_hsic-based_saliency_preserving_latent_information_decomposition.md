@@ -141,8 +141,6 @@ Under real-world corruptions such as brightness, defocus blur, and snow/occlusio
 
 ## Insights & Connections
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

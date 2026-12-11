@@ -181,12 +181,6 @@ Compared with 9 safe RL algorithms on the Safety Gymnasium benchmark, across 4 n
 - Writing Quality: ⭐⭐⭐⭐⭐ - Clear explanation of the geometric intuition behind TRPO/CPO/C-TRPO, with theoretical and experimental aspects well-coordinated.
 - Value: ⭐⭐⭐⭐ - Provides a simple and practical direction for improvement in safe RL with extremely low implementation overhead; worthy of validation in more scenarios.
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

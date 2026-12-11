@@ -123,12 +123,6 @@ When the head in the reference view is visible, the proposed method reduces Dist
 - Writing Quality: ⭐⭐⭐⭐⭐ Problem definition is clear, method description is fluent, and figures are well-crafted.
 - Value: ⭐⭐⭐⭐ Opens a new direction for multi-view GTE; dataset and code are publicly available.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

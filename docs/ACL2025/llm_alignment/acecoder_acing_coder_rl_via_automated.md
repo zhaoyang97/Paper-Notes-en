@@ -134,12 +134,6 @@ RM Training: Standard Bradley-Terry loss. RL Training: Reinforcement++ algorithm
 ## Limitations & Future Work
 - Covers only Python. Residual issues remain after test case filtering. RL training is highly sensitive to hyperparameters.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ First fully automated test synthesis → RM → RL pipeline for code.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Best-of-N + RL + R1-style + multi-benchmark.
-- Writing Quality: ⭐⭐⭐⭐ Complete pipeline description and rigorous experimental design.
-- Value: ⭐⭐⭐⭐⭐ Unlocks the immense potential of RL for code generation.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

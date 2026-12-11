@@ -29,8 +29,6 @@ content_hash: aee678abbf29b998
 
 This paper proposes introducing Fourier Holographic Reduced Representation (FHRR) from Vector Symbolic Architecture (VSA) as geometric priors into world models. By modeling state transitions via element-wise complex multiplication, it achieves an 87.5% zero-shot generalization accuracy on discrete GridWorld and a noise robustness four times greater than MLPs.
 
----
-
 ## Background & Motivation
 
 ### Problem Definition
@@ -52,8 +50,6 @@ World models learn the transition dynamics $T: S \times A \to S$ of an environme
 ### Core Motivation
 
 Biological systems leverage environmental symmetries and geometric structures to simplify learning (e.g., grid cells in the brain). If the latent space itself possesses a group structure, transitions can be executed via simple algebraic operations, inherently supporting composition, inversion, and error correction.
-
----
 
 ## Method
 

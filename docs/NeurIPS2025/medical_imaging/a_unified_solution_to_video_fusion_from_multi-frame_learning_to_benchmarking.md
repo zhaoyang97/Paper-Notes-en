@@ -28,8 +28,6 @@ content_hash: 6b4f21f4812b47bb
 
 This paper proposes UniVF, the first unified video fusion framework based on multi-frame learning, optical flow feature warping, and temporal consistency loss, along with VF-Bench, the first video fusion benchmark covering four major fusion tasks (multi-exposure, multi-focus, infrared-visible, and medical), achieving state-of-the-art performance across all sub-tasks.
 
----
-
 ## Background & Motivation
 
 **Limitations of image fusion**: Existing image fusion methods (multi-exposure, multi-focus, infrared-visible, and medical fusion) operate on static frames, ignoring inter-frame temporal dependencies in video. Frame-by-frame independent processing leads to flickering and temporal inconsistency.
@@ -43,8 +41,6 @@ This paper proposes UniVF, the first unified video fusion framework based on mul
 **Lack of evaluation protocols**: Existing evaluation metrics are designed for images and completely ignore consistency assessment along the temporal axis, making them unable to measure the temporal quality of video fusion.
 
 **Absence of a unified framework and benchmark**: Although a small number of infrared-RGB video fusion works have emerged recently, a unified video fusion framework and a multi-task benchmark remain absent.
-
----
 
 ## Method
 

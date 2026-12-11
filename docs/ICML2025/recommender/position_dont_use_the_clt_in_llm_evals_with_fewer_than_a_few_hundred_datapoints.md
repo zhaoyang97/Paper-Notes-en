@@ -17,12 +17,6 @@ date: 2026-05-08
 content_hash: 44878e87700dab35
 ---
 
-tags:
-  - ICML 2025
-  - Recommender Systems
-date: 2026-05-08
-content_hash: 0c9fe6ee5402322a
----
 # Position: Don't Use the CLT in LLM Evals with Fewer Than a Few Hundred Datapoints
 
 **Conference**: ICML 2025 (Spotlight Position Paper)
@@ -42,8 +36,6 @@ content_hash: 0c9fe6ee5402322a
 ## TL;DR
 
 As a position paper, this work argues that when the sample size for LLM evaluation is fewer than a few hundred, confidence intervals based on the Central Limit Theorem (CLT) severely underestimate uncertainty. It recommends using Bayesian credible intervals or Wilson score intervals as alternative solutions.
-
----
 
 ## Background & Motivation
 
@@ -67,8 +59,6 @@ The CLT relies on asymptotic properties as $N \to \infty$. In small-sample scena
 1. When $\hat{\theta} = 0$ or $\hat{\theta} = 1$, the standard error becomes zero, and the interval collapses to a single point
 2. The interval boundaries exceed the $[0,1]$ range
 3. The actual coverage rate is far lower than the nominal coverage rate (e.g., set at 95% but actually far below 95%)
-
----
 
 ## Method
 

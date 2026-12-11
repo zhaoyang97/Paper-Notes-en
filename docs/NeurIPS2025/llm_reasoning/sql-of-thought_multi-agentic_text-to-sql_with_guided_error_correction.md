@@ -123,12 +123,6 @@ Five specialized agents execute sequentially with a guided correction loop: Sche
 - Writing Quality: ⭐⭐⭐⭐ Architecture is clearly presented; ablation analysis is thorough, including lessons from failed ablations.
 - Value: ⭐⭐⭐⭐ Spider SOTA results are convincing, but generalization to harder benchmarks requires further validation.
 
-## Rating
-- Novelty: ⭐⭐⭐ Combination of multi-agent framework and error taxonomy.
-- Experimental Thoroughness: ⭐⭐⭐ Standard benchmark evaluation.
-- Writing Quality: ⭐⭐⭐
-- Value: ⭐⭐⭐ Practical reference value for text-to-SQL applications.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

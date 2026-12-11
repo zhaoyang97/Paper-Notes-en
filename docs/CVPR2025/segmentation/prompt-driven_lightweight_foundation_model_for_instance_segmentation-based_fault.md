@@ -134,12 +134,6 @@ Freight train image → TinyViT-SAM encoder extracts multi-layer features → Ad
 - **Ours vs Mask2Former(Swin-T)**: 0.4 higher $AP^{mask}$ with 26% fewer parameters, demonstrating the advantages of transferring knowledge from foundation models.
 - **Ours vs Direct SAM**: The $AP^{mask}$ of SAM with manual box prompts is 66.3, whereas it rises to 74.2 (+7.9) with automatic prompts, proving the importance of prompt quality.
 
-## Rating
-- Novelty: ⭐⭐⭐ The idea of automatic prompt generation is not entirely new (pioneered by previous works like RSPrompter), but the adaptation for the railway domain is valuable.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Comprehensive ablation studies (prompt/backbone/layers/freezing/channels) validating from multiple perspectives.
-- Writing Quality: ⭐⭐⭐ The structure is complete, but some descriptions are overly detailed.
-- Value: ⭐⭐⭐ Practical contribution to the field of railway industrial inspection, though the generality of the method is limited.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

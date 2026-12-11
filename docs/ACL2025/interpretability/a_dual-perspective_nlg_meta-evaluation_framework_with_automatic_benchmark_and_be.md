@@ -9,8 +9,6 @@ date: 2026-05-08
 content_hash: 62655dffdd0b864f
 ---
 
-No frontmatter or enclosing backticks will be used. Here is the translated paper note body:
-
 # A Dual-Perspective NLG Meta-Evaluation Framework with Automatic Benchmark and Better Interpretability
 
 | Conference | arXiv | Code | Area | Keywords |

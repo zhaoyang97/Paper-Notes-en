@@ -111,12 +111,6 @@ Evaluation of Precision@4 on the ESCI retrieval benchmark ($n=30$ gold, $N=60K$ 
 | Clarity | 8 |
 | Experimental Thoroughness | 6 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

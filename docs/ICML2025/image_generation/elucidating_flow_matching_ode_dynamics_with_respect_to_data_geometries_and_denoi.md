@@ -146,17 +146,6 @@ This work is predominantly theoretical, with experiments designed to validate th
 - Writing Quality: ⭐⭐⭐⭐⭐ — Clear structure, rigorous mathematics, and intuitive illustrations.
 - Value: ⭐⭐⭐⭐⭐ — Provides a solid theoretical foundation for FM models, with direct guidance for sampling strategy optimization.
 
-## Related Papers
-
-- [\[NeurIPS 2025\] Composite Flow Matching for Reinforcement Learning with Shifted-Dynamics Data](../../NeurIPS2025/image_generation/composite_flow_matching_for_reinforcement_learning_with_shifted-dynamics_data.md)
-- [\[ICML 2025\] Gaussian Mixture Flow Matching Models](gaussian_mixture_flow_matching_models.md)
-- [\[ICML 2025\] ContinualFlow: Learning and Unlearning with Neural Flow Matching](continualflow_learning_and_unlearning_with_neural_flow_matching.md)
-- [\[ICCV 2025\] Contrastive Flow Matching (ΔFM)](../../ICCV2025/image_generation/contrastive_flow_matching.md)
-- [\[ICML 2025\] Expressive Score-Based Priors for Distribution Matching with Geometry-Preserving Regularization](expressive_score-based_priors_for_distribution_matching_with_geometry-preserving.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

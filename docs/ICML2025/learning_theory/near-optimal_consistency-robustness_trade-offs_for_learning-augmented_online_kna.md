@@ -152,8 +152,6 @@ The potential unit value space is partitioned into discrete intervals. Using an 
 - **Zhou et al. (2008)**: The ZCL algorithm—the optimal online knapsack algorithm with no predictions, which is adopted as a robust subroutine here.
 - **Böckenhauer et al. (2014b)**: Investigated the advice complexity of OKP, which requires strong advice and does not account for untrusted advice.
 
-## Rating
-
 ⭐⭐⭐⭐
 
 The paper demonstrates outstanding theoretical depth and completeness, presenting an inspiring design philosophy for simplified prediction models. Highly rigorous with tight upper and lower bounds for all results. However, discussion on how to acquire ML predictions in real-world scenarios is insufficient, and its applicability is somewhat restricted to the online algorithms theory community.

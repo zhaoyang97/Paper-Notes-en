@@ -144,12 +144,6 @@ The total embedding dimension is $d_{\text{model}} = d_\alpha + d_\beta$. For no
 - Writing Quality: ⭐⭐⭐⭐⭐ — Clear problem formalization, excellent figure/table designs (heatmaps intuitively demonstrate generalization capabilities), and smooth narrative logic.
 - Value: ⭐⭐⭐⭐ — Clear value in formal reasoning, though applicability is restricted to scenarios containing interchangeable tokens.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

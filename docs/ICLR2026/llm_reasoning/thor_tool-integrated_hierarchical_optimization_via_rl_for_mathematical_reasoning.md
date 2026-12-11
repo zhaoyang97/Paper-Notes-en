@@ -151,7 +151,7 @@ The paper statistically validates the core insight—the success rate of interme
 3. ⭐ **Domain Restriction**: The effectiveness in broader reasoning tasks like scientific or logical reasoning has not been verified.
 4. ⭐ **Limited Self-Correction Retries**: $N_{corr}$ retries may still fail to fix some systematic errors; there is no mechanism to abandon the current path and switch routes.
 
-## Summary
+## Additional Summary
 
 THOR is an end-to-end framework for enhancing tool-integrated mathematical reasoning. Its core contributions include: (1) the TIRGen pipeline for generating high-quality TIR data aligned with the policy model; (2) hierarchical RL that combines episode-level (answer reward) and step-level (code execution reward) optimization to mitigate sparse rewards; and (3) a self-correction mechanism for low-overhead online correction using tool feedback. The framework achieves SOTA on multiple math and code benchmarks for its size, offering a systematic solution for tool-integrated reasoning.
 

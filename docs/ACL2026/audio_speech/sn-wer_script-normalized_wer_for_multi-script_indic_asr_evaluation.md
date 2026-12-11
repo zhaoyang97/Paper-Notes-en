@@ -113,12 +113,6 @@ Cross-script extensions (Arabic and Urdu) also show improvements of 5-9%.
 | Value | 7 |
 | Total Score | 7.3 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

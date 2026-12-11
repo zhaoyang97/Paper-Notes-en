@@ -30,8 +30,6 @@ content_hash: d618ad9e54264299
 
 This paper proposes AstroCo, a self-supervised encoder that introduces the Conformer architecture (attention + depthwise separable convolution + gating) for irregular astronomical light curves. On the MACHO dataset, AstroCo reduces reconstruction error by 61–70% compared to Astromer v1/v2 and improves few-shot classification macro-F1 by approximately 7%.
 
----
-
 ## Background & Motivation
 
 **Large-scale astronomical surveys**: Surveys such as MACHO and LSST generate massive volumes of unlabeled stellar light curves; manual annotation is prohibitively expensive, making label-efficient representation learning methods urgently needed.
@@ -45,8 +43,6 @@ This paper proposes AstroCo, a self-supervised encoder that introduces the Confo
 **Gating mechanisms**: GLU (Dauphin et al., 2017) enables networks to adaptively select which local features to retain, which is particularly important for noisy astronomical observations.
 
 **Core motivation**: Transfer the Conformer-style design to irregular astronomical time series to achieve better reconstruction accuracy and downstream classification performance with fewer training resources.
-
----
 
 ## Method
 

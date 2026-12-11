@@ -191,12 +191,6 @@ where $\lambda_{3D} = 0.1$ and $\lambda_{4D} = 0.01$. Training strategy: the Def
 - **Value**: ⭐⭐⭐⭐ — No additional inference overhead, single-view operation, strong practical deployment potential.
 - **Overall Recommendation**: ⭐⭐⭐⭐ — A solid contribution that effectively integrates 3D vision and world models into robot policy learning.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

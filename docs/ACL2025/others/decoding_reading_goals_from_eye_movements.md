@@ -23,8 +23,6 @@ content_hash: bc4e9502e9c56ac1
 
 This paper introduces the novel task of decoding readers' reading goals (information seeking vs. ordinary reading) from eye movement trajectories. Through a systematic comparison of 12 models, a Transformer-based scanpath and language modeling approach (RoBERTa-Eye-F) is found to be optimal, achieving high-accuracy, real-time prediction early in the reading process.
 
----
-
 ## Background & Motivation
 
 ### Problem Definition
@@ -41,8 +39,6 @@ People read with different goals, such as ordinary reading for comprehension or 
 ### Limitations of Prior Work
 
 Existing studies (Hahn & Keller, 2023; Malmaud et al., 2020) only perform descriptive statistical analysis without attempting automatic classification. The classification work of Hollenstein et al. (2023) is limited to the sentence level with special linguistic annotation tasks, lacking representativeness for everyday reading.
-
----
 
 ## Method
 

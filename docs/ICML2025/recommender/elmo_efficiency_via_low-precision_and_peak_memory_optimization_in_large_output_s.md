@@ -188,12 +188,6 @@ Comparison with various SOTA methods on standard XMC datasets such as Wiki-500K,
 | Writing Quality | 4 | Clear logic; memory trace visualization is highly intuitive. |
 | Overall Score | **4.4** | An outstanding example of system optimization work. |
 
-## Rating
-- Novelty: To be evaluated
-- Experimental Thoroughness: To be evaluated
-- Writing Quality: To be evaluated
-- Value: To be evaluated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

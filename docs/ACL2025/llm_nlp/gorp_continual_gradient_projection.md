@@ -140,12 +140,6 @@ Consistently outperforms methods like O-LoRA, MIGU, and N-LoRA on continual fine
 ## Related Work & Insights
 - Refer to the detailed comparison in the Related Work section of the original paper.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Joint full-rank + low-rank updates and implicit gradient space construction are innovative.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Comparisons across multiple continual learning settings.
-- Writing Quality: ⭐⭐⭐⭐ Clear algorithm pseudocode.
-- Value: ⭐⭐⭐⭐ Continual fine-tuning is an important direction, and GORP provides a concise and effective solution.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

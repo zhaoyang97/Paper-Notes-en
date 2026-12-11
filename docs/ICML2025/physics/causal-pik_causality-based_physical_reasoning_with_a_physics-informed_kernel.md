@@ -199,12 +199,6 @@ where $d_c = \min_{t=1,...,T} \text{dist}(\bm{s}_t, \bm{s}_g)$ is the minimum di
 | Writing Quality | 4 | The method is clearly articulated, the illustrations are intuitive, and the connection to cognitive science is compelling |
 | **Overall Rating** | **4.0** | Excellent methodological contribution, elegantly combining causal reasoning with BO |
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

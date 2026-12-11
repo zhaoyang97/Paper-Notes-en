@@ -9,12 +9,6 @@ date: 2026-05-08
 content_hash: 4c8a53c063ad4f48
 ---
 
-tags:
-  - ACL 2025
-  - Others
-date: 2026-05-08
-content_hash: a5fa7cbe5248ec1b
----
 # Attention Entropy is a Key Factor for Parallel Context Encoding
 
 **Conference**: ACL 2025  
@@ -24,8 +18,6 @@ content_hash: a5fa7cbe5248ec1b
 ## TL;DR
 
 This paper discovers that parallel context encoding leads to an abnormal increase in the attention entropy of query tokens, which is a key factor for performance degradation. Two training-free methods, Shared Attention Sink and Selective Attention, are proposed to effectively mitigate this issue.
-
----
 
 ## Background & Motivation
 
@@ -38,8 +30,6 @@ Mainstream LLMs employ decoder-only Transformers with full self-attention to mod
 **Parallel Context Encoding** is a natural alternative: it splits the context into $P$ sub-segments to be encoded independently, reducing the computational cost to approximately $\frac{1}{P}$. However, because model pre-training never encounters parallel context patterns, direct application leads to severe performance degradation. Prior works only explored this in limited scenarios (specific window sizes or tasks), lacking a systematic analysis and a general mitigation strategy.
 
 **Core Problem**: Why does parallel encoding fail? Can the performance degradation be mitigated without fine-tuning?
-
----
 
 ## Method
 

@@ -15,7 +15,6 @@ date: 2026-05-08
 content_hash: bb43ce6bc127cf18
 ---
 
-markdown
 # ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping
 
 **Conference**: ICLR2026  

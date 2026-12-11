@@ -23,8 +23,6 @@ content_hash: decbc9a3db341127
 
 This paper systematically studies two core problems of multi-layer visual feature fusion in multimodal LLMs: **(1) how to select the most effective visual layers** and **(2) how to best fuse them into the language model**. The study reveals that selecting one layer from each representation similarity stage and applying external direct fusion is the best practice.
 
----
-
 ## Background & Motivation
 
 ### Background
@@ -44,8 +42,6 @@ Though multi-layer visual features **are indeed effective**, there is a **lack o
 ### Key Insight
 
 By controlling other variables (model size, training data) and only varying the layer selection and fusion strategies, this work conducts a comprehensive comparative experiment under a unified framework.
-
----
 
 ## Method
 

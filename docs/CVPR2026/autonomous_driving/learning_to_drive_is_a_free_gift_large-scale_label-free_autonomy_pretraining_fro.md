@@ -156,12 +156,6 @@ Each part contains four sub-losses: $\lambda_{\text{seg}}\mathcal{L}_{\text{seg}
 - **Writing Quality**: ⭐⭐⭐⭐ Clear motivation and well-organized narrative.
 - **Value**: ⭐⭐⭐⭐⭐ High impact route for "internet-scale free data" in autonomous driving.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐
-- Experimental Thoroughness: ⭐⭐⭐⭐
-- Writing Quality: ⭐⭐⭐⭐
-- Value: ⭐⭐⭐⭐⭐
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

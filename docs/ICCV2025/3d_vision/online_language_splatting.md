@@ -175,12 +175,6 @@ Decoupled optimization substantially improves rendering quality (+4.66 dB PSNR) 
 | Value | 8 | Directly targets robotics and AR scenarios; the online + open-vocabulary combination has strong practical utility. |
 | **Overall** | **8** | A highly complete system-level contribution that provides a comprehensive solution to an important problem. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

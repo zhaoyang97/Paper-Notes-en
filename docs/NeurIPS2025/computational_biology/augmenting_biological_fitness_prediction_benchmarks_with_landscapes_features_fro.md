@@ -167,12 +167,6 @@ Key patterns:
 - **vs. FLIP / ProteinGym / RNAGym**: These benchmarks provide only tasks. GraphFLA augments them with meta-features.
 - **vs. landscape analysis in optimization (e.g., flacco)**: Designed for continuous black-box optimization. GraphFLA targets discrete sequence–fitness settings.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ Methodological innovation in augmenting fitness benchmarks with landscape features.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ 5,300+ landscapes × multi-modality × multi-model × reproduction validation × robustness analysis.
-- Writing Quality: ⭐⭐⭐⭐ Taxonomy and feature tables are clearly presented.
-- Value: ⭐⭐⭐⭐⭐ Significant contributions to both protein engineering and benchmark methodology.
-
 ### Supplementary Technical Details
 - The 20 features were selected from an LLM-assisted review of 1,673 papers based on five criteria: frequency, biological relevance, coverage, and computational feasibility.
 - GraphFLA processes 1 million mutants in 20 seconds; MAGELLAN exceeds 5 hours (a speedup of 900×+).

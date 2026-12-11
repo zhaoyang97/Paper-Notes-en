@@ -156,12 +156,6 @@ where $\alpha=0.5$. Simultaneously, a truncation constraint $\mathcal{V}_{\text{
 
 ## Related Work & Insights
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

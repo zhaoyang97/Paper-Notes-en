@@ -182,12 +182,6 @@ The ablation results demonstrate that: (1) even zero-shot LLM simulators outperf
 | Writing Quality | ⭐⭐⭐⭐⭐ | Clear problem formulation, systematic methodology, and rich visualizations |
 | Value | ⭐⭐⭐⭐ | A solid hybrid framework piece that compromises both theoretical depth and practical utility |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

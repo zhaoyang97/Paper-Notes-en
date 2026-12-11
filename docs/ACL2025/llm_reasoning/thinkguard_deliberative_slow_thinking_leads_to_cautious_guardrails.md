@@ -119,34 +119,6 @@ ThinkGuard operates in three steps: (1) using GPT-4o/DeepSeek-R1 to generate str
 - Writing Quality: ⭐⭐⭐⭐ Formalized and complete description of the method.
 - Value: ⭐⭐⭐⭐⭐ Direct practical value for safety guardrails; smaller models outperforming larger ones holds industrial significance.
 
-## Background & Motivation
-
-1. **Background**: Safety guardrail models (such as LLaMA Guard) typically only output safe/unsafe labels, lacking explainability, and making inaccurate judgments on edge cases.
-2. **Core Idea**: Enabling the guardrail model to "think thoroughly before answering"—generating a detailed critique analysis before providing the safety label.
-
-## Method
-
-### Key Designs
-1. **Critique-Augmented Data Generation**: Generating data in a two-turn dialogue format using strong LLMs—the first turn provides the initial prediction, and the second turn details the reasoning process and safety policy references.
-2. **Two-Turn Dialogue Fine-Tuning**: Training the model to learn the slow-thinking paradigm of "coarse judgment first, followed by fine reasoning".
-
-## Key Experimental Results
-- Compared to LLaMA Guard 3: Accuracy **+16.1%**, Macro F1 **+27.0%**
-- Achieves the highest average F1 and AUPRC across multiple safety benchmarks.
-
-## Highlights & Insights
-- **"Slow Thinking" Safety Guardrail** is a powerful paradigm: more accurate and interpretable than simple classification.
-- Critique training can be transferred to other safety classification tasks.
-
-## Limitations & Future Work
-- Slow thinking increases inference latency.
-- Dependence on strong LLMs to generate critique data.
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ Critique-augmented guardrail is a new concept.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Validated across multiple benchmarks.
-- Writing Quality: ⭐⭐⭐⭐ Clear.
-- Value: ⭐⭐⭐⭐⭐ Holds major practical value for safety guardrails.
 
 <!-- RELATED:START -->
 

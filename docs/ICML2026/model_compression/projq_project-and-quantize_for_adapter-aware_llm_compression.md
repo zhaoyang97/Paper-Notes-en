@@ -132,12 +132,6 @@ At the extreme 2-bit level, AWQ collapses to $10^5$ level PPL, while ProjQ achie
 - Writing Quality: ⭐⭐⭐⭐ The geometric intuition, algorithm, theory, and experiments are clearly linked, and the propositions and theorems are formally stated.
 - Value: ⭐⭐⭐⭐ Directly addresses the core needs of "edge deployment of LLMs"; matching 4-bit with 3-bit is a very practical gain.
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

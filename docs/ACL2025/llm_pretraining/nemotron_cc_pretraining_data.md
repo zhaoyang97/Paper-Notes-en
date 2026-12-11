@@ -140,12 +140,6 @@ In 15T token training, Nemotron-CC leads Llama 3.1 by **+5.0** in MMLU, validati
 - **vs FineWeb-Edu**: FineWeb-Edu extracts aggressively down to 0.2T unique tokens, while Nemotron-CC retains 4.4T.
 - **vs DSIR/QuRating**: These focus on data selection but do not perform synthetic expansion, whereas Nemotron-CC performs both selection and synthesis.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ The combination strategy of classifier ensembling + synthetic data + reduced filtering is innovative in the pretraining data domain.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ 1T and 15T training + detailed ablation + outperforming Llama 3.1.
-- Writing Quality: ⭐⭐⭐⭐ Clear, organized, and rich in tables.
-- Value: ⭐⭐⭐⭐⭐ A 6.3T open-source dataset + experimental results surpassing Llama 3.1, offering extremely high practical value.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

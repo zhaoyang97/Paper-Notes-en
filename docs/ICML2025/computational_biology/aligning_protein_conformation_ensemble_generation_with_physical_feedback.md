@@ -172,12 +172,6 @@ Impact of different mini-batch sizes $K$ on EBA performance:
 - **Writing Quality**: ⭐⭐⭐⭐⭐ — The mathematical derivations are clear and complete, the derivation of DPO as a special case is elegant, and the logistics across motivation, method, and experiments are coherent.
 - **Value**: ⭐⭐⭐⭐ — Provides a new paradigm for protein dynamics modeling, though the target applications remain domain-specific.
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

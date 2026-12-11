@@ -96,37 +96,6 @@ For each component, an augmented matrix is constructed by folding biases into we
 **Area**: LLM Interpretability / Transformer Circuit Analysis
 **Keywords**: SVD interpretability, transformer circuits, singular vectors, mechanistic interpretability, directional masking, low-rank subfunctions
 
-## TL;DR
-This paper proposes a direction-level interpretability framework based on singular vectors. By applying SVD to augmented matrices of Transformer attention heads and MLPs, combined with learnable diagonal mask optimization (KL+L₁), it reveals orthogonal low-rank subfunctions within individual components. On the IOI task, retaining only ~9% of directions suffices to reproduce model behavior with KLD=0.21; moreover, different singular directions within Head 9.6 separately encode distinct computational primitives such as semantic entity separation, entity salience, and sequence initialization.
-
-## Background & Motivation
-1. **Background**: Mechanistic interpretability typically treats attention heads and MLP layers as indivisible atomic units, probing or ablating entire components via causal tracing, activation patching, and attribution analysis.
-2. **Core Problem**: This component-level perspective implicitly assumes a one-to-one correspondence between functions and component boundaries. In practice, a single head or MLP may multiplex multiple subfunctions through superposition, and this component-centrism obscures fine-grained internal computation.
-3. **Limitations of Prior Work**: Merullo et al. proposed a low-rank perspective for analyzing inter-component communication, demonstrating that attention heads communicate via singular directions of the value matrix in the residual stream, but did not investigate intra-component functional decomposition.
-4. **Key Insight**: SVD singular vectors are treated as orthogonal "computational directions" to unify the handling of attention QK/OV transformations and MLP in/out projections, revealing independently superposed subfunctions within components and enabling direction-level attribution via learnable masks.
-
-## Method
-
-### Key Designs
-1. **SVD Decomposition**: SVD is applied to the augmented weight matrices of attention heads and MLPs.
-2. **Learnable Diagonal Mask**: Optimized via KL+L₁ regularization to identify task-critical orthogonal directions.
-
-## Key Experimental Results
-- IOI task: sparsity **91.32%** with only KLD=0.21.
-- Generality validated on GT/GP tasks.
-- "Name mover" heads encode overlapping subfunctions across multiple singular vectors.
-
-## Highlights & Insights
-- Fine-grained direction-level interpretation surpasses the assumptions of component-centrism.
-
-## Limitations & Future Work
-- Validation is limited to GPT-2 Small; large-scale model evaluation is absent.
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ Direction-level SVD interpretability is a novel perspective.
-- Experimental Thoroughness: ⭐⭐⭐ Sufficient validation on a small model but limited in scale.
-- Writing Quality: ⭐⭐⭐⭐⭐ The unified linear framework is elegantly designed.
-- Value: ⭐⭐⭐⭐ Offers important inspiration for mechanistic interpretability research.
 
 <!-- RELATED:START -->
 

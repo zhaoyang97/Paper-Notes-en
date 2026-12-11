@@ -139,8 +139,6 @@ Three experimental configurations:
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

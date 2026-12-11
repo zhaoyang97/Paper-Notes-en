@@ -180,12 +180,6 @@ Removing 3D spatial memory leads to severe performance collapse (Accuracy surges
 | Practical Value | 8 | Real-time streaming reconstruction has direct applications in robotics and AR/VR. |
 | Overall | **7.5** | A solid systematic contribution that effectively addresses the core bottlenecks of streaming long-sequence 3D reconstruction. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

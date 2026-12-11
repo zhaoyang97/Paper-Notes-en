@@ -170,12 +170,6 @@ Advantages are pronounced at lead times >48h.
 - **vs. Google ED-LSTM**: A local model. RiverMamba performs global spatiotemporal modeling
 - **vs. GloFAS**: A physical model with high computational cost. RiverMamba achieves faster inference
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐ First global AI flood forecasting model + innovative application of Mamba in hydrology
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Global evaluation + 3,366 GRDC stations
-- Writing Quality: ⭐⭐⭐⭐ Methodology described systematically
-- Value: ⭐⭐⭐⭐⭐ Direct application value for disaster prevention and mitigation
-
 ### Supplementary Technical Details
 - During training, $P$ points are sampled globally; during inference, arbitrary point sets or dense global grids can be used
 - Discharge values are transformed via $sign(\Delta\hat{x})\log(1+|\Delta\hat{x}|)$ to handle the multi-order-of-magnitude dynamic range

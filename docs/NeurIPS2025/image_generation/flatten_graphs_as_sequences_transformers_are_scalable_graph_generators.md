@@ -157,7 +157,7 @@ AutoGraph achieves state-of-the-art or competitive performance on the QM9 and MO
 - **vs. traditional methods**: The proposed method achieves significant improvements on key metrics compared to conventional solutions.
 - **Insights**: The technical approach offers an important reference point for subsequent related work.
 
-## Background & Motivation
+## Additional Background
 
 ### State of the Field
 **Background**: The field addressed in this work has seen significant progress in recent years, with numerous methods proposed to tackle core challenges.

@@ -26,8 +26,6 @@ content_hash: 1f87bdad5626d550
 
 This paper proposes a large-small model collaboration framework that protects sensitive local data through a two-stage anonymization pipeline — topic shifting followed by numerical substitution — applied to local queries. The remote GPT-4 returns reasoning solutions as executable Python code (plug-and-play tools), and the local model only needs to perform numerical back-substitution to obtain the final answer. The framework achieves 16–44% accuracy improvements on FinQA and MultiHiertt while reducing data leakage by 2–45%.
 
----
-
 ## Background & Motivation
 
 **Demand for document numerical reasoning**: Numerical reasoning over financial reports, medical documents, and research papers requires deep contextual understanding and logical inference, which exceeds the capabilities of local small models (e.g., 3–4B parameters).
@@ -39,8 +37,6 @@ This paper proposes a large-small model collaboration framework that protects se
 - **Local answer reconstruction constrained by reasoning capacity**: Even with remote hints, small models have difficulty correctly integrating local data with remote guidance to reconstruct answers.
 
 **Core insight**: Sensitive queries can be transformed into entirely different semantic domains while preserving the underlying mathematical structure. For instance, "deriving a total from counts and percentages of fuel consumption" and "deriving a total from counts and percentages of advertising revenue" are equivalent problems with different topics but identical reasoning patterns.
-
----
 
 ## Method
 

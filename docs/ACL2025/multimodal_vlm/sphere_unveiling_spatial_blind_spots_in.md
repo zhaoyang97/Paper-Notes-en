@@ -126,12 +126,6 @@ A pure evaluation benchmark with no training involved.
 ## Limitations & Future Work
 - The dataset size is relatively small. Only static images are tested. Physical reasoning answers may carry subjectivity.
 
-## Rating
-- **Novelty**: ⭐⭐⭐⭐ Hierarchical spatial evaluation and physical reasoning tasks are novel.
-- **Experimental Thoroughness**: ⭐⭐⭐⭐⭐ Multiple SOTA VLMs + human baseline + skill decomposition.
-- **Writing Quality**: ⭐⭐⭐⭐ Clear framework diagrams and meticulous analysis of results.
-- **Value**: ⭐⭐⭐⭐ Provides a targeted benchmark for spatial reasoning in embodied AI.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -39,8 +39,6 @@ In reality, egocentric vision systems (e.g., intelligent navigation assistants) 
 
 Ours proposes EgoNight, the first systematic nocturnal egocentric vision benchmark. The core innovation lies in the introduction of day-night aligned videos: utilizing Blender to synthesize precisely aligned day-night video pairs (EgoNight-Synthetic), designing a video-guided recording strategy to collect real-world day-night aligned videos (EgoNight-Sofia), and integrating existing nocturnal data (EgoNight-Oxford). Based on this, the EgoNight-VQA benchmark and two auxiliary tasks are constructed.
 
----
-
 ## Method
 
 ### Overall Architecture

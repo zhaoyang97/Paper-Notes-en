@@ -167,12 +167,6 @@ At 1036² resolution, CARVE adds only 25M params over VGGT but runs at 6× the F
 - Writing Quality: ⭐⭐⭐⭐ Logical clarity, actionable conclusions, and clear mapping between formulas and ablation tables.
 - Value: ⭐⭐⭐⭐⭐ The reproducible recipe of "what designs actually work" is directly useful to the feed-forward geometry community; code is open-source.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -180,12 +180,6 @@ Decision guide using deprecation tiers (Partial vs. Total) as the "ablation vari
 - **Clarity**: ★★★★☆ — Well-structured; the SWE-bench case study enhances actionability.
 - **Impact**: ★★★★☆ — Potential policy-level influence in the context of growing attention to AI governance.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

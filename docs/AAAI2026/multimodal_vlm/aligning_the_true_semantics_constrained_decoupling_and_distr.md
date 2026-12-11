@@ -100,12 +100,6 @@ The decoupling paradigm is transferable to other multimodal tasks: decomposing e
 - Writing Quality: ⭐⭐⭐⭐ The overall logic is clear and the mathematical derivations are complete, though the notation is occasionally dense.
 - Value: ⭐⭐⭐⭐ The plug-and-play distribution sampling module offers practical reference value for the cross-modal alignment community.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐
-- Experimental Thoroughness: ⭐⭐⭐⭐
-- Writing Quality: ⭐⭐⭐⭐
-- Value to Me: ⭐⭐⭐
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

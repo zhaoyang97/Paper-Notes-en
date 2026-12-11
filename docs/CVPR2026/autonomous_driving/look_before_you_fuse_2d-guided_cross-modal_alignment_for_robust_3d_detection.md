@@ -182,12 +182,6 @@ $$\mathcal{L}_{\text{total}} = \mathcal{L}_{\text{focal}} + \mathcal{L}_{\text{e
 - **Writing Quality**: ⭐⭐⭐⭐ Clear motivation and intuitive illustrations.
 - **Value**: ⭐⭐⭐⭐ Direct engineering value for industrial BEV fusion.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

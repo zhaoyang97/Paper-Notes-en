@@ -185,12 +185,6 @@ In synthetic data experiments with $L=30$, top-15 token truncation, and $\gamma=
 - **Value**: ⭐⭐⭐⭐ — Theoretical insights provide guidance for decoding strategy selection, though direct engineering applications require more work.
 - **Writing Quality**: ⭐⭐⭐⭐ — Clear structure, but heavily loaded with notations, requiring some background in bandit theory.
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

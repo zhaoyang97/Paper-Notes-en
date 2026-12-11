@@ -121,21 +121,6 @@ In the "Hard" scenario, Protego's recall reduction is 3.5x that of Chameleon and
 - Writing Quality: ⭐⭐⭐⭐⭐ Threat models and pain points are clearly articulated; diagrams provide intuitive understanding of the "dense cluster."
 - Value: ⭐⭐⭐⭐⭐ Strong social significance and practicality against large-scale FR surveillance; deployable on consumer-grade hardware.
 
-<!-- RELATED:START -->
-
-<div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[ICLR 2026\] Protection against Source Inference Attacks in Federated Learning](../../ICLR2026/ai_safety/protection_against_source_inference_attacks_in_federated_learning.md)
-- [\[CVPR 2026\] Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re.md)
-- [\[CVPR 2026\] Frequency-domain Manipulation for Face Obfuscation](frequency-domain_manipulation_for_face_obfuscation.md)
-- [\[CVPR 2026\] No Way To Steal My Face: Proactive Defense Against Identity-Preserving Personalized Generation](no_way_to_steal_my_face_proactive_defense_against_identity-preserving_personaliz.md)
-- [\[ICLR 2026\] Optimal Transport-Induced Samples against Out-of-Distribution Overconfidence](../../ICLR2026/ai_safety/optimal_transport-induced_samples_against_out-of-distribution_overconfidence.md)
-
-</div>
-
-<!-- RELATED:END -->
 ## Related Papers
 
 - [\[CVPR 2026\] Reinforcement-Guided Synthetic Data Generation for Privacy-Sensitive Identity Recognition](reinforcement-guided_synthetic_data_generation_for_privacy-sensitive_identity_re.md)

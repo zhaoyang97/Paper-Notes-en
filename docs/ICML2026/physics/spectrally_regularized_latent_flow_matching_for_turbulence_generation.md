@@ -129,17 +129,6 @@ Spectral gains from Stage 1 translate fully to Stage 2: generation retention in 
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear progression from motivation to mechanism to diagnosis; exceptionally honest about limitations (phase gap).
 - Value: ⭐⭐⭐⭐ Highly relevant to the generative scientific computing community; the diagnostic tools are broadly reusable.
 
-## Related Papers
-
-- [\[NeurIPS 2025\] Physics-Constrained Flow Matching: Sampling Generative Models with Hard Constraints](../../NeurIPS2025/physics/physics-constrained_flow_matching_sampling_generative_models_with_hard_constrain.md)
-- [\[NeurIPS 2025\] High-order Equivariant Flow Matching for Density Functional Theory Hamiltonian Prediction](../../NeurIPS2025/physics/high-order_equivariant_flow_matching_for_density_functional_theory_hamiltonian_p.md)
-- [\[ICML 2026\] Quantum latent distributions in deep generative models](quantum_latent_distributions_in_deep_generative_models.md)
-- [\[ICLR 2026\] Accelerating Eigenvalue Dataset Generation via Chebyshev Subspace Filter](../../ICLR2026/physics/accelerating_eigenvalue_dataset_generation_via_chebyshev_subspace_filter.md)
-- [\[NeurIPS 2025\] Balanced Conic Rectified Flow](../../NeurIPS2025/physics/balanced_conic_rectified_flow.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

@@ -149,12 +149,6 @@ Specifically, the collision detection threshold $\tau_{SDF}$ is set to 0.005m. A
 ### Dataset & Evaluation Protocol
 Evaluation is performed on PartNet-Mobility (a synthetic articulated dataset covering 46 object categories) and a subset of Objaverse (real-world scanned meshes). PartNet-Mobility contains common furniture and household appliances such as storage cabinets and microwaves, while the Objaverse subset contains atypical objects like industrial parts. Physics executability is evaluated in the SAPIEN engine, with a simulation step size of 0.01s and a friction coefficient of 0.5.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ The combination of SP4D-anchored VLM + physics-constrained optimization is innovative.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Multiple data sources + 5 baselines + ablation + robot deployment.
-- Writing Quality: ⭐⭐⭐⭐ Clearly organized with well-analyzed motivations.
-- Value: ⭐⭐⭐⭐⭐ High practical value for generating simulation assets for embodied AI.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

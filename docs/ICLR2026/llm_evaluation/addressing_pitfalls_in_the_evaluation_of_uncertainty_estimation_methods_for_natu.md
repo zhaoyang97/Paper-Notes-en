@@ -154,17 +154,6 @@ The experiments cover two types of questions: proving that legacy QA protocols a
 - Writing Quality: ⭐⭐⭐⭐☆ Clear main thread with solid formulas and experimental evidence; the appendix is dense and requires some uncertainty evaluation background.
 - Value: ⭐⭐⭐⭐⭐ Highly beneficial for calibrating the NLG uncertainty estimation field, preventing future methods from being misled by fragile evaluation metrics.
 
-## Related Papers
-
-- [\[ICLR 2026\] Pitfalls in Evaluating Language Model Forecasters](pitfalls_in_evaluating_language_model_forecasters.md)
-- [\[ICLR 2026\] Reliable Fine-Grained Evaluation of Natural Language Math Proofs](reliable_fine-grained_evaluation_of_natural_language_math_proofs.md)
-- [\[ICLR 2026\] TokUR: Token-Level Uncertainty Estimation for Large Language Model Reasoning](tokur_token-level_uncertainty_estimation_for_large_language_model_reasoning.md)
-- [\[ACL 2025\] Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph](../../ACL2025/llm_evaluation/benchmarking_uncertainty_quantification_methods_for_large_language_models_with_l.md)
-- [\[ICLR 2026\] ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists](expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

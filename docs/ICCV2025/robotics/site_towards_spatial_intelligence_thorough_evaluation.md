@@ -138,12 +138,6 @@ The Pearson correlation coefficient $r = 0.902$ indicates a strong positive corr
 - Writing Quality: ⭐⭐⭐⭐⭐ Structure is clear, narrative logic is coherent, and the cognitive science background is introduced in thorough detail.
 - Value: ⭐⭐⭐⭐ The benchmark reveals clear blind spots in VLM spatial intelligence, though sustained value as a benchmark requires ongoing iteration and maintenance.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

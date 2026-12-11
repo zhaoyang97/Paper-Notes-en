@@ -14,17 +14,6 @@ date: 2026-05-08
 content_hash: 7bdd8ca71744ee0e
 ---
 
-tags:
-  - ICML 2025
-  - Others
-  - world model
-  - model-based RL
-  - time-step conditioning
-  - Nyquist-Shannon theorem
-  - multi-scale dynamics
-date: 2026-05-08
-content_hash: a5c005b9a8e25dfa
----
 # Time-Aware World Model for Adaptive Prediction and Control
 
 ---
@@ -38,8 +27,6 @@ content_hash: a5c005b9a8e25dfa
 ## TL;DR
 
 Proposed the Time-Aware World Model (TAWM), which conditions the model on the time step $\Delta t$ as an explicit input and mixes various $\Delta t$ samples during training, enabling the model to adapt to arbitrary time resolutions at inference time via single-step prediction without increasing sample complexity.
-
----
 
 ## Background & Motivation
 

@@ -132,13 +132,6 @@ SHARE-8B achieves a 14.80% relative improvement on BIRD, with inference costs at
 - Action model: Decomposing tasks into procedural action trajectories (Zhang et al., 2024)
 - MAGIC: Current SOTA self-correction method for text-to-SQL
 
-## Rating
-
-- **Novelty**: ★★★★☆ — The design of action trajectory transformation coupled with modular correction is highly creative.
-- **Technical Depth**: ★★★★☆ — The three-stage pipeline and self-evolution training strategy are meticulously designed.
-- **Experimental Thoroughness**: ★★★★★ — 4 benchmarks + multiple generators + resource-constrained analysis + cross-dialect testing.
-- **Value**: ★★★★☆ — Low-cost auxiliary correction is highly valuable in privacy-restricted practical scenarios.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

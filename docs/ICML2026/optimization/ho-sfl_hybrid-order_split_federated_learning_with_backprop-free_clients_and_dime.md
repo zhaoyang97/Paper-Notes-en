@@ -129,17 +129,6 @@ On CIFAR-10 under IID settings, HO-SFL's convergence curve is nearly identical t
 - **vs MU-SplitFed (Liang 2026)**: MU-SplitFed also uses ZO on clients in SFL but uses an imbalanced "Server multi-step, Client few-step" update. HO-SFL provides a cleaner theoretical decoupling via Lagrangian variable lifting.
 - **vs FSL-SAGE (Nair 2025)**: FSL-SAGE uses auxiliary client models to estimate server gradients for parallelization, but clients still run BP. HO-SFL eliminates client BP entirely.
 
-## Related Papers
-
-- [\[ICLR 2026\] Beyond Aggregation: Guiding Clients in Heterogeneous Federated Learning](../../ICLR2026/optimization/beyond_aggregation_guiding_clients_in_heterogeneous_federated_learning.md)
-- [\[NeurIPS 2025\] Covariances for Free: Exploiting Mean Distributions for Training-free Federated Learning](../../NeurIPS2025/optimization/covariances_for_free_exploiting_mean_distributions_for_training-free_federated_l.md)
-- [\[ICML 2026\] Distribution-Free Uncertainty Quantification for Continuous AI Agent Evaluation](distribution-free_uncertainty_quantification_for_continuous_ai_agent_evaluation.md)
-- [\[ICML 2026\] Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective](learning_dynamics_of_zeroth-order_optimization_a_kernel_perspective.md)
-- [\[ICML 2026\] Learning a Zeroth-Order Optimizer for Fine-Tuning LLMs](learning_a_zeroth-order_optimizer_for_fine-tuning_llms.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

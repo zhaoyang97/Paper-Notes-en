@@ -151,8 +151,6 @@ A base model $\mathcal{M}$ and its fine-tuned counterpart $\mathcal{M}^\Delta$ s
 
 ## Insights & Connections
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

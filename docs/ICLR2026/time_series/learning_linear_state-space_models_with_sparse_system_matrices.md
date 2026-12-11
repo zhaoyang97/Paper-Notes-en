@@ -134,14 +134,3 @@ This work sits at the intersection of: (1) Least squares/PEM—sensitive to nois
 </div>
 
 <!-- RELATED:END -->
-## Related Papers
-
-- [\[NeurIPS 2025\] Structured Sparse Transition Matrices to Enable State Tracking in State-Space Models](../../NeurIPS2025/time_series/structured_sparse_transition_matrices_to_enable_state_tracking_in_state-space_mo.md)
-- [\[ICLR 2026\] ConvT3: Structured State Kernels for Convolutional State Space Models](convt3_structured_state_kernels_for_convolutional_state_space_models.md)
-- [\[ICLR 2026\] Weight-Space Linear Recurrent Neural Networks](weight-space_linear_recurrent_neural_networks.md)
-- [\[ICLR 2026\] Learning Mixtures of Linear Dynamical Systems via Hybrid Tensor-EM Method](learning_mixtures_of_linear_dynamical_systems_via_hybrid_tensor-em_method.md)
-- [\[ICLR 2026\] Learning Koopman Representations with Controllability Guarantees](learning_koopman_representations_with_controllability_guarantees.md)
-
-</div>
-
-<!-- RELATED:END -->

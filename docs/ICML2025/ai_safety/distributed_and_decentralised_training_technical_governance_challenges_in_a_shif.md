@@ -182,12 +182,6 @@ Analysis of the impact of communication frequency on GPU utility:
 | Clarity | ★★★★★ | Excellent writing, clear conceptual definitions, and rigorous argumentative structure |
 | Overall Rating | ★★★★☆ | High-quality governance analysis paper, filling an important gap in AI policy |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

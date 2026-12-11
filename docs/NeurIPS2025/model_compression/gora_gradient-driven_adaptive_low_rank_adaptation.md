@@ -182,7 +182,6 @@ GoRA ($r^{\text{ref}}=128$) **surpasses full fine-tuning** on GSM8k and HumanEva
 - **Practicality**: ⭐⭐⭐⭐⭐ — Plug-and-play, compatible with the LoRA ecosystem, code is open-sourced
 - **Overall**: ⭐⭐⭐⭐
 
-## Background & Motivation
 
 ## Core Problem
 
@@ -197,8 +196,6 @@ GoRA ($r^{\text{ref}}=128$) **surpasses full fine-tuning** on GSM8k and HumanEva
 ## Related Work & Insights
 
 ## Inspiration & Connections
-
-## Rating
 
 <!-- RELATED:START -->
 

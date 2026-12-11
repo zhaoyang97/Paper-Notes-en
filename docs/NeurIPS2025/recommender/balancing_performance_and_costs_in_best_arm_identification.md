@@ -154,12 +154,6 @@ Validated on a real-world drug discovery dataset: DBCARE consistently outperform
 - **vs Fixed-Confidence BAI (Jamieson et al.)**: No pre-specified $\delta$ is required; DBCARE adapts its confidence intervals.
 - **vs Bayesian Sequential Testing (Arrow/Wald)**: Extended to the $K$-arm, non-parametric setting.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐ An entirely new BAI paradigm + phase transition discovery.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Simulation + real experiments + comparison with classical methods.
-- Writing Quality: ⭐⭐⭐⭐⭐ Rigorous theoretical derivations with clear motivating examples.
-- Value: ⭐⭐⭐⭐⭐ Significant contributions to both BAI theory and practice.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -21,8 +21,7 @@ content_hash: b8f7a964a1ad2232
 
 ## TL;DR
 
-This federated learning paper reports better classification utility and limited empirical privacy evidence; neither substitutes for the other,
-and keeping raw data local does not establish an end-to-end privacy guarantee.
+This federated learning paper reports better classification utility and limited empirical privacy evidence; neither substitutes for the other, and keeping raw data local does not establish an end-to-end privacy guarantee.
 
 ## Background & Motivation
 

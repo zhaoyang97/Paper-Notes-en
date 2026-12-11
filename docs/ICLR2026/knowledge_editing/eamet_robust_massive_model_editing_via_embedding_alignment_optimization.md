@@ -158,7 +158,7 @@ Total Loss = NLL Edit Loss (Prefix-augmented) + $\lambda_{KL} \cdot L_{KL}$ + $\
 - **Writing Quality**: ⭐⭐⭐⭐ The link between theory, empirical evidence, and solution is clear, though notation-heavy.
 - **Value**: ⭐⭐⭐⭐ High impact for the model editing community; the misalignment diagnostic tool has independent value.
 
-## Summary
+## Additional Summary
 
 This paper provides meaningful exploration in the field of model editing. The proposed method demonstrates competitiveness across various experimental settings. The technical roadmap is clear, the experimental design is sound, and it offers valuable references for future research. Future work can further explore the applicability and scalability of the method in broader scenarios.
 

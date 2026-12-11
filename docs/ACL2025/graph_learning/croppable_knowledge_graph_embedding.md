@@ -151,12 +151,6 @@ Adam optimizer + linear learning rate decay, batch size 1024, 64 negative sample
 - The number of sub-models $n$ and each dimension $d_i$ must be preset and cannot be dynamically adjusted.
 - Only validated on medium-scale KGs; the effectiveness on ultra-large-scale KGs remains to be tested.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ "Croppable" KGE concept is novel; the three mechanisms are fully designed.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ 4 models × 4 datasets + real-world scenarios + BERT extension.
-- Writing Quality: ⭐⭐⭐⭐ Formula derivations are clear.
-- Value: ⭐⭐⭐⭐ Significantly reduces the training and deployment costs of multi-dimensional KGE.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -130,8 +130,6 @@ In scenarios with multiple task vectors, the permutation $\pi$ for $\theta_A \to
 - Ainsworth et al. (2023) Git Re-Basin
 - Ilharco et al. (2023) Task Vectors
 
-## Rating
-
 ⭐⭐⭐⭐ — The two-level permutation strategy is elegant with theoretical guarantees, and the problem addressed is highly practical.
 
 ## Rating

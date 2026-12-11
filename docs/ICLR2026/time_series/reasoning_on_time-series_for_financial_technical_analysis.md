@@ -30,8 +30,6 @@ content_hash: 161a4930516b23a2
 
 This paper proposes the Verbal Technical Analysis (VTA) framework, which combines the linguistic reasoning capabilities of LLMs with the pattern-capturing abilities of time-series models. By optimizing the reasoning chain through Time-GRPO reinforcement learning and conditioning time-series forecasting on reasoning attributes, the framework achieves financial time-series prediction that is both accurate and interpretable.
 
----
-
 ## Background & Motivation
 
 **LLM Limitations in Finance**: Existing financial LLMs primarily analyze textual reports (earnings Q&A, sentiment analysis) but neglect interpretable analysis of historical price data, namely Technical Analysis, which is crucial for trading practitioners.
@@ -45,8 +43,6 @@ This paper proposes the Verbal Technical Analysis (VTA) framework, which combine
 **Cross-Domain Challenges**: The task requires switching between two domains—the input/output are in the time-series domain (stock prices), while the reasoning process is in the natural language domain, increasing modeling difficulty.
 
 **Intrinsic Interpretable Signals in Financial Time-Series**: Unlike general time-series, financial data contains numerous expert-researched technical indicators (MACD, RSI, Bollinger Bands, etc.), providing natural anchors for verbalized reasoning.
-
----
 
 ## Method
 

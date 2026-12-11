@@ -113,12 +113,6 @@ Fixed experimental settings: Reranking is based on the RankLLM framework (window
 - Writing Quality: ⭐⭐⭐⭐ Clear structure, rich visualizations, and detailed experimental descriptions.
 - Value: ⭐⭐⭐⭐⭐ Directly applicable to engineering practices for deep search systems.
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

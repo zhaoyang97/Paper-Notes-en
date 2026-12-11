@@ -27,8 +27,6 @@ content_hash: a725d9521dc264e3
 
 Using mechanistic interpretability tools including Patchscopes, attention knockout, and linear probes, this paper systematically reveals the internal mechanisms of analogical reasoning in LLMs: models can effectively encode relational information in middle-to-upper layers, but **applying** relational information to new entities is a greater bottleneck than **extracting** it; successful analogical reasoning correlates with strong structural alignment across stories, while failures reflect weakened or misaligned alignment.
 
----
-
 ## Background & Motivation
 
 **The cognitive centrality of analogical reasoning**: Analogical reasoning is a cornerstone of human cognition, supporting knowledge transfer, problem solving, and creative thinking, and serves as a critical task for evaluating higher-order abstraction in intelligent systems.
@@ -42,8 +40,6 @@ Using mechanistic interpretability tools including Patchscopes, attention knocko
 - **Story analogies**: Test the ability to establish structural correspondences between narratives that differ entirely in surface details.
 
 **Core research questions**: How do LLMs extract relations between entities and apply them to predictions? How do models establish structural alignment across semantically disparate contexts? How do these mechanisms compare to human cognition?
-
----
 
 ## Method
 

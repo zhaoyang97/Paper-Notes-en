@@ -192,12 +192,6 @@ LOD (outlier retention rate) comparison (LLaMA1-13B, 70% sparsity ratio):
 - Writing Quality: ⭐⭐⭐⭐ — Clear structure, with empirical research progressing systematically, but contains redundant symbols and somewhat lengthy formulas.
 - Value: ⭐⭐⭐⭐ — Highly practical, being plug-and-play, introducing zero extra overhead, and widely compatible with various compression methods.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

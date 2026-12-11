@@ -149,12 +149,6 @@ Further comparisons of "Single-stage SFT," "No warm-up," and "No human filtering
 - Writing Quality: ⭐⭐⭐⭐ Clear structure; some tables (Table 3) are slightly compressed and could have improved readability.
 - Value: ⭐⭐⭐⭐⭐ Open-source 7B weights and 100ms-level latency make this a rare "ready-to-use" contribution for industrial agent safety.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

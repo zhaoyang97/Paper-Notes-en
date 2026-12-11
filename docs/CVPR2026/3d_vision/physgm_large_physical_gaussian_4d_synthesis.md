@@ -209,13 +209,6 @@ Two stages: Stage 1 involves large-scale supervised pre-training, jointly optimi
 - **vs. PhysSplat**: Uses LLM for parameters but depends on pre-reconstructed 3DGS; PhysGM is end-to-end.
 - **vs. LGM/GS-LRM**: Feed-forward 3D reconstruction methods that only predict static geometry.
 
-## Rating
-
-- Novelty: ⭐⭐⭐⭐⭐ 
-- Experimental Thoroughness: ⭐⭐⭐⭐ 
-- Writing Quality: ⭐⭐⭐⭐ 
-- Value: ⭐⭐⭐⭐⭐ 
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

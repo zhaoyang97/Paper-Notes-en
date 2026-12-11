@@ -153,12 +153,6 @@ Standard LoRA fine-tuning (1 epoch, LR=2e-4) without additional training overhea
 - The $\alpha$/$\beta$ of image-text anchors and temperature $T$ require tuning.
 - The number of top-layer LoRAs increases linearly as the number of tasks grows.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐ CKA-driven hierarchical decoupling + revealing benchmark information leakage.
-- Experimental Thoroughness: ⭐⭐⭐⭐ New vs. old benchmark comparison + ablation study + CKA visualization.
-- Writing Quality: ⭐⭐⭐⭐ Clear logic in CKA analysis and experimental design.
-- Value: ⭐⭐⭐⭐ Substantial progress for MLLM continual learning, with the benchmark correction bringing community value.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

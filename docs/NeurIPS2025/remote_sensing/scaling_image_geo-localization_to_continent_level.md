@@ -116,9 +116,6 @@ Geo-localization is formulated as a hybrid retrieval problem. During training, a
 - Writing Quality: ⭐⭐⭐⭐⭐ Problem formulation is clear and methodology is concisely presented.
 - Value: ⭐⭐⭐⭐⭐ Significant impact on the visual localization community.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐ | Experimental Thoroughness: ⭐⭐⭐⭐⭐ | Writing Quality: ⭐⭐⭐⭐⭐ | Value: ⭐⭐⭐⭐⭐
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

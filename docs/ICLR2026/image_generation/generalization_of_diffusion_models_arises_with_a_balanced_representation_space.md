@@ -37,8 +37,6 @@ This paper is a major breakthrough in the field of diffusion model generalizatio
 
 **Core Idea**: The authors analyze the optimal solution of a two-layer nonlinear ReLU denoising autoencoder (DAE) to establish a unified framework. When data is locally sparse, weights store individual samples (memorization); when data is locally rich, weights capture data statistics (generalization). A criterion is provided from the **representation perspective**: representations of memorized samples are spiky, while those of generalized samples are balanced.
 
----
-
 ## Method
 
 ### Overall Architecture

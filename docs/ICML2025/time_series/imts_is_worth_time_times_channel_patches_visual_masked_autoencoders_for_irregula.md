@@ -195,12 +195,6 @@ Few-shot capability: VIMTS using only 20% of the training data already approache
 | Value | 7 | Open-source code, but deployment complexity is high (requires visual MAE pre-trained weights + GCN). |
 | **Overall Score** | **7.8** | Pioneering work transferring visual pre-training to IMTS, with a complete and effective methodological design. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

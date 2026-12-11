@@ -120,6 +120,10 @@ The biggest risk of adding an evaluator in online RL is slowing down main traini
 - Training Verifiers to Solve Math Word Problems (Outcome vs. Process rewards)
 </div>
 
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
 ## Related Papers
 
 - [\[ACL 2026\] d-TreeRPO: Towards More Reliable Policy Optimization for Diffusion Language Models](../../ACL2026/reinforcement_learning/d-treerpo_towards_more_reliable_policy_optimization_for_diffusion_language_model.md)

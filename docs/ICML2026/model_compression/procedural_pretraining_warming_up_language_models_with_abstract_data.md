@@ -124,12 +124,6 @@ Both phases use standard next-token prediction loss. For procedural data involvi
 - Writing Quality: ⭐⭐⭐⭐⭐ The four-part narrative (Diagnostic → Transfer → Mechanism → Combination) is exceptionally clear.
 - Value: ⭐⭐⭐⭐ Practically applicable to industrial pretraining at near-zero cost, providing a path for knowledge-reasoning decoupling.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

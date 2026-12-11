@@ -178,12 +178,6 @@ The authors validate their method on two environments:
 - Writing Quality: ⭐⭐⭐⭐⭐ - The paper is well-structured; definitions, theorems, and experiments are tightly interconnected, with examples integrated throughout.
 - Value: ⭐⭐⭐⭐ - Highly significant from a theoretical perspective for multi-agent responsibility attribution, though practical applications require further refinement.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -15,7 +15,6 @@ date: 2026-05-08
 content_hash: b3a77ada1a2014e4
 ---
 
-markdown
 # Evaluating the Representation Space of Diffusion Models via Self-Supervised Principles
 
 **Conference**: ICML2026  

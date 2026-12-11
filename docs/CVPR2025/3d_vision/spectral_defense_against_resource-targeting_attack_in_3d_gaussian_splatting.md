@@ -125,53 +125,6 @@ Standard 3DGS reconstruction loss $(1-\lambda)\mathcal{L}_1 + \lambda \mathcal{L
 **Area**: 3D Vision / AI Security  
 **Keywords**: 3DGS Security, Adversarial Attack, Spectral Defense, Gaussian Pruning, Resource Exhaustion Attack
 
-## TL;DR
-This paper proposes a spectral defense mechanism against resource exhaustion attacks on 3DGS. It jointly defends in the 3D spectral domain (by linking Gaussian covariance with high-frequency response through Fourier analysis to prune anomalous high-frequency splats) and the 2D spectral domain (penalizing anisotropic angular energy distribution using an entropy loss). It suppresses Gaussian overgrowth by 5.92×, reduces memory by 3.66×, and speeds up rendering by 4.34×, while maintaining rendering quality.
-
-## Background & Motivation
-1. **Background**: The adaptive growth mechanism of 3DGS is its core advantage, but also becomes an attack surface.
-2. **Limitations of Prior Work**: Maliciously injecting imperceptible high-frequency perturbations can trigger Gaussian over-expansion, leading to memory exhaustion and rendering slowdown—referred to as "resource exhaustion attacks".
-3. **Key Challenge**: The growth mechanism cannot distinguish "normal high-frequency details" from "attack-induced high-frequency perturbations".
-4. **Goal**: How to defend against resource exhaustion attacks that exploit the 3DGS growth mechanism?
-5. **Key Insight**: The essence of the attack is the injection of anomalous high-frequency components—which can be detected and filtered using spectral analysis.
-6. **Core Idea**: 3D spectral pruning of anomalous splats + 2D angular entropy regularization to protect rendering quality.
-
-## Method
-
-### Key Designs
-1. **3D Frequency Filter**: Relates Gaussian covariance to its high-frequency response using Fourier analysis, pruning splats with abnormally strong high-frequency contributions.
-2. **2D Spectral Regularization**: Penalizes anisotropic angular energy distribution, while preserving natural isotropic high-frequency content via an entropy loss.
-3. **Joint Defense**: 3D handles Gaussian overgrowth, while 2D handles rendering artifacts.
-
-## Key Experimental Results
-
-| Metric | Gain | Description |
-|------|------|------|
-| Gaussian Count Suppression | 5.92× | Suppresses over-expansion caused by attacks |
-| Peak Memory Reduction | 3.66× | |
-| Rendering Speedup | 4.34× | |
-| Clean Image Rendering Quality | Maintained | Does not affect quality when there is no attack |
-
-### Key Findings
-- 3D and 2D joint defense are both indispensable—3D handles overgrowth, 2D handles rendering artifacts.
-- Spectral analysis can effectively distinguish attack perturbations from natural high-frequency details.
-
-## Highlights & Insights
-- **Solving 3DGS security from a spectral perspective**: Establishing an analytical link between Gaussian covariance and frequency response provides an interpretable defense mechanism.
-- **A new angle on attacks**: Resource exhaustion attacks do not affect visual quality but drain computational resources—posing a significant threat to deployment scenarios.
-
-## Limitations & Future Work
-- Frequency thresholds and angular binning need careful tuning.
-- The defense targets specific attacks; its impact on clean inputs is uncertain.
-
-## Related Work & Insights
-- **First defense method against 3DGS resource exhaustion attacks**
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ Novel spectral defense perspective.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Thorough evaluation across multiple dimensions.
-- Writing Quality: ⭐⭐⭐⭐ Clear theoretical analysis.
-- Value: ⭐⭐⭐⭐ Highly significant for safe deployments of 3DGS.
 
 <!-- RELATED:START -->
 

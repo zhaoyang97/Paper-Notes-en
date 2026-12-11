@@ -180,12 +180,6 @@ Evaluated on $\infty$Bench and LongBench v2, featuring LLaMA-3.1 and Qwen2.5 mod
 - **Value**: ⭐⭐⭐⭐⭐ — A training-free, drop-in method that is directly ready for accelerating long-context inference in practical deployments.
 - **Writing Quality**: ⭐⭐⭐⭐ — Highly structured, clear motivations, and insightful takeaways.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

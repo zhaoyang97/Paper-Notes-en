@@ -128,17 +128,6 @@ The model is a 1-layer decoder-only Transformer ($d_{\text{model}}=128$, 4 atten
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Clear logical chain, complete definitions/formulas, and full circuit derivations provided.
 - **Value**: ⭐⭐⭐⭐ Resolves a major mystery in mechanistic interpretability and establishes the principle of "matching analysis basis to algebraic structure."
 
-## Related Papers
-
-- [\[ICLR 2026\] A Cortically Inspired Architecture for Modular Perceptual AI](../../ICLR2026/interpretability/a_cortically_inspired_architecture_for_modular_perceptual_ai.md)
-- [\[ICML 2026\] How Language Models Process Negation](how_language_models_process_negation.md)
-- [\[ICML 2026\] Prototype Transformer: Towards Language Model Architectures Interpretable by Design](prototype_transformer_towards_language_model_architectures_interpretable_by_desi.md)
-- [\[ICLR 2026\] Noise Stability of Transformer Models](../../ICLR2026/interpretability/noise_stability_of_transformer_models.md)
-- [\[ICML 2026\] Query Circuits: Explaining How Language Models Answer User Prompts](query_circuits_explaining_how_language_models_answer_user_prompts.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

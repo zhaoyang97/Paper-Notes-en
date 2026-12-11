@@ -140,13 +140,6 @@ Evaluated on three datasets: Ego-Exo4D (soccer/basketball/rock climbing), QEVD (
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Motivation is clearly articulated, methodology is intuitively described, experimental design is rigorous, and figures are informative.
 - **Value**: ⭐⭐⭐⭐⭐ Addresses the core bottleneck in skill assessment — annotation scarcity and long-tail sports — with direct commercialization potential (AI coaching).
 
-## Related Papers
-
-- [\[NeurIPS 2025\] Policy Compatible Skill Incremental Learning via Lazy Learning Interface](policy_compatible_skill_incremental_learning_via_lazy_learning_interface.md)
-- [\[NeurIPS 2025\] Evolutionary Learning in Spatial Agent-Based Models for Physical Climate Risk Assessment](evolutionary_learning_in_spatial_agent-based_models_for_physical_climate_risk_as.md)
-- [\[CVPR 2025\] GROVE: A Generalized Reward for Learning Open-Vocabulary Physical Skill](../../CVPR2025/human_understanding/grove_a_generalized_reward_for_learning_open-vocabulary_physical_skill.md)
-- [\[CVPR 2026\] rPPG-VQA: A Video Quality Assessment Framework for Unsupervised rPPG Training](../../CVPR2026/human_understanding/rppg_vqa_video_quality_assessment.md)
-- [\[CVPR 2026\] SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval](../../CVPR2026/human_understanding/save_speech-aware_video_representation_learning_for_video-text_retrieval.md)
 
 <!-- RELATED:START -->
 

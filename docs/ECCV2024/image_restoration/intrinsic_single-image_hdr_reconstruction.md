@@ -15,12 +15,6 @@ date: 2026-05-08
 content_hash: 9aeff9c598da46e6
 ---
 
-tags:
-  - ECCV 2024
-  - Image Restoration
-date: 2026-05-08
-content_hash: 74b1bbfc19cac3bb
----
 # Intrinsic Single-Image HDR Reconstruction
 
 **Conference**: ECCV 2024
@@ -36,8 +30,6 @@ content_hash: 74b1bbfc19cac3bb
 ## TL;DR
 
 > Proposes an HDR reconstruction method based on intrinsic image decomposition, which reformulates the problem into two sub-tasks: dynamic range expansion in the shading domain and color recovery in the albedo domain, training separate networks to improve reconstruction quality.
-
----
 
 ## Background & Motivation
 
@@ -56,8 +48,6 @@ content_hash: 74b1bbfc19cac3bb
 ### Key Challenge
 
 **Key Challenge**: Natural images can be decomposed into albedo (surface color) and shading (lighting effects) intrinsic components. In HDR reconstruction, the missing information essentially stems from two distinct sources: (1) luminance loss in overexposed regions (shading domain); (2) color details loss in saturated pixels (albedo domain). Decomposing the problem reduces the complexity of individual sub-tasks.
-
----
 
 ## Method
 

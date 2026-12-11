@@ -35,12 +35,12 @@ Knowledge Graph Reasoning (KGR) aims to infer new knowledge or answer complex qu
 
 ### Two Dominant Paradigms and Their Limitations
 
-#### 1. Retrieval-Augmented Paradigm
+### 1. Retrieval-Augmented Paradigm
 - Retrieves query-relevant triples or multi-hop paths from the KG and serializes them as text input to an LLM.
 - **Key limitation**: Reasoning paths are extracted indiscriminately without assessing each path's importance to answer generation, potentially introducing irrelevant noise that misleads the LLM.
 - Example: For the query "Who are Amazon's competitors?", the path $Amazon \xrightarrow{invest\_in} Retail \xrightarrow{invest\_by} Walmart$ clearly reveals a competitive relationship, whereas $Amazon \xrightarrow{partner} Google \xleftarrow{partner} Walmart$ may misleadingly imply a cooperative relationship.
 
-#### 2. Synergy-Augmented Paradigm
+### 2. Synergy-Augmented Paradigm
 - Employs LLMs as agents that iteratively interact with the KG to dynamically explore reasoning paths.
 - **Key limitation**: The large search space demands numerous retrieval operations and repeated LLM calls, incurring high computational overhead that severely limits scalability and practicality.
 - Example: ToG requires 11.6 LLM calls per query; PoG requires 9.0.

@@ -134,17 +134,6 @@ The proposed method **requires no training or fine-tuning**—it is entirely bas
 - **DSPy (NeurIPS 2023)**: FoodTaxo is based on DSPy's assertions and backtracking mechanism, serving as a good case study of applying DSPy to structured knowledge construction.
 - **Insight**: The NLI-as-verifier idea is generalizable—any scenario where LLM outputs require semantic validation (e.g., relation extraction, ontology alignment) can introduce NLI as a lightweight "judge."
 
-## Rating
-
-- Novelty: ⭐⭐⭐⭐ Elegant recursive completion formalization combined with NLI verification.
-- Experimental Thoroughness: ⭐⭐⭐⭐ 5 datasets + ablation studies + human evaluation.
-- Writing Quality: ⭐⭐⭐⭐ Clearly described methodology.
-- Value: ⭐⭐⭐⭐ Zero-training taxonomy construction holds practical value.
-
-| MeSH | 9,710 | 10,496 | 11 | 0.57 | 3.88 | Medicine |
-| Wikidata | 941 | 973 | 7 | 0.80 | 5.20 | Food (Wikidata) |
-| CookBook | 1,985 | 1,984 | 4 | 0.90 | 10.44 | Food (Industry) |
-
 ### Main Results: Taxonomy Completion (Table 3 Selection)
 
 | Dataset | Method | Total WPS | Total F1 | Leaf F1 | Non-Leaf F1 |

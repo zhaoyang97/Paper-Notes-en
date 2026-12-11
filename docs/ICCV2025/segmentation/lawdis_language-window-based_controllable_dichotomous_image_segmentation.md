@@ -170,12 +170,6 @@ comprising weighted binary cross-entropy loss and weighted IoU loss, respectivel
 
 ## Related Work & Insights
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

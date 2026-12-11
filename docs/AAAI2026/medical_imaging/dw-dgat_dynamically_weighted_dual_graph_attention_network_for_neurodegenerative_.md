@@ -35,7 +35,7 @@ Parkinson's disease (PD) and Alzheimer's disease (AD) are the two most prevalent
 
 ### Three Core Challenges
 
-#### Challenge 1: High-Dimensional Heterogeneity of Multi-Indicator Data
+### Challenge 1: High-Dimensional Heterogeneity of Multi-Indicator Data
 
 DTI-derived indicators include FA, MD, LDH-S/K, AXD, RDD, eigenvectors V1–V3, etc., existing in **three structural forms**:
 - **3D indicators**: Raw voxel-level diffusion metrics
@@ -44,11 +44,11 @@ DTI-derived indicators include FA, MD, LDH-S/K, AXD, RDD, eigenvectors V1–V3, 
 
 Using all indicators directly incurs severe memory and computational overhead. Existing studies typically employ only limited subsets, wasting the complementary information across indicators.
 
-#### Challenge 2: Heterogeneity Between Neuroimaging and Phenotypic Data
+### Challenge 2: Heterogeneity Between Neuroimaging and Phenotypic Data
 
 Phenotypic data (sex, age, years of education, MoCA score, etc.) are **low-dimensional yet highly informative**, and direct fusion with high-dimensional neuroimaging data compromises their diagnostic value. Feature extraction is required at both the micro (brain region) and macro (inter-subject relationship) levels.
 
-#### Challenge 3: Class Imbalance
+### Challenge 3: Class Imbalance
 
 Medical datasets are inherently class-imbalanced (e.g., only 37 AD samples vs. 234 CN samples in ADNI3). Conventional oversampling (complex data generation) and undersampling (prone to overfitting) strategies are both suboptimal for multi-indicator medical data.
 

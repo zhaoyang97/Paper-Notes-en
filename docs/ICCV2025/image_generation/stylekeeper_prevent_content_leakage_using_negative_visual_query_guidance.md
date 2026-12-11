@@ -175,12 +175,6 @@ Evaluation setting: 40 reference images × 120 text prompts × 6 initial noise s
 | Writing Quality | ⭐⭐⭐⭐ | Clear structure with rich illustrations; some notation is dense |
 | **Overall** | **⭐⭐⭐⭐** | Solid work that makes a meaningful contribution to training-free visual style prompting |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

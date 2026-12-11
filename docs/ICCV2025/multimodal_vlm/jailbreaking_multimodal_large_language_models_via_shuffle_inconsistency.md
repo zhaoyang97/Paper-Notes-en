@@ -204,12 +204,6 @@ Evaluated models include 4 open-source models (LLaVA-NEXT, MiniGPT-4, InternVL-2
 | Value | ⭐⭐⭐⭐ | Important warning signal for AI safety research; method is simple and easily reproducible |
 | **Overall** | **⭐⭐⭐⭐** | An outstanding security analysis and red-teaming work with insightful findings and rigorous experiments |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

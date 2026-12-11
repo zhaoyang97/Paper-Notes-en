@@ -87,44 +87,6 @@ Given $K$ heterogeneous source LLMs and a target LLM, the advantage of each mode
 - Writing Quality: ⭐⭐⭐⭐ Motivation analysis is clear
 - Value: ⭐⭐⭐⭐ Provides a more comprehensive methodology for heterogeneous LLM fusion
 
-## TL;DR
-
-ProFuser proposes a progressive model fusion strategy that gradually fuses the parameters and knowledge of multiple LLMs in multiple stages, producing a unified and powerful model while preserving the strengths of each source model.
-
-## Background & Motivation
-
-Different LLMs tend to excel at different tasks (e.g., model A is stronger at code, model B at reasoning). Integrating multiple models into a unified model is an important practical deployment requirement. Simple weight averaging or one-shot distillation is prone to knowledge conflicts and capability degradation. Inspired by curriculum learning, ProFuser designs a progressive fusion strategy that proceeds from shallow to deep layers and from simple to complex, gradually incorporating knowledge from multiple source models into the target model to avoid abrupt distribution shifts.
-
-## Method
-
-### Key Designs
-
-- **Progressive Layer-wise Fusion**: Source models are fused in stages — shallow layers (embeddings + first few Transformer layers) are fused first, and middle-to-deep layers are fused after stabilization, reducing conflicts from one-shot fusion.
-- **Task-Aware Routing**: A lightweight routing mechanism is introduced during fusion to dynamically determine, per input token, which source model's parameters each layer should predominantly reference.
-- **Consistency Distillation Loss**: The fused model is simultaneously aligned to the output distributions of multiple source models, using a KL-divergence weighted combination as the training objective.
-
-## Key Experimental Results
-
-| Method | MMLU | HumanEval | GSM8K | Avg. |
-|--------|------|-----------|-------|------|
-| Best Single Model | 71.2 | 68.3 | 74.5 | 71.3 |
-| Weight Averaging | 65.8 | 61.2 | 68.1 | 65.0 |
-| One-Shot Distillation | 69.4 | 65.7 | 72.3 | 69.1 |
-| ProFuser | **73.1** | **70.8** | **76.2** | **73.4** |
-
-## Highlights & Insights
-
-- Progressive fusion not only surpasses the single best model but also avoids the catastrophic degradation of weight averaging, validating the intuition that "slow fusion is better than fast fusion."
-- Analysis of the task-aware routing shows that shallow layers receive roughly equal contributions from all models, whereas deep layers exhibit significant divergence, suggesting that capability differences between models are primarily encoded in deeper layers.
-
-## Rating
-
-| Dimension | Score | Rationale |
-|-----------|-------|-----------|
-| Novelty | ⭐⭐⭐⭐ | The combination of progressive fusion + task routing is a novel design |
-| Technical Depth | ⭐⭐⭐⭐ | Multi-stage training strategy is carefully designed with solid ablation analysis |
-| Experimental Thoroughness | ⭐⭐⭐⭐ | Covers multi-dimensional evaluation across knowledge, code, and mathematics |
-| Practical Value | ⭐⭐⭐⭐ | Model merging addresses a genuine need in industrial deployment |
 
 <!-- RELATED:START -->
 

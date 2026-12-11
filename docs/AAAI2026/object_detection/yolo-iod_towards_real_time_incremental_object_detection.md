@@ -33,15 +33,15 @@ This work is the first to systematically integrate incremental object detection 
 
 **Core Contribution**: This paper is the first to systematically identify **three types of knowledge conflict** that cause catastrophic forgetting in YOLO-based incremental detectors:
 
-#### 1. Foreground–Background Confusion
+### 1. Foreground–Background Confusion
 
 In the incremental setting, unannotated objects from previous and future stages are misclassified as background. YOLO relies on aggressive data augmentation (Mosaic, MixUp) and assumes accurate annotations. Under IOD, noise in pseudo labels is amplified by these augmentations, severely degrading performance.
 
-#### 2. Parameter Interference
+### 2. Parameter Interference
 
 Different tasks frequently rely on overlapping subsets of model parameters. Updates for new tasks alter shared parameters, disrupting previously learned representations and causing catastrophic forgetting of old tasks.
 
-#### 3. Knowledge Distillation Misalignment
+### 3. Knowledge Distillation Misalignment
 
 Teacher and student models are optimized for different class distributions, violating the core assumption of standard knowledge distillation that both models share a consistent learning objective. YOLO's dense prediction nature further exacerbates this issue. Existing methods only select old-task outputs that do not overlap with new labels as distillation targets, thus transferring only partial knowledge.
 

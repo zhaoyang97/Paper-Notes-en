@@ -125,12 +125,6 @@ Comparison of three proportion strategies: fixed kernels vs. dynamic kernel sele
 - **vs. ADSTNet**: ADSTNet utilizes a Transformer+CNN dual-branch, while RDNet employs a pure SwinTransformer backbone coupled with three dedicated modules.
 - **vs. HFCNet**: HFCNet has a lower MAE, but its $F_\beta$ and $E_\xi$ are inferior to RDNet, indicating that RDNet is superior in overall detection quality.
 
-## Rating
-- Novelty: ⭐⭐⭐ The idea of dynamic kernel selection is intuitive but not highly novel; the wavelet interaction has some novelty.
-- Experimental Thoroughness: ⭐⭐⭐⭐ Three datasets, 15+ comparison methods, t-test, ablation, and visualization.
-- Writing Quality: ⭐⭐⭐ The mathematical formulations are written clearly, but the explanation is somewhat verbose.
-- Value: ⭐⭐⭐ Incremental improvement in the remote sensing SOD field; the generalizability and transferability of the method are limited.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -233,12 +233,6 @@ While the paper does not present strict ablation experiments (such as removing a
 - Writing Quality: ⭐⭐⭐⭐⭐ The writing is clearly structured, role definitions for each agent are precise, and the appendix supplies complete prompts and run examples to facilitate reproducibility.
 - Value: ⭐⭐⭐⭐ It holds direct application value for the Educational AI domain, and its role-decomposition pattern can be migrated to other multi-dimensional grading contexts, though the paper's depth is restricted by its workshop format.
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

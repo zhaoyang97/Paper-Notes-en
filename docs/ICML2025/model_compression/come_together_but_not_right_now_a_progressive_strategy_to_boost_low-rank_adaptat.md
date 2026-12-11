@@ -23,8 +23,6 @@ content_hash: f0c5a4ae5f9d7d46
 
 > Proposes CoTo (Come Together), a progressive training strategy: randomly deactivates LoRA adapters during the early phase of fine-tuning, with the activation probability linearly increasing from 0 to 1, encouraging even gradient distribution across all layers. It theoretically guarantees dropout stability and linear mode connectivity (LMC). Empirical results demonstrate simultaneous improvements in single-task generalization, multi-task merging, and pruning robustness while reducing training overhead.
 
----
-
 ## Background & Motivation
 
 ### Existing Issues
@@ -44,8 +42,6 @@ LoRA, as the primary parameter-efficient fine-tuning (PEFT) method, reduces the 
 ### Core Motivation
 
 Can we design a **training strategy that requires no architectural changes**, directly intervening in the optimization process to enable balanced utilization across all adapter layers, while simultaneously improving generalization, mergeability, and pruneability?
-
----
 
 ## Method
 

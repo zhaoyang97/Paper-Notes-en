@@ -119,12 +119,6 @@ Comparison of Tool Augmentation (GPT-4.1 + Python interpreter) on HSSD:
 - Writing Quality: ⭐⭐⭐⭐ The three-tier classification is well-explained, and the insights regarding tool-driven regression and overlap correlations are particularly valuable.
 - Value: ⭐⭐⭐⭐⭐ Provides the first diagnostic benchmark for "LLM + spatial reasoning" with precise sub-item scoring, offering direct value to the fields of Agents, Architectural Design, and Embodied AI.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

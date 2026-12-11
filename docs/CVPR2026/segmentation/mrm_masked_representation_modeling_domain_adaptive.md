@@ -106,6 +106,10 @@ MIC+MRM reaches 77.5 mIoU, surpassing all Prev. SOTA methods at the time (e.g., 
 
 <div class="related-papers" markdown="1">
 
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
 ## Related Papers
 
 - [\[CVPR 2026\] SARMAE: Masked Autoencoder for SAR Representation Learning](sarmae_masked_autoencoder_for_sar_representation_learning.md)

@@ -29,8 +29,6 @@ content_hash: eb575e1ee6182be5
 
 This position paper identifies a critical methodological flaw in continual reinforcement learning (RL) research: "lifetime tuning" (hyperparameter tuning over the entire agent lifetime) masks the true continual learning capability of algorithms. It proposes k%-percent tuning as a more reasonable alternative for evaluation.
 
----
-
 ## Background & Motivation
 
 **Background**: Continual reinforcement learning (Continual RL) aims to build agents capable of lifelong learning under non-stationary environments. Recently, various methods have emerged to improve the continual learning capabilities of standard RL algorithms, falling into three main categories: reset-based methods (periodically resetting network parameters) such as Nikishin et al. (2022), regularization-based methods (parameters kept near initialization) such as Kumar et al. (2024), and normalization-based methods (layer normalization to maintain plasticity) such as Lyle et al. (2023).

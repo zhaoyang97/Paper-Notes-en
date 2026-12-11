@@ -125,8 +125,6 @@ Complete zeroing (masking=0) achieves WGA **87.3%**; partial suppression (maskin
 - **Fixed Threshold**: $\lambda = 0$ is applied uniformly across all datasets; adaptive threshold strategies remain unexplored.
 - **Manipulating Only the Last Layer**: The feature extractor remains frozen; if the features themselves are deeply entangled, the potential for improvement is limited.
 
-## Rating
-
 ⭐⭐⭐⭐ — Rigorous theoretical derivation, straightforward and practical method, achieving debiasing performance close to semi-supervised methods without requiring extra annotation. It is a solid work balancing theory and practice. Limitations lie in the gap between the linear assumption and practical deep networks, as well as the loss in average accuracy.
 
 ## Rating

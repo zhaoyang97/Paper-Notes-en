@@ -159,12 +159,6 @@ Yields consistently higher alignment with human-determined Chatbot Arena ranking
 | Writing Quality | ⭐⭐⭐ | Exceptionally clear framing and structure. |
 | Overall | ⭐⭐⭐ | A highly valuable, solid study for LLM evaluation. |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

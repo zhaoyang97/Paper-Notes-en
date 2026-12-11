@@ -24,8 +24,8 @@ content_hash: ba92e093805ac241
 **Keywords**: Adversarial Patch Defense, Vision Transformer, Jensen-Shannon Divergence, Token Segregation, Randomized Transformation, Plug-and-Play Defense
 
 ## TL;DR
-STRAP-ViT proposes a training-free, plug-and-play defense module for ViTs. It utilizes Jensen-Shannon divergence to segregate tokens affected by adversarial patches from benign tokens and then applies randomized composite transformations to neutralize their adversarial effects, achieving a robust accuracy within 2-3% of the clean baseline across multiple ViT architectures and attack methods. 
-The core advantage of this method is that it requires absolutely no retraining or fine-tuning of existing models.
+
+STRAP-ViT proposes a training-free, plug-and-play defense module for ViTs. It utilizes Jensen-Shannon divergence to segregate tokens affected by adversarial patches from benign tokens and then applies randomized composite transformations to neutralize their adversarial effects, achieving a robust accuracy within 2-3% of the clean baseline across multiple ViT architectures and attack methods. The core advantage of this method is that it requires absolutely no retraining or fine-tuning of existing models.
 
 ## Background & Motivation
 **Background**: Vision Transformers have become the core architecture of vision AI, widely deployed in high-value scenarios such as autonomous driving, surveillance, and medical imaging, with companies investing tens of billions of dollars per quarter in AI infrastructure.

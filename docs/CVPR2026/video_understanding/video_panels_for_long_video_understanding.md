@@ -148,12 +148,6 @@ The most significant gain occurs in **TimeScope (Long)** (longest videos): Video
 - Writing Quality: ⭐⭐⭐⭐ Clear motivation and concise logic.
 - Value: ⭐⭐⭐⭐⭐ Zero-cost plug-and-play that serves as a new high-standard baseline for the community.
 
-## Rating
-- Novelty: To be evaluated
-- Experimental Thoroughness: To be evaluated
-- Writing Quality: To be evaluated
-- Value: To be evaluated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

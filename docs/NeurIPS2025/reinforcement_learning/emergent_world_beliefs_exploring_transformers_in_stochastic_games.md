@@ -146,8 +146,6 @@ After masking action tokens (fold, check/call, etc.) and probing:
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

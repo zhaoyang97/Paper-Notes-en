@@ -27,8 +27,6 @@ content_hash: 019d0cb8e9dd13f0
 
 Proposes RPT (Reasoning through Perspective Transition), which allows LLMs to sequentially explore direct, role-playing, and third-person perspectives within a single prompt, rank them by confidence, and perform reasoning with the optimal perspective. It consistently outperforms fixed perspective and ensemble baselines across 12 subjective tasks and 4 models (GPT-4/GPT-3.5/Llama-3/Qwen-2), achieving an average improvement of +4.56 points on GPT-3.5.
 
----
-
 ## Background & Motivation
 
 **Background**: While LLMs excel in objective tasks such as mathematical reasoning, code generation, and commonsense QA, they remain limited in **subjective tasks** (e.g., metaphor recognition, sarcasm detection, dark humor classification, stance detection, and culture-related NLI). BigBench data shows that PaLM-535B achieves less than 50% zero-shot accuracy on tasks like metaphor recognition, dark humor, and sarcasm detection.
@@ -43,8 +41,6 @@ Proposes RPT (Reasoning through Perspective Transition), which allows LLMs to se
 **Key Insight**: Inspired by the psychological concept of "Theory of Mind"—where humans understand behaviors from both self and others' perspectives—dynamic perspective selection is enabled for LLMs.
 
 **Core Idea**: To enable the model within a unified prompt to: (1) explore multiple perspectives; (2) rank them based on confidence; (3) choose the perspective with the highest confidence to yield the final answer. This is achieved entirely via in-context learning (ICL) without training, requiring only a single inference pass.
-
----
 
 ## Method
 

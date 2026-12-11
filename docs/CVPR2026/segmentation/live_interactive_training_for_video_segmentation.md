@@ -159,17 +159,6 @@ LoRA Configuration: rank=4, $\alpha=4$, dropout=0.1, learning rate $1 \times 10^
 - Writing Quality: ⭐⭐⭐⭐⭐ Precise problem definition, clear motivation, rigorous experimental design, and detailed supplementary materials.
 - Value: ⭐⭐⭐⭐ Direct practical value for annotation workflows (18-34% reduction means hours saved), with strong framework universality.
 
-## Related Papers
-
-- [\[CVPR 2026\] Learning and Aligning Click-Aware Shape Prior for Interactive Amodal Instance Segmentation](learning_and_aligning_click-aware_shape_prior_for_interactive_amodal_instance_se.md)
-- [\[CVPR 2026\] INSID3: Training-Free In-Context Segmentation with DINOv3](insid3_training-free_in-context_segmentation_with_dinov3.md)
-- [\[ICLR 2026\] VIRTUE: Visual-Interactive Text-Image Universal Embedder](../../ICLR2026/segmentation/virtue_visual-interactive_text-image_universal_embedder.md)
-- [\[CVPR 2026\] Exploring the Underwater World Segmentation without Extra Training](exploring_the_underwater_world_segmentation_without_extra_training.md)
-- [\[CVPR 2026\] SAM2Text: Towards Prompt-Free and Multi-Resolution Video Scene Text Segmentation](sam2text_towards_prompt-free_and_multi-resolution_video_scene_text_segmentation.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

@@ -27,8 +27,6 @@ content_hash: ea2a6b94011e7eeb
 
 This work systematically investigates the impact of incorporating parallel data during decoder-only LLM training on multilingual capabilities. It finds that applying parallel data at the final stage of training yields the best performance, significantly outperforming an equivalent amount of monolingual data. Furthermore, LLMs fail to automatically generalize to the reverse direction of the trained translation direction (reversal curse).
 
----
-
 ## Background & Motivation
 
 - **Background**: LLMs exhibit translation capabilities even without explicit exposure to parallel data, which is widely attributed to incidental bilingual signals in the training corpus. Consequently, some mainstream multilingual LLMs (such as BLOOM) voluntarily choose to exclude parallel data.
@@ -36,8 +34,6 @@ This work systematically investigates the impact of incorporating parallel data 
 - **Key Challenge**: Decoder LLMs typically omit parallel data during pre-training—is this a costly misstep?
 - **Key Insight**: Under the constraint of a fixed total training volume, seven controlled experiments were designed (no parallel / monolingual replacement / non-adjacent / front-loaded / distributed / end-loaded bidirectional / end-loaded unidirectional) to systematically answer "whether parallel data is useful, and how to utilize it best."
 - **Core Idea**: Incorporating parallel data in the final stage as a "second stage of training" provides the greatest improvement in translation quality and multilingual common sense reasoning. Placing it at the beginning leads to catastrophic forgetting, whereas LLMs are unable to automatically generalize to the reverse translation direction.
-
----
 
 ## Method
 
@@ -147,12 +143,6 @@ The total training volume is fixed at ~167B tokens. An equivalent amount of para
 ## Related Work & Insights
 - **vs CLO (Lee et al.)**: CLO utilizes DPO for cross-lingual transfer, while this work uses parallel data for continual pre-training—the two are complementary.
 - **vs XLM/mBART**: Parallel data strategies for encoder/encoder-decoder models are mature, and this work extends them to decoder-only architectures.
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ Systematic comparative study + multiple important findings
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ 7 settings × multiple languages × multiple tasks, extremely thorough
-- Writing Quality: ⭐⭐⭐⭐⭐ Rigorous experimental design, clear conclusions
-- Value: ⭐⭐⭐⭐⭐ Directly guides the training of multilingual LLMs
 
 <!-- RELATED:START -->
 

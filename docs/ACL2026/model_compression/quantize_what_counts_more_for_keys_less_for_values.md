@@ -112,12 +112,6 @@ The method is pure Post-Training Quantization (PTQ) and requires no additional t
 - Writing Quality: ⭐⭐⭐⭐ Theoretical derivations are clear, though some notation is dense.
 - Value: ⭐⭐⭐⭐⭐ Provides a directly applicable quantization strategy with theoretical universality.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

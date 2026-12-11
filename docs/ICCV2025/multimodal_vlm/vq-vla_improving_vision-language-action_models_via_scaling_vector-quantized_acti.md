@@ -151,12 +151,6 @@ Inference speed is improved by approximately 2.85x.
 - Writing Quality: ⭐⭐⭐⭐ The structure is clear, but the mathematical notation in some parts lacks consistency.
 - Value: ⭐⭐⭐⭐ Provides a low-cost performance improvement pathway for VLA with high practical value.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

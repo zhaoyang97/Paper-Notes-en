@@ -27,8 +27,6 @@ content_hash: 17feaeafccdf18eb
 
 Proposes Dynamic Block-Sparse Attention (DBSA), a training-free inference framework that achieves near-fine-tuning inference latency in many-shot in-context learning through structured block-sparse attention encoding and dynamic Retrieval-based KV cache while maintaining >95% of the accuracy of the best-performing methods.
 
----
-
 ## Background & Motivation
 
 ### Background
@@ -43,8 +41,6 @@ Many-Shot ICL shifts the computational burden from training to inference. The in
 
 ### Goal
 Design a framework to simultaneously achieve the high accuracy of Retrieval ICL and the low latency of Fixed (cached) ICL, making Many-Shot ICL feasible for actual deployment.
-
----
 
 ## Method
 

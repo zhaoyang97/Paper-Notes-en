@@ -29,8 +29,6 @@ content_hash: efc53ce1bc66cb64
 
 The authors propose SUICA, which compresses super-high dimensional sparse spatial transcriptomic data into a compact embedding space via a graph-enhanced autoencoder. It then utilizes Implicit Neural Representations (INR) to model the continuous mapping from coordinates to embeddings, achieving spatial imputation, gene imputation, and denoising across various ST platforms.
 
----
-
 ## Background & Motivation
 
 **Background**: Spatial Transcriptomics (ST) is a technology capable of quantifying gene expression while preserving tissue spatial context. Current mainstream ST platforms (e.g., Stereo-seq, Visium, Slide-seqV2) collect mRNA transcript counts at various spatial locations, generating super-high dimensional expression matrices (typically with $>20,000$ gene channels). Deep learning methods such as SpaGCN, STAGATE, and GraphST have been utilized to enhance spatial resolution and perform denoising.

@@ -119,12 +119,6 @@ ImageNet-1K is used as in-distribution data, evaluated on 4 reliable OOD dataset
 - **Writing Quality**: ⭐⭐⭐⭐ Three pain points are clearly illustrated with motivating examples; the logical chain is complete.
 - **Value**: ⭐⭐⭐⭐ Achieves substantial improvement in zero-shot OOD detection with a method that is directly transferable.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

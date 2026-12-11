@@ -131,8 +131,6 @@ The effect of removing the reference surface prompt is evaluated:
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

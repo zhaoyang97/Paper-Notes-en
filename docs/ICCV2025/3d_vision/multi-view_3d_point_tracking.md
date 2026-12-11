@@ -169,12 +169,6 @@ Across different 4-camera layouts (opposing/adjacent placements), MVTracker cons
 | Value | 8 | Practical 4-camera feed-forward inference at 7.2 FPS approaching real-time; deployment limited by depth dependency |
 | **Overall** | **8.2** | A pioneering contribution to multi-view 3D point tracking with sound technical design and convincing experiments |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

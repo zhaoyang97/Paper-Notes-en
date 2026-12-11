@@ -128,12 +128,6 @@ Using realistic anatomical geometry from the Visible Human Project with full 3D 
 - Writing Quality: ⭐⭐⭐⭐⭐ The progression from intuition to mathematical formulation is smooth, and physical concepts are explained clearly.
 - Value: ⭐⭐⭐⭐ Conceptually novel with strong potential for at-home healthcare, though practical deployment remains some distance away.
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

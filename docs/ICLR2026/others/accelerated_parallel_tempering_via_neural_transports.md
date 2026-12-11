@@ -131,19 +131,6 @@ When chains are limited (N=6), APT achieves **10×–100×** round-trip gains ov
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear theoretical framework; well-integrated round-trip/barrier/free-energy analysis.
 - Value: ⭐⭐⭐⭐⭐ Significant acceleration of multimodal sampling while maintaining unbiasedness; highly valuable for statistical computing and molecular simulation.
 
-<div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[AAAI 2026\] ParaRevSNN: A Parallel Reversible Spiking Neural Network for Efficient Training and Inference](../../AAAI2026/others/pararevsnn_a_parallel_reversible_spiking_neural_network_for_efficient_training_a.md)
-- [\[ICML 2026\] Inference of Online Newton Methods with Nesterov's Accelerated Sketching](../../ICML2026/others/inference_of_online_newton_methods_with_nesterovs_accelerated_sketching.md)
-- [\[ICML 2026\] ParalESN: Enabling Parallel Information Processing in Reservoir Computing](../../ICML2026/others/paralesn_enabling_parallel_information_processing_in_reservoir_computing.md)
-- [\[ICLR 2026\] Breaking Gradient Temporal Collinearity for Robust Spiking Neural Networks](breaking_gradient_temporal_collinearity_for_robust_spiking_neural_networks.md)
-- [\[ICLR 2026\] Beyond Linear Processing: Dendritic Bilinear Integration in Spiking Neural Networks](beyond_linear_processing_dendritic_bilinear_integration_in_spiking_neural_networ.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

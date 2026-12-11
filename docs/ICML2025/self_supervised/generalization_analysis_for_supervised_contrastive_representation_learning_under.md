@@ -119,8 +119,6 @@ where $\tilde{N}=N\min(\frac{\min_c\rho(c)}{2},\frac{1-\max_c\rho(c)}{k})$.
 - Hieu et al. (2024): Generalization of CRL in DNNs.
 - The methodology of this paper can inspire generalization analyses for non-i.i.d. sampling scenarios such as online learning and active learning.
 
-## Rating
-
 ⭐⭐⭐⭐ — Solid theoretical work that fills the gap in non-IID generalization analysis for CRL, offering significant reference value for the contrastive learning theory community.
 
 

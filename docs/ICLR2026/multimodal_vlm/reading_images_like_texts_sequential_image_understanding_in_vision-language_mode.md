@@ -136,7 +136,9 @@ Training-free RoPE scaling provides a ~5 point gain on What's Up B for the 2B mo
 - **Novelty**: ⭐⭐⭐⭐⭐ Dual-stream perspective + logit lens token map + 2D RoPE geometric decomposition forms a unique and coherent analysis.
 - **Experimental Thoroughness**: ⭐⭐⭐⭐ Covers multiple models and benchmarks with detailed analysis, though high-dimensional theoretical validation is limited.
 - **Writing Quality**: ⭐⭐⭐⭐⭐ Clear structure ("Analysis → Algorithm → Verification") with well-integrated theory and visualization.
-- **Value**: ⭐⭐⭐⭐ Enhances internal understanding of VLMs while providing two practical, plug-and-play algorithms for the community.<!-- RELATED:START -->
+- **Value**: ⭐⭐⭐⭐ Enhances internal understanding of VLMs while providing two practical, plug-and-play algorithms for the community.
+
+<!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">
 

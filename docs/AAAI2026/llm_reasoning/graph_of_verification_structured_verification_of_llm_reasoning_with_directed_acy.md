@@ -27,8 +27,6 @@ content_hash: 193674102d6a0a44
 
 This paper proposes Graph of Verification (GoV), a structured verification framework that models LLM reasoning processes as directed acyclic graphs (DAGs). Through a flexible Node Block architecture, GoV enables multi-granularity verification—ranging from atomic-level steps in formal tasks to paragraph-level verification in natural language narratives—and substantially outperforms both holistic verification and other decomposed verification methods on both structured and loosely structured reasoning benchmarks.
 
----
-
 ## Background & Motivation
 
 **Core challenge in LLM reasoning verification**: LLMs frequently produce reasoning steps that appear plausible but contain subtle logical flaws; even when the final answer is correct, the underlying process may be invalid. This calls for rigorous evaluation of the intrinsic validity of reasoning processes.
@@ -42,8 +40,6 @@ This paper proposes Graph of Verification (GoV), a structured verification frame
 **Root cause — adaptability gap**: No unified framework currently exists to flexibly handle reasoning structures ranging from highly formal proofs to highly unstructured natural language narratives—a key obstacle to achieving truly reliable reasoning verification.
 
 **Core Idea**: Inspired by human cognition—when confronted with complex arguments, people instinctively decompose them into dependency sequences for stepwise verification—this process can naturally be modeled as a DAG. Crucially, verification granularity should match the structure of the reasoning: atomic granularity for structured reasoning to maximize precision, and block granularity for natural language reasoning to ensure robustness.
-
----
 
 ## Method
 

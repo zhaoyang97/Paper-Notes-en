@@ -157,12 +157,6 @@ The paper evaluates robustness under various perturbation conditions (occlusion,
 - **Writing Quality**: ⭐⭐⭐⭐ — Motivation is clearly articulated and the decoupling rationale is easy to follow.
 - **Value**: ⭐⭐⭐⭐ — A unified SOTA framework for both indoor and outdoor MSSC; the sparse recurrent design has practical deployment value.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

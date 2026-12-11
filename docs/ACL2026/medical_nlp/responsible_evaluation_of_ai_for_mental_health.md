@@ -113,12 +113,6 @@ Not applicable (Position paper/Review). Annotation methodology: Two annotators (
 - Writing Quality: ⭐⭐⭐⭐⭐ Logical rigor, clear taxonomy, and tight integration between case studies and the framework.
 - Value: ⭐⭐⭐⭐⭐ Acts as a significant driver for the standardization of AI mental health evaluation.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

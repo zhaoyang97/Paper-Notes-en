@@ -203,12 +203,6 @@ The experiments cover three training stages: pre-training from scratch, continua
 | Writing Quality | 4 | Clear logic, with the four Findings progressing step-by-step |
 | **Overall** | **4** | Solid work with an important problem, simple methodology, and comprehensive theory and experiments |
 
-## Rating
-- Novelty: Pending
-- Experimental Thoroughness: Pending
-- Writing Quality: Pending
-- Value: Pending
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

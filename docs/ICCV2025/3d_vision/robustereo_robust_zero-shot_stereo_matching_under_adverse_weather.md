@@ -174,12 +174,6 @@ StereoBase trained solely on RST-Dataset (without model-level enhancements):
 - **Practical Value**: ⭐⭐⭐⭐ — Directly targets adverse-weather autonomous driving scenarios; the data generation pipeline is broadly reusable.
 - **Overall**: ⭐⭐⭐⭐ — A solid contribution with clear problem formulation, well-motivated design choices, and compelling experimental validation.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

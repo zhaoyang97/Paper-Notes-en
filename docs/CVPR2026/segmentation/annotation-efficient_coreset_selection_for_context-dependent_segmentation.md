@@ -149,17 +149,6 @@ Key trends: The advantage grows with higher pruning rates; for SOD, the gap with
 - Writing Quality: ⭐⭐⭐⭐ Motivation (Fig. 1) is clear, methodology symbols are numerous but formulas are complete. Discard direction phrasing is slightly ambiguous.
 - Value: ⭐⭐⭐⭐ Significant cost reduction for expensive CD task annotations, with only 1% IoU loss at 40% pruning.
 
-## Related Papers
-
-- [\[ICML 2026\] Refining Context-Entangled Content Segmentation via Curriculum Selection and Anti-Curriculum Promotion](../../ICML2026/segmentation/refining_context-entangled_content_segmentation_via_curriculum_selection_and_ant.md)
-- [\[CVPR 2026\] INSID3: Training-Free In-Context Segmentation with DINOv3](insid3_training-free_in-context_segmentation_with_dinov3.md)
-- [\[CVPR 2026\] LEMMA: Laplacian Pyramids for Efficient Marine Semantic Segmentation](lemma_laplacian_pyramids_for_efficient_marine_semantic_segmentation.md)
-- [\[CVPR 2026\] Towards Context-Aware Image Anonymization with Multi-Agent Reasoning](towards_context-aware_image_anonymization_with_multi-agent_reasoning.md)
-- [\[CVPR 2026\] Efficient Video Object Segmentation and Tracking with Recurrent Dynamic Submodel](efficient_video_object_segmentation_and_tracking_with_recurrent_dynamic_submodel.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

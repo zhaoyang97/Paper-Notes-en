@@ -147,12 +147,6 @@ This paper proposes Opt-Out, an entity-level LLM unlearning method based on opti
 - **vs Jang et al.**: Gradient ascent is prone to collapse.
 - **vs TOFU**: TOFU is instance-level, while Opt-Out is entity-level.
 
-## Rating
-- Novelty: ⭐⭐⭐⭐⭐ First to define entity-level unlearning + Wasserstein regularization
-- Experimental Thoroughness: ⭐⭐⭐⭐ 20 entities + 144 neighbors
-- Writing Quality: ⭐⭐⭐⭐ Clear
-- Value: ⭐⭐⭐⭐⭐ Direct value for LLM privacy compliance
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

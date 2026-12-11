@@ -139,12 +139,6 @@ DeepSeek-R1-Distill-Llama-8B (MATH-500): SSSD achieves a 2.29× speedup ($batch=
 | Value | 9 |
 | Total Score | 8.3 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

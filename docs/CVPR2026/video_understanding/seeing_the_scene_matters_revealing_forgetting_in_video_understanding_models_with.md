@@ -111,12 +111,6 @@ Ours does not introduce new training objectives. SceneBench serves as an evaluat
 - Writing Quality: ⭐⭐⭐⭐ The narrative chain of Problem—Benchmark—Counter-evidence is clear with definite motivation.
 - Value: ⭐⭐⭐⭐ Adds a "scene-level forgetting" diagnostic dimension to long video understanding, promoting subsequent long-range memory research.
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

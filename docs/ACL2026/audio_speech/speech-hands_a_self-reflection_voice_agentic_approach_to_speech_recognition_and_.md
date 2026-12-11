@@ -140,12 +140,6 @@ Audio QA Task (Accuracy%):
 | Value | 8 |
 | Total Score | 7.8 |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

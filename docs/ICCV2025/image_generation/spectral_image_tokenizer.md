@@ -206,12 +206,6 @@ At low resolutions, AR-SIT offers substantial advantages in throughput and memor
 | Value | 3.5 | Progressive generation and multi-resolution capability are practical, but absolute performance does not surpass SOTA |
 | **Overall** | **4** | A solid methodology paper that introduces the frequency-domain prior as a new paradigm for autoregressive image generation |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -197,12 +197,6 @@ $\mathcal{L}_{\text{Align-body}}$ primarily improves local feature alignment (FI
 | Value | 7 | Dataset and framework have direct application value for whole-body animation |
 | **Overall** | **8.0** | Solid ICCV-level contribution combining dataset, methodology, and thorough evaluation |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

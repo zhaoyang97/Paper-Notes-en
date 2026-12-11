@@ -153,14 +153,3 @@ Using Tulu-v3 (Pre-trained/SFT/Aligned 8B) as candidates and comparing against 1
 </div>
 
 <!-- RELATED:END -->
-## Related Papers
-
-- [\[NeurIPS 2025\] Ask a Strong LLM Judge when Your Reward Model is Uncertain](../../NeurIPS2025/llm_alignment/ask_a_strong_llm_judge_when_your_reward_model_is_uncertain.md)
-- [\[ACL 2025\] Don't Say No: Jailbreaking LLM by Suppressing Refusal](../../ACL2025/llm_alignment/dont_say_no_jailbreaking_llm_by_suppressing_refusal.md)
-- [\[ICLR 2026\] Reward Model Routing in Alignment](reward_model_routing_in_alignment.md)
-- [\[ICLR 2026\] RewardBench 2: Advancing Reward Model Evaluation](rewardbench_2_advancing_reward_model_evaluation.md)
-- [\[ICLR 2026\] Towards Understanding Valuable Preference Data for Large Language Model Alignment](towards_understanding_valuable_preference_data_for_large_language_model_alignmen.md)
-
-</div>
-
-<!-- RELATED:END -->

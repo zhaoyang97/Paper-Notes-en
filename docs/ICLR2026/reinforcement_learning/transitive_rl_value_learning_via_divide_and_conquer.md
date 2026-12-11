@@ -78,6 +78,10 @@ TRL significantly outperforms existing TD-based and MC-based GCRL methods on lon
 - [WGCSL (ICLR 2022)]: Weighted Goal-Conditioned Self-Imitation Learning.
 - [HPE (NeurIPS 2023)]: Hindsight Planner and Estimator.
 
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
 ## Related Papers
 
 - [\[ICLR 2026\] Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models](divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul.md)

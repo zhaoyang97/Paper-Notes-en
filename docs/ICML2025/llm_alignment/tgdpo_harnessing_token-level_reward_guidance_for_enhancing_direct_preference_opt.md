@@ -245,13 +245,6 @@ where $f_w, f_l$ are the shaping functions of the win/lose responses, respective
 
 **Insights**: The concept of token-level reward guidance can be generalized to other sequence-level optimization tasks (e.g., diffusion alignment, code generation). The core insight is that "decisions at different steps should have varying degrees of freedom to deviate".
 
-## Rating
-
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

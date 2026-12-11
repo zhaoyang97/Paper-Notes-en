@@ -27,8 +27,6 @@ content_hash: 4392a090de17d4e9
 
 Through large-scale analysis of 1000+ language pairs (35 languages, 1190 directions), this work discovers that the **middle layer** of LLMs has the strongest potential for cross-lingual semantic alignment. It proposes alternately optimizing a middle-layer contrastive alignment loss during task fine-tuning, which significantly improves cross-lingual transfer on three major tasks: slot filling (F1 +1.5), machine translation (COMET +1.1), and JSON generation, while remaining effective for unseen languages and out-of-domain data. The separately trained alignment and task LoRA modules can be merged via weight averaging.
 
----
-
 ## Background & Motivation
 
 - **Background**: Decoder-only LLMs perform excellently on specific tasks in specific languages through SFT. However, extending this capability to multiple languages (especially low-resource ones) remains difficult—fine-tuning data rarely covers all languages supported by the LLM, making cross-lingual transfer crucial.
@@ -36,8 +34,6 @@ Through large-scale analysis of 1000+ language pairs (35 languages, 1190 directi
 - **Limitations of Prior Work**: (1) Task fine-tuning (including multilingual fine-tuning) maintains but **does not enhance** cross-lingual semantic alignment (verified experimentally in Figure 3), indicating that pure SFT is insufficient; (2) Existing works focus only on the transfer of classification tasks, while generation tasks (with variable-length outputs) are more challenging; (3) Many methods require monolingual data for each target language for LM adaptation, which is costly.
 - **Key Insight**: By conducting a large-scale cross-lingual retrieval analysis (35 languages, 1190 directions) on Llama 3-8B and Qwen 2.5-7B using the FLoRes-200 dataset, it is **data-drivenly** discovered that the middle layers (~layer 16) exhibit the highest translation retrieval accuracy, which strongly correlates with downstream cross-lingual transfer performance ($p < 0.01$). Based on this, the authors propose imposing an explicit contrastive alignment loss at the middle layer.
 - **Core Idea**: Integrate a contrastive cross-lingual alignment objective at the middle layers of the LLM, alternately optimized with the task loss, to enhance cross-lingual transfer.
-
----
 
 ## Method
 
@@ -141,12 +137,6 @@ The training process consists of two alternately executed objectives: (1) **Task
 - **vs. Cross-Lingual Methods for mBERT/XLM-R**: Prior methods targeted classification tasks for encoder-only models. This work is the first to systematically study cross-lingual transfer for generation tasks in decoder-only LLMs.
 - **vs. Simple Translation Data Augmentation**: Translating all training data is costly and may introduce translation errors; middle-layer alignment is more efficient.
 - Offers valuable insights into where LLM multilingual capabilities originate and in which layers they are stored.
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ The finding that the middle layer is the optimal location for cross-lingual alignment is valuable.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ 1000+ language pairs + 3 task types + modular validation.
-- Writing Quality: ⭐⭐⭐⭐ Systematic analysis and clear conclusions.
-- Value: ⭐⭐⭐⭐ Practical significance for multilingual LLM deployment.
 
 <!-- RELATED:START -->
 

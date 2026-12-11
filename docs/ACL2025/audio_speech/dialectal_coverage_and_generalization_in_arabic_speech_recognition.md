@@ -27,8 +27,6 @@ content_hash: 6bfae5365b1abf78
 
 This study systematically investigates the impact of Arabic dialect coverage on ASR performance. By utilizing multi-dialectal pre-training and joint fine-tuning, the ArTST model is extended to cover speech variants from 17 Arabic countries, while multilingual optimization strategies in code-switching scenarios are additionally explored.
 
----
-
 ## Background & Motivation
 
 ### Background
@@ -44,8 +42,6 @@ The paper investigates five key questions:
 
 ### Design Motivation
 To build a more inclusive Arabic ASR system by expanding dialectal coverage while maintaining high performance.
-
----
 
 ## Method
 

@@ -131,13 +131,6 @@ On the Waymo dataset, Flux4D outperforms DrivingRecon by **+5.99 dB PSNR** and +
 - **Writing Quality**: ⭐⭐⭐⭐⭐ The paper is clearly structured with high-quality figures; the paradigm comparison diagram is particularly intuitive.
 - **Value**: ⭐⭐⭐⭐⭐ The first work to bring unsupervised generalizable 4D reconstruction close to supervised-level performance, with practical significance for autonomous driving simulation.
 
-## Related Papers
-
-- [\[CVPR 2025\] Floxels: Fast Unsupervised Voxel Based Scene Flow Estimation](../../CVPR2025/3d_vision/floxels_fast_unsupervised_voxel_based_scene_flow_estimation.md)
-- [\[NeurIPS 2025\] Orientation-anchored Hyper-Gaussian for 4D Reconstruction from Casual Videos](orientation-anchored_hyper-gaussian_for_4d_reconstruction_from_casual_videos.md)
-- [\[ICCV 2025\] Shape of Motion: 4D Reconstruction from a Single Video](../../ICCV2025/3d_vision/shape_of_motion_4d_reconstruction_from_a_single_video.md)
-- [\[NeurIPS 2025\] HAIF-GS: Hierarchical and Induced Flow-Guided Gaussian Splatting for Dynamic Scene](haif-gs_hierarchical_and_induced_flow-guided_gaussian_splatting_for_dynamic_scen.md)
-- [\[NeurIPS 2025\] UGM2N: An Unsupervised and Generalizable Mesh Movement Network via M-Uniform Loss](ugm2n_an_unsupervised_and_generalizable_mesh_movement_network_via_m-uniform_loss.md)
 
 <!-- RELATED:START -->
 

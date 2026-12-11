@@ -133,17 +133,6 @@ Joint violation frequency (MOYO, proportion of knee joints exceeding threshold):
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear motivation, fair experimental comparison, and precise pinpointing of issues.
 - Value: ⭐⭐⭐⭐ Introduces a biomechanical dimension to human reconstruction, with the potential to impact applications such as motion analysis and rehabilitation medicine.
 
-## Related Papers
-
-- [\[CVPR 2025\] Reconstructing People, Places, and Cameras](reconstructing_people_places_and_cameras.md)
-- [\[CVPR 2025\] Reconstructing Animals and the Wild](reconstructing_animals_and_the_wild.md)
-- [\[CVPR 2025\] PICO: Reconstructing 3D People In Contact with Objects](pico_reconstructing_3d_people_in_contact_with_objects.md)
-- [\[CVPR 2025\] Reconstructing Close Human Interaction with Appearance and Proxemics Reasoning](reconstructing_close_human_interaction_with_appearance_and_proxemics_reasoning.md)
-- [\[CVPR 2025\] Reconstructing In-the-Wild Open-Vocabulary Human-Object Interactions](reconstructing_in-the-wild_open-vocabulary_human-object_interactions.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

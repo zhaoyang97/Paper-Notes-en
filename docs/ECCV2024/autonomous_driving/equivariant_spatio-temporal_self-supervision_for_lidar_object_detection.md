@@ -167,16 +167,6 @@ Fine-tuning after pre-training with 20% data can yield performance close to trai
 - **FlowE**: Flow equivariance method in the image domain; E-SSL3D generalizes it to 3D LiDAR.
 - **Insight**: SSL objectives should align with the geometric properties of downstream tasks.
 
-## Rating
-
-| Dimension | Score |
-|------|------|
-| Novelty | ⭐⭐⭐⭐ |
-| Technical Depth | ⭐⭐⭐⭐ |
-| Experimental Thoroughness | ⭐⭐⭐⭐ |
-| Engineering Practicality | ⭐⭐⭐ |
-| Writing Quality | ⭐⭐⭐⭐ |
-
 **Classification Objective**: For rotation transformations, continuous rotations are discretized into 10 categories, and the applied rotation angle is predicted through an extra classification head trained with cross-entropy loss $\mathcal{L}_{ce}$. Key finding: classification is more effective for rotation, while contrastive is more effective for translation/scaling. This is because rotation has a large range ($-\pi/2$ to $\pi/2$) and obvious differences between different angles, whereas translation and scaling have small ranges and are hard to classify finely.
 
 ### Temporal Equivariance: 3D Scene Flow Equivariance

@@ -197,12 +197,6 @@ Eleven volunteers (5 image processing experts + 6 non-experts) supplemented by G
 | Value | ⭐⭐⭐⭐ | No gradient checkpointing required; clear efficiency advantage |
 | **Overall** | **⭐⭐⭐⭐** | Solid work that addresses a core efficiency bottleneck in diffusion model alignment |
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -15,8 +15,6 @@ date: 2026-05-08
 content_hash: 1bb53a895164eabc
 ---
 
-markdown
-
 # Preference-Aligned LoRA Merging: Preserving Subspace Coverage and Addressing Directional Anisotropy
 
 **Conference**: CVPR 2026  

@@ -145,8 +145,6 @@ Three professional audio engineers (4–6 years of experience) each composed a m
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

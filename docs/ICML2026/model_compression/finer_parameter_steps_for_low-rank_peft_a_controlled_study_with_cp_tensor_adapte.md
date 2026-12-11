@@ -144,12 +144,6 @@ Conclusion: Under matched-budget, the two methods effectively "tie" on SST-2 and
 - Writing Quality: ⭐⭐⭐⭐⭐ (Uncommon honesty; explicitly disclaims CP sampling bias and doesn't claim SOTA; methodology is clear).
 - Value: ⭐⭐⭐⭐ (Not a new algorithm, but the framing changes future PEFT comparison protocols; a must-read for practitioners and reviewers).
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

@@ -119,22 +119,10 @@ Lossy pruning (10% retention) degrades performance by 9.1%–17.7% and only yiel
 - Writing Quality: ⭐⭐⭐⭐ Clear identification of challenges and corresponding solutions.
 - Value: ⭐⭐⭐⭐⭐ Training-free, lossless, and ~3× speedup provides direct value for large-scale Video-LLM deployment.
 
+
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">
-
-## Related Papers
-
-- [\[ICLR 2026\] Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding](../../ICLR2026/llm_efficiency/overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding.md)
-- [\[ACL 2026\] Multi-Drafter Speculative Decoding with Alignment Feedback](../../ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback.md)
-- [\[ICLR 2026\] Self-Speculative Decoding Accelerates Lossless Inference in Any-Order and Any-Subset Autoregressive Models](../../ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su.md)
-- [\[ICML 2026\] MineDraft: A Framework for Batch Parallel Speculative Decoding](../../ICML2026/llm_efficiency/minedraft_a_framework_for_batch_parallel_speculative_decoding.md)
-- [\[ICLR 2026\] Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](../../ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p.md)
-
-</div>
-
-<!-- RELATED:END -->
-</div>
 
 ## Related Papers
 

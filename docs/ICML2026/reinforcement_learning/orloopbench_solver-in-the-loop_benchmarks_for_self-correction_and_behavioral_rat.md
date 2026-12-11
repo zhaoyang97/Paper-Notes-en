@@ -147,12 +147,6 @@ MILP Transfer: The LP-trained model achieved 78.8% RR@5 zero-shot; MILP-specific
 - Writing Quality: ⭐⭐⭐⭐ Clean presentation of tables and reward formulas; some experimental details are relegated to appendices.
 - Value: ⭐⭐⭐⭐⭐ The benchmark and training recipe are reusable for small-model RLVR in any structured mathematical task.
 
-## Rating
-- Novelty: Under Review
-- Experimental Thoroughness: Under Review
-- Writing Quality: Under Review
-- Value: Under Review
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

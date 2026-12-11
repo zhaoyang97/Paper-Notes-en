@@ -312,13 +312,6 @@ With only 50% of the training data (50K samples), the energy loss still generate
 3. **The gradient of the energy loss points toward the nearest valid configuration** (rather than the data itself), which is particularly valuable for prediction tasks with symmetry breaking.
 4. The framework generalizes directly to any physical system in thermal equilibrium—crystalline materials, proteins, soft matter, etc.
 
-## Rating
-
-- Novelty: ⭐⭐⭐⭐⭐ — Loss functions derived from first principles; outstanding theoretical depth.
-- Experimental Thoroughness: ⭐⭐⭐⭐ — Two system types (molecular + spin), multi-model validation, thorough ablations.
-- Writing Quality: ⭐⭐⭐⭐⭐ — Rigorous and elegant theoretical derivations, well-placed intuitive explanations, illuminating figures.
-- Value: ⭐⭐⭐⭐⭐ — Provides a general and practical framework that can directly improve existing molecular generation pipelines.
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

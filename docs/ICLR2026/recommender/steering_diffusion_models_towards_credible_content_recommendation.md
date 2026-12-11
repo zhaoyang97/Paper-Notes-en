@@ -155,7 +155,9 @@ PolitiFact / GossipCop / MHMisinfo HC@5 results:
 - Novelty: ⭐⭐⭐⭐⭐ First DM for credible recommendation under label scarcity; combination of disentangled objectives and null space projection is novel.
 - Experimental Thoroughness: ⭐⭐⭐⭐ Three datasets, four baseline types, six ablation variants; some cross-source dataset diversity is lacking.
 - Writing Quality: ⭐⭐⭐⭐ Clear motivation-challenge-method chain and complete derivations.
-- Value: ⭐⭐⭐⭐⭐ Directly addresses social harm (misinformation) with a win-win approach for accuracy and credibility.<!-- RELATED:START -->
+- Value: ⭐⭐⭐⭐⭐ Directly addresses social harm (misinformation) with a win-win approach for accuracy and credibility.
+
+<!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">
 

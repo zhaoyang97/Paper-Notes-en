@@ -109,11 +109,11 @@ CreExpert significantly outperforms GPT-4V and Gemini-Pro-Vision across all 12 c
 **Area**: Multimodal VLM
 **Keywords**: creativity evaluation, multimodal large language models, human alignment, instruction tuning, benchmark
 
-## TL;DR
+## Additional Summary
 
 This paper constructs the CreBench creativity evaluation benchmark and the CreMIT multimodal instruction tuning dataset (2.2K samples, 79.2K human feedback annotations, 4.7M instructions), evaluating MLLM creativity alignment across three dimensions—creative idea → process → product—with 12 metrics. The resulting fine-tuned model, CreExpert, substantially outperforms GPT-4V.
 
-## Background & Motivation
+## Additional Background
 
 Creativity is a core human cognitive capability. With the rapid development of MLLMs, a critical question arises: **does the "creativity" understood by these models align with human judgment?**
 
@@ -266,17 +266,6 @@ Training strategy: the visual encoder is frozen; only the projection module and 
 - **DALL-E/Stable Diffusion**: creativity in image generation models is often reduced to diversity metrics; this paper proposes a more systematic evaluation framework.
 - **Consensual Assessment Technique (CAT)**: the gold standard for creativity evaluation proposed by Amabile.
 - Insight: human alignment encompasses not only preference alignment but also alignment of higher-order cognitive abilities; creativity evaluation is an important direction.
-
-## Rating
-
-| Dimension | Score (1–5) |
-|---|---|
-| Novelty | 4.0 |
-| Technical Depth | 3.0 |
-| Experimental Thoroughness | 4.0 |
-| Writing Quality | 3.5 |
-| Practical Value | 3.5 |
-| **Overall** | **3.6** |
 
 ## Related Work & Insights
 

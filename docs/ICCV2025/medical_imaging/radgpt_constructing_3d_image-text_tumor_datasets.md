@@ -130,12 +130,6 @@ Internal validation on the AbdomenAtlas 3.0 test split and external validation o
 - Writing Quality: ⭐⭐⭐⭐ Content is detailed and dataset description is clear, though the paper is lengthy.
 - Value: ⭐⭐⭐⭐⭐ The dataset contribution is substantial; code and data are publicly released, representing a landmark contribution to the community.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

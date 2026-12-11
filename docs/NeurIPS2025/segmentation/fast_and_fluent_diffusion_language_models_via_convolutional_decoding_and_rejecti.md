@@ -27,8 +27,6 @@ content_hash: 8cc4af731e8f385e
 
 By introducing convolutional decoding normalization (replacing hard semi-autoregressive chunking) and rule-based rejective fine-tuning (R2FT), the proposed method achieves generation quality at 128 inference steps comparable to 512+ steps, reaching state-of-the-art performance among diffusion language models (DLMs).
 
----
-
 ## Background & Motivation
 
 **Rise of Diffusion Language Models**: DLMs such as MDLM, SEDD, and LLADA generate text through iterative denoising, inherently supporting bidirectional dependency modeling. Unlike autoregressive models (ARMs), DLMs can simultaneously attend to full context, offering theoretically stronger expressive capacity.
@@ -42,8 +40,6 @@ By introducing convolutional decoding normalization (replacing hard semi-autoreg
 **Lack of Systematic Analysis**: Prior work lacks a mathematical analysis of the step-quality trade-off in DLMs and does not distinguish between *window mismatch* and *content degeneration* as two independent problems.
 
 **Mechanism**: Two orthogonal solutions are proposed—convolutional decoding normalization addresses window mismatch through continuous contraction rather than hard chunking; R2FT eliminates degenerate tokens via DPO-style post-training. Their combination achieves 512-step quality at 128 steps.
-
----
 
 ## Method
 

@@ -118,7 +118,7 @@ Collect 3,918 naturally occurring polls from Reddit/Weibo → filter across 23 t
 **Area**: NLP Understanding / Opinion Analysis
 **Keywords**: Social media public opinion, bilingual polling, LLM evaluation
 
-## TL;DR
+## Additional Summary
 MindVote is a bilingual benchmark (3,918 naturally occurring Reddit/Weibo polls × 23 topics) for evaluating the opinion prediction capabilities of 15 LLMs. A key finding is that survey-specialized fine-tuned models underperform general-purpose models (the "specialization trap").
 
 ## Method
@@ -130,11 +130,6 @@ MindVote is a bilingual benchmark (3,918 naturally occurring Reddit/Weibo polls 
 
 ## Highlights & Insights
 - **Specialization Trap**: Survey fine-tuned models < general-purpose models — a counterintuitive and important finding.
-
-## Rating
-- Novelty: ⭐⭐⭐⭐ First benchmark grounded in real social media polls.
-- Experimental Thoroughness: ⭐⭐⭐⭐ 15 models, bilingual.
-- Value: ⭐⭐⭐⭐ Practical value for social media analysis.
 
 <!-- RELATED:START -->
 

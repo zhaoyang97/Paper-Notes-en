@@ -136,8 +136,6 @@ Robustness is defined as $(P_{\text{UNDO}} - P_{\text{Unlearn Only}}) / (P_{\tex
 
 ## Highlights & Insights
 
-## Rating
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

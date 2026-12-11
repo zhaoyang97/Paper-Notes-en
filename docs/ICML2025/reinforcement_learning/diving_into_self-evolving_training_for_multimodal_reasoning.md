@@ -190,12 +190,6 @@ Integrating all best practices yields M-STaR (Multimodal Self-evolving Training 
 - Writing Quality: ⭐⭐⭐⭐⭐ — Well-structured, tightly logical, with natural flow from analyses to proposed solutions.
 - Value: ⭐⭐⭐⭐ — Provides a systematic guide for multimodal self-evolving training, although some findings might evolve with PRM progress.
 
-## Rating
-- Novelty: TBD
-- Experimental Thoroughness: TBD
-- Writing Quality: TBD
-- Value: TBD
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

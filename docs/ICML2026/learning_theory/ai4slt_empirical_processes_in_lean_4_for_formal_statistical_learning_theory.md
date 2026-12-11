@@ -134,17 +134,6 @@ As a formalization project, results are measured by verified theorems and engine
 
 ## Related Papers
 
-- [\[ICML 2026\] Performative Learning Theory](performative_learning_theory.md)
-- [\[ICLR 2026\] A Statistical Theory of Overfitting for Imbalanced Classification](../../ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification.md)
-- [\[ICLR 2026\] Learning Admissible Heuristics for A*: Theory and Practice](../../ICLR2026/learning_theory/learning_admissible_heuristics_for_a_theory_and_practice.md)
-- [\[ICML 2026\] Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation](catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta.md)
-- [\[ICLR 2026\] Learning Correlated Reward Models: Statistical Barriers and Opportunities](../../ICLR2026/learning_theory/learning_correlated_reward_models_statistical_barriers_and_opportunities.md)
-
-</div>
-
-<!-- RELATED:END -->
-## Related Papers
-
 - [\[ICLR 2026\] A Statistical Theory of Overfitting for Imbalanced Classification](../../ICLR2026/learning_theory/a_statistical_theory_of_overfitting_for_imbalanced_classification.md)
 - [\[ICML 2026\] Performative Learning Theory](performative_learning_theory.md)
 - [\[ICML 2026\] Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation](catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta.md)

@@ -28,8 +28,6 @@ content_hash: a651db78fba77b94
 
 This work proposes OKGQA, an open-ended knowledge graph question answering benchmark, and its perturbed variant OKGQA-P. Through a unified graph-guided retrieval-generation framework, it systematically demonstrates that KG augmentation effectively reduces LLM hallucination rates (boosting FActScore by ~20 percentage points), with subgraph retrieval achieving optimal performance across all query types and exhibiting robustness to KG noise.
 
----
-
 ## Background & Motivation
 
 **Severe LLM hallucination issues**: Contemporary LLMs are prone to generating plausible-sounding but factually incorrect outputs (hallucinations), which is particularly detrimental in high-risk areas like healthcare and scientific research.
@@ -43,8 +41,6 @@ This work proposes OKGQA, an open-ended knowledge graph question answering bench
 **Practical challenges in KG quality**: Real-world KGs frequently contain noise, such as labeling errors and missing relations. It is essential to evaluate model robustness when KGs are noisy.
 
 **Lack of systematic comparison in method designs**: There is a lack of systematic comparative analysis on the differences in hallucination mitigation effects under various KG retrieval granularities (triplets vs. paths vs. subgraphs).
-
----
 
 ## Method
 

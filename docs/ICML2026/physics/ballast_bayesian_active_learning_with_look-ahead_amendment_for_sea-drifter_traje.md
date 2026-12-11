@@ -136,17 +136,6 @@ Comparison of six strategies: Uniform Random (UNIF), Sobol Sequence (SOBOL), Dis
 - Writing Quality: ⭐⭐⭐⭐⭐ — Clear motivation, rigorous theory and algorithm development, intuitive visualizations.
 - Value: ⭐⭐⭐⭐ — Direct application value for actual ocean science deployments; generalizable to other Lagrangian scenarios.
 
-## Related Papers
-
-- [\[ICML 2026\] A Call to Lagrangian Action: Learning Population Mechanics from Temporal Snapshots](a_call_to_lagrangian_action_learning_population_mechanics_from_temporal_snapshot.md)
-- [\[ICML 2026\] ANTIC: Adaptive Neural Temporal In-situ Compressor](antic_adaptive_neural_temporal_in-situ_compressor.md)
-- [\[ICML 2026\] Distribution Transformers: Fast Approximate Bayesian Inference With On-The-Fly Prior Adaptation](distribution_transformers_fast_approximate_bayesian_inference_with_on-the-fly_pr.md)
-- [\[CVPR 2025\] Accurate Differential Operators for Hybrid Neural Fields](../../CVPR2025/physics/accurate_differential_operators_for_hybrid_neural_fields.md)
-- [\[ICLR 2026\] Bayesian Parameter Shift Rules in Variational Quantum Eigensolvers](../../ICLR2026/physics/bayesian_parameter_shift_rules_in_variational_quantum_eigensolvers.md)
-
-</div>
-
-<!-- RELATED:END -->
 
 <!-- RELATED:START -->
 

@@ -170,7 +170,6 @@ Ablation of individual modules (inferred from paper analysis):
 - **Practicality**: ⭐⭐⭐⭐ — Directly integrable with existing GFMs; code is publicly available.
 - **Overall**: ⭐⭐⭐⭐
 
-## Background & Motivation
 
 ## Core Problem
 
@@ -185,8 +184,6 @@ Ablation of individual modules (inferred from paper analysis):
 ## Related Work & Insights
 
 ## Inspiration & Connections
-
-## Rating
 
 <!-- RELATED:START -->
 

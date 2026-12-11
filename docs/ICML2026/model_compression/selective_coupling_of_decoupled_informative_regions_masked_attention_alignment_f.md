@@ -141,12 +141,6 @@ Full-precision (FP) baselines: ViT-T 72.01 / ViT-B 84.53 / DeiT-T 72.21 / DeiT-S
 - Writing Quality: ⭐⭐⭐⭐ Clear motivation and notation; IB derivations are well-structured.
 - Value: ⭐⭐⭐⭐⭐ Establishes a new SOTA for 3-bit ViT DFQ, with direct implications for privacy-sensitive edge deployment.
 
-## Rating
-- Novelty: To be rated
-- Experimental Thoroughness: To be rated
-- Writing Quality: To be rated
-- Value: To be rated
-
 <!-- RELATED:START -->
 
 <div class="related-papers" markdown="1">

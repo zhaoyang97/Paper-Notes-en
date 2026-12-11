@@ -34,14 +34,14 @@ Multimodal Diffusion Transformers (MM-DiT) concatenate text and visual tokens in
 
 ### Two Core Problems
 
-#### Problem 1: Suppression of Cross-Modal Attention
+### Problem 1: Suppression of Cross-Modal Attention
 In the unified softmax of MM-DiT, the number of visual tokens greatly exceeds that of text tokens (e.g., $N_{vis}/N_{txt} = 4096/512 = 8$ when FLUX generates 1024×1024 images), causing the attention probability from visual tokens to text tokens to be severely suppressed:
 
 $$P_{\text{vis-txt}}^{(i,j)} = \frac{e^{s_{ij}^{vt}/\tau}}{\sum_{k=1}^{N_{txt}} e^{s_{ik}^{vt}/\tau} + \sum_{k=1}^{N_{vis}} e^{s_{ik}^{vv}/\tau}} \approx \frac{e^{s_{ij}^{vt}/\tau}}{\sum_{k=1}^{N_{vis}} e^{s_{ik}^{vv}/\tau}}$$
 
 The denominator is dominated by the large number of visual-visual interaction terms, effectively drowning out the text guidance signal. This stands in sharp contrast to conventional cross-attention, where the denominator contains only text tokens.
 
-#### Problem 2: Timestep-Insensitive QK Weights
+### Problem 2: Timestep-Insensitive QK Weights
 During early denoising steps (large $t$), strong text guidance is needed to establish the global layout; in later steps (small $t$), the focus shifts to visual details. However, the projection matrices $W^Q$ and $W^K$ in MM-DiT are shared across all timesteps and cannot dynamically adjust cross-modal attention strength according to the denoising stage — the initial steps do not assign relatively greater weight to $s_{ik}^{vt}$ over $s_{ik}^{vv}$.
 
 ### Key Observation

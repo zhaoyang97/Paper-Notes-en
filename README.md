@@ -22,17 +22,11 @@
 - **Website**: [https://en.papernotes.org/](https://en.papernotes.org/) (Featured conferences: [CVPR 2026](https://en.papernotes.org/CVPR2026/) · [NeurIPS 2026](https://en.papernotes.org/NeurIPS2026/) · [ICLR 2026](https://en.papernotes.org/ICLR2026/))
 - **Cross-Venue Top 100 by Topic**: [https://en.papernotes.org/topics/](https://en.papernotes.org/topics/) (Featured: [LLM](https://en.papernotes.org/topics/llm/) · [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/) · [Visual Perception](https://en.papernotes.org/topics/vision_perception/) · [Autonomous Driving](https://en.papernotes.org/topics/autonomous_driving/))
 
-<p align="center">
-  <a href="https://en.papernotes.org/">
-    <img src="docs/assets/site-preview.png" alt="en.papernotes.org preview" width="560">
-  </a>
-</p>
-
 **Sample Notes**:
-- [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
-- [LLMs Get Lost In Multi-Turn Conversation](https://en.papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)
-- [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)
-- [PRISM: Self-Pruning Intrinsic Selection Method for Training-Free Multimodal Data Selection](https://en.papernotes.org/ACL2026/multimodal_vlm/prism_self-pruning_intrinsic_selection_method_for_training-free_multimodal_data_/)
+- **[NeurIPS 2026 Best Paper]** [Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models](https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)
+- **[NeurIPS 2026 Best Paper]** [Geometry-Aware Similarity Metrics for Neural Representations on Riemannian and Statistical Manifolds](https://en.papernotes.org/NeurIPS2026/interpretability/geometry-aware_similarity_metrics_for_neural_representations_on_riemannian_and_s/)
+- **[ICLR 2026 Outstanding Paper]** [LLMs Get Lost In Multi-Turn Conversation](https://en.papernotes.org/ICLR2026/llm_evaluation/llms_get_lost_in_multi-turn_conversation/)
+- **[CVPR 2026 Best Paper]** [Efficiently Reconstructing Dynamic Scenes One D4RT at a Time](https://en.papernotes.org/CVPR2026/3d_reconstruction/efficiently_reconstructing_dynamic_scenes_one_d4rt_at_a_time/)
 
 ## 💬 Feedback
 We welcome feedback on the website and its content. If you would like us to add notes on your paper, remove or revise existing notes on your paper, or share any other comments or suggestions, please contact us in either of the following ways:

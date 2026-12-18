@@ -15,15 +15,15 @@ tags:
   - Cascaded Reinforcement Learning
   - General-Purpose Reasoning
   - Test-Time Scaling
-date: 2026-10-26
-content_hash: ce4673a45b6172e1
+date: 2026-12-19
+content_hash: 3583992619eb5837
 ---
 
 # Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.13607](https://arxiv.org/abs/2512.13607)  
-**Code**: [https://github.com/nvidia/nemotron-cascade](https://github.com/nvidia/nemotron-cascade)  
+**Code**: [https://huggingface.co/collections/nvidia/nemotron-cascade](https://huggingface.co/collections/nvidia/nemotron-cascade)  
 **Area**: LLM Reasoning  
 **Keywords**: Cascaded Reinforcement Learning, General-Purpose Reasoning Models, Thinking Mode Switching, Software Engineering Repair, Competitive Programming
 
@@ -35,7 +35,7 @@ Building general-purpose large language models with deep reasoning capabilities 
 
 Simultaneously, the research landscape remains fractured between dedicated thinking models that generate extensive chain-of-thought tokens (e.g., OpenAI o1/o3, DeepSeek-R1) and non-thinking instruct models designed for concise, latency-sensitive outputs. When researchers attempt to build unified reasoning models capable of serving both modes within a single set of weights, smaller models (such as 7B-14B scales) routinely suffer from severe performance gaps in thinking mode compared to dedicated reasoning counterparts. This tension between general multi-turn conversational utility and frontier reasoning depth has frequently forced teams to revert to distributing separate specialized checkpoints or employing external routing heuristics.
 
-To address these core tensions, this work explores an alternative post-training paradigm: cross-domain reinforcement learning does not require simultaneous blending of all prompt distributions. The paper compares checkpoints across stages to test whether earlier skills persist and help later tasks. Some metrics improve through transfer, while others decline. **Core idea: train unified and dedicated reasoning models through sequential domain-wise Cascaded Reinforcement Learning (Cascade RL), using a reward and response budget suited to each domain.**
+To address these core tensions, this work explores an alternative post-training paradigm: cross-domain reinforcement learning does not require simultaneous blending of all prompt distributions. The paper compares checkpoints across stages to test whether earlier skills persist and help later tasks. Some metrics improve through transfer, while others decline. **Core idea: train unified and dedicated reasoning models through sequential domain-wise Cascaded Reinforcement Learning (Cascade RL—spanning RLHF, IF-RL, Math RL, Code RL, and SWE RL), assigning each domain a suited reward and response budget while using paired dual-mode SFT and half-half RLHF batches to support both thinking and non-thinking modes within one set of weights.**
 
 ## Method
 
@@ -135,13 +135,13 @@ The table collects the unified 8B checkpoints from Tables 2 and 4–8. IFEval us
 
 ## Related Work & Insights
 - **vs DeepSeek-R1 / Qwen3**: These approaches mix prompts from different domains during reasoning RL. Cascade RL optimizes the domains in sequence, allowing different budgets and verifiers. The reported baselines do not isolate performance or efficiency differences caused by training order.
-- **vs AceReason-Nemotron / DeepScaleR**: Prior open RLVR efforts focus almost exclusively on mathematical olympiad problems or standalone algorithmic code; Nemotron-Cascade establishes an end-to-end recipe integrating conversational alignment, instruction constraints, competition coding, and real-world software repair.
+- **vs AceReason-Nemotron / DeepScaleR**: Prior open RLVR efforts focus primarily on math and algorithmic coding; Nemotron-Cascade extends this line of work into a unified open post-training recipe covering preference alignment, instruction constraints, math, competitive coding, and software repair.
 
 ## Rating
-- Novelty: ⭐⭐⭐⭐⭐ Establishes sequential cascaded RL as a viable, highly efficient paradigm for general-purpose reasoning models, disproving the assumption that joint multi-task RL is strictly required.
-- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Full ablations across all five RL stages, extensive comparisons against proprietary models, and rigorous validation on IOI 2025 and SWE-bench.
-- Writing Quality: ⭐⭐⭐⭐⭐ Highly transparent, detailed recipes, providing complete training dynamics and algorithmic insights.
-- Value: ⭐⭐⭐⭐⭐ Provides an open, reproducible roadmap for developing unified instruct/thinking reasoning LLMs.
+- Novelty: ⭐⭐⭐⭐⭐ Scales sequential cascaded RL from math/code across preference alignment, instruction following, math, competitive coding, and software engineering, demonstrating a viable domain-wise post-training paradigm for general-purpose reasoning models (though without a compute-matched mixed-domain baseline).
+- Experimental Thoroughness: ⭐⭐⭐⭐⭐ Covers 8B and 14B models with stage-by-stage checkpoint comparisons across all five RL stages, targeted RLHF/code/SWE ablations, and broad evaluation including SWE-bench Verified and IOI 2025.
+- Writing Quality: ⭐⭐⭐⭐⭐ Well-structured and transparent, detailing training recipes, hyperparameters, data curation, and empirical analyses.
+- Value: ⭐⭐⭐⭐⭐ Releases model weights, training data, and full post-training recipes, offering a reproducible reference for building unified and dedicated thinking general-purpose reasoning models.
 
 <!-- RELATED:START -->
 

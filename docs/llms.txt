@@ -1,0 +1,60 @@
+# AI Paper Notes (English Edition)
+
+> 25,601 structured English edition notes on top AI conference papers across 15 venues and 48 research areas. Each note covers a TL;DR, motivation, method details, key experiments, highlights, and limitations.
+
+Notes are organized by conference and research area, with cross-conference Top 100 topic reading lists ranked by honors, citations, and recency. For programmatic or agent search across the corpus, prefer the local MCP server below.
+
+## Core Navigation
+
+- [Home](https://en.papernotes.org/): Conference overview and area directory
+- [Site Search](https://en.papernotes.org/search/): Full-text client-side search across all notes
+- [Top 100 Topics](https://en.papernotes.org/topics/): Cross-conference Top 100 reading lists by research area
+- [AI Glossary](https://en.papernotes.org/glossary/): Concise explanations of core AI/ML terms
+- [About](https://en.papernotes.org/about/): Editorial workflow and scope
+
+## Conferences
+
+- [ICLR2027](https://en.papernotes.org/ICLR2027/): 665 paper notes across 43 areas
+- [AAAI2027](https://en.papernotes.org/AAAI2027/): 271 paper notes across 43 areas
+- [NeurIPS2026](https://en.papernotes.org/NeurIPS2026/): 944 paper notes across 46 areas
+- [EMNLP2026](https://en.papernotes.org/EMNLP2026/): 255 paper notes across 23 areas
+- [CVPR2026](https://en.papernotes.org/CVPR2026/): 4,064 paper notes across 42 areas
+- [ICLR2026](https://en.papernotes.org/ICLR2026/): 5,322 paper notes across 48 areas
+- [ACL2026](https://en.papernotes.org/ACL2026/): 1,409 paper notes across 32 areas
+- [ICML2026](https://en.papernotes.org/ICML2026/): 1,845 paper notes across 47 areas
+- [AAAI2026](https://en.papernotes.org/AAAI2026/): 1,380 paper notes across 48 areas
+- [NeurIPS2025](https://en.papernotes.org/NeurIPS2025/): 2,530 paper notes across 48 areas
+- [ICCV2025](https://en.papernotes.org/ICCV2025/): 1,315 paper notes across 44 areas
+- [ICML2025](https://en.papernotes.org/ICML2025/): 1,060 paper notes across 46 areas
+- [ACL2025](https://en.papernotes.org/ACL2025/): 1,853 paper notes across 40 areas
+- [CVPR2025](https://en.papernotes.org/CVPR2025/): 1,819 paper notes across 45 areas
+- [ECCV2024](https://en.papernotes.org/ECCV2024/): 869 paper notes across 42 areas
+
+## Featured Top 100 Topics
+
+- [LLM Reasoning](https://en.papernotes.org/topics/llm_reasoning/)
+- [LLM Agent](https://en.papernotes.org/topics/llm_agent/)
+- [Multimodal VLM](https://en.papernotes.org/topics/multimodal_vlm/)
+- [LLM Efficiency](https://en.papernotes.org/topics/llm_efficiency/)
+- [LLM Safety](https://en.papernotes.org/topics/llm_safety/)
+- [LLM Alignment](https://en.papernotes.org/topics/llm_alignment/)
+- [Image Generation](https://en.papernotes.org/topics/image_generation/)
+- [Video Generation](https://en.papernotes.org/topics/video_generation/)
+- [3D Reconstruction](https://en.papernotes.org/topics/3d_reconstruction/)
+- [Robotics & Embodied AI](https://en.papernotes.org/topics/robotics/)
+
+## Agent & MCP Integration
+
+- [Paper Notes MCP](https://github.com/zhaoyang97/paper-notes-mcp): Local offline MCP server (`search_notes`, `get_note`, `find_similar`) for Claude Code, Codex, Cursor, and Copilot
+- [Papers With Notes](https://github.com/zhaoyang97/papers-with-notes): Accepted paper lists with arXiv, code, and bilingual note links
+
+## Sibling Sites
+
+- [Portal](https://home.papernotes.org/en/): Project directory and changelog
+- [Chinese Edition](https://papernotes.org/): Chinese paper notes site
+- [Awesome AI Papers](https://awesome.papernotes.org/en/): 130+ in-depth landmark AI paper biographies
+
+## Optional
+
+- [Focus Sitemap](https://en.papernotes.org/sitemap-focus.xml): Priority index pages and curated focus papers
+- [Full Sitemap](https://en.papernotes.org/sitemap.xml): Complete list of all site URLs

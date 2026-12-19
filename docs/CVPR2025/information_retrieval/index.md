@@ -13,30 +13,30 @@ tags:
   - "Alignment/RLHF"
   - "Domain Adaptation"
 item_list:
-  - u: "advancing_myopia_to_holism_fully_contrastive_language-image_pre-training/"
-    t: "Advancing Myopia To Holism: Fully Contrastive Language-Image Pre-training"
+  - u: "retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/"
+    t: "Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis"
+  - u: "goal_global-local_object_alignment_learning/"
+    t: "GOAL: Global-Local Object Alignment Learning"
   - u: "chathuman_chatting_about_3d_humans_with_tools/"
     t: "ChatHuman: Chatting about 3D Humans with Tools"
+  - u: "vdocrag_retrieval-augmented_generation_over_visually-rich_documents/"
+    t: "VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents"
+  - u: "few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/"
+    t: "Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning"
+  - u: "advancing_myopia_to_holism_fully_contrastive_language-image_pre-training/"
+    t: "Advancing Myopia To Holism: Fully Contrastive Language-Image Pre-training"
   - u: "cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/"
     t: "COBRA: COmBinatorial Retrieval Augmentation for Few-Shot Adaptation"
   - u: "ezsr_event-based_zero-shot_recognition/"
     t: "EZSR: Event-based Zero-Shot Recognition"
-  - u: "few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning/"
-    t: "Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning"
-  - u: "goal_global-local_object_alignment_learning/"
-    t: "GOAL: Global-Local Object Alignment Learning"
   - u: "lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table/"
     t: "LotusFilter: Fast Diverse Nearest Neighbor Search via a Learned Cutoff Table"
   - u: "preserving_clusters_in_prompt_learning_for_unsupervised_domain_adaptation/"
     t: "Preserving Clusters in Prompt Learning for Unsupervised Domain Adaptation"
   - u: "range_retrieval_augmented_neural_fields_for_multi-resolution_geo-embeddings/"
     t: "RANGE: Retrieval Augmented Neural Fields for Multi-Resolution Geo-Embeddings"
-  - u: "retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis/"
-    t: "Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis"
   - u: "towards_smart_point-and-shoot_photography/"
     t: "Towards Smart Point-and-Shoot Photography"
-  - u: "vdocrag_retrieval-augmented_generation_over_visually-rich_documents/"
-    t: "VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents"
 item_total: 12
 ---
 
@@ -49,13 +49,29 @@ item_total: 12
 
 🔥 **Top topics:** RAG ×4 · Few-/Zero-Shot Learning ×3
 
-**[Advancing Myopia To Holism: Fully Contrastive Language-Image Pre-training](advancing_myopia_to_holism_fully_contrastive_language-image_pre-training.md)**
+**[Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis](retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis.md)**
 
-:   Upgrades CLIP from the traditional one-to-one (image, text) contrastive learning paradigm to a multi-to-multi (multi-image-embeddings, multi-texts) contrastive learning paradigm. By utilizing VLMs to generate multi-perspective, multi-level descriptions and a multi-branch visual encoder to output diverse visual embeddings, it achieves more comprehensive vision-language alignment, substantially outperforming baselines in retrieval, classification, and dense prediction tasks.
+:   RAG-Gesture proposes a gesture synthesis framework based on Retrieval-Augmented Generation (RAG). It leverages explicit linguistic knowledge to retrieve semantically relevant exemplar motions from a gesture database, and injects them into the diffusion model's generation process at inference time through DDIM inversion and retrieval guidance, producing semantically rich and natural co-speech gestures without training.
+
+**[GOAL: Global-Local Object Alignment Learning](goal_global-local_object_alignment_learning.md)**
+
+:   Proposes the GOAL method, which enhances CLIP's understanding of long text descriptions through two modules: Local Image-Sentence Matching (LISM) and Token Similarity-based Learning (TSL). By introducing local semantic alignment on top of global alignment, it significantly improves image-text retrieval performance.
 
 **[ChatHuman: Chatting about 3D Humans with Tools](chathuman_chatting_about_3d_humans_with_tools.md)**
 
 :   ChatHuman is proposed, an LLM-based language-driven system that manages new tools by automatically selecting and integrating specialized 3D human analysis tools (3D pose estimation, shape recovery, contact detection, human-object interaction analysis, emotion recognition, etc.), utilizing academic papers as tool manuals along with RAG (Retrieval-Augmented Generation) to create in-context examples. It outperforms existing LLM models in tool selection accuracy and overall performance on 3D human-related tasks.
+
+**[VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents](vdocrag_retrieval-augmented_generation_over_visually-rich_documents.md)**
+
+:   Proposes the first RAG framework that directly takes document images (rather than parsed text) as input, utilizing an LVLM as a dual-encoder retriever plus two self-supervised pre-training tasks (contrastive + generative) to achieve document image retrieval, outperforming text RAG by 24 points on ChartQA.
+
+**[Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning](few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning.md)**
+
+:   This paper extends Retrieval-Augmented Learning (RAL) to Few-Shot Recognition (FSR) for the first time, exposing two main challenges of retrieved data: distribution imbalance and domain gap. It proposes a two-stage method, SWAT (finetuning the vision encoder on mixed data first, then retraining the classifier on few-shot labeled data), outperforming all prior methods by $>6\%$ across 9 benchmarks.
+
+**[Advancing Myopia To Holism: Fully Contrastive Language-Image Pre-training](advancing_myopia_to_holism_fully_contrastive_language-image_pre-training.md)**
+
+:   Upgrades CLIP from the traditional one-to-one (image, text) contrastive learning paradigm to a multi-to-multi (multi-image-embeddings, multi-texts) contrastive learning paradigm. By utilizing VLMs to generate multi-perspective, multi-level descriptions and a multi-branch visual encoder to output diverse visual embeddings, it achieves more comprehensive vision-language alignment, substantially outperforming baselines in retrieval, classification, and dense prediction tasks.
 
 **[COBRA: COmBinatorial Retrieval Augmentation for Few-Shot Adaptation](cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation.md)**
 
@@ -64,14 +80,6 @@ item_total: 12
 **[EZSR: Event-based Zero-Shot Recognition](ezsr_event-based_zero-shot_recognition.md)**
 
 :   This paper proposes the EZSR framework for zero-shot object recognition in event camera data. By utilizing a scalar-wise modulation strategy, it addresses the semantic misalignment between event embeddings and CLIP text embeddings. It overcomes training data scarcity through large-scale event data synthesis from static RGB images, achieving a 47.84% zero-shot accuracy on N-ImageNet with a ViT-B/16 backbone.
-
-**[Few-Shot Recognition via Stage-Wise Retrieval-Augmented Finetuning](few-shot_recognition_via_stage-wise_retrieval-augmented_finetuning.md)**
-
-:   This paper extends Retrieval-Augmented Learning (RAL) to Few-Shot Recognition (FSR) for the first time, exposing two main challenges of retrieved data: distribution imbalance and domain gap. It proposes a two-stage method, SWAT (finetuning the vision encoder on mixed data first, then retraining the classifier on few-shot labeled data), outperforming all prior methods by $>6\%$ across 9 benchmarks.
-
-**[GOAL: Global-Local Object Alignment Learning](goal_global-local_object_alignment_learning.md)**
-
-:   Proposes the GOAL method, which enhances CLIP's understanding of long text descriptions through two modules: Local Image-Sentence Matching (LISM) and Token Similarity-based Learning (TSL). By introducing local semantic alignment on top of global alignment, it significantly improves image-text retrieval performance.
 
 **[LotusFilter: Fast Diverse Nearest Neighbor Search via a Learned Cutoff Table](lotusfilter_fast_diverse_nearest_neighbor_search_via_a_learned_cutoff_table.md)**
 
@@ -85,14 +93,6 @@ item_total: 12
 
 :   RANGE is proposed, which approximates and injects high-resolution visual information into location embeddings via a retrieval-augmented strategy. This addresses the issues of contrastive learning (e.g., SatCLIP) discarding modality-specific information, achieving up to a 13.1% performance gain on classification tasks and a 0.145 increase in $R^2$ on regression tasks.
 
-**[Retrieving Semantics from the Deep: an RAG Solution for Gesture Synthesis](retrieving_semantics_from_the_deep_an_rag_solution_for_gesture_synthesis.md)**
-
-:   RAG-Gesture proposes a gesture synthesis framework based on Retrieval-Augmented Generation (RAG). It leverages explicit linguistic knowledge to retrieve semantically relevant exemplar motions from a gesture database, and injects them into the diffusion model's generation process at inference time through DDIM inversion and retrieval guidance, producing semantically rich and natural co-speech gestures without training.
-
 **[Towards Smart Point-and-Shoot Photography](towards_smart_point-and-shoot_photography.md)**
 
 :   A smart "point-and-shoot" photography system is proposed: a CLIP-text-embedding-based composition quality assessor (CCQA) first evaluates the current composition quality, then a Mixture of Experts (MoE) camera pose adjustment model (CPAM) predicts yaw/pitch adjustment angles. On the PCARD dataset (320K images generated from 4K panoramas), it achieves a 79.3% AUC for adjustment suggestions and a 0.613 IoU for adjustment accuracy.
-
-**[VDocRAG: Retrieval-Augmented Generation over Visually-Rich Documents](vdocrag_retrieval-augmented_generation_over_visually-rich_documents.md)**
-
-:   Proposes the first RAG framework that directly takes document images (rather than parsed text) as input, utilizing an LVLM as a dual-encoder retriever plus two self-supervised pre-training tasks (contrastive + generative) to achieve document image retrieval, outperforming text RAG by 24 points on ChartQA.

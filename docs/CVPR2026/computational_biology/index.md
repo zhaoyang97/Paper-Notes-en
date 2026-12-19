@@ -2,16 +2,38 @@
 title: >-
   CVPR2026 Computational Biology Papers · 21 Notes
 description: >-
-  21 CVPR2026 papers in the Computational Biology area, covering Biomolecules, Medical Imaging, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  21 CVPR2026 papers in the Computational Biology area, covering Biomolecules, Multimodal/VLM, Medical Imaging and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2026"
   - "Computational Biology"
   - "AI paper notes"
   - "paper summaries"
   - "Biomolecules"
-  - "Medical Imaging"
   - "Multimodal/VLM"
+  - "Medical Imaging"
 item_list:
+  - u: "care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/"
+    t: "CARE: A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis"
+  - u: "from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/"
+    t: "From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images"
+  - u: "trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/"
+    t: "TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis"
+  - u: "hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/"
+    t: "HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction"
+  - u: "stronger_normalization-free_transformers/"
+    t: "Stronger Normalization-Free Transformers"
+  - u: "hyperbolic_busemann_neural_networks/"
+    t: "Hyperbolic Busemann Neural Networks"
+  - u: "multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/"
+    t: "Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation"
+  - u: "cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/"
+    t: "CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks"
+  - u: "cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/"
+    t: "Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images"
+  - u: "cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/"
+    t: "Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference"
+  - u: "feast_fully_connected_expressive_attention_for_spatial_transcriptomics/"
+    t: "FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics"
   - u: "adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/"
     t: "HINGE: Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images"
   - u: "advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/"
@@ -20,40 +42,18 @@ item_list:
     t: "BiGMINT: Biologically-guided Hierarchical Multimodal Integration for Modeling Multiple Compound Activities in Drug Discovery"
   - u: "bulk_rna-seq_guided_multi-modal_detection_of_anomalous_regions_in_human_cancer_v/"
     t: "Bulk RNA-seq Guided Multi-modal Detection of Anomalous Regions in Human Cancer via Spatial Transcriptomics"
-  - u: "care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/"
-    t: "CARE: A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis"
-  - u: "cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_/"
-    t: "Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images"
-  - u: "cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/"
-    t: "Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference"
-  - u: "cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp/"
-    t: "CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks"
-  - u: "cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/"
-    t: "CryoKRAQEN: Kernel-Regularized Annealing for Quantized Embedding Networks in Cryo-EM Heterogeneous Reconstruction"
   - u: "cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and/"
     t: "cryoSENSE: Compressive Sensing Enables High-throughput Microscopy with Sparse and Generative Priors on the Protein Cryo-EM Image Manifold"
+  - u: "cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo/"
+    t: "CryoKRAQEN: Kernel-Regularized Annealing for Quantized Embedding Networks in Cryo-EM Heterogeneous Reconstruction"
   - u: "deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle/"
     t: "Deciphering Genotype-Phenotype Mechanisms from High-Content Profiling via Knowledge-Guided Multi-modal Graph Learning"
-  - u: "feast_fully_connected_expressive_attention_for_spatial_transcriptomics/"
-    t: "FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics"
-  - u: "from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima/"
-    t: "From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images"
-  - u: "hyperbolic_busemann_neural_networks/"
-    t: "Hyperbolic Busemann Neural Networks"
-  - u: "hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction/"
-    t: "HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction"
   - u: "mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_/"
     t: "MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation"
   - u: "multi-view_hierarchical_alignment_learning_for_spatial_transcriptomics/"
     t: "Multi-View Hierarchical Alignment Learning for Spatial Transcriptomics"
-  - u: "multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/"
-    t: "Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation"
   - u: "predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/"
     t: "Predicting Spatial Transcriptomics from Histology Images via High-Order Multi-Cell Interaction Modeling"
-  - u: "stronger_normalization-free_transformers/"
-    t: "Stronger Normalization-Free Transformers"
-  - u: "trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel/"
-    t: "TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis"
 item_total: 21
 ---
 
@@ -64,7 +64,51 @@ item_total: 21
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (156)](../../ICLR2026/computational_biology/index.md) · [💬 ACL2026 (5)](../../ACL2026/computational_biology/index.md) · [🧪 ICML2026 (52)](../../ICML2026/computational_biology/index.md) · [🤖 AAAI2026 (20)](../../AAAI2026/computational_biology/index.md) · [🧠 NeurIPS2025 (76)](../../NeurIPS2025/computational_biology/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/computational_biology/index.md)
 
-🔥 **Top topics:** Biomolecules ×6 · Medical Imaging ×2 · Multimodal/VLM ×2
+🔥 **Top topics:** Biomolecules ×6 · Multimodal/VLM ×2 · Medical Imaging ×2
+
+**[CARE: A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis](care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole.md)**
+
+:   CARE is proposed as a pathology slide-level foundation model that partitions WSIs into morphologically relevant irregular regions via an Adaptive Region Generator (ARG)—analogous to word-level tokens in NLP. By combining cross-modal alignment with RNA/protein expression profiles in a two-stage pre-training paradigm, CARE achieves optimal average performance across 33 downstream tasks while using only approximately 1/10 of the data required by mainstream models.
+
+**[From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images](from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima.md)**
+
+:   This paper reframes the task of "predicting spatial gene expression from pathology slides" from a spot-wise regression task to a dense prediction task. It proposes PixNet: first, a pathology foundation model extracts pyramid features; then, a U-Net-style decoder progressively generates a full-image dense gene expression map; finally, expression values for spots of any position or radius are obtained through circular region aggregation. This approach outperforms existing SOTA methods across multiple spatial scales (from 2µm single-cell level to 100µm).
+
+**[TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis](trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel.md)**
+
+:   TRIDENT proposes a cascade framework of "VAE encoding (drug + pre-perturbed RNA) $\rightarrow$ latent condition $z$ $\rightarrow$ Diffusion Transformer cellular morphology generation," explicitly modeling the causal chain of "RNA $\rightarrow$ morphology" for the first time. On the custom MorphoGene trimodal dataset, it reduces FID by 5–7 times compared to the SOTA, and generalizes to unseen compounds.
+
+**[HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction](hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction.md)**
+
+:   When predicting gene expression in Spatial Transcriptomics (ST) directly from H&E pathology images, existing methods typically perform only spot-level image-to-gene matching and ignore the inherent hierarchical structure of ST data. This paper proposes HyperST, which employs a multi-hierarchical representation extractor to capture both spot-level and niche-level image/gene features. These features are aligned in **hyperbolic space** using Hierarchical Contrastive Alignment (HCA) and Hierarchical Entailment Alignment (HEA). By injecting molecular semantics into image representations, HyperST achieves new SOTA performance across four tissue datasets.
+
+**[Stronger Normalization-Free Transformers](stronger_normalization-free_transformers.md)**
+
+:   Through a systematic analysis of four critical attributes (zero-centeredness, boundedness, center sensitivity, and monotonicity) required for pointwise functions to replace normalization layers, an exhaustive search identifies $\text{Derf}(x) = \text{erf}(\alpha x + s)$ as the optimal replacement. It consistently outperforms LayerNorm and DyT across multiple domains, including visual recognition, image generation, speech representation, and DNA sequence modeling, with performance gains primarily stemming from enhanced generalization rather than fitting capacity.
+
+**[Hyperbolic Busemann Neural Networks](hyperbolic_busemann_neural_networks.md)**
+
+:   This work utilizes Busemann functions to intrinsically lift Multinomial Logistic Regression (MLR) and Fully Connected (FC) layers into hyperbolic space. It introduces two unified components, BMLR and BFC, which are applicable to both the Poincaré ball and Lorentz models. These components outperform existing hyperbolic layers across four task categories: image classification, genomic sequences, node classification, and link prediction.
+
+**[Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation](multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_.md)**
+
+:   The authors propose **ERBA (Enzyme-Reaction Bridging Adapter)**, which reframes enzyme kinetic parameter prediction as a **staged multimodal conditional generation problem**. The model injects substrate information via MRCA to capture substrate recognition specificity, integrates active site 3D structures through G-MoE to capture conformational adaptation, and utilizes ESDA distribution alignment to maintain the biochemical semantic priors of the PLM.
+
+**[CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks](cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp.md)**
+
+:   Ours proposes CryoHype, a Cryo-EM reconstruction method based on a Transformer hypernetwork, which reduces parameter sharing by dynamically adjusting the weights of Implicit Neural Representations (INR), achieving simultaneous reconstruction of 1000 different protein structures from unlabeled Cryo-EM images for the first time.
+
+**[Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images](cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_.md)**
+
+:   Ours proposes CPNN, which leverages public single-cell RNA-seq data to construct cell-type prototypes. It models slide/patch-level gene expression as a weighted combination of these prototypes, achieving Prev. SOTA performance in gene expression estimation while providing interpretability.
+
+**[Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference](cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra.md)**
+
+:   SpaHGC is proposed, a multi-modal heterogeneous graph-based framework that integrates intra-target slice, cross-slice, and intra-reference slice subgraphs. Combined with masked graph contrastive learning and a cross-node dual attention mechanism, it predicts spatial gene expression from H&E pathology images, achieving a PCC improvement of 7.3%-27.1% across seven datasets.
+
+**[FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics](feast_fully_connected_expressive_attention_for_spatial_transcriptomics.md)**
+
+:   FEAST transforms the task of "predicting spatial gene expression from large H&E pathology images" from a GNN paradigm relying on predefined sparse graphs into a fully connected attention framework. It utilizes self-attention to naturally model pairwise interactions between all spots, supplemented by negative attention to express "inhibitory relationships" and off-grid sampling to complete information in grid gaps. It achieves SOTA on 7 out of 9 metrics across three public ST datasets.
 
 **[HINGE: Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images](adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g.md)**
 
@@ -82,49 +126,17 @@ item_total: 21
 
 :   BRGMAR utilizes a dynamic multi-relational graph to characterize spatial proximity and gene similarity between spots in spatial transcriptomics (ST). It transfers diagnostic information from patient-level bulk RNA-seq to ST through "gene module alignment" based on optimal transport. Combined with cross-attention fusion of pathological images, it significantly advances AUC/F1 scores for tumor anomalous region detection across BRCA, HCC, and ccRCC datasets.
 
-**[CARE: A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis](care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole.md)**
+**[cryoSENSE: Compressive Sensing Enables High-throughput Microscopy with Sparse and Generative Priors on the Protein Cryo-EM Image Manifold](cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and.md)**
 
-:   CARE is proposed as a pathology slide-level foundation model that partitions WSIs into morphologically relevant irregular regions via an Adaptive Region Generator (ARG)—analogous to word-level tokens in NLP. By combining cross-modal alignment with RNA/protein expression profiles in a two-stage pre-training paradigm, CARE achieves optimal average performance across 33 downstream tasks while using only approximately 1/10 of the data required by mainstream models.
-
-**[Cell-Type Prototype-Informed Neural Network for Gene Expression Estimation from Pathology Images](cell-type_prototype-informed_neural_network_for_gene_expression_estimation_from_.md)**
-
-:   Ours proposes CPNN, which leverages public single-cell RNA-seq data to construct cell-type prototypes. It models slide/patch-level gene expression as a weighted combination of these prototypes, achieving Prev. SOTA performance in gene expression estimation while providing interpretability.
-
-**[Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference](cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra.md)**
-
-:   SpaHGC is proposed, a multi-modal heterogeneous graph-based framework that integrates intra-target slice, cross-slice, and intra-reference slice subgraphs. Combined with masked graph contrastive learning and a cross-node dual attention mechanism, it predicts spatial gene expression from H&E pathology images, achieving a PCC improvement of 7.3%-27.1% across seven datasets.
-
-**[CryoHype: Reconstructing a Thousand Cryo-EM Structures with Transformer-Based Hypernetworks](cryohype_reconstructing_a_thousand_cryo-em_structures_with_transformer-based_hyp.md)**
-
-:   Ours proposes CryoHype, a Cryo-EM reconstruction method based on a Transformer hypernetwork, which reduces parameter sharing by dynamically adjusting the weights of Implicit Neural Representations (INR), achieving simultaneous reconstruction of 1000 different protein structures from unlabeled Cryo-EM images for the first time.
+:   Ours proposes cryoSENSE, the first computational framework for compressive imaging in cryo-EM. It demonstrates that protein cryo-EM images can be reconstructed with high fidelity from undersampled measurements using both sparse priors (DCT/Wavelet/TV) and generative priors (Diffusion Models), achieving up to 2.5× throughput gain while maintaining 3D reconstruction resolution.
 
 **[CryoKRAQEN: Kernel-Regularized Annealing for Quantized Embedding Networks in Cryo-EM Heterogeneous Reconstruction](cryokraqen_kernel-regularized_annealing_for_quantized_embedding_networks_in_cryo.md)**
 
 :   CryoKRAQEN utilizes an **encoder-free (decoder-only) tri-plane Fourier codebook** for cryo-EM heterogeneous reconstruction. By measuring the similarity between particle images and codebook prototypes using an Epanechnikov kernel, gradually tightening soft assignments to near-hard clustering via temperature annealing, and stabilizing the codebook with triplet regularization, the method accurately assigns noisy 2D projections to different 3D conformations/components without relying on encoders or Gaussian priors. It performs on par with SOTA on CryoBench and demonstrates significantly better performance on data with strong compositional heterogeneity.
 
-**[cryoSENSE: Compressive Sensing Enables High-throughput Microscopy with Sparse and Generative Priors on the Protein Cryo-EM Image Manifold](cryosense_compressive_sensing_enables_high-throughput_microscopy_with_sparse_and.md)**
-
-:   Ours proposes cryoSENSE, the first computational framework for compressive imaging in cryo-EM. It demonstrates that protein cryo-EM images can be reconstructed with high fidelity from undersampled measurements using both sparse priors (DCT/Wavelet/TV) and generative priors (Diffusion Models), achieving up to 2.5× throughput gain while maintaining 3D reconstruction resolution.
-
 **[Deciphering Genotype-Phenotype Mechanisms from High-Content Profiling via Knowledge-Guided Multi-modal Graph Learning](deciphering_genotype-phenotype_mechanisms_from_high-content_profiling_via_knowle.md)**
 
 :   KERNEL treats high-content cellular morphological imaging as "relational evidence" rather than node features. By using morphological similarity to dynamically augment "pseudo-edges" with learnable confidence on biological knowledge graphs, it performs Gene Regulatory Network (GRN) inference, Drug-Target Interaction (DTI) prediction, and disease subtype subnetwork discovery, achieving a Gain of up to 38.1% in AUPR for GRNs.
-
-**[FEAST: Fully Connected Expressive Attention for Spatial Transcriptomics](feast_fully_connected_expressive_attention_for_spatial_transcriptomics.md)**
-
-:   FEAST transforms the task of "predicting spatial gene expression from large H&E pathology images" from a GNN paradigm relying on predefined sparse graphs into a fully connected attention framework. It utilizes self-attention to naturally model pairwise interactions between all spots, supplemented by negative attention to express "inhibitory relationships" and off-grid sampling to complete information in grid gaps. It achieves SOTA on 7 out of 9 metrics across three public ST datasets.
-
-**[From Spots to Pixels: Dense Spatial Gene Expression Prediction from Histology Images](from_spots_to_pixels_dense_spatial_gene_expression_prediction_from_histology_ima.md)**
-
-:   This paper reframes the task of "predicting spatial gene expression from pathology slides" from a spot-wise regression task to a dense prediction task. It proposes PixNet: first, a pathology foundation model extracts pyramid features; then, a U-Net-style decoder progressively generates a full-image dense gene expression map; finally, expression values for spots of any position or radius are obtained through circular region aggregation. This approach outperforms existing SOTA methods across multiple spatial scales (from 2µm single-cell level to 100µm).
-
-**[Hyperbolic Busemann Neural Networks](hyperbolic_busemann_neural_networks.md)**
-
-:   This work utilizes Busemann functions to intrinsically lift Multinomial Logistic Regression (MLR) and Fully Connected (FC) layers into hyperbolic space. It introduces two unified components, BMLR and BFC, which are applicable to both the Poincaré ball and Lorentz models. These components outperform existing hyperbolic layers across four task categories: image classification, genomic sequences, node classification, and link prediction.
-
-**[HyperST: Hierarchical Hyperbolic Learning for Spatial Transcriptomics Prediction](hyperst_hierarchical_hyperbolic_learning_for_spatial_transcriptomics_prediction.md)**
-
-:   When predicting gene expression in Spatial Transcriptomics (ST) directly from H&E pathology images, existing methods typically perform only spot-level image-to-gene matching and ignore the inherent hierarchical structure of ST data. This paper proposes HyperST, which employs a multi-hierarchical representation extractor to capture both spot-level and niche-level image/gene features. These features are aligned in **hyperbolic space** using Hierarchical Contrastive Alignment (HCA) and Hierarchical Entailment Alignment (HEA). By injecting molecular semantics into image representations, HyperST achieves new SOTA performance across four tissue datasets.
 
 **[MMCP-GEN: A Modality-Extensible Diffusion Language Model for Conditional Protein Sequence Generation](mmcp-gen_a_modality-extensible_diffusion_language_model_for_conditional_protein_.md)**
 
@@ -134,18 +146,6 @@ item_total: 21
 
 :   MHAL performs two levels of alignment for the "spatial coordinate view" and "gene expression view" in spatial transcriptomics: at the sample level, it employs MSE to align the dual-view embeddings of the same spot; at the semantic level, it uses a set of learnable prototypes and optimal transport for swapped prediction contrastive learning. Together with adaptive graph fusion and a ZINB decoder, MHAL significantly outperforms 11 existing methods in spatial domain identification (ARI) across three datasets: DLPFC, human breast cancer, and mouse anterior brain.
 
-**[Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation](multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_.md)**
-
-:   The authors propose **ERBA (Enzyme-Reaction Bridging Adapter)**, which reframes enzyme kinetic parameter prediction as a **staged multimodal conditional generation problem**. The model injects substrate information via MRCA to capture substrate recognition specificity, integrates active site 3D structures through G-MoE to capture conformational adaptation, and utilizes ESDA distribution alignment to maintain the biochemical semantic priors of the PLM.
-
 **[Predicting Spatial Transcriptomics from Histology Images via High-Order Multi-Cell Interaction Modeling](predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce.md)**
 
 :   Addressing the limitation that existing methods for predicting spatial gene expression from H&E images only model single spots or pairwise neighbors—failing to capture many-to-many synergistic/antagonistic effects among multiple cells—MCToGene proposes **many-body attention** to explicitly model high-order cross-cell interactions. By utilizing a **hierarchical coupling module** to link pairwise and many-body attention, it controls combinatorial explosion, achieving an approximately 7.85% improvement over the strongest baselines on HEST-1k and STImage-1K4M.
-
-**[Stronger Normalization-Free Transformers](stronger_normalization-free_transformers.md)**
-
-:   Through a systematic analysis of four critical attributes (zero-centeredness, boundedness, center sensitivity, and monotonicity) required for pointwise functions to replace normalization layers, an exhaustive search identifies $\text{Derf}(x) = \text{erf}(\alpha x + s)$ as the optimal replacement. It consistently outperforms LayerNorm and DyT across multiple domains, including visual recognition, image generation, speech representation, and DNA sequence modeling, with performance gains primarily stemming from enhanced generalization rather than fitting capacity.
-
-**[TRIDENT: A Trimodal Cascade Generative Framework for Drug and RNA-Conditioned Cellular Morphology Synthesis](trident_a_trimodal_cascade_generative_framework_for_drug_and_rna-conditioned_cel.md)**
-
-:   TRIDENT proposes a cascade framework of "VAE encoding (drug + pre-perturbed RNA) $\rightarrow$ latent condition $z$ $\rightarrow$ Diffusion Transformer cellular morphology generation," explicitly modeling the causal chain of "RNA $\rightarrow$ morphology" for the first time. On the custom MorphoGene trimodal dataset, it reduces FID by 5–7 times compared to the SOTA, and generalizes to unseen compounds.

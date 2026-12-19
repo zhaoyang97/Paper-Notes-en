@@ -2,34 +2,34 @@
 title: >-
   ICML2026 Social Computing Papers · 9 Notes
 description: >-
-  9 ICML2026 papers in the Social Computing area, covering Alignment/RLHF, Multimodal/VLM, LLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  9 ICML2026 papers in the Social Computing area, covering LLM, Alignment/RLHF, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2026"
   - "Social Computing"
   - "AI paper notes"
   - "paper summaries"
+  - "LLM"
   - "Alignment/RLHF"
   - "Multimodal/VLM"
-  - "LLM"
 item_list:
-  - u: "alignment_tampering_how_reinforcement_learning_from_human_feedback_is_exploited_/"
-    t: "Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases"
-  - u: "flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/"
-    t: "FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences"
-  - u: "ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti/"
-    t: "IDO: Incongruity-Aware Distribution Optimization for Multimodal Fake News Detection"
-  - u: "mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/"
-    t: "MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News"
-  - u: "objembed_towards_universal_multimodal_object_embeddings/"
-    t: "ObjEmbed: Towards Universal Multimodal Object Embeddings"
   - u: "scope_selective_conformal_optimized_pairwise_llm_judging/"
     t: "SCOPE: Selective Conformal Optimized Pairwise LLM Judging"
   - u: "self-debias_self-correcting_for_debiasing_large_language_models/"
     t: "Self-Debias: Self-correcting for Debiasing Large Language Models"
+  - u: "alignment_tampering_how_reinforcement_learning_from_human_feedback_is_exploited_/"
+    t: "Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases"
+  - u: "ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti/"
+    t: "IDO: Incongruity-Aware Distribution Optimization for Multimodal Fake News Detection"
   - u: "the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti/"
     t: "The Geometric Mechanics of Contrastive Representation Learning: Alignment Potentials, Entropic Dispersion, and Cross-modal Divergence"
+  - u: "mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod/"
+    t: "MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News"
+  - u: "flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/"
+    t: "FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences"
   - u: "three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data/"
     t: "Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data"
+  - u: "objembed_towards_universal_multimodal_object_embeddings/"
+    t: "ObjEmbed: Towards Universal Multimodal Object Embeddings"
 item_total: 9
 ---
 
@@ -40,27 +40,7 @@ item_total: 9
 
 📌 **Same area in other venues:** [📷 CVPR2026 (3)](../../CVPR2026/social_computing/index.md) · [🔬 ICLR2026 (17)](../../ICLR2026/social_computing/index.md) · [💬 ACL2026 (45)](../../ACL2026/social_computing/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/social_computing/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/social_computing/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/social_computing/index.md)
 
-🔥 **Top topics:** Alignment/RLHF ×2 · Multimodal/VLM ×2 · LLM ×2
-
-**[Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases](alignment_tampering_how_reinforcement_learning_from_human_feedback_is_exploited_.md)**
-
-:   This paper proposes alignment tampering: when a model to be aligned generates "high-quality but biased" and "low-quality but unbiased" responses, the pairwise preference labels in RLHF conflate quality with bias. This causes the reward model, PPO/DPO, and Best-of-N sampling to further amplify unwanted biases.
-
-**[FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences](flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences.md)**
-
-:   FLIPS generates unique model "fingerprint responses" by designing **pseudo-random seed sequences** known only to the model owner. The fingerprint remains detectable (detection rate > 99%, false positive rate < 1%) under black-box query scenarios even if the attacker fine-tunes or prunes the model.
-
-**[IDO: Incongruity-Aware Distribution Optimization for Multimodal Fake News Detection](ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti.md)**
-
-:   IDO leverages **explicit modeling of cross-modal incongruity** as a learnable distribution optimization target—simultaneously pulling multimodal embeddings of real news closer while pushing the incongruity of fake news further apart. Ours achieves a 3-7% F1 Gain over Prev. SOTA on Weibo / Twitter / Fakeddit and significantly enhances generalization to unseen fake news.
-
-**[MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News](mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod.md)**
-
-:   MIND provides an explainable and robust discriminative framework for fake news detection through **multi-view rationale generation + cross-rationale discriminative reasoning**. By simultaneously leveraging three types of LLM-generated rationales—fact-checking, modal consistency, and semantic plausibility—it achieves a 4-8% F1 improvement over SOTA on Weibo, Twitter, and Fakeddit.
-
-**[ObjEmbed: Towards Universal Multimodal Object Embeddings](objembed_towards_universal_multimodal_object_embeddings.md)**
-
-:   ObjEmbed trains a **universal object embedding model**—by aligning multimodal object representations through a combination of tasks including detection, segmentation, retrieval, captioning, and classification. A single embedding exceeds or matches task-specific SOTA across 11 tasks, such as OVD, OVS, Text2Image-Object, and Open-Caption-Eval.
+🔥 **Top topics:** LLM ×2 · Alignment/RLHF ×2 · Multimodal/VLM ×2
 
 **[SCOPE: Selective Conformal Optimized Pairwise LLM Judging](scope_selective_conformal_optimized_pairwise_llm_judging.md)**
 
@@ -70,10 +50,30 @@ item_total: 9
 
 :   Self-Debias reframes the LLM debiasing problem as "fair resource allocation of probability mass over autoregressive reasoning chains." Using trajectory-level suffix margins as resource units and the Jain Fairness Index to prevent budget collapse on easy samples, combined with cold-start SFT and consistency-filtered online self-training, the method improves Qwen3-8B's average score across 8 fairness/utility benchmarks from 77.5 to 81.7 using only 20k labeled seeds. It flips the base model's tendency to "correct toward bias" (collapse) into a stable +0.4 gain.
 
+**[Alignment Tampering: How Reinforcement Learning from Human Feedback Is Exploited to Optimize Misaligned Biases](alignment_tampering_how_reinforcement_learning_from_human_feedback_is_exploited_.md)**
+
+:   This paper proposes alignment tampering: when a model to be aligned generates "high-quality but biased" and "low-quality but unbiased" responses, the pairwise preference labels in RLHF conflate quality with bias. This causes the reward model, PPO/DPO, and Best-of-N sampling to further amplify unwanted biases.
+
+**[IDO: Incongruity-Aware Distribution Optimization for Multimodal Fake News Detection](ido_incongruity-aware_distribution_optimization_for_multimodal_fake_news_detecti.md)**
+
+:   IDO leverages **explicit modeling of cross-modal incongruity** as a learnable distribution optimization target—simultaneously pulling multimodal embeddings of real news closer while pushing the incongruity of fake news further apart. Ours achieves a 3-7% F1 Gain over Prev. SOTA on Weibo / Twitter / Fakeddit and significantly enhances generalization to unseen fake news.
+
 **[The Geometric Mechanics of Contrastive Representation Learning: Alignment Potentials, Entropic Dispersion, and Cross-modal Divergence](the_geometric_mechanics_of_contrastive_representation_learning_alignment_potenti.md)**
 
 :   This paper employs a measure-theoretic framework to elevate the InfoNCE loss to a deterministic "population energy" over representation distributions. It demonstrates that the unimodal case is convex and converges to a unique Gibbs equilibrium, whereas the symmetric multimodal case exhibits a persistent negative symmetric KL coupling, showing that a modality gap is a geometric necessity.
 
+**[MIND: Multi-Rationale Integrated Discriminative Reasoning Framework for Multi-Modal Fake News](mind_multi-rationale_integrated_discriminative_reasoning_framework_for_multi-mod.md)**
+
+:   MIND provides an explainable and robust discriminative framework for fake news detection through **multi-view rationale generation + cross-rationale discriminative reasoning**. By simultaneously leveraging three types of LLM-generated rationales—fact-checking, modal consistency, and semantic plausibility—it achieves a 4-8% F1 improvement over SOTA on Weibo, Twitter, and Fakeddit.
+
+**[FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences](flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences.md)**
+
+:   FLIPS generates unique model "fingerprint responses" by designing **pseudo-random seed sequences** known only to the model owner. The fingerprint remains detectable (detection rate > 99%, false positive rate < 1%) under black-box query scenarios even if the attacker fine-tunes or prunes the model.
+
 **[Three Years of r/ChatGPT: Societal Impact Evaluations from Social Media Data](three_years_of_rchatgpt_societal_impact_evaluations_from_social_media_data.md)**
 
 :   The study analyzes 137,000 posts from the r/ChatGPT subreddit over three years (2022-12 to 2025-11) by decomposing them into interpretable features using Sparse Autoencoders (SAE). By fitting piecewise linear changepoints to track the temporal trajectory of each feature, researchers found that "emotional usage" (therapy, emotional attachment) surged following the release of GPT-4o. Furthermore, the proposed online monitoring algorithm, PuLSE, demonstrated that it could have triggered alerts in October 2024—six months before OpenAI publicly acknowledged these impacts.
+
+**[ObjEmbed: Towards Universal Multimodal Object Embeddings](objembed_towards_universal_multimodal_object_embeddings.md)**
+
+:   ObjEmbed trains a **universal object embedding model**—by aligning multimodal object representations through a combination of tasks including detection, segmentation, retrieval, captioning, and classification. A single embedding exceeds or matches task-specific SOTA across 11 tasks, such as OVD, OVS, Text2Image-Object, and Open-Caption-Eval.

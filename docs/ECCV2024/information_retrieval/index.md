@@ -11,10 +11,10 @@ tags:
   - "Layout & Composition"
   - "LLM"
 item_list:
-  - u: "multi-label_cluster_discrimination_for_visual_representation_learning/"
-    t: "Multi-Label Cluster Discrimination for Visual Representation Learning"
   - u: "onerestore_a_universal_restoration_framework_for_composite_degradation/"
     t: "OneRestore: A Universal Restoration Framework for Composite Degradation"
+  - u: "multi-label_cluster_discrimination_for_visual_representation_learning/"
+    t: "Multi-Label Cluster Discrimination for Visual Representation Learning"
   - u: "towards_open-ended_visual_recognition_with_large_language_models/"
     t: "Towards Open-Ended Visual Recognition with Large Language Model"
 item_total: 3
@@ -27,13 +27,13 @@ item_total: 3
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (81)](../../ICLR2026/information_retrieval/index.md) · [💬 ACL2026 (73)](../../ACL2026/information_retrieval/index.md) · [🧪 ICML2026 (26)](../../ICML2026/information_retrieval/index.md) · [🤖 AAAI2026 (21)](../../AAAI2026/information_retrieval/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/information_retrieval/index.md) · [📹 ICCV2025 (5)](../../ICCV2025/information_retrieval/index.md)
 
-**[Multi-Label Cluster Discrimination for Visual Representation Learning](multi-label_cluster_discrimination_for_visual_representation_learning.md)**
-
-:   This work proposes MLCD (Multi-Label Cluster Discrimination), which assigns multiple cluster pseudo-labels to each image and designs a disambiguated multi-label classification loss. Pre-trained on LAION-400M, the ViT model under MLCD comprehensively outperforms OpenCLIP, FLIP, and UNICOM in linear probe, zero-shot classification, and retrieval tasks.
-
 **[OneRestore: A Universal Restoration Framework for Composite Degradation](onerestore_a_universal_restoration_framework_for_composite_degradation.md)**
 
 :   OneRestore is proposed as a Transformer-based universal image restoration framework. Driven by a scene-descriptor-guided cross-attention mechanism and a composite degradation restoration loss, it adaptively handles low-light, haze, rain, snow, and their arbitrary composite combinations within a single model, supporting controllable restoration under both text and visual modes.
+
+**[Multi-Label Cluster Discrimination for Visual Representation Learning](multi-label_cluster_discrimination_for_visual_representation_learning.md)**
+
+:   This work proposes MLCD (Multi-Label Cluster Discrimination), which assigns multiple cluster pseudo-labels to each image and designs a disambiguated multi-label classification loss. Pre-trained on LAION-400M, the ViT model under MLCD comprehensively outperforms OpenCLIP, FLIP, and UNICOM in linear probe, zero-shot classification, and retrieval tasks.
 
 **[Towards Open-Ended Visual Recognition with Large Language Model](towards_open-ended_visual_recognition_with_large_language_models.md)**
 

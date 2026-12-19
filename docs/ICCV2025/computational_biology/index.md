@@ -2,21 +2,21 @@
 title: >-
   ICCV2025 Computational Biology Papers · 4 Notes
 description: >-
-  4 ICCV2025 papers in the Computational Biology area, covering Diffusion Models, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  4 ICCV2025 papers in the Computational Biology area, covering Adversarial Robustness, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "Computational Biology"
   - "AI paper notes"
   - "paper summaries"
-  - "Diffusion Models"
   - "Adversarial Robustness"
+  - "Diffusion Models"
 item_list:
+  - u: "integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov/"
+    t: "Integrating Biological Knowledge for Robust Microscopy Image Profiling on De Novo Cell Lines"
   - u: "cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy/"
     t: "CryoFastAR: Fast Cryo-EM Ab initio Reconstruction Made Easy"
   - u: "g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif/"
     t: "G2PDiffusion: Cross-Species Genotype-to-Phenotype Prediction via Evolutionary Diffusion"
-  - u: "integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov/"
-    t: "Integrating Biological Knowledge for Robust Microscopy Image Profiling on De Novo Cell Lines"
   - u: "molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild/"
     t: "MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild"
 item_total: 4
@@ -29,6 +29,10 @@ item_total: 4
 
 📌 **Same area in other venues:** [📷 CVPR2026 (21)](../../CVPR2026/computational_biology/index.md) · [🔬 ICLR2026 (156)](../../ICLR2026/computational_biology/index.md) · [💬 ACL2026 (5)](../../ACL2026/computational_biology/index.md) · [🧪 ICML2026 (52)](../../ICML2026/computational_biology/index.md) · [🤖 AAAI2026 (20)](../../AAAI2026/computational_biology/index.md) · [🧠 NeurIPS2025 (76)](../../NeurIPS2025/computational_biology/index.md)
 
+**[Integrating Biological Knowledge for Robust Microscopy Image Profiling on De Novo Cell Lines](integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov.md)**
+
+:   This paper proposes integrating external biological knowledge — protein–protein interaction graphs and transcriptomic features from single-cell foundation models — into microscopy image pretraining, explicitly decoupling perturbation-specific and cell-line-specific representations to improve generalization of perturbation screening on unseen (de novo) cell lines.
+
 **[CryoFastAR: Fast Cryo-EM Ab initio Reconstruction Made Easy](cryofastar_fast_cryoem_ab_initio_reconstruction_made_easy.md)**
 
 :   The first work to introduce the DUSt3R-style geometric foundation model paradigm into cryo-EM, achieving feedforward pose prediction from large sets of noisy particle images via a ViT encoder with cross-view attention decoder—without iterative optimization—enabling ab initio protein 3D reconstruction 10–33× faster than traditional methods.
@@ -36,10 +40,6 @@ item_total: 4
 **[G2PDiffusion: Cross-Species Genotype-to-Phenotype Prediction via Evolutionary Diffusion](g2pdiffusion_cross-species_genotype-to-phenotype_prediction_via_evolutionary_dif.md)**
 
 :   This paper proposes G2PDiffusion, the first diffusion model-based cross-species genotype-to-phenotype prediction framework, which generates morphological images conditioned on evolutionary signals (multiple sequence alignments, MSA, and environmental context) to predict species appearance from DNA sequences.
-
-**[Integrating Biological Knowledge for Robust Microscopy Image Profiling on De Novo Cell Lines](integrating_biological_knowledge_for_robust_microscopy_image_profiling_on_de_nov.md)**
-
-:   This paper proposes integrating external biological knowledge — protein–protein interaction graphs and transcriptomic features from single-cell foundation models — into microscopy image pretraining, explicitly decoupling perturbation-specific and cell-line-specific representations to improve generalization of perturbation screening on unseen (de novo) cell lines.
 
 **[MolParser: End-to-end Visual Recognition of Molecule Structures in the Wild](molparser_end-to-end_visual_recognition_of_molecule_structures_in_the_wild.md)**
 

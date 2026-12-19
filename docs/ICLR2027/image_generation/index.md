@@ -80,7 +80,7 @@ item_total: 34
 
 **🔬 ICLR2027** · **34** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (9)](../../AAAI2027/image_generation/index.md) · [🧠 NeurIPS2026 (280)](../../NeurIPS2026/image_generation/index.md) · [💬 EMNLP2026 (4)](../../EMNLP2026/image_generation/index.md) · [🎞️ ECCV2026 (335)](../../ECCV2026/image_generation/index.md) · [📷 CVPR2026 (495)](../../CVPR2026/image_generation/index.md) · [🔬 ICLR2026 (355)](../../ICLR2026/image_generation/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (9)](../../AAAI2027/image_generation/index.md) · [🧠 NeurIPS2026 (59)](../../NeurIPS2026/image_generation/index.md) · [📷 CVPR2026 (495)](../../CVPR2026/image_generation/index.md) · [🔬 ICLR2026 (355)](../../ICLR2026/image_generation/index.md) · [💬 ACL2026 (5)](../../ACL2026/image_generation/index.md) · [🧪 ICML2026 (141)](../../ICML2026/image_generation/index.md)
 
 🔥 **Top topics:** Diffusion Models ×9 · Image Editing ×3 · Multimodal/VLM ×2
 

@@ -2,62 +2,62 @@
 title: >-
   NeurIPS2025 Video Generation Papers · 23 Notes
 description: >-
-  23 NeurIPS2025 papers in the Video Generation area, covering Video Generation, Diffusion Models, Adversarial Robustness, Alignment/RLHF, Layout & Composition, Recommendation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  23 NeurIPS2025 papers in the Video Generation area, covering Video Generation, Diffusion Models, Alignment/RLHF, Adversarial Robustness, Model Compression, Watermarking and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "NeurIPS2025"
   - "Video Generation"
   - "AI paper notes"
   - "paper summaries"
   - "Diffusion Models"
-  - "Adversarial Robustness"
   - "Alignment/RLHF"
-  - "Layout & Composition"
-  - "Recommendation"
+  - "Adversarial Robustness"
+  - "Model Compression"
+  - "Watermarking"
 item_list:
-  - u: "autoregressive_adversarial_posttraining_for_realtime_interac/"
-    t: "Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation"
+  - u: "self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/"
+    t: "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion"
   - u: "densedpo_finegrained_temporal_preference_optimization_for_vi/"
     t: "DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models"
-  - u: "dismo_disentangled_motion_representations_for_openworld_moti/"
-    t: "DisMo: Disentangled Motion Representations for Open-World Motion Transfer"
-  - u: "force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/"
-    t: "Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals"
-  - u: "foresight_adaptive_layer_reuse_for_accelerated_and_highquali/"
-    t: "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation"
   - u: "lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/"
     t: "LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation"
-  - u: "magcache_fast_video_generation_with_magnitudeaware_cache/"
-    t: "MagCache: Fast Video Generation with Magnitude-Aware Cache"
-  - u: "photography_perspective_composition_towards_aesthetic_perspective_recommendation/"
-    t: "Photography Perspective Composition: Towards Aesthetic Perspective Recommendation"
+  - u: "dismo_disentangled_motion_representations_for_openworld_moti/"
+    t: "DisMo: Disentangled Motion Representations for Open-World Motion Transfer"
+  - u: "scaling_rl_to_long_videos/"
+    t: "Scaling RL to Long Videos"
+  - u: "autoregressive_adversarial_posttraining_for_realtime_interac/"
+    t: "Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation"
+  - u: "force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/"
+    t: "Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals"
   - u: "physctrl_generative_physics_for_controllable_and_physicsgrou/"
     t: "PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation"
-  - u: "posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/"
-    t: "PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis"
-  - u: "radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/"
-    t: "Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation"
-  - u: "rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/"
-    t: "RLGF: Reinforcement Learning with Geometric Feedback for Autonomous Driving Video Generation"
+  - u: "magcache_fast_video_generation_with_magnitudeaware_cache/"
+    t: "MagCache: Fast Video Generation with Magnitude-Aware Cache"
+  - u: "training-free_efficient_video_generation_via_dynamic_token_carving/"
+    t: "Training-Free Efficient Video Generation via Dynamic Token Carving"
+  - u: "vorta_efficient_video_diffusion_via_routing_sparse_attention/"
+    t: "VORTA: Efficient Video Diffusion via Routing Sparse Attention"
   - u: "s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp/"
     t: "S²Q-VDiT: Accurate Quantized Video Diffusion Transformer with Salient Data and Sparse Token Distillation"
   - u: "safesora_safe_texttovideo_generation_via_graphical_watermark/"
     t: "Safe-Sora: Safe Text-to-Video Generation via Graphical Watermarking"
-  - u: "scaling_rl_to_long_videos/"
-    t: "Scaling RL to Long Videos"
   - u: "seeing_the_wind_from_a_falling_leaf/"
     t: "Seeing the Wind from a Falling Leaf"
-  - u: "self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion/"
-    t: "Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion"
+  - u: "rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video/"
+    t: "RLGF: Reinforcement Learning with Geometric Feedback for Autonomous Driving Video Generation"
+  - u: "foresight_adaptive_layer_reuse_for_accelerated_and_highquali/"
+    t: "Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation"
   - u: "stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen/"
     t: "Stable Cinemetrics: Structured Taxonomy and Evaluation for Professional Video Generation"
-  - u: "training-free_efficient_video_generation_via_dynamic_token_carving/"
-    t: "Training-Free Efficient Video Generation via Dynamic Token Carving"
+  - u: "photography_perspective_composition_towards_aesthetic_perspective_recommendation/"
+    t: "Photography Perspective Composition: Towards Aesthetic Perspective Recommendation"
+  - u: "posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis/"
+    t: "PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis"
+  - u: "radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener/"
+    t: "Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation"
   - u: "video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi/"
     t: "Video Diffusion Models Excel at Tracking Similar-Looking Objects Without Supervision"
   - u: "video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o/"
     t: "Video Killed the Energy Budget: Characterizing the Latency and Power Regimes of Open Text-to-Video Models"
-  - u: "vorta_efficient_video_diffusion_via_routing_sparse_attention/"
-    t: "VORTA: Efficient Video Diffusion via Routing Sparse Attention"
   - u: "vsa_faster_video_diffusion_with_trainable_sparse_attention/"
     t: "VSA: Faster Video Diffusion with Trainable Sparse Attention"
 item_total: 23
@@ -72,53 +72,49 @@ item_total: 23
 
 🔥 **Top topics:** Video Generation ×12 · Diffusion Models ×7
 
-**[Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation](autoregressive_adversarial_posttraining_for_realtime_interac.md)**
+**[Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion.md)**
 
-:   This paper proposes AAPT (Autoregressive Adversarial Post-Training), which converts a pretrained video diffusion model into an autoregressive real-time video generator via adversarial training. The model requires only one forward pass per frame (1NFE), employs student-forcing training to reduce error accumulation, and achieves real-time streaming generation at 736×416 resolution and 24fps on a single H100 GPU, supporting videos up to one minute in length (1440 frames).
+:   This paper proposes the Self Forcing training paradigm, which eliminates the exposure bias caused by train-inference distribution mismatch in Teacher Forcing and Diffusion Forcing by performing autoregressive self-rollout during training and applying a holistic video-level distribution matching loss (DMD/SiD/GAN). Built on Wan2.1-1.3B, it achieves real-time streaming video generation at 17 FPS on a single GPU while matching or surpassing the quality of bidirectional diffusion models that are orders of magnitude slower.
 
 **[DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models](densedpo_finegrained_temporal_preference_optimization_for_vi.md)**
 
 :   This paper identifies and addresses the motion bias problem in video DPO — by constructing structurally aligned video pairs via noising and denoising GT videos to fix the motion dimension, annotating dense preferences at the temporal segment level for more precise learning signals, and leveraging off-the-shelf VLMs for automatic annotation to reduce cost. Using only 1/3 of the annotation data, the method substantially improves motion generation quality while matching visual quality and text alignment.
 
+**[LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation](lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge.md)**
+
+:   This paper proposes LeMiCa, a training-free acceleration framework for diffusion-based video generation that formulates cache scheduling as a lexicographic minimax path optimization problem on a directed acyclic graph (DAG), achieving simultaneous gains in speed and quality (2.9× speedup on Latte; LPIPS as low as 0.05 on Open-Sora) via global error control.
+
 **[DisMo: Disentangled Motion Representations for Open-World Motion Transfer](dismo_disentangled_motion_representations_for_openworld_moti.md)**
 
 :   DisMo learns abstract motion representations that are agnostic to appearance, pose, and category from raw videos via a dual-stream architecture (motion extractor + frame generator) and an image-space reconstruction objective. It enables open-world motion transfer across categories and viewpoints, and significantly outperforms video representation models such as V-JEPA on zero-shot action classification.
+
+**[Scaling RL to Long Videos](scaling_rl_to_long_videos.md)**
+
+:   This paper proposes LongVILA-R1, a full-stack framework that extends VLM reasoning to long videos (up to 8192 frames) via a 104K long-video reasoning dataset, a two-stage CoT-SFT + RL training pipeline, and the MR-SP multimodal reinforcement sequence parallelism system, achieving 65.1%/71.1% on VideoMME.
+
+**[Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation](autoregressive_adversarial_posttraining_for_realtime_interac.md)**
+
+:   This paper proposes AAPT (Autoregressive Adversarial Post-Training), which converts a pretrained video diffusion model into an autoregressive real-time video generator via adversarial training. The model requires only one forward pass per frame (1NFE), employs student-forcing training to reduce error accumulation, and achieves real-time streaming generation at 736×416 resolution and 24fps on a single H100 GPU, supporting videos up to one minute in length (1440 frames).
 
 **[Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals](force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c.md)**
 
 :   This paper proposes Force Prompting, which uses physical forces (local point forces and global wind forces) as control signals for video generation models. Using only ~15K synthetic training videos (Blender flags and rolling balls) and a single day of training on 4×A100 GPUs, the method achieves remarkable generalization across diverse real-world scenes with varying objects, materials, and geometries, including preliminary mass understanding capabilities.
 
-**[Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation](foresight_adaptive_layer_reuse_for_accelerated_and_highquali.md)**
+**[PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation](physctrl_generative_physics_for_controllable_and_physicsgrou.md)**
 
-:   This paper proposes Foresight, a training-free adaptive layer reuse framework that establishes per-layer MSE thresholds during a warmup phase and dynamically decides at inference time whether to reuse cached features or recompute each layer. Evaluated on 5 video generation models, Foresight achieves superior quality and speed trade-offs compared to static methods, with up to 2.23× acceleration.
-
-**[LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation](lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge.md)**
-
-:   This paper proposes LeMiCa, a training-free acceleration framework for diffusion-based video generation that formulates cache scheduling as a lexicographic minimax path optimization problem on a directed acyclic graph (DAG), achieving simultaneous gains in speed and quality (2.9× speedup on Latte; LPIPS as low as 0.05 on Open-Sora) via global error control.
+:   PhysCtrl employs diffusion models to learn the physical dynamics distribution of four material types (elastic, sand, plasticine, and rigid bodies), representing dynamics as 3D point trajectories. A diffusion model incorporating spatiotemporal attention and physics constraints is trained on 550K synthetic animations; the generated trajectories drive a pretrained video model to achieve high-fidelity physics video generation controllable by force and material parameters.
 
 **[MagCache: Fast Video Generation with Magnitude-Aware Cache](magcache_fast_video_generation_with_magnitudeaware_cache.md)**
 
 :   This paper discovers that the magnitude ratio of residual outputs between adjacent timesteps in video diffusion models follows a universally monotonically decreasing pattern across models and prompts — termed the "Unified Magnitude Law" — and proposes MagCache: a method that accurately models skip-step error accumulation via magnitude ratios, adaptively skips redundant timesteps and reuses cached outputs with only a single calibration sample, achieving 2.10–2.68× speedup on Open-Sora, CogVideoX, Wan 2.1, and HunyuanVideo while outperforming TeaCache and other existing methods across all three metrics of LPIPS, SSIM, and PSNR.
 
-**[Photography Perspective Composition: Towards Aesthetic Perspective Recommendation](photography_perspective_composition_towards_aesthetic_perspective_recommendation.md)**
+**[Training-Free Efficient Video Generation via Dynamic Token Carving](training-free_efficient_video_generation_via_dynamic_token_carving.md)**
 
-:   This paper proposes a novel "Photography Perspective Composition" (PPC) paradigm that goes beyond traditional cropping-based approaches. It constructs a perspective transformation dataset via 3D reconstruction, generates recommended viewpoints through Image-to-Video generation, aligns with human preferences via RLHF, and evaluates perspective quality using a PQA model.
+:   This paper proposes Jenga, a training-free inference acceleration framework for video DiTs that achieves 8.83× speedup on HunyuanVideo with only a 0.01% drop in VBench score. The framework combines dynamic block attention carving (sparse KV block selection after token reordering via 3D space-filling curves) and a progressive resolution strategy (coarse-to-fine denoising), which operate orthogonally.
 
-**[PhysCtrl: Generative Physics for Controllable and Physics-Grounded Video Generation](physctrl_generative_physics_for_controllable_and_physicsgrou.md)**
+**[VORTA: Efficient Video Diffusion via Routing Sparse Attention](vorta_efficient_video_diffusion_via_routing_sparse_attention.md)**
 
-:   PhysCtrl employs diffusion models to learn the physical dynamics distribution of four material types (elastic, sand, plasticine, and rigid bodies), representing dynamics as 3D point trajectories. A diffusion model incorporating spatiotemporal attention and physics constraints is trained on 550K synthetic animations; the generated trajectories drive a pretrained video model to achieve high-fidelity physics video generation controllable by force and material parameters.
-
-**[PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis](posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis.md)**
-
-:   This paper proposes PoseCrafter, a training-free framework for extreme pose estimation. It synthesizes high-fidelity intermediate frames via Hybrid Video Generation (HVG, a two-stage pipeline combining DynamiCrafter and ViewCrafter) to address pose estimation for image pairs with minimal or no overlap, and employs a Feature Matching Selector (FMS) to efficiently identify the most informative intermediate frames. The method achieves significant improvements in extreme pose estimation accuracy across four datasets.
-
-**[Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation](radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener.md)**
-
-:   Radial Attention identifies a "spatiotemporal energy decay" phenomenon in video diffusion models, wherein attention scores decay exponentially with spatiotemporal distance. Based on this finding, the authors design a static sparse attention mask with O(n log n) complexity, achieving up to 3.7× inference speedup on models such as HunyuanVideo and Wan2.1, and enabling 4× longer video generation via LoRA fine-tuning.
-
-**[RLGF: Reinforcement Learning with Geometric Feedback for Autonomous Driving Video Generation](rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video.md)**
-
-:   This paper is the first to systematically quantify geometric distortions in autonomous driving video generation. It proposes the RLGF framework, which leverages hierarchical geometric rewards (vanishing point → lane lines → depth → occupancy) combined with a latent-space sliding window optimization strategy to improve 3D object detection mAP by 12.7 absolute percentage points (25.75→31.42), substantially closing the performance gap between synthetic and real data.
+:   This paper proposes VORTA, a framework that achieves end-to-end 1.76× acceleration of video diffusion Transformers without quality degradation, through bucketed coreset attention (for modeling long-range dependencies) and a signal-aware routing mechanism (for adaptively selecting sparse attention branches). Combined with caching and distillation methods, it achieves up to 14.41× acceleration.
 
 **[S²Q-VDiT: Accurate Quantized Video Diffusion Transformer with Salient Data and Sparse Token Distillation](s2q-vdit_accurate_quantized_video_diffusion_transformer_with_salient_data_and_sp.md)**
 
@@ -128,25 +124,33 @@ item_total: 23
 
 :   Safe-Sora is the first method to embed **graphical watermarks** (e.g., logo images) directly into the video generation pipeline. It employs a coarse-to-fine adaptive matching strategy to assign watermark patches to visually similar frames and regions, and designs a 3D wavelet transform-enhanced Mamba architecture for spatiotemporal fusion. The method substantially outperforms all baselines in both video quality (FVD 3.77 vs. the second-best 154.35) and watermark fidelity.
 
-**[Scaling RL to Long Videos](scaling_rl_to_long_videos.md)**
-
-:   This paper proposes LongVILA-R1, a full-stack framework that extends VLM reasoning to long videos (up to 8192 frames) via a 104K long-video reasoning dataset, a two-stage CoT-SFT + RL training pipeline, and the MR-SP multimodal reinforcement sequence parallelism system, achieving 65.1%/71.1% on VideoMME.
-
 **[Seeing the Wind from a Falling Leaf](seeing_the_wind_from_a_falling_leaf.md)**
 
 :   An end-to-end differentiable inverse graphics framework is proposed that jointly models object geometry/physical properties, force field representations, and physical processes to recover invisible force fields (e.g., wind fields) from video via backpropagation, while supporting physics-based video generation and editing.
 
-**[Self Forcing: Bridging the Train-Test Gap in Autoregressive Video Diffusion](self_forcing_bridging_the_train-test_gap_in_autoregressive_video_diffusion.md)**
+**[RLGF: Reinforcement Learning with Geometric Feedback for Autonomous Driving Video Generation](rlgf_reinforcement_learning_with_geometric_feedback_for_autonomous_driving_video.md)**
 
-:   This paper proposes the Self Forcing training paradigm, which eliminates the exposure bias caused by train-inference distribution mismatch in Teacher Forcing and Diffusion Forcing by performing autoregressive self-rollout during training and applying a holistic video-level distribution matching loss (DMD/SiD/GAN). Built on Wan2.1-1.3B, it achieves real-time streaming video generation at 17 FPS on a single GPU while matching or surpassing the quality of bidirectional diffusion models that are orders of magnitude slower.
+:   This paper is the first to systematically quantify geometric distortions in autonomous driving video generation. It proposes the RLGF framework, which leverages hierarchical geometric rewards (vanishing point → lane lines → depth → occupancy) combined with a latent-space sliding window optimization strategy to improve 3D object detection mAP by 12.7 absolute percentage points (25.75→31.42), substantially closing the performance gap between synthetic and real data.
+
+**[Foresight: Adaptive Layer Reuse for Accelerated and High-Quality Text-to-Video Generation](foresight_adaptive_layer_reuse_for_accelerated_and_highquali.md)**
+
+:   This paper proposes Foresight, a training-free adaptive layer reuse framework that establishes per-layer MSE thresholds during a warmup phase and dynamically decides at inference time whether to reuse cached features or recompute each layer. Evaluated on 5 video generation models, Foresight achieves superior quality and speed trade-offs compared to static methods, with up to 2.23× acceleration.
 
 **[Stable Cinemetrics: Structured Taxonomy and Evaluation for Professional Video Generation](stable_cinemetrics_structured_taxonomy_and_evaluation_for_professional_video_gen.md)**
 
 :   This paper proposes SCINE (Stable Cinemetrics), the first structured evaluation framework targeting professional video production. It defines a hierarchical taxonomy with 76 fine-grained cinematic control nodes, accompanied by large-scale professional annotation (80+ film practitioners, 20K+ videos, 248K annotations), revealing significant deficiencies of current state-of-the-art T2V models in professional cinematic control.
 
-**[Training-Free Efficient Video Generation via Dynamic Token Carving](training-free_efficient_video_generation_via_dynamic_token_carving.md)**
+**[Photography Perspective Composition: Towards Aesthetic Perspective Recommendation](photography_perspective_composition_towards_aesthetic_perspective_recommendation.md)**
 
-:   This paper proposes Jenga, a training-free inference acceleration framework for video DiTs that achieves 8.83× speedup on HunyuanVideo with only a 0.01% drop in VBench score. The framework combines dynamic block attention carving (sparse KV block selection after token reordering via 3D space-filling curves) and a progressive resolution strategy (coarse-to-fine denoising), which operate orthogonally.
+:   This paper proposes a novel "Photography Perspective Composition" (PPC) paradigm that goes beyond traditional cropping-based approaches. It constructs a perspective transformation dataset via 3D reconstruction, generates recommended viewpoints through Image-to-Video generation, aligns with human preferences via RLHF, and evaluates perspective quality using a PQA model.
+
+**[PoseCrafter: Extreme Pose Estimation with Hybrid Video Synthesis](posecrafter_extreme_pose_estimation_with_hybrid_video_synthesis.md)**
+
+:   This paper proposes PoseCrafter, a training-free framework for extreme pose estimation. It synthesizes high-fidelity intermediate frames via Hybrid Video Generation (HVG, a two-stage pipeline combining DynamiCrafter and ViewCrafter) to address pose estimation for image pairs with minimal or no overlap, and employs a Feature Matching Selector (FMS) to efficiently identify the most informative intermediate frames. The method achieves significant improvements in extreme pose estimation accuracy across four datasets.
+
+**[Radial Attention: O(n log n) Sparse Attention with Energy Decay for Long Video Generation](radial_attention_onlog_n_sparse_attention_with_energy_decay_for_long_video_gener.md)**
+
+:   Radial Attention identifies a "spatiotemporal energy decay" phenomenon in video diffusion models, wherein attention scores decay exponentially with spatiotemporal distance. Based on this finding, the authors design a static sparse attention mask with O(n log n) complexity, achieving up to 3.7× inference speedup on models such as HunyuanVideo and Wan2.1, and enabling 4× longer video generation via LoRA fine-tuning.
 
 **[Video Diffusion Models Excel at Tracking Similar-Looking Objects Without Supervision](video_diffusion_models_excel_at_tracking_similar-looking_objects_without_supervi.md)**
 
@@ -155,10 +159,6 @@ item_total: 23
 **[Video Killed the Energy Budget: Characterizing the Latency and Power Regimes of Open Text-to-Video Models](video_killed_the_energy_budget_characterizing_the_latency_and_power_regimes_of_o.md)**
 
 :   This paper presents a systematic analysis of latency and energy consumption for open-source text-to-video (T2V) models. It establishes a FLOP-based analytical model to predict scaling laws for WAN2.1 — quadratic scaling along spatial/temporal dimensions and linear scaling with respect to denoising steps — and provides a cross-model energy benchmark across 7 T2V models.
-
-**[VORTA: Efficient Video Diffusion via Routing Sparse Attention](vorta_efficient_video_diffusion_via_routing_sparse_attention.md)**
-
-:   This paper proposes VORTA, a framework that achieves end-to-end 1.76× acceleration of video diffusion Transformers without quality degradation, through bucketed coreset attention (for modeling long-range dependencies) and a signal-aware routing mechanism (for adaptively selecting sparse attention branches). Combined with caching and distillation methods, it achieves up to 14.41× acceleration.
 
 **[VSA: Faster Video Diffusion with Trainable Sparse Attention](vsa_faster_video_diffusion_with_trainable_sparse_attention.md)**
 

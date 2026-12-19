@@ -42,7 +42,7 @@ item_total: 11
 
 **🔬 ICLR2027** · **11** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/3d_reconstruction/index.md) · [🧠 NeurIPS2026 (60)](../../NeurIPS2026/3d_reconstruction/index.md) · [🎞️ ECCV2026 (168)](../../ECCV2026/3d_reconstruction/index.md) · [📷 CVPR2026 (221)](../../CVPR2026/3d_reconstruction/index.md) · [🔬 ICLR2026 (77)](../../ICLR2026/3d_reconstruction/index.md) · [🧪 ICML2026 (6)](../../ICML2026/3d_reconstruction/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/3d_reconstruction/index.md) · [🧠 NeurIPS2026 (10)](../../NeurIPS2026/3d_reconstruction/index.md) · [📷 CVPR2026 (221)](../../CVPR2026/3d_reconstruction/index.md) · [🔬 ICLR2026 (77)](../../ICLR2026/3d_reconstruction/index.md) · [🧪 ICML2026 (6)](../../ICML2026/3d_reconstruction/index.md) · [🤖 AAAI2026 (20)](../../AAAI2026/3d_reconstruction/index.md)
 
 🔥 **Top topics:** 3D Gaussian Splatting ×3 · 3D Reconstruction ×2 · Face & Gaze ×2
 

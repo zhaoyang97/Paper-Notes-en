@@ -11,22 +11,22 @@ tags:
   - "Multimodal/VLM"
   - "Model Compression"
 item_list:
-  - u: "balanced_token_pruning_accelerating_vision_language_models_b/"
-    t: "Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization"
-  - u: "beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/"
-    t: "Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability"
-  - u: "elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/"
-    t: "ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism"
   - u: "flowcut_rethinking_redundancy_via_information_flow_for_effic/"
     t: "FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models"
-  - u: "hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/"
-    t: "HAWAII: Hierarchical Visual Knowledge Transfer for Efficient VLM"
-  - u: "prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/"
-    t: "PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation"
-  - u: "scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/"
-    t: "SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs"
+  - u: "balanced_token_pruning_accelerating_vision_language_models_b/"
+    t: "Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization"
   - u: "vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin/"
     t: "ViSpec: Accelerating Vision-Language Models with Vision-Aware Speculative Decoding"
+  - u: "scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms/"
+    t: "SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs"
+  - u: "prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/"
+    t: "PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation"
+  - u: "elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/"
+    t: "ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism"
+  - u: "hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode/"
+    t: "HAWAII: Hierarchical Visual Knowledge Transfer for Efficient VLM"
+  - u: "beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili/"
+    t: "Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability"
 item_total: 8
 ---
 
@@ -39,34 +39,34 @@ item_total: 8
 
 🔥 **Top topics:** Multimodal/VLM ×6 · Model Compression ×2
 
-**[Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization](balanced_token_pruning_accelerating_vision_language_models_b.md)**
-
-:   This paper proposes Balanced Token Pruning (BTP), which jointly considers the impact of pruning on both the current layer (local) and subsequent layers (global). BTP emphasizes diversity preservation in shallow layers to maintain downstream representation quality, and attention-based selection in deep layers to preserve local output consistency. On multiple LVLMs including LLaVA and Qwen2.5-VL, BTP retains 98% of the original model's performance while keeping only 22% of visual tokens.
-
-**[Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability](beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili.md)**
-
-:   UAT (Unsupervised Adaptive Thresholding) designs a reliability function for early-exit DNNs to assess the quality of intermediate layer outputs, and employs a multi-armed bandit (MAB) algorithm to dynamically learn optimal exit thresholds at inference time, achieving 1.7–2.1× speedup with less than 2% performance degradation while remaining robust to distribution shift.
-
-**[ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism](elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism.md)**
-
-:   This paper proposes the Elastic Multimodal Parallelism (EMP) paradigm and the ElasticMM system, which disaggregates different stages of multimodal inference into independent instances via modality-aware load balancing and elastic partition scheduling, achieving up to 4.2× TTFT reduction and 3.2–4.5× throughput improvement over vLLM.
-
 **[FlowCut: Rethinking Redundancy via Information Flow for Efficient Vision-Language Models](flowcut_rethinking_redundancy_via_information_flow_for_effic.md)**
 
 :   Reexamining visual token redundancy in VLMs through the lens of Information Flow: the CLS token acts as an information relay, redundancy emerges progressively, and single-layer single-criterion scoring is unreliable. FlowCut—an information-flow-aware multi-criteria cumulative importance pruning framework—surpasses SOTA by 1.6% on LLaVA-1.5-7B at an 88.9% token reduction rate, and by 4.3% on LLaVA-NeXT-7B.
 
-**[HAWAII: Hierarchical Visual Knowledge Transfer for Efficient VLM](hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode.md)**
+**[Balanced Token Pruning: Accelerating Vision Language Models Beyond Local Optimization](balanced_token_pruning_accelerating_vision_language_models_b.md)**
 
-:   This paper proposes the Hawaii framework, which distills knowledge from multiple visual experts into a single visual encoder via Mixture of LoRA Adapters (MoLA) and Hierarchical Knowledge Distillation (HKD), significantly improving the visual understanding capability of VLMs without incurring any additional inference cost.
+:   This paper proposes Balanced Token Pruning (BTP), which jointly considers the impact of pruning on both the current layer (local) and subsequent layers (global). BTP emphasizes diversity preservation in shallow layers to maintain downstream representation quality, and attention-based selection in deep layers to preserve local output consistency. On multiple LVLMs including LLaVA and Qwen2.5-VL, BTP retains 98% of the original model's performance while keeping only 22% of visual tokens.
 
-**[PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation](prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction.md)**
+**[ViSpec: Accelerating Vision-Language Models with Vision-Aware Speculative Decoding](vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin.md)**
 
-:   PrefixKV identifies that the importance distributions of KV caches vary substantially across layers, and formalizes the per-layer cache sizing problem as a global prefix configuration search. A binary search is employed to find the optimal cumulative priority threshold that maximizes contextual information retention in each layer. At a 20% retention ratio, PrefixKV incurs only a 0.49 PPL degradation while delivering a 1.8× inference speedup.
+:   To address the difficulty of draft models in handling redundant visual tokens during VLM speculative decoding, this paper proposes ViSpec, a framework that achieves significant acceleration (up to 3.22×) in VLM speculative decoding for the first time, via a visual adapter for image token compression, global visual feature injection, and synthetic training data generation.
 
 **[SCOPE: Saliency-Coverage Oriented Token Pruning for Efficient Multimodal LLMs](scope_saliency-coverage_oriented_token_pruning_for_efficient_multimodel_llms.md)**
 
 :   This paper proposes SCOPE, a visual token pruning strategy that jointly models saliency and coverage. By iteratively selecting tokens with the highest SCOPE scores, it preserves semantic completeness and retains 96% of LLaVA-1.5's performance under a 9× token reduction.
 
-**[ViSpec: Accelerating Vision-Language Models with Vision-Aware Speculative Decoding](vispec_accelerating_vision-language_models_with_vision-aware_speculative_decodin.md)**
+**[PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation](prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction.md)**
 
-:   To address the difficulty of draft models in handling redundant visual tokens during VLM speculative decoding, this paper proposes ViSpec, a framework that achieves significant acceleration (up to 3.22×) in VLM speculative decoding for the first time, via a visual adapter for image token compression, global visual feature injection, and synthetic training data generation.
+:   PrefixKV identifies that the importance distributions of KV caches vary substantially across layers, and formalizes the per-layer cache sizing problem as a global prefix configuration search. A binary search is employed to find the optimal cumulative priority threshold that maximizes contextual information retention in each layer. At a 20% retention ratio, PrefixKV incurs only a 0.49 PPL degradation while delivering a 1.8× inference speedup.
+
+**[ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism](elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism.md)**
+
+:   This paper proposes the Elastic Multimodal Parallelism (EMP) paradigm and the ElasticMM system, which disaggregates different stages of multimodal inference into independent instances via modality-aware load balancing and elastic partition scheduling, achieving up to 4.2× TTFT reduction and 3.2–4.5× throughput improvement over vLLM.
+
+**[HAWAII: Hierarchical Visual Knowledge Transfer for Efficient VLM](hawaii_hierarchical_visual_knowledge_transfer_for_efficient_vision-language_mode.md)**
+
+:   This paper proposes the Hawaii framework, which distills knowledge from multiple visual experts into a single visual encoder via Mixture of LoRA Adapters (MoLA) and Hierarchical Knowledge Distillation (HKD), significantly improving the visual understanding capability of VLMs without incurring any additional inference cost.
+
+**[Beyond Greedy Exits: Improved Early Exit Decisions for Risk Control and Reliability](beyond_greedy_exits_improved_early_exit_decisions_for_risk_control_and_reliabili.md)**
+
+:   UAT (Unsupervised Adaptive Thresholding) designs a reliability function for early-exit DNNs to assess the quality of intermediate layer outputs, and employs a multi-armed bandit (MAB) algorithm to dynamically learn optimal exit thresholds at inference time, achieving 1.7–2.1× speedup with less than 2% performance degradation while remaining robust to distribution shift.

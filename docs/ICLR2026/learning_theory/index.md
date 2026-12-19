@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 Learning Theory Papers · 293 Notes
+  ICLR2026 Learning Theory Papers · 294 Notes
 description: >-
-  293 ICLR2026 papers in the Learning Theory area, covering Adversarial Robustness, Diffusion Models, Continual Learning, Alignment/RLHF, Image Restoration, Model Compression and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  294 ICLR2026 papers in the Learning Theory area, covering Adversarial Robustness, Diffusion Models, Continual Learning, Alignment/RLHF, Image Restoration, Model Compression and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Learning Theory"
@@ -15,77 +15,205 @@ tags:
   - "Image Restoration"
   - "Model Compression"
 item_list:
-  - u: "a_biologically_plausible_dense_associative_memory_with_exponential_capacity/"
-    t: "A Biologically Plausible Dense Associative Memory with Exponential Capacity"
-  - u: "a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/"
-    t: "A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond"
-  - u: "a_faster_parameter-free_regret_matching_algorithm/"
-    t: "A Faster Parameter-Free Regret Matching Algorithm"
-  - u: "a_generalized_geometric_theoretical_framework_of_centroid_discriminant_analysis_/"
-    t: "A Generalized Geometric Theoretical Framework of Centroid Discriminant Analysis for Linear Classification of Multi-dimensional Data"
-  - u: "a_minimum_variance_path_principle_for_accurate_and_stable_score-based_density_ra/"
-    t: "A Minimum Variance Path Principle for Accurate and Stable Score-Based Density Ratio Estimation"
-  - u: "a_near-optimal_best-of-both-worlds_algorithm_for_federated_bandits/"
-    t: "A Near-Optimal Best-of-Both-Worlds Algorithm for Federated Bandits"
-  - u: "a_new_approach_to_controlling_linear_dynamical_systems/"
-    t: "A New Approach to Controlling Linear Dynamical Systems"
-  - u: "a_new_initialization_to_control_gradients_in_sinusoidal_neural_networks/"
-    t: "A New Initialization to Control Gradients in Sinusoidal Neural Networks"
-  - u: "a_sharp_kl_convergence_analysis_for_diffusion_models_under_minimal_assumptions/"
-    t: "A Sharp KL Convergence Analysis for Diffusion Models under Minimal Assumptions"
-  - u: "a_statistical_learning_perspective_on_semi-dual_adversarial_neural_optimal_trans/"
-    t: "A Statistical Learning Perspective on Semi-dual Adversarial Neural Optimal Transport Solvers"
-  - u: "a_statistical_theory_of_overfitting_for_imbalanced_classification/"
-    t: "A Statistical Theory of Overfitting for Imbalanced Classification"
-  - u: "a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/"
-    t: "A Theoretical Analysis of Mamba's Training Dynamics: Filtering Relevant Features for Generalization in State Space Models"
-  - u: "a_unification_of_discrete_gaussian_and_simplicial_diffusion/"
-    t: "A Unification of Discrete, Gaussian, and Simplicial Diffusion"
-  - u: "achieving_approximate_symmetry_is_exponentially_easier_than_exact_symmetry/"
-    t: "Achieving Approximate Symmetry Is Exponentially Easier than Exact Symmetry"
-  - u: "adaptive_conformal_prediction_via_mixture-of-experts_gating_similarity/"
-    t: "Adaptive Conformal Prediction via Mixture-of-Experts Gating Similarity"
-  - u: "adaptive_hopfield_network_rethinking_similarities_in_associative_memory/"
-    t: "Adaptive Hopfield Network: Rethinking Similarities in Associative Memory"
-  - u: "ads_that_stick_near-optimal_ad_optimization_through_psychological_behavior_model/"
-    t: "Ads that Stick: Near-Optimal Ad Optimization through Psychological Behavior Models"
-  - u: "adversarially_pretrained_transformers_may_be_universally_robust_in-context_learn/"
-    t: "Adversarially Pretrained Transformers May Be Universally Robust In-Context Learners"
-  - u: "algorithmic_guarantees_for_distilling_supervised_and_offline_rl_datasets/"
-    t: "Algorithmic Guarantees for Distilling Supervised and Offline RL Datasets"
-  - u: "almost_bayesian_dynamics_of_sgd_through_singular_learning_theory/"
-    t: "Almost Bayesian: Dynamics of SGD Through Singular Learning Theory"
-  - u: "alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/"
-    t: "Alternating Diffusion for Proximal Sampling with Zeroth Order Queries"
+  - u: "transformers_are_inherently_succinct/"
+    t: "Transformers Are Inherently Succinct"
+  - u: "characterizing_the_discrete_geometry_of_relu_networks/"
+    t: "Characterizing the Discrete Geometry of ReLU Networks"
+  - u: "fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la/"
+    t: "Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data"
+  - u: "from_markov_to_laplace_how_mamba_in-context_learns_markov_chains/"
+    t: "From Markov to Laplace: How Mamba In-Context Learns Markov Chains"
+  - u: "high-dimensional_analysis_of_synthetic_data_selection/"
+    t: "High-dimensional Analysis of Synthetic Data Selection"
+  - u: "intrinsic_entropy_of_context_length_scaling_in_llms/"
+    t: "Intrinsic Entropy of Context Length Scaling in LLMs"
+  - u: "navigating_the_latent_space_dynamics_of_neural_models/"
+    t: "Navigating the Latent Space Dynamics of Neural Models"
+  - u: "non-asymptotic_analysis_of_sticky_track-and-stop/"
+    t: "Non-Asymptotic Analysis of (Sticky) Track-and-Stop"
+  - u: "on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures/"
+    t: "On the Wasserstein Geodesic Principal Component Analysis of probability measures"
+  - u: "online_learning_and_equilibrium_computation_with_ranking_feedback/"
+    t: "Online Learning and Equilibrium Computation with Ranking Feedback"
+  - u: "overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim/"
+    t: "Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks"
+  - u: "quantitative_bounds_for_length_generalization_in_transformers/"
+    t: "Quantitative Bounds for Length Generalization in Transformers"
+  - u: "quotient-space_diffusion_models/"
+    t: "Quotient-Space Diffusion Models"
+  - u: "scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi/"
+    t: "Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime"
+  - u: "softmax_transformers_are_turing-complete/"
+    t: "Softmax Transformers are Turing-Complete"
+  - u: "the_coverage_principle_how_pre-training_enables_post-training/"
+    t: "The Coverage Principle: How Pre-Training Enables Post-Training"
+  - u: "to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod/"
+    t: "To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models"
+  - u: "why_less_is_more_sometimes_a_theory_of_data_curation/"
+    t: "Why Less is More (Sometimes): A Theory of Data Curation"
+  - u: "the_expressive_limits_of_diagonal_ssms_for_state-tracking/"
+    t: "The Expressive Limits of Diagonal SSMs for State-Tracking"
+  - u: "in-context_algorithm_emulation_in_fixed-weight_transformers/"
+    t: "In-Context Algorithm Emulation in Fixed-Weight Transformers"
+  - u: "why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts/"
+    t: "Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts"
+  - u: "deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding/"
+    t: "Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding"
+  - u: "when_shift_happens_-_confounding_is_to_blame/"
+    t: "When Shift Happens - Confounding is to Blame"
+  - u: "learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on/"
+    t: "Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample"
+  - u: "nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_/"
+    t: "Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams"
   - u: "an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p/"
     t: "An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem"
-  - u: "an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc/"
-    t: "SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation"
-  - u: "an_evolutionary_perspective_on_modes_of_learning_in_transformers/"
-    t: "An evolutionary perspective on modes of learning in Transformers"
-  - u: "an_improved_model-free_decision-estimation_coefficient_with_applications_in_adve/"
-    t: "An Improved Model-free Decision-estimation Coefficient with Applications in Adversarial MDPs"
-  - u: "an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/"
-    t: "An Optimal Diffusion Approach to Quadratic Rate-Distortion Problems: New Solution and Approximation Methods"
-  - u: "atlas_alibaba_dataset_and_benchmark_for_learning-augmented_scheduling/"
-    t: "ATLAS: Alibaba Dataset and Benchmark for Learning-Augmented Scheduling"
-  - u: "automata_learning_and_identification_of_the_support_of_language_models/"
-    t: "Automata Learning and Identification of the Support of Language Models"
-  - u: "bandit_learning_in_matching_markets_robust_to_adversarial_corruptions/"
-    t: "Bandit Learning in Matching Markets Robust to Adversarial Corruptions"
-  - u: "bandits_with_single-peaked_preferences_and_limited_resources/"
-    t: "Bandits with Single-Peaked Preferences and Limited Resources"
-item_total: 293
+  - u: "lipschitz_bandits_with_stochastic_delayed_feedback/"
+    t: "Lipschitz Bandits with Stochastic Delayed Feedback"
+  - u: "scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w/"
+    t: "Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees"
+  - u: "the_price_of_robustness_stable_classifiers_need_overparameterization/"
+    t: "The Price of Robustness: Stable Classifiers Need Overparameterization"
+  - u: "when_bias_meets_trainability_connecting_theories_of_initialization/"
+    t: "When Bias Meets Trainability: Connecting Theories of Initialization"
+item_total: 294
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 📐 Learning Theory
 
-**🔬 ICLR2026** · **293** paper notes
+**🔬 ICLR2026** · **294** paper notes
 
-📌 **Same area in other venues:** [🧪 ICML2026 (45)](../../ICML2026/learning_theory/index.md) · [🤖 AAAI2026 (3)](../../AAAI2026/learning_theory/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/learning_theory/index.md) · [🧪 ICML2025 (16)](../../ICML2025/learning_theory/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (33)](../../ICLR2027/learning_theory/index.md) · [🤖 AAAI2027 (5)](../../AAAI2027/learning_theory/index.md) · [🧠 NeurIPS2026 (25)](../../NeurIPS2026/learning_theory/index.md) · [🧪 ICML2026 (45)](../../ICML2026/learning_theory/index.md) · [🤖 AAAI2026 (3)](../../AAAI2026/learning_theory/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/learning_theory/index.md)
 
 🔥 **Top topics:** Adversarial Robustness ×16 · Diffusion Models ×15 · Continual Learning ×5 · Alignment/RLHF ×4 · Image Restoration ×3
+
+**[Transformers Are Inherently Succinct](transformers_are_inherently_succinct.md)**
+
+:   This paper evaluates Transformer capabilities using a different metric: instead of asking "which languages it can recognize," it asks "how concisely it can describe a language." The results prove that fixed-precision Transformers (UHAT) are extremely "succinct," describing certain languages exponentially more concisely than LTL and RNNs, and doubly-exponentially more than finite automata. The trade-off is that its emptiness/equivalence verification problem is EXPSPACE-complete (impossible to solve efficiently in the worst case).
+
+**[Characterizing the Discrete Geometry of ReLU Networks](characterizing_the_discrete_geometry_of_relu_networks.md)**
+
+:   This paper abstracts the polyhedral complex partitioned by fully connected ReLU networks in the input space into a "connectivity graph" (where regions are nodes and adjacent regions share edges). It proves that the **average degree of this graph is universally upper-bounded by $2d$ (twice the input dimension), independent of network width and depth**. It also provides an upper bound for the graph diameter $O(m^\ell)$ that is independent of the input dimension. Theoretical bounds are verified using synthetic data and datasets like MNIST/CIFAR10, revealing that "training data tends to reside in regions with higher connectivity."
+
+**[Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data](fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la.md)**
+
+:   This paper provides the first rigorous characterization of learning dynamics for **anisotropic (power-law covariance) non-linear regression** (phase retrieval). It proves that the training trajectory consists of three phases: "fast escape from mediocrity—slow convergence—learning the spectral tail," and explicitly derives the MSE scaling law from the spectral decay index $a$.
+
+**[From Markov to Laplace: How Mamba In-Context Learns Markov Chains](from_markov_to_laplace_how_mamba_in-context_learns_markov_chains.md)**
+
+:   This work employs "in-context learning on random Markov chains" as a microscope to prove and empirically demonstrate that even a single-layer, single-head Mamba (Selective SSM) can learn an add-$\beta$ (Laplacian smoothing) count estimator that is both Bayes and minimax optimal. The decisive component is **convolution** rather than gating or nonlinearity. The authors further provide a constructive proof for exactly reproducing this estimator, alongside an $\Omega(2^k)$ lower bound for the hidden state dimension that any recurrent architecture cannot escape.
+
+**[High-dimensional Analysis of Synthetic Data Selection](high-dimensional_analysis_of_synthetic_data_selection.md)**
+
+:   The study characterizes the test error of joint training with "training data + synthetic data" using high-dimensional ridgeless regression theory. It proves that **only covariance shift affects generalization, while mean shift surprisingly does not**, and derives an extremely simple synthetic data selection criterion—covariance matching—that matches or exceeds all recent CLIP-based screening methods in real-world image/text classification.
+
+**[Intrinsic Entropy of Context Length Scaling in LLMs](intrinsic_entropy_of_context_length_scaling_in_llms.md)**
+
+:   This paper decomposes the total loss of language modeling into two terms: "Bayes risk, which decreases as context length increases" and "approximation loss, which increases as context length increases." By introducing **Intrinsic Entropy**, the Bayes risk is strictly linked to context length, explaining the counter-intuitive phenomenon that "longer context is not necessarily better" and deriving an **optimal context length** determined by the training data volume.
+
+**[Navigating the Latent Space Dynamics of Neural Models](navigating_the_latent_space_dynamics_of_neural_models.md)**
+
+:   This paper interprets autoencoders as dynamical systems acting on a latent manifold: repeatedly executing $f(z)=E(D(z))$ induces a latent vector field whose attractors and trajectories explain the model's memorization-generalization state, probe prior information in pre-trained weights without data, and facilitate out-of-distribution (OOD) detection.
+
+**[Non-Asymptotic Analysis of (Sticky) Track-and-Stop](non-asymptotic_analysis_of_sticky_track-and-stop.md)**
+
+:   This paper provides the first **non-asymptotic (finite-confidence) sample complexity upper bounds** for two classic algorithms in the pure exploration field: Track-and-Stop (TAS) and Sticky Track-and-Stop (S-TAS). It fills the theoretical gap where these algorithms were proven optimal only as $\delta\to0$, with unknown performance for finite $\delta$.
+
+**[On the Wasserstein Geodesic Principal Component Analysis of probability measures](on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures.md)**
+
+:   This paper advances Principal Component Analysis (PCA) on sets of probability measures from tangent space approximations to true Wasserstein geodesic optimization. For Gaussian measures, it utilizes Bures-Wasserstein geometry lifted to the space of invertible matrices; for general absolutely continuous measures, it employs Otto parametrization and neural networks to learn principal geodesics, demonstrating a superior capability to characterize distribution variation patterns in curved spaces compared to Tangent PCA (TPCA).
+
+**[Online Learning and Equilibrium Computation with Ranking Feedback](online_learning_and_equilibrium_computation_with_ranking_feedback.md)**
+
+:   This paper generalizes the classic "numerical utility feedback" online learning to scenarios where only **action rankings** are observed. It first proves when sublinear regret is impossible in adversarial environments under pure ranking feedback, then constructs a modular algorithm that "estimates utility from rankings + feeds into an arbitrary black-box no-regret algorithm." Under the assumption of limited utility variation, it achieves sublinear regret and further guarantees convergence to an approximate Coarse Correlated Equilibrium (CCE) in multi-player repeated games. Finally, it validates the approach with an online LLM routing experiment.
+
+**[Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks](overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim.md)**
+
+:   By generalizing classical phase retrieval to a "two-layer quadratic activation teacher-student network with arbitrary width," this work uses field-theoretic methods to analytically calculate the **Hessian spectrum of the loss at initialization**. It discovers that the BBP transition threshold $\alpha_{\text{BBP}}$, where outlier eigenvalues (carrying teacher signal information) emerge from the bulk, decreases with overparametrization. As the student becomes wider, less data is required for the signal to emerge within the curvature of the random initial point, even reaching the information-theoretic weak recovery lower bound $p^*/2$ in the limit.
+
+**[Quantitative Bounds for Length Generalization in Transformers](quantitative_bounds_for_length_generalization_in_transformers.md)**
+
+:   This paper provides the **first quantitative upper bound on the minimum training sequence length** required for "length generalization" (LG)—where a Transformer trained on short sequences maintains performance on arbitrarily long ones. The core argument is a simulation: as long as the internal behavior of a Transformer on a long sequence can be "simulated" by a short sequence of bounded length, LG occurs. This "short sequence upper bound $N$" grows polynomially (or exponentially) with the parameter norm, positional period $\Delta$, locality $\tau$, vocabulary size $|\Sigma|$, and inverse error $\varepsilon^{-1}$.
+
+**[Quotient-Space Diffusion Models](quotient-space_diffusion_models.md)**
+
+:   This paper proposes "Quotient-Space Diffusion Models," which project traditional equivariant diffusion processes onto a quotient space to eliminate symmetric redundancy and then horizontally lift them back to the original space. This allows the model output within equivalence classes to be arbitrary (reducing learning difficulty) while ensuring the sampling restores the correct symmetric target distribution via a curvature compensation term. It consistently outperforms equivariant diffusion and alignment-based simplification methods in molecular conformation and protein backbone generation.
+
+**[Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime](scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi.md)**
+
+:   This paper **precisely maps** the Empirical Risk Minimization (ERM) problem of two-layer neural networks (diagonal and quadratic) under weight decay training to LASSO and low-rank matrix compressed sensing. This mapping allows for the first analytical characterization of a complete excess risk phase diagram (8 phases, including benign/harmful overfitting and interpolation peaks) in a regime where "true feature learning occurs." Furthermore, it establishes a first-principles correspondence between each scaling law phase and the post-training weight spectrum (bulk / spike / heavy-tail), explaining the empirical observation that "heavy-tailed weight spectra $\leftrightarrow$ better generalization."
+
+**[Softmax Transformers are Turing-Complete](softmax_transformers_are_turing-complete.md)**
+
+:   This paper provides the first proof that **softmax** attention Transformers with Chain-of-Thought (CoT) are Turing-complete. This construction inherits length generalization guarantees by simulating a Minsky counter machine through the intrinsic "counting" capability of softmax (via C-RASP), rather than hard-coding Turing machine tape heads. It utilizes a task-agnostic Relative Position Encoding (RPE) to encode arbitrary inputs into numerical values.
+
+**[The Coverage Principle: How Pre-Training Enables Post-Training](the_coverage_principle_how_pre-training_enables_post-training.md)**
+
+:   This paper theoretically answers "what pre-training actually leaves for post-training (RL / test-time scaling)"—the answer is not cross-entropy, but a quantity called **coverage profile**. The authors prove that next-token prediction **implicitly** optimizes coverage, and that coverage generalizes faster than cross-entropy without being hindered by sequence length, thereby explaining the anomaly of "why models with lower cross-entropy can have worse Best-of-N performance."
+
+**[To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models](to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod.md)**
+
+:   This paper theoretically proves that fixed-memory State Space Models (SSMs) cannot solve "true long-form generation tasks" regardless of the chain-of-thought (CoT) length. However, by enabling **interactive calls to external memory tools**, SSMs can achieve **infinite length generalization** for any computable long-form task—e.g., training on 5-digit addition and correctly performing 1000-digit addition.
+
+**[Why Less is More (Sometimes): A Theory of Data Curation](why_less_is_more_sometimes_a_theory_of_data_curation.md)**
+
+:   This paper utilizes high-dimensional binary classification and Random Matrix Theory (RMT) to derive **precise test error scaling curves** for data curation strategies such as "keep hard samples," "keep easy samples," and "full training." It proves that the "less is more" phenomenon (where a small subset of high-quality data is superior) only occurs in the quadrant of "abundant data + sufficiently strong generator," providing a unified theoretical explanation for why methods like LIMO and s1 are effective yet fail on the most difficult tasks.
+
+**[The Expressive Limits of Diagonal SSMs for State-Tracking](the_expressive_limits_of_diagonal_ssms_for_state-tracking.md)**
+
+:   This work establishes a complete characterization of the expressive power of input-dependent complex diagonal (DCD) SSMs on group state-tracking tasks: a single layer cannot track any non-abelian group, whereas $k$ layers can track a group $G$ if and only if $G$ admits a subnormal series of length $k$ with abelian factors—precisely defining the strict benefit of depth for expressivity. Furthermore, experiments reveal a significant gap between theoretical expressivity and learnability.
+
+**[In-Context Algorithm Emulation in Fixed-Weight Transformers](in-context_algorithm_emulation_in_fixed-weight_transformers.md)**
+
+:   The authors provide a constructive proof demonstrating that a **fixed-weight minimalist softmax Transformer can emulate a broad class of algorithms solely by modifying the prompt**. A single-head single-layer attention can approximate algorithms in the form of $f(w^\top x-y)x$ (e.g., gradient descent, linear/ridge regression), while a fixed two-layer attention module further encodes target algorithm weights into tokens. This enables "switching algorithms by changing prompts" without any parameter updates.
+
+**[Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts](why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts.md)**
+
+:   This paper generalizes the Learning-to-Defer (L2D) framework from "deferring to a single expert" to "consulting the $k$ most cost-effective entities." It introduces a **k-independent surrogate loss that can be trained once and switched to any $k$ during deployment**, proving its Bayes / H-consistency for both one-stage and two-stage paradigms. Furthermore, an adaptive cardinality function Top-k(x) is proposed based on sample difficulty, outperforming traditional single-expert methods in precision–cost trade-offs.
+
+**[Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding](deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding.md)**
+
+:   FlexQP is proposed—an "always feasible" convex Quadratic Programming (QP) solver based on $\ell_1$ elastic relaxation. It is combined with deep unfolding to learn LSTM feedback policies for accelerated convergence, resulting in Deep FlexQP. When used as a sub-module in an SQP framework, it solves nonlinear trajectory optimization 4-16× faster than OSQP, while reducing safety violations in predictive safety filters by over 70% and increasing task completion rates by 43%.
+
+**[When Shift Happens - Confounding is to Blame](when_shift_happens_-_confounding_is_to_blame.md)**
+
+:   The paper uses causal graphs and information theory to explain why, under hidden confounding shift, predicting well can require learning environment-specific relationships rather than enforcing invariance. The analysis accounts for why ERM can outperform specialized OOD methods and why adding informative noncausal covariates can help; experiments on eight tabular datasets and synthetic data illustrate these findings.
+
+**[Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample](learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on.md)**
+
+:   This paper investigates how to estimate the inverse temperature parameter of an Ising model using only a single sample under a known bounded-degree graph and a k-SAT hard constraint truncated set. It proves that a projected gradient algorithm based on Maximum Pseudo-Likelihood Estimation (MPLE) achieves a consistency error of $O(\Delta^3 / \sqrt{n})$ in near-linear time.
+
+**[Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams](nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_.md)**
+
+:   This paper presents nearly space-optimal algorithms for graph and hypergraph spectral sparsification in insertion-only streams. It reduces the space complexity of graph spectral sparsifiers from the previous $O(\frac{n}{\varepsilon^2}\log^2 n)$ bits to $O(\frac{n}{\varepsilon^2}\log n\cdot\text{poly}(\log\log n))$ and introduces the first streaming hypergraph sparsifier with factors exceeding offline results by only poly-iterated-log terms relative to $m$. It simultaneously addresses online, sliding window, and adversarial robustness settings.
+
+**[An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem](an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p.md)**
+
+:   Proposes the Incremental Cell Enumeration (ICE) algorithm, the first standalone algorithm with a formal proof that can exactly solve the global optimum of the 0-1 loss linear classification problem in $O(N^{D+1})$ time, with extensions to polynomial hypersurface classification.
+
+**[Lipschitz Bandits with Stochastic Delayed Feedback](lipschitz_bandits_with_stochastic_delayed_feedback.md)**
+
+:   This paper presents the first systematic study of the learning problem for Lipschitz bandits in continuous arm spaces under stochastic delayed feedback. It proposes the Delayed Zooming algorithm for bounded delays (maintaining a sub-optimality gap bound of $\Delta(x) \leq 6r_t(x)$ via a lazy update mechanism) and the DLPP phased pruning strategy for unbounded delays (where regret is linked to the delay quantile $Q(p)$). Furthermore, it establishes an instance-dependent lower bound proving that DLPP is near-optimal.
+
+**[Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees](scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w.md)**
+
+:   The paper proposes Random Wavelet Features (RWF), which construct scalable non-stationary kernel approximations by randomly sampling from wavelet families. This approach retains the linear time complexity of random features while providing guarantees for positive definiteness, unbiasedness, and uniform convergence.
+
+**[The Price of Robustness: Stable Classifiers Need Overparameterization](the_price_of_robustness_stable_classifiers_need_overparameterization.md)**
+
+:   The authors establish stability-generalization bounds for discontinuous classifiers, proving a "law of robustness cost" in classification tasks: any interpolating classifier with parameter count $p \approx n$ must be unstable; achieving high stability requires overparameterization of magnitude $p \approx nd$.
+
+**[When Bias Meets Trainability: Connecting Theories of Initialization](when_bias_meets_trainability_connecting_theories_of_initialization.md)**
+
+:   This work demonstrates a rigorous mathematical equivalence between the core quantities of two independent theories characterizing randomly initialized wide networks: **Mean-Field (MF) theory**, which analyzes gradient stability/trainability, and **Initial Guessing Bias (IGB) theory**, which analyzes initial prediction preferences. It derives the counter-intuitive conclusion that the "Edge of Chaos" initialization, which makes networks most trainable, corresponds precisely to the **most biased (rather than neutral)** state, where this bias is rapidly absorbed during early training.
+
+**["Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood](noisier_noise_contrastive_estimation_is_almost_maximum_likelihood.md)**
+
+:   By artificially magnifying the noise distribution by a factor $M$, the gradient of the NCE objective gradually converges to the Maximum Likelihood (MLE) gradient. This enables fast and stable density ratio estimation even under the classic "density-chasm" challenge—where the target and noise distributions differ significantly—with almost zero additional cost.
+
+**[$\mathbf{Li_2}$: A Theoretical Framework Characterizing Feature Emergence and Delayed Generalization Dynamics](mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati.md)**
+
+:   This paper proposes the $\mathbf{Li_2}$ framework. Starting from the first principles of gradient dynamics in two-layer nonlinear networks, it decomposes grokking (delayed generalization) into three stages: "lazy learning → independent feature learning → interactive feature learning." It proves that the independent stage is precisely a gradient ascent on an energy function $E$, where local maxima correspond to emergent features, thereby deriving provable scaling laws for the memory/generalization boundary.
 
 **[A Biologically Plausible Dense Associative Memory with Exponential Capacity](a_biologically_plausible_dense_associative_memory_with_exponential_capacity.md)**
 
@@ -170,14 +298,6 @@ item_total: 293
 **[Alternating Diffusion for Proximal Sampling with Zeroth Order Queries](alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries.md)**
 
 :   This paper replaces the "reverse denoising" step in proximal sampling—traditionally implemented via rejection sampling—with direct SDE simulation. By using a Gaussian mixture model (GMM) formed by the current particles as a surrogate distribution, it performs Monte Carlo score estimation using only function values (zeroth-order) of $f$. The result is a sampler that requires no gradients, no rejection sampling, and no model training with a fixed runtime. Theoretically, it inherits the exponential convergence of proximal sampling under isoperimetric conditions, and experimentally, it is nearly an order of magnitude faster than RGO-based proximal sampling.
-
-**[An Efficient, Provably Optimal Algorithm for the 0-1 Loss Linear Classification Problem](an_efficient_provably_optimal_algorithm_for_the_0-1_loss_linear_classification_p.md)**
-
-:   Proposes the Incremental Cell Enumeration (ICE) algorithm, the first standalone algorithm with a formal proof that can exactly solve the global optimum of the 0-1 loss linear classification problem in $O(N^{D+1})$ time, with extensions to polynomial hypersurface classification.
-
-**[SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation](an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc.md)**
-
-:   This paper proposes SEINT, a distribution distance that is strictly invariant to translation and rotation (the Special Euclidean group $SE(p)$) and proven to be a true metric (satisfying the triangle inequality). It utilizes training-free "Polar Transport Discrepancy (PTD)" to encode high-dimensional distributions into 1D scalar features, then restores intrinsic geometric information using "Distance Convolutional PTD (DcPTD)." By computing the Wasserstein distance in 1D, the complexity is reduced from $O(n^3)\sim O(n^4)$ of GW to $O(n\log n)\sim O(n^2)$. Effectiveness is validated on point cloud classification (100% accuracy) and 3D molecule generation (SOTA stability).
 
 **[An evolutionary perspective on modes of learning in Transformers](an_evolutionary_perspective_on_modes_of_learning_in_transformers.md)**
 
@@ -267,10 +387,6 @@ item_total: 293
 
 :   This paper strictly formalizes "pattern matching" in LLMs as **functional equivalence**—where a model safely substitutes between two input fragments only if they are repeatedly observed to produce identical outputs in the same context. Based on this, it defines a decidable and falsifiable **coverage boundary**. It proves data scaling laws for compositional tasks and reveals a structural failure mode called "path ambiguity," drawing a precise line between what pattern matching can and cannot achieve.
 
-**[Characterizing the Discrete Geometry of ReLU Networks](characterizing_the_discrete_geometry_of_relu_networks.md)**
-
-:   This paper abstracts the polyhedral complex partitioned by fully connected ReLU networks in the input space into a "connectivity graph" (where regions are nodes and adjacent regions share edges). It proves that the **average degree of this graph is universally upper-bounded by $2d$ (twice the input dimension), independent of network width and depth**. It also provides an upper bound for the graph diameter $O(m^\ell)$ that is independent of the input dimension. Theoretical bounds are verified using synthetic data and datasets like MNIST/CIFAR10, revealing that "training data tends to reside in regions with higher connectivity."
-
 **[CLEAR: Calibrated Learning for Epistemic and Aleatoric Risk](clear_calibrated_learning_for_epistemic_and_aleatoric_risk.md)**
 
 :   CLEAR proposes a dual-parameter calibration framework that combines aleatoric and epistemic uncertainty in regression prediction intervals according to data-adaptive proportions. This approach significantly narrows intervals and improves conditional coverage while maintaining nominal coverage levels.
@@ -347,17 +463,13 @@ item_total: 293
 
 :   This paper proposes the first "data-to-energy" Schrödinger Bridge (SB) solver: when the target distribution is only given as an unnormalized density (energy function) and no samples are available, the classic Iterative Proportional Fitting (IPF) is generalized to the data-free setting. By replacing the maximum likelihood step—which traditionally requires samples—with an off-policy reinforcement learning loss (log-variance loss) from diffusion samplers, the method learns optimal stochastic dynamics between two distributions and is implemented as an "unpaired image-to-image translation" method.
 
-**[Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms](decision-theoretic_approaches_for_improved_learning-augmented_algorithms.md)**
-
-:   This paper introduces "distance measures" and "risk measures" from decision theory into the analysis of online algorithms with predictions. By using a quantifiable metric relative to an "ideal algorithm," it identifies the "globally best" algorithm from a family of otherwise incomparable Pareto-optimal/smooth algorithms. It provides computable optimal thresholds for three classical problems: ski rental, unimodal search, and contract scheduling.
-
 **[Decision Aggregation under Quantal Response](decision_aggregation_under_quantal_response.md)**
 
 :   This paper investigates the aggregation of binary decisions from $n$ experts under bounded rationality characterized by quantal response. It proves that when collective rationality is below a threshold $g(n)$ dependent on the group size, naive majority voting is the minimax optimal robust aggregator. Furthermore, groups with bounded rationality can unexpectedly outperform fully rational groups because randomness in decision-making encodes weak signals that are lost in deterministic behavior; this phenomenon is empirically validated using the temperature parameter of LLMs as a natural "rationality knob."
 
-**[Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding](deep_flexqp_accelerated_nonlinear_programming_via_deep_unfolding.md)**
+**[Decision-Theoretic Approaches for Improved Learning-Augmented Algorithms](decision-theoretic_approaches_for_improved_learning-augmented_algorithms.md)**
 
-:   FlexQP is proposed—an "always feasible" convex Quadratic Programming (QP) solver based on $\ell_1$ elastic relaxation. It is combined with deep unfolding to learn LSTM feedback policies for accelerated convergence, resulting in Deep FlexQP. When used as a sub-module in an SQP framework, it solves nonlinear trajectory optimization 4-16× faster than OSQP, while reducing safety violations in predictive safety filters by over 70% and increasing task completion rates by 43%.
+:   This paper introduces "distance measures" and "risk measures" from decision theory into the analysis of online algorithms with predictions. By using a quantifiable metric relative to an "ideal algorithm," it identifies the "globally best" algorithm from a family of otherwise incomparable Pareto-optimal/smooth algorithms. It provides computable optimal thresholds for three classical problems: ski rental, unimodal search, and contract scheduling.
 
 **[Deep Learning with Learnable Product-Structured Activations](deep_learning_with_learnable_product-structured_activations.md)**
 
@@ -447,10 +559,6 @@ item_total: 293
 
 :   This paper derives **FACT (Features at Convergence Theorem)** using first-order optimality conditions at training convergence. For networks with weight decay, it establishes a self-consistent formula $W^\top W = -\frac{1}{n\lambda}\sum_i (\nabla_h \ell_i) h(x_i)^\top$ at convergence points. This replaces the purely empirical Neural Feature Ansatz (NFA), providing a better fit to converged features and explaining why NFA typically holds and in which degenerate scenarios it fails.
 
-**[Fast Escape, Slow Convergence: Learning Dynamics of Phase Retrieval under Power-Law Data](fast_escape_slow_convergence_learning_dynamics_of_phase_retrieval_under_power-la.md)**
-
-:   This paper provides the first rigorous characterization of learning dynamics for **anisotropic (power-law covariance) non-linear regression** (phase retrieval). It proves that the training trajectory consists of three phases: "fast escape from mediocrity—slow convergence—learning the spectral tail," and explicitly derives the MSE scaling law from the spectral decay index $a$.
-
 **[Feature Compression is the Root Cause of Adversarial Fragility in Neural Networks](feature_compression_is_the_root_cause_of_adversarial_fragility_in_neural_network.md)**
 
 :   This paper provides a "feature compression" explanation for adversarial fragility using random matrix theory: neural networks classify using only a compressed subset of features, resulting in a worst-case robustness that may be only $1/\sqrt{d}$ of the optimal classifier's, validated on ImageNet.
@@ -462,10 +570,6 @@ item_total: 293
 **[FlowNIB: An Information Bottleneck Analysis of Bidirectional vs. Unidirectional Language Models](flownib_an_information_bottleneck_analysis_of_bidirectional_vs_unidirectional_la.md)**
 
 :   This paper explains "why bidirectional language models understand context better than unidirectional models" through the lens of the Information Bottleneck—bidirectional layers retain more mutual information on both the input and label sides. It proposes FlowNIB, a lightweight posterior framework that aligns two mutual information estimations onto a single optimization trajectory, making layer-wise and cross-model mutual information comparable to empirically validate this theoretical judgment.
-
-**[From Markov to Laplace: How Mamba In-Context Learns Markov Chains](from_markov_to_laplace_how_mamba_in-context_learns_markov_chains.md)**
-
-:   This work employs "in-context learning on random Markov chains" as a microscope to prove and empirically demonstrate that even a single-layer, single-head Mamba (Selective SSM) can learn an add-$\beta$ (Laplacian smoothing) count estimator that is both Bayes and minimax optimal. The decisive component is **convolution** rather than gating or nonlinearity. The authors further provide a constructive proof for exactly reproducing this estimator, alongside an $\Omega(2^k)$ lower bound for the hidden state dimension that any recurrent architecture cannot escape.
 
 **[From Neural Networks to Logical Theories: The Correspondence between Fibring Modal Logics and Fibring Neural Networks](from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda.md)**
 
@@ -486,10 +590,6 @@ item_total: 293
 **[High-Dimensional Analysis of Single-Layer Attention for Sparse-Token Classification](high-dimensional_analysis_of_single-layer_attention_for_sparse-token_classificat.md)**
 
 :   The authors provide a precise high-dimensional theory of single-layer attention on a "sparse-weak-rare" signal classification model: at the representation level, attention requires only $\theta=\Theta(\log L)$ signal strength for perfect classification (whereas linear classifiers require $\sqrt{L}$); at the learnability level, it is proven that **two gradient steps** are sufficient for the query weight $q$ to align with the hidden signal, providing exact asymptotic expressions for post-training test error and capacity.
-
-**[High-dimensional Analysis of Synthetic Data Selection](high-dimensional_analysis_of_synthetic_data_selection.md)**
-
-:   The study characterizes the test error of joint training with "training data + synthetic data" using high-dimensional ridgeless regression theory. It proves that **only covariance shift affects generalization, while mean shift surprisingly does not**, and derives an extremely simple synthetic data selection criterion—covariance matching—that matches or exceeds all recent CLIP-based screening methods in real-world image/text classification.
 
 **[How hard is learning to cut? Trade-offs and sample complexity](how_hard_is_learning_to_cut_trade-offs_and_sample_complexity.md)**
 
@@ -519,10 +619,6 @@ item_total: 293
 
 :   This paper proves that combining spherical Langevin dynamics with **iterative time averaging** can recover the hidden direction $\theta^\star$ of single-index models / Tensor PCA using only $n \gtrsim d^{\lceil k^\star/2 \rceil}$ samples. Noise injection plus averaging spontaneously simulates the effect of "landscape smoothing" without requiring explicit smoothing operations.
 
-**[In-Context Algorithm Emulation in Fixed-Weight Transformers](in-context_algorithm_emulation_in_fixed-weight_transformers.md)**
-
-:   The authors provide a constructive proof demonstrating that a **fixed-weight minimalist softmax Transformer can emulate a broad class of algorithms solely by modifying the prompt**. A single-head single-layer attention can approximate algorithms in the form of $f(w^\top x-y)x$ (e.g., gradient descent, linear/ridge regression), while a fixed two-layer attention module further encodes target algorithm weights into tokens. This enables "switching algorithms by changing prompts" without any parameter updates.
-
 **[Infinite Horizon Markov Economies](infinite_horizon_markov_economies.md)**
 
 :   This paper proposes the **Markov Pseudo-Game (MPG)** as a unified framework that integrates "dynamic uncertainty" (Markov games) and "action-dependent feasibility" (pseudo-games). It proves the existence of equilibria and provides a polynomial-time first-order algorithm. Consequently, it establishes the existence of Recursive Radner Equilibrium in generalized infinite-horizon incomplete market economies for the first time and computes the equilibrium using Generative Adversarial Policy Networks (GAPNet).
@@ -539,10 +635,6 @@ item_total: 293
 
 :   This paper proves that when learning single-index models in an interactive (bandit) environment, a naive normalized SGD equipped with appropriate learning rate and exploration intensity schedules achieves near-optimal sample complexity and regret bounds in both "burn-in" and "learning" phases, without requiring zero-order exploration algorithms customized for specific link functions.
 
-**[Intrinsic Entropy of Context Length Scaling in LLMs](intrinsic_entropy_of_context_length_scaling_in_llms.md)**
-
-:   This paper decomposes the total loss of language modeling into two terms: "Bayes risk, which decreases as context length increases" and "approximation loss, which increases as context length increases." By introducing **Intrinsic Entropy**, the Bayes risk is strictly linked to context length, explaining the counter-intuitive phenomenon that "longer context is not necessarily better" and deriving an **optimal context length** determined by the training data volume.
-
 **[Know When to Abstain: Optimal Selective Classification with Likelihood Ratios](know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios.md)**
 
 :   This paper reframes the decision of "whether a model should abstain" as a likelihood ratio test using the classical Neyman–Pearson lemma. It proves that existing scorers such as MSP and RLog are essentially approximations of this likelihood ratio. Based on this, the authors design two distance-based scorers, $\Delta$-MDS and $\Delta$-KNN, which model "correct" and "incorrect" predictions separately, significantly reducing selective risk under covariate shift.
@@ -558,10 +650,6 @@ item_total: 293
 **[Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression](larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali.md)**
 
 :   Under the analytically tractable setting of linear regression with multi-epoch SGD, this paper defines and characterizes the "effective reuse rate" $E(K,N)$—the ratio of equivalent one-pass data size to the actual $N$ samples trained over $K$ epochs. It proves that $E(K,N)$ depends not only on the number of epochs $K$ but also increases with the dataset size $N$ (saturation point at $\Theta(\log N)$ for strongly convex data and powers of $N$ for Zipf data). This refines the implicit assumption in Muennighoff et al. (2023) that $E(K,N)\approx K$ is independent of $N$, revealing that "**larger datasets can be repeated more.**"
-
-**[Learning-Augmented Moment Estimation on Time-Decay Models](learning-augmented_moment_estimation_on_time-decay_models.md)**
-
-:   This paper introduces "ML-predicted heavy-hitter oracles" into **time-decaying stream models** (including polynomial decay, exponential decay, and sliding windows). By employing a **suffix-compatible oracle** that only predicts heavy elements in "stream suffixes" combined with a **smoothness reduction**, existing learning-augmented streaming $F_p$ moment estimation algorithms are ported to time-decay scenarios almost losslessly, resulting in space-near-optimal, implementable, and formally guaranteed algorithms.
 
 **[Learning a Game by Paying the Agents](learning_a_game_by_paying_the_agents.md)**
 
@@ -583,10 +671,6 @@ item_total: 293
 
 :   This paper uses an analytically solvable "Latent Instance Difficulty (LID)" linear fine-tuning model to prove that the power-law exponent $\beta_{\text{eff}}(N)$ of the pass@k failure rate is **training-dependent**. It increases with the training sample size $N$ and eventually saturates at an intrinsic upper bound $\beta$ determined by the tail of the difficulty distribution, thereby unifying training-side and inference-side scaling laws within a closed-form framework.
 
-**[Learning the Inverse Temperature of Ising Models under Hard Constraints using One Sample](learning_the_inverse_temperature_of_ising_models_under_hard_constraints_using_on.md)**
-
-:   This paper investigates how to estimate the inverse temperature parameter of an Ising model using only a single sample under a known bounded-degree graph and a k-SAT hard constraint truncated set. It proves that a projected gradient algorithm based on Maximum Pseudo-Likelihood Estimation (MPLE) achieves a consistency error of $O(\Delta^3 / \sqrt{n})$ in near-linear time.
-
 **[Learning to Adapt: In-Context Learning Beyond Stationarity](learning_to_adapt_in-context_learning_beyond_stationarity.md)**
 
 :   This paper provides the first theoretical characterization of In-Context Learning (ICL) under **non-stationary (time-varying) regression**. It proves that Gated Linear Attention (GLA) implements a "learnable recency bias" through a forgetting factor $\lambda$. When regression weights drift according to a first-order autoregressive process, both training and test errors are strictly lower than standard linear attention, with the optimal $\lambda < 1$.
@@ -599,13 +683,9 @@ item_total: 293
 
 :   This paper provides the first systematic theoretical framework characterizing "how quantization affects learning performance." Under high-dimensional linear regression and finite-step SGD, the authors derive precise excess risk upper bounds for five quantization targets: data, labels, parameters, activations, and gradients. They demonstrate that additive quantization (corresponding to INT) contaminates the data spectrum, whereas multiplicative quantization (corresponding to FP) preserves spectral structure, thus performing better in high-dimensional settings.
 
-**[Lipschitz Bandits with Stochastic Delayed Feedback](lipschitz_bandits_with_stochastic_delayed_feedback.md)**
+**[Learning-Augmented Moment Estimation on Time-Decay Models](learning-augmented_moment_estimation_on_time-decay_models.md)**
 
-:   This paper presents the first systematic study of the learning problem for Lipschitz bandits in continuous arm spaces under stochastic delayed feedback. It proposes the Delayed Zooming algorithm for bounded delays (maintaining a sub-optimality gap bound of $\Delta(x) \leq 6r_t(x)$ via a lazy update mechanism) and the DLPP phased pruning strategy for unbounded delays (where regret is linked to the delay quantile $Q(p)$). Furthermore, it establishes an instance-dependent lower bound proving that DLPP is near-optimal.
-
-**[$\mathbf{Li_2}$: A Theoretical Framework Characterizing Feature Emergence and Delayed Generalization Dynamics](mathbfli_2_a_framework_on_dynamics_of_feature_emergence_and_delayed_generalizati.md)**
-
-:   This paper proposes the $\mathbf{Li_2}$ framework. Starting from the first principles of gradient dynamics in two-layer nonlinear networks, it decomposes grokking (delayed generalization) into three stages: "lazy learning → independent feature learning → interactive feature learning." It proves that the independent stage is precisely a gradient ascent on an energy function $E$, where local maxima correspond to emergent features, thereby deriving provable scaling laws for the memory/generalization boundary.
+:   This paper introduces "ML-predicted heavy-hitter oracles" into **time-decaying stream models** (including polynomial decay, exponential decay, and sliding windows). By employing a **suffix-compatible oracle** that only predicts heavy elements in "stream suffixes" combined with a **smoothness reduction**, existing learning-augmented streaming $F_p$ moment estimation algorithms are ported to time-decay scenarios almost losslessly, resulting in space-near-optimal, implementable, and formally guaranteed algorithms.
 
 **[Mean Estimation from Coarse Data: Characterizations and Efficient Algorithms](mean_estimation_from_coarse_data_characterizations_and_efficient_algorithms.md)**
 
@@ -623,10 +703,6 @@ item_total: 293
 
 :   Using only a noisy "quadruplet comparison oracle" (answering "is A closer to B, or C closer to D?") without any real distances, this work constructs a constant-approximation Coreset+ for $k$-median/$k$-means with $O(nk\,\mathrm{polylog}\,n)$ queries. The approximation ratio is further improved to $1+\varepsilon$ under bounded doubling dimension.
 
-**[Minimax-Optimal Aggregation for Density Ratio Estimation](minimax-optimal_aggregation_for_density_ratio_estimation.md)**
-
-:   Addressing the extreme sensitivity of Density Ratio Estimation (DRE) to hyperparameters, this paper proposes an algorithm that **linearly aggregates** models trained with various hyperparameters. By minimizing an analytical upper bound of the Bregman divergence, the method achieves minimax-optimal convergence rates **without prior knowledge of the density ratio smoothness**, outperforming cross-validation and model averaging in DRE benchmarks and large-scale domain adaptation tasks.
-
 **[Minimax Rates for Learning Pairwise Interactions in Attention-Style Models](minimax_rates_for_learning_pairwise_interactions_in_attention-style_models.md)**
 
 :   This paper models single-layer attention as an inverse problem for Interacting Particle Systems (IPS). It proves that the minimax rate for learning the pairwise interaction function $g^\star(x,y)=\phi^\star(x^\top A^\star y)$ from aggregated outputs is $M^{-\frac{2\beta}{2\beta+1}}$. Under low-rank conditions, this rate is independent of the embedding dimension $d$, the number of tokens $N$, and the matrix rank $r$, providing a statistical explanation for how attention mechanisms avoid the curse of dimensionality.
@@ -634,6 +710,10 @@ item_total: 293
 **[Minimax Sample Complexity of Graph Neural Networks: Lower Bounds and Structural Effects](minimax_sample_complexity_of_graph_neural_networks_lower_bounds_and_structural_e.md)**
 
 :   This paper establishes two minimax lower bounds for ReLU message-passing GNNs: on arbitrary graphs, the error is no faster than the classic $\sqrt{\log d / n}$. However, under "strong homophily + weak spectral expansion" (spectral-homophily), the transductive node prediction error is as slow as $d/\log n$—revealing that the sample complexity of real-world graph tasks is primarily dictated by graph topology rather than neural architecture.
+
+**[Minimax-Optimal Aggregation for Density Ratio Estimation](minimax-optimal_aggregation_for_density_ratio_estimation.md)**
+
+:   Addressing the extreme sensitivity of Density Ratio Estimation (DRE) to hyperparameters, this paper proposes an algorithm that **linearly aggregates** models trained with various hyperparameters. By minimizing an analytical upper bound of the Bregman divergence, the method achieves minimax-optimal convergence rates **without prior knowledge of the density ratio smoothness**, outperforming cross-validation and model averaging in DRE benchmarks and large-scale domain adaptation tasks.
 
 **[Mitigating the Curse of Detail: Scaling Arguments for Feature Learning and Sample Complexity](mitigating_the_curse_of_detail_scaling_arguments_for_feature_learning_and_sample.md)**
 
@@ -651,21 +731,13 @@ item_total: 293
 
 :   MultiPPI formalizes the task of "efficiently estimating a mean using multiple predictors of varying costs/qualities under a fixed budget" as a convex optimization problem (specifically, a Second-Order Cone Program (SOCP) under a single constraint). It automatically determines which subsets of models to query, the number of queries for each, and their corresponding weights. Theoretically, it is minimax optimal when the covariance is known. Experimentally, it consistently achieves lower error than existing PPI baselines across three types of LLM evaluation tasks.
 
-**[Navigating the Latent Space Dynamics of Neural Models](navigating_the_latent_space_dynamics_of_neural_models.md)**
-
-:   This paper interprets autoencoders as dynamical systems acting on a latent manifold: repeatedly executing $f(z)=E(D(z))$ induces a latent vector field whose attractors and trajectories explain the model's memorization-generalization state, probe prior information in pre-trained weights without data, and facilitate out-of-distribution (OOD) detection.
-
-**[Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs](near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps.md)**
-
-:   This paper provides the **first near minimax-optimal sample complexity upper and lower bounds for learning $\varepsilon$-optimal policies in Constrained Average-Reward MDPs (CAMDPs) under a generative model**: $\tilde O\big(SA(B+H)/\varepsilon^2\big)$ for the relaxed feasibility setting and $\tilde O\big(SA(B+H)/(\varepsilon^2\zeta^2)\big)$ for the strict feasibility setting. These results, complemented by matching lower bounds, characterize how long-term constraints affect learning difficulty.
-
 **[Near Optimal Robust Federated Learning Against Data Poisoning Attack](near_optimal_robust_federated_learning_against_data_poisoning_attack.md)**
 
 :   Addressing the "low data per worker, high number of workers" data poisoning scenario in Federated Learning, this paper first provides the minimax lower bound of attack loss and then designs a two-stage mechanism involving "training a discriminator to assign reliability weights" to workers. This ensures that the upper bound **asymptotically matches the lower bound** as $m\to\infty$, and the attack loss depends only on the task's VC dimension $d$ rather than the gradient dimension.
 
-**[Nearly Space-Optimal Graph and Hypergraph Sparsification in Insertion-Only Data Streams](nearly_space-optimal_graph_and_hypergraph_sparsification_in_insertion-only_data_.md)**
+**[Near-Optimal Sample Complexity Bounds for Constrained Average-Reward MDPs](near-optimal_sample_complexity_bounds_for_constrained_average-reward_mdps.md)**
 
-:   This paper presents nearly space-optimal algorithms for graph and hypergraph spectral sparsification in insertion-only streams. It reduces the space complexity of graph spectral sparsifiers from the previous $O(\frac{n}{\varepsilon^2}\log^2 n)$ bits to $O(\frac{n}{\varepsilon^2}\log n\cdot\text{poly}(\log\log n))$ and introduces the first streaming hypergraph sparsifier with factors exceeding offline results by only poly-iterated-log terms relative to $m$. It simultaneously addresses online, sliding window, and adversarial robustness settings.
+:   This paper provides the **first near minimax-optimal sample complexity upper and lower bounds for learning $\varepsilon$-optimal policies in Constrained Average-Reward MDPs (CAMDPs) under a generative model**: $\tilde O\big(SA(B+H)/\varepsilon^2\big)$ for the relaxed feasibility setting and $\tilde O\big(SA(B+H)/(\varepsilon^2\zeta^2)\big)$ for the strict feasibility setting. These results, complemented by matching lower bounds, characterize how long-term constraints affect learning difficulty.
 
 **[Neural Collapse in Multi-Task Learning](neural_collapse_in_multi-task_learning.md)**
 
@@ -682,14 +754,6 @@ item_total: 293
 **[Noise Tolerance of Distributionally Robust Learning](noise_tolerance_of_distributionally_robust_learning.md)**
 
 :   This paper reveals that mainstream Wasserstein Distributionally Robust Learning (WDRL) provides no robustness gain against global additive noise when the regression function is non-convex or non-Lipschitz. Consequently, it proposes Wasserstein Batch Matching (WBM), which is independent of model architecture. WBM performs optimal transport matching between the predicted distribution and the response distribution within a batch. Theoretically, this suppresses the linear sensitivity of the loss to noise into cubic decay. Experiments on PDE operator learning and power grid time-series forecasting show that WBM outperforms MSE and various DRO methods with approximately 10x lower computational cost.
-
-**["Noisier" Noise Contrastive Estimation is (Almost) Maximum Likelihood](noisier_noise_contrastive_estimation_is_almost_maximum_likelihood.md)**
-
-:   By artificially magnifying the noise distribution by a factor $M$, the gradient of the NCE objective gradually converges to the Maximum Likelihood (MLE) gradient. This enables fast and stable density ratio estimation even under the classic "density-chasm" challenge—where the target and noise distributions differ significantly—with almost zero additional cost.
-
-**[Non-Asymptotic Analysis of (Sticky) Track-and-Stop](non-asymptotic_analysis_of_sticky_track-and-stop.md)**
-
-:   This paper provides the first **non-asymptotic (finite-confidence) sample complexity upper bounds** for two classic algorithms in the pure exploration field: Track-and-Stop (TAS) and Sticky Track-and-Stop (S-TAS). It fills the theoretical gap where these algorithms were proven optimal only as $\delta\to0$, with unknown performance for finite $\delta$.
 
 **[Nonparametric Contextual Online Bilateral Trade](nonparametric_contextual_online_bilateral_trade.md)**
 
@@ -739,10 +803,6 @@ item_total: 293
 
 :   Under the assumption of tensor data in arbitrary dimensions, this paper provides two **distribution-independent** spectral difference theorems for NTK and CNTK (NTK eigenvalues have a larger mean and a more concentrated spectrum). Based on these, it defines a "Convolutional Suitability" metric to measure "how suitable data is for convolution" and infers that point clouds depend more on convolutional structures than images. Finally, a hybrid CNTK-NTK kernel (PointNTK) significantly outperforms the NTK baseline in few-shot point cloud recognition.
 
-**[On the Wasserstein Geodesic Principal Component Analysis of probability measures](on_the_wasserstein_geodesic_principal_component_analysis_of_probability_measures.md)**
-
-:   This paper advances Principal Component Analysis (PCA) on sets of probability measures from tangent space approximations to true Wasserstein geodesic optimization. For Gaussian measures, it utilizes Bures-Wasserstein geometry lifted to the space of invertible matrices; for general absolutely continuous measures, it employs Otto parametrization and neural networks to learn principal geodesics, demonstrating a superior capability to characterize distribution variation patterns in curved spaces compared to Tangent PCA (TPCA).
-
 **[On Universality of Deep Equivariant Networks](on_universality_of_deep_equivariant_networks.md)**
 
 :   This paper establishes the theorem of "universality under separation constraints" for deep invariant/equivariant networks, identifying depth and readout layers as the decisive mechanisms for achieving universality. It introduces a finer "entry-wise separability" criterion for the equivariant case than standard separation, unifying and generalizing previous conclusions limited to shallow or specific architectures.
@@ -751,21 +811,17 @@ item_total: 293
 
 :   This paper reformulates the online conformal prediction problem—where the true label is revealed only if it falls within the prediction set—as an adversarial multi-armed bandit problem by treating threshold candidates as arms. By designing a specialized loss function that explicitly links regret to the miscoverage rate and adapting the EXP3.P algorithm into OCP-Unlock+, the authors provide the first long-term coverage guarantee under adversarial data streams without relying on i.i.d. assumptions.
 
-**[Online Decision-Focused Learning](online_decision-focused_learning.md)**
-
-:   This paper generalizes Decision-Focused Learning (DFL) from the i.i.d. batch setting to an online setting where objective functions vary over time. By employing two strategies—regularizing the inner problem for differentiability and utilizing approximate oracles with perturbations to handle non-convexity—the authors propose DF-FTPL and DF-OGD algorithms, providing provable static and dynamic regret upper bounds, respectively.
-
 **[Online Decision Making with Generative Action Sets](online_decision_making_with_generative_action_sets.md)**
 
 :   This paper investigates a class of online decision problems where action sets can be "generated at a cost and reused permanently." It proposes a "Double Optimism" algorithm that uses LCB to select existing actions and UCB to decide whether to generate a new action. It proves that the algorithm achieves an optimal regret of $O(T^{\frac{d}{d+2}}d^{\frac{d}{d+2}} + d\sqrt{T\log T})$, providing the first sublinear regret bound for scenarios with dynamically expanding action spaces.
 
+**[Online Decision-Focused Learning](online_decision-focused_learning.md)**
+
+:   This paper generalizes Decision-Focused Learning (DFL) from the i.i.d. batch setting to an online setting where objective functions vary over time. By employing two strategies—regularizing the inner problem for differentiability and utilizing approximate oracles with perturbations to handle non-convexity—the authors propose DF-FTPL and DF-OGD algorithms, providing provable static and dynamic regret upper bounds, respectively.
+
 **[Online Inventory Optimization in Non-Stationary Environment](online_inventory_optimization_in_non-stationary_environment.md)**
 
 :   This paper proposes a "two-stage projection + doubling trick" algorithm for Online Inventory Optimization (OIO) under non-stationary demand. By transforming the inventory carry-over constraint into a switching cost proportional to the sell-out period, the authors reduce OIO to Smoothed Online Convex Optimization (SOCO). They provide the first near-optimal dynamic regret bound of $\tilde{O}(\sqrt{L_{\max}T(1+P_T)})$ along with a matching lower bound of $\Omega(\sqrt{L_{\max}T})$.
-
-**[Online Learning and Equilibrium Computation with Ranking Feedback](online_learning_and_equilibrium_computation_with_ranking_feedback.md)**
-
-:   This paper generalizes the classic "numerical utility feedback" online learning to scenarios where only **action rankings** are observed. It first proves when sublinear regret is impossible in adversarial environments under pure ranking feedback, then constructs a modular algorithm that "estimates utility from rankings + feeds into an arbitrary black-box no-regret algorithm." Under the assumption of limited utility variation, it achieves sublinear regret and further guarantees convergence to an approximate Coarse Correlated Equilibrium (CCE) in multi-player repeated games. Finally, it validates the approach with an online LLM routing experiment.
 
 **[Online Rounding and Learning Augmented Algorithms for Facility Location](online_rounding_and_learning_augmented_algorithms_for_facility_location.md)**
 
@@ -778,10 +834,6 @@ item_total: 293
 **[Oracle-Efficient Hybrid Online Learning with Constrained Adversaries](oracle-efficient_hybrid_learning_with_constrained_adversaries.md)**
 
 :   This paper investigates the "i.i.d. features, adversarial labels" hybrid online learning problem. By imposing a structural constraint on the adversary—requiring label functions to be chosen from a fixed function class $R$—the authors design an algorithm that runs using only a linear optimization oracle. The regret scales with the Rademacher complexity of the composite class $\ell\circ(H\times R)$, marking the first instance of simultaneously achieving statistical near-optimality and computational efficiency in this specific setting.
-
-**[Overparametrization bends the landscape: BBP transitions at initialization in simple Neural Networks](overparametrization_bends_the_landscape_bbp_transitions_at_initialization_in_sim.md)**
-
-:   By generalizing classical phase retrieval to a "two-layer quadratic activation teacher-student network with arbitrary width," this work uses field-theoretic methods to analytically calculate the **Hessian spectrum of the loss at initialization**. It discovers that the BBP transition threshold $\alpha_{\text{BBP}}$, where outlier eigenvalues (carrying teacher signal information) emerge from the bulk, decreases with overparametrization. As the student becomes wider, less data is required for the signal to emerge within the curvature of the random initial point, even reaching the information-theoretic weak recovery lower bound $p^*/2$ in the limit.
 
 **[PAC-Bayes Bounds for Cumulative Loss in Continual Learning](pac-bayes_bounds_for_cumulative_loss_in_continual_learning.md)**
 
@@ -847,10 +899,6 @@ item_total: 293
 
 :   Starting from information geometry and energy models, this paper embeds data onto a dually flat statistical manifold and mimics an autoencoder via "forward projection encoding + backward projection decoding." It proposes PNL, a **training-free, controllable, and cross-modal** data augmentation method that achieves comparable or superior accuracy to generative/classical augmentation on multiple downstream classification tasks while significantly reducing variance.
 
-**[Quantitative Bounds for Length Generalization in Transformers](quantitative_bounds_for_length_generalization_in_transformers.md)**
-
-:   This paper provides the **first quantitative upper bound on the minimum training sequence length** required for "length generalization" (LG)—where a Transformer trained on short sequences maintains performance on arbitrarily long ones. The core argument is a simulation: as long as the internal behavior of a Transformer on a long sequence can be "simulated" by a short sequence of bounded length, LG occurs. This "short sequence upper bound $N$" grows polynomially (or exponentially) with the parameter norm, positional period $\Delta$, locality $\tau$, vocabulary size $|\Sigma|$, and inverse error $\varepsilon^{-1}$.
-
 **[Quantum Machine Learning Advantages Beyond Hardness of Evaluation](quantum_machine_learning_advantages_beyond_hardness_of_evaluation.md)**
 
 :   This paper provides the first proof that for data labeled by quantum functions ($\mathsf{BQP}$-complete), classical algorithms cannot even "identify" the labeling function itself, even without the requirement to "evaluate" new samples, unless $\mathsf{BQP}$ falls into the lower levels of the polynomial hierarchy (a collapse widely believed to be false). This shifts the quantum machine learning advantage from "hardness of evaluation" to "hardness of the learning process itself."
@@ -863,14 +911,6 @@ item_total: 293
 
 :   This paper proposes the "Contextual Queueing Bandits" framework—scheduling tasks with heterogeneous contextual features while learning unknown service rates online. By employing a "policy-switching queue + coupling" argument, it decomposes queue length regret and proves that the algorithm CQB-ε achieves a decaying regret of $\tilde{O}(T^{-1/4})$ under stochastic contexts, while CQB-Opt achieves polylogarithmic regret of $O(\log^2 T)$ under adversarial contexts.
 
-**[Quotient-Space Diffusion Models](quotient-space_diffusion_models.md)**
-
-:   This paper proposes "Quotient-Space Diffusion Models," which project traditional equivariant diffusion processes onto a quotient space to eliminate symmetric redundancy and then horizontally lift them back to the original space. This allows the model output within equivalence classes to be arbitrary (reducing learning difficulty) while ensuring the sampling restores the correct symmetric target distribution via a curvature compensation term. It consistently outperforms equivariant diffusion and alignment-based simplification methods in molecular conformation and protein backbone generation.
-
-**[Random-Projection Ensemble Dimension Reduction](random-projection_ensemble_dimension_reduction.md)**
-
-:   This paper proposes RPEDR—a high-dimensional regression dimension reduction framework based on random projection ensembles. It divides a large number of low-dimensional random projections into disjoint groups, retains the best projection per group based on empirical regression error, and then aggregates these selected projections via SVD. Theoretically, the estimation error decreases with the number of groups $L$ at a rate no slower than $L^{-1/2}$. Experimentally, it achieves the best performance in 15 out of 18 simulation settings.
-
 **[Random Label Prediction Heads for Studying Memorization in Deep Neural Networks](random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks.md)**
 
 :   A "random label prediction head" (RLP-head) is attached in parallel to the original task head to predict randomly assigned labels for each sample. The accuracy of this head serves as an empirical proxy for Rademacher complexity to measure memorization. Based on this, a regularization term is designed to suppress memorization. Results show that "reducing memorization" improves generalization on sufficiently sampled datasets but hurts it on under-sampled ones, directly challenging the traditional assumption that "overfitting equals memorization."
@@ -878,6 +918,10 @@ item_total: 293
 **[Random Spiking Neural Networks are Stable and Spectrally Simple](random_spiking_neural_networks_are_stable_and_spectrally_simple.md)**
 
 :   This paper treats discrete-time LIF Spiking Neural Network (SNN) classifiers as compositions of boolean functions. Using the analysis of boolean functions, it proves that wide SNNs at random initialization are "stable on average"—outputting the same prediction with high probability when input perturbations affect $O(\sqrt{n})$ coordinates. Based on this, the authors propose the concept of "spectral simplicity," proving that random SNNs are biased toward simple functions with Fourier spectra concentrated in low frequencies. Experiments further show that training enhances this stability.
+
+**[Random-Projection Ensemble Dimension Reduction](random-projection_ensemble_dimension_reduction.md)**
+
+:   This paper proposes RPEDR—a high-dimensional regression dimension reduction framework based on random projection ensembles. It divides a large number of low-dimensional random projections into disjoint groups, retains the best projection per group based on empirical regression error, and then aggregates these selected projections via SVD. Theoretically, the estimation error decreases with the number of groups $L$ at a rate no slower than $L^{-1/2}$. Experimentally, it achieves the best performance in 15 out of 18 simulation settings.
 
 **[Reducing Symmetry Increase in Equivariant Neural Networks](reducing_symmetry_increase_in_equivariant_neural_networks.md)**
 
@@ -947,17 +991,13 @@ item_total: 293
 
 :   In the unified function space of Reproducing Kernel Hilbert Spaces (RKHS), this paper decouples and analyzes policy evaluation (kernelized TD critic) and policy improvement (KL-regularized proximal/natural gradient updates). It provides non-asymptotic, instance-adaptive convergence bounds dependent on RKHS entropy and derives per-iteration sampling rules required to guarantee $O(k^{-1/2})$ convergence, validating the theoretically predicted step-size scheduling on CartPole, Acrobot, and HalfCheetah.
 
-**[Scalable Random Wavelet Features: Efficient Non-Stationary Kernel Approximation with Convergence Guarantees](scalable_random_wavelet_features_efficient_non-stationary_kernel_approximation_w.md)**
-
-:   The paper proposes Random Wavelet Features (RWF), which construct scalable non-stationary kernel approximations by randomly sampling from wavelet families. This approach retains the linear time complexity of random features while providing guarantees for positive definiteness, unbiasedness, and uniform convergence.
-
-**[Scaling Laws and Spectra of Shallow Neural Networks in the Feature Learning Regime](scaling_laws_and_spectra_of_shallow_neural_networks_in_the_feature_learning_regi.md)**
-
-:   This paper **precisely maps** the Empirical Risk Minimization (ERM) problem of two-layer neural networks (diagonal and quadratic) under weight decay training to LASSO and low-rank matrix compressed sensing. This mapping allows for the first analytical characterization of a complete excess risk phase diagram (8 phases, including benign/harmful overfitting and interpolation peaks) in a regime where "true feature learning occurs." Furthermore, it establishes a first-principles correspondence between each scaling law phase and the post-training weight spectrum (bulk / spike / heavy-tail), explaining the empirical observation that "heavy-tailed weight spectra $\leftrightarrow$ better generalization."
-
 **[Score-Based Density Estimation from Pairwise Comparisons](score-based_density_estimation_from_pairwise_comparisons.md)**
 
 :   This paper proves an exact **pointwise collinear** relationship between the "score of the target belief density" and the "score of the observable winner marginal density." They are connected by a position-dependent "tempering field" $\tau(x)$. This transforms the difficult problem of learning density from sparse pairwise comparisons $x \succ x'$ into a solvable workflow: learning the winner density with a score model, estimating a tempering field, and "de-tempering." The method learns complex multi-modal belief densities using only hundreds to thousands of pairwise comparisons.
+
+**[SEINT: An Efficient SE(p)-Invariant Transport Metric Driven by Polar Transport Discrepancy-based Representation](an_efficient_sep-invariant_transport_metric_driven_by_polar_transport_discrepanc.md)**
+
+:   This paper proposes SEINT, a distribution distance that is strictly invariant to translation and rotation (the Special Euclidean group $SE(p)$) and proven to be a true metric (satisfying the triangle inequality). It utilizes training-free "Polar Transport Discrepancy (PTD)" to encode high-dimensional distributions into 1D scalar features, then restores intrinsic geometric information using "Distance Convolutional PTD (DcPTD)." By computing the Wasserstein distance in 1D, the complexity is reduced from $O(n^3)\sim O(n^4)$ of GW to $O(n\log n)\sim O(n^2)$. Effectiveness is validated on point cloud classification (100% accuracy) and 3D molecule generation (SOTA stability).
 
 **[Semi-Parametric Contextual Pricing with General Smoothness](semi-parametric_contextual_pricing_with_general_smoothness.md)**
 
@@ -986,10 +1026,6 @@ item_total: 293
 **[Softmax is not Enough (for Adaptive Conformal Classification)](softmax_is_not_enough_for_adaptive_conformal_classification.md)**
 
 :   This paper points out that adaptive conformal classification relying solely on softmax probabilities inherits the overconfidence issues of deep classifiers. It proposes using Helmholtz free energy in the logit space for sample-level reweighting of non-conformity scores, enhancing the distinctness of prediction sets for easy, hard, and OOD inputs while maintaining conformal coverage guarantees.
-
-**[Softmax Transformers are Turing-Complete](softmax_transformers_are_turing-complete.md)**
-
-:   This paper provides the first proof that **softmax** attention Transformers with Chain-of-Thought (CoT) are Turing-complete. This construction inherits length generalization guarantees by simulating a Minsky counter machine through the intrinsic "counting" capability of softmax (via C-RASP), rather than hard-coding Turing machine tape heads. It utilizes a task-agnostic Relative Position Encoding (RPE) to encode arbitrary inputs into numerical values.
 
 **[Some Neural Networks Inherently Preserve Subspace Clustering Structure](some_neural_networks_inherently_preserve_subspace_clustering_structure.md)**
 
@@ -1051,17 +1087,9 @@ item_total: 293
 
 :   Addressing the phenomenon where "a few samples can overturn model conclusions," this paper derives an exact closed-form formula for subset influence in linear least squares and characterizes the asymptotic distribution of the "maximum influence" using extreme value theory (heavy-tailed Fréchet for fixed-size subsets and light-tailed Gumbel for growing subsets). This transforms empirical heuristics about whether "this influence is too outrageous" into a rigorous hypothesis test with p-values.
 
-**[The Coverage Principle: How Pre-Training Enables Post-Training](the_coverage_principle_how_pre-training_enables_post-training.md)**
-
-:   This paper theoretically answers "what pre-training actually leaves for post-training (RL / test-time scaling)"—the answer is not cross-entropy, but a quantity called **coverage profile**. The authors prove that next-token prediction **implicitly** optimizes coverage, and that coverage generalizes faster than cross-entropy without being hindered by sequence length, thereby explaining the anomaly of "why models with lower cross-entropy can have worse Best-of-N performance."
-
 **[The Effect of Attention Head Count on Transformer Approximation](the_effect_of_attention_head_count_on_transformer_approximation.md)**
 
 :   This paper proves from an approximation theory perspective that the number of attention heads in a Transformer is not merely an engineering hyperparameter. When the head count $h$ reaches the intrinsic task dimension $D$, generalized retrieval functions can be efficiently approximated. However, when $h < D$, the parameter count must deteriorate exponentially with the sequence length $T$. These phase transition phenomena are observed in synthetic retrieval, MS MARCO, and CIFAR-10 experiments.
-
-**[The Expressive Limits of Diagonal SSMs for State-Tracking](the_expressive_limits_of_diagonal_ssms_for_state-tracking.md)**
-
-:   This work establishes a complete characterization of the expressive power of input-dependent complex diagonal (DCD) SSMs on group state-tracking tasks: a single layer cannot track any non-abelian group, whereas $k$ layers can track a group $G$ if and only if $G$ admits a subnormal series of length $k$ with abelian factors—precisely defining the strict benefit of depth for expressivity. Furthermore, experiments reveal a significant gap between theoretical expressivity and learnability.
 
 **[The Lie of the Average: How Class Incremental Learning Evaluation Deceives You?](the_lie_of_the_average_how_class_incremental_learning_evaluation_deceives_you.md)**
 
@@ -1070,10 +1098,6 @@ item_total: 293
 **[The Logical Expressiveness of Topological Neural Networks](the_logical_expressiveness_of_topological_neural_networks.md)**
 
 :   This paper establishes the first "algorithm–logic–game" tripartite characterization for Topological Neural Networks (TNNs). It proposes the $k$-CCWL, a higher-order WL test on combinatorial complexes; the topological counting logic $\text{TC}_k$ with pairwise counting quantifiers; and the topological $(k{+}2)$-pebble game. The authors strictly prove the equivalence: $k\text{-CCWL} \equiv \text{TC}_{k+2} \equiv$ topological $(k{+}2)$-pebble game, thereby precisely defining the binary classifiers that TNNs can represent.
-
-**[The Price of Robustness: Stable Classifiers Need Overparameterization](the_price_of_robustness_stable_classifiers_need_overparameterization.md)**
-
-:   The authors establish stability-generalization bounds for discontinuous classifiers, proving a "law of robustness cost" in classification tasks: any interpolating classifier with parameter count $p \approx n$ must be unstable; achieving high stability requires overparameterization of magnitude $p \approx nd$.
 
 **[The Serial Scaling Hypothesis](the_serial_scaling_hypothesis.md)**
 
@@ -1102,10 +1126,6 @@ item_total: 293
 **[To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking](to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking.md)**
 
 :   This paper proposes a "two-sample classifier test" metric $m(p_X)$ to quantify the **distributional symmetry breaking** of a dataset (i.e., the degree to which $x$ and its transformation $gx$ appear with unequal probabilities). Combined with a task-relevance metric $t(p_{X,Y})$ and a ridge regression theory, it systematically answers "when should data augmentation/equivariant methods be used, and when are they harmful?" It reveals that common point cloud benchmarks like QM9 and ModelNet40 are actually highly "canonicalized," and the benefits of augmentation depend strongly on the dataset.
-
-**[To Infinity and Beyond: Tool-Use Unlocks Length Generalization in State Space Models](to_infinity_and_beyond_tool-use_unlocks_length_generalization_in_state_space_mod.md)**
-
-:   This paper theoretically proves that fixed-memory State Space Models (SSMs) cannot solve "true long-form generation tasks" regardless of the chain-of-thought (CoT) length. However, by enabling **interactive calls to external memory tools**, SSMs can achieve **infinite length generalization** for any computable long-form task—e.g., training on 5-digit addition and correctly performing 1000-digit addition.
 
 **[Tokenisation over Bounded Alphabets is Hard](tokenisation_over_bounded_alphabets_is_hard.md)**
 
@@ -1151,10 +1171,6 @@ item_total: 293
 
 :   Under mean-field/µP parameterization, the authors use Dynamical Mean-Field Theory (DMFT) to derive a transfer learning theory for infinite-width MLPs trained with gradient flow. They quantify the utility of pre-training as closed-form functions of source/target task alignment $\alpha_s$, data sizes $\nu_1, \nu_2$, and feature learning strengths $\gamma_1, \gamma_2$, while providing a phase diagram for positive and negative transfer.
 
-**[Transformers Are Inherently Succinct](transformers_are_inherently_succinct.md)**
-
-:   This paper evaluates Transformer capabilities using a different metric: instead of asking "which languages it can recognize," it asks "how concisely it can describe a language." The results prove that fixed-precision Transformers (UHAT) are extremely "succinct," describing certain languages exponentially more concisely than LTL and RNNs, and doubly-exponentially more than finite automata. The trade-off is that its emptiness/equivalence verification problem is EXPSPACE-complete (impossible to solve efficiently in the worst case).
-
 **[Transformers as Measure-Theoretic Associative Memory: A Statistical Perspective and Minimax Optimality](transformers_as_measure-theoretic_associative_memory_a_statistical_perspective_a.md)**
 
 :   This paper re-models the "associative memory" of Transformers at the level of probability measures—where the context is a mixture of token distributions and attention is an integral operator acting on measures. It proves that a shallow (depth 2) "Measure-theoretic Transformer + MLP" trained via Empirical Risk Minimization (ERM) can learn the mapping of "recalling the distribution of relevant components and then predicting scalars." The generalization error converges at a sub-polynomial rate of $\exp(-\Theta((\log n)^{\alpha/(\alpha+1)}))$, and a minimax lower bound with a matching exponential term is provided, demonstrating that this convergence order is optimal.
@@ -1183,17 +1199,17 @@ item_total: 293
 
 :   This paper reformulates Tversky's "common features + distinctive features" psychological similarity theory into a neural network layer trainable via gradient descent. By replacing linear projections with Tversky Projections, it demonstrates stronger expressivity, parameter efficiency, and improved interpretability across GPT-2 language modeling and ResNet-50 image classification.
 
-**[Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies](two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse.md)**
+**[Two (narrow) heads are better than (an arbitrarily wide) one](two_narrow_heads_are_better_than_an_arbitrarily_wide_one.md)**
 
-:   Utilizing feature learning tools, this paper provides the first provable theoretical explanation for why a two-layer convolutional autoencoder can detect unseen anomalies when trained only on normal data: during training, convolutional kernels are absorbed by a "cone set" of normal features and align with these feature directions; consequently, they show almost no response to signals where patches are replaced by anomalies, leading to significantly higher reconstruction errors for anomalies compared to normal data.
+:   Using the Endpoint Selection Problem, this paper proves that a single-head attention-only Transformer of arbitrary width and precision cannot perform endpoint selection on cyclic directed graphs, whereas two narrow heads can solve it with zero error on all directed graphs, providing a clear separation in the expressivity of multi-head attention.
 
 **[Two Failure Modes of Deep Transformers and How to Avoid Them: A Unified Theory of Signal Propagation at Initialisation](two_failure_modes_of_deep_transformers_and_how_to_avoid_them_a_unified_theory_of.md)**
 
 :   This paper leverages the Random Energy Model (REM) from statistical physics to provide an asymptotically exact theory of signal propagation in deep Transformers at initialization. It unifies "rank collapse" and "entropy collapse" as a single phase transition controlled by the query/key initialization variance $\beta$. Based on this, it derives an algorithm to generate "trainability maps," guiding practitioners on selecting residual strength and initial weights to ensure trainability in deep models.
 
-**[Two (narrow) heads are better than (an arbitrarily wide) one](two_narrow_heads_are_better_than_an_arbitrarily_wide_one.md)**
+**[Two-Layer Convolutional Autoencoders Trained on Normal Data Provably Detect Unseen Anomalies](two-layer_convolutional_autoencoders_trained_on_normal_data_provably_detect_unse.md)**
 
-:   Using the Endpoint Selection Problem, this paper proves that a single-head attention-only Transformer of arbitrary width and precision cannot perform endpoint selection on cyclic directed graphs, whereas two narrow heads can solve it with zero error on all directed graphs, providing a clear separation in the expressivity of multi-head attention.
+:   Utilizing feature learning tools, this paper provides the first provable theoretical explanation for why a two-layer convolutional autoencoder can detect unseen anomalies when trained only on normal data: during training, convolutional kernels are absorbed by a "cone set" of normal features and align with these feature directions; consequently, they show almost no response to signals where patches are replaced by anomalies, leading to significantly higher reconstruction errors for anomalies compared to normal data.
 
 **[Understanding and Relaxing the Limitations of Transformers for Linear Algebra](understanding_and_relaxing_the_limitations_of_transformers_for_linear_algebra.md)**
 
@@ -1239,21 +1255,9 @@ item_total: 293
 
 :   This paper proposes that "weak derivative correlations" are the fundamental criterion for parameter-space linearization in gradient-based learning systems. As long as the correlation between first-order and higher-order derivatives at initialization decays with width, the training dynamics will approach the Neural Tangent Kernel (NTK) linear model. Furthermore, this deviation can be bounded by a width-dependent upper limit during SGD training.
 
-**[When Bias Meets Trainability: Connecting Theories of Initialization](when_bias_meets_trainability_connecting_theories_of_initialization.md)**
-
-:   This work demonstrates a rigorous mathematical equivalence between the core quantities of two independent theories characterizing randomly initialized wide networks: **Mean-Field (MF) theory**, which analyzes gradient stability/trainability, and **Initial Guessing Bias (IGB) theory**, which analyzes initial prediction preferences. It derives the counter-intuitive conclusion that the "Edge of Chaos" initialization, which makes networks most trainable, corresponds precisely to the **most biased (rather than neutral)** state, where this bias is rapidly absorbed during early training.
-
-**[Why Ask One When You Can Ask k? Learning-to-Defer to the Top-k Experts](why_ask_one_when_you_can_ask_k_learning-to-defer_to_the_top-k_experts.md)**
-
-:   This paper generalizes the Learning-to-Defer (L2D) framework from "deferring to a single expert" to "consulting the $k$ most cost-effective entities." It introduces a **k-independent surrogate loss that can be trained once and switched to any $k$ during deployment**, proving its Bayes / H-consistency for both one-stage and two-stage paradigms. Furthermore, an adaptive cardinality function Top-k(x) is proposed based on sample difficulty, outperforming traditional single-expert methods in precision–cost trade-offs.
-
 **[Why High-Rank Neural Networks Also Generalize?: An Algebraic Framework Based on RKHS](why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss.md)**
 
 :   Ours uses Koopman operators, group representations, and Reproducing Kernel Hilbert Spaces (RKHS) to formulate deep networks as an algebraic "product of operators," deriving a new Rademacher complexity bound. The denominator features the determinant of the weight matrix $\det(W_l^*W_l)^{1/4}$, theoretically explaining the empirical phenomenon that "high-rank weight matrices with large singular values generalize well." This work also extends Koopman theory to non-smooth activations (like tanh, sigmoid, Leaky ReLU) and bounded data spaces for the first time.
-
-**[Why Less is More (Sometimes): A Theory of Data Curation](why_less_is_more_sometimes_a_theory_of_data_curation.md)**
-
-:   This paper utilizes high-dimensional binary classification and Random Matrix Theory (RMT) to derive **precise test error scaling curves** for data curation strategies such as "keep hard samples," "keep easy samples," and "full training." It proves that the "less is more" phenomenon (where a small subset of high-quality data is superior) only occurs in the quadrant of "abundant data + sufficiently strong generator," providing a unified theoretical explanation for why methods like LIMO and s1 are effective yet fail on the most difficult tasks.
 
 **[Why We Need New Benchmarks for Local Intrinsic Dimension Estimation](why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation.md)**
 

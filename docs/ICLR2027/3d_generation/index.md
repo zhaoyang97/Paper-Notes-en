@@ -27,7 +27,7 @@ item_total: 4
 
 **🔬 ICLR2027** · **4** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (2)](../../AAAI2027/3d_generation/index.md) · [🧠 NeurIPS2026 (19)](../../NeurIPS2026/3d_generation/index.md) · [🎞️ ECCV2026 (50)](../../ECCV2026/3d_generation/index.md) · [📷 CVPR2026 (93)](../../CVPR2026/3d_generation/index.md) · [🔬 ICLR2026 (23)](../../ICLR2026/3d_generation/index.md) · [🧪 ICML2026 (5)](../../ICML2026/3d_generation/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (2)](../../AAAI2027/3d_generation/index.md) · [🧠 NeurIPS2026 (3)](../../NeurIPS2026/3d_generation/index.md) · [📷 CVPR2026 (93)](../../CVPR2026/3d_generation/index.md) · [🔬 ICLR2026 (23)](../../ICLR2026/3d_generation/index.md) · [🧪 ICML2026 (5)](../../ICML2026/3d_generation/index.md) · [🤖 AAAI2026 (8)](../../AAAI2026/3d_generation/index.md)
 
 **[CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md)**
 

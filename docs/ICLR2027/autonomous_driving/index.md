@@ -26,7 +26,7 @@ item_total: 4
 
 **🔬 ICLR2027** · **4** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (3)](../../AAAI2027/autonomous_driving/index.md) · [🧠 NeurIPS2026 (60)](../../NeurIPS2026/autonomous_driving/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/autonomous_driving/index.md) · [🎞️ ECCV2026 (161)](../../ECCV2026/autonomous_driving/index.md) · [📷 CVPR2026 (176)](../../CVPR2026/autonomous_driving/index.md) · [🔬 ICLR2026 (54)](../../ICLR2026/autonomous_driving/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (3)](../../AAAI2027/autonomous_driving/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/autonomous_driving/index.md) · [📷 CVPR2026 (176)](../../CVPR2026/autonomous_driving/index.md) · [🔬 ICLR2026 (54)](../../ICLR2026/autonomous_driving/index.md) · [🧪 ICML2026 (8)](../../ICML2026/autonomous_driving/index.md) · [🤖 AAAI2026 (63)](../../AAAI2026/autonomous_driving/index.md)
 
 🔥 **Top topics:** Autonomous Driving ×3
 

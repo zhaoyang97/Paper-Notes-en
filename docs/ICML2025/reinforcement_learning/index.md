@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICML2025 Reinforcement Learning Papers · 69 Notes
+  ICML2025 Reinforcement Learning Papers · 70 Notes
 description: >-
-  69 ICML2025 papers in the Reinforcement Learning area, covering Reinforcement Learning, Agents, Adversarial Robustness, Reasoning, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  70 ICML2025 papers in the Reinforcement Learning area, covering Reinforcement Learning, Agents, Adversarial Robustness, Reasoning, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Reinforcement Learning"
@@ -13,6 +13,36 @@ tags:
   - "Reasoning"
   - "Few-/Zero-Shot Learning"
 item_list:
+  - u: "controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/"
+    t: "Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration"
+  - u: "network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/"
+    t: "Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning"
+  - u: "log-sum-exponential_estimator_for_off-policy_evaluation_and_learning/"
+    t: "Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning"
+  - u: "continual_reinforcement_learning_by_planning_with_online_world_models/"
+    t: "Continual Reinforcement Learning by Planning with Online World Models"
+  - u: "robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs/"
+    t: "Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs"
+  - u: "optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea/"
+    t: "Optimizing Language Models for Inference Time Objectives using Reinforcement Learning"
+  - u: "preference_optimization_for_combinatorial_optimization_problems/"
+    t: "Preference Optimization for Combinatorial Optimization Problems"
+  - u: "wasserstein_policy_optimization/"
+    t: "Wasserstein Policy Optimization"
+  - u: "optimal_and_practical_batched_linear_bandit_algorithm/"
+    t: "Optimal and Practical Batched Linear Bandit Algorithm"
+  - u: "benchmarking_quantum_reinforcement_learning/"
+    t: "Benchmarking Quantum Reinforcement Learning"
+  - u: "enhancing_decision-making_of_large_language_models_via_actor-critic/"
+    t: "Enhancing Decision-Making of Large Language Models via Actor-Critic"
+  - u: "learning_progress_driven_multi-agent_curriculum/"
+    t: "Learning Progress Driven Multi-Agent Curriculum"
+  - u: "stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin/"
+    t: "Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning"
+  - u: "test-time_adaptation_with_binary_feedback/"
+    t: "Test-Time Adaptation with Binary Feedback"
+  - u: "vineppo_refining_credit_assignment_in_rl_training_of_llms/"
+    t: "VinePPO: Refining Credit Assignment in RL Training of LLMs"
   - u: "a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep/"
     t: "A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization"
   - u: "action-dependent_optimality-preserving_reward_shaping/"
@@ -25,65 +55,95 @@ item_list:
     t: "Automatic Reward Shaping from Confounded Offline Data"
   - u: "beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje/"
     t: "BEAVER: Building Environments with Assessable Variation for Evaluating Multi-Objective Reinforcement Learning"
-  - u: "benchmarking_quantum_reinforcement_learning/"
-    t: "Benchmarking Quantum Reinforcement Learning"
   - u: "beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc/"
     t: "Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC"
   - u: "brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/"
     t: "BRITE: Bootstrapping Reinforced Thinking Process to Enhance Language Model Reasoning"
   - u: "conceptual_belief-informed_reinforcement_learning/"
     t: "Conceptual Belief-Informed Reinforcement Learning"
-  - u: "continual_reinforcement_learning_by_planning_with_online_world_models/"
-    t: "Continual Reinforcement Learning by Planning with Online World Models"
-  - u: "controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_/"
-    t: "Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration"
   - u: "counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making/"
     t: "Counterfactual Effect Decomposition in Multi-Agent Sequential Decision Making"
   - u: "decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/"
     t: "Decoding Rewards in Competitive Games: Inverse Game Theory with Entropy Regularization"
   - u: "demystifying_the_paradox_of_importance_sampling_with_an_estimated_history-depend/"
     t: "Demystifying the Paradox of Importance Sampling with an Estimated History-Dependent Behavior Policy in Off-Policy Evaluation"
-  - u: "divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin/"
-    t: "Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning"
   - u: "diving_into_self-evolving_training_for_multimodal_reasoning/"
     t: "Diving into Self-Evolving Training for Multimodal Reasoning"
   - u: "embedding_safety_into_rl_a_new_take_on_trust_region_methods/"
     t: "Embedding Safety into RL: A New Take on Trust Region Methods"
   - u: "enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/"
     t: "Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration"
-  - u: "enhancing_decision-making_of_large_language_models_via_actor-critic/"
-    t: "Enhancing Decision-Making of Large Language Models via Actor-Critic"
-  - u: "ergodic_generative_flows/"
-    t: "Ergodic Generative Flows"
-  - u: "exploring_large_action_sets_with_hyperspherical_embeddings_using_von_mises-fishe/"
-    t: "Exploring Large Action Sets with Hyperspherical Embeddings using von Mises-Fisher Sampling"
-  - u: "extreme_value_policy_optimization_for_safe_reinforcement_learning/"
-    t: "Extreme Value Policy Optimization for Safe Reinforcement Learning"
-  - u: "fast_and_robust_task_sampling_with_posterior_and_diversity_synergies_for_adaptiv/"
-    t: "Fast and Robust: Task Sampling with Posterior and Diversity Synergies for Adaptive Decision-Makers in Randomized Environments"
-  - u: "graph-supported_dynamic_algorithm_configuration_for_multi-objective_combinatoria/"
-    t: "Graph-Supported Dynamic Algorithm Configuration for Multi-Objective Combinatorial Optimization"
-  - u: "heterogeneous_data_game_characterizing_the_model_competition_across_multiple_dat/"
-    t: "Heterogeneous Data Game: Characterizing the Model Competition Across Multiple Data Sources"
-  - u: "hierarchical_reinforcement_learning_with_targeted_causal_interventions/"
-    t: "Hierarchical Reinforcement Learning with Targeted Causal Interventions"
-  - u: "kea_keeping_exploration_alive_by_proactively_coordinating_exploration_strategies/"
-    t: "KEA: Keeping Exploration Alive by Proactively Coordinating Exploration Strategies"
-  - u: "learning_mean_field_control_on_sparse_graphs/"
-    t: "Learning Mean Field Control on Sparse Graphs"
-  - u: "learning_progress_driven_multi-agent_curriculum/"
-    t: "Learning Progress Driven Multi-Agent Curriculum"
-item_total: 69
+item_total: 70
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🎮 Reinforcement Learning
 
-**🧪 ICML2025** · **69** paper notes
+**🧪 ICML2025** · **70** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md) · [🔬 ICLR2026 (400)](../../ICLR2026/reinforcement_learning/index.md) · [💬 ACL2026 (46)](../../ACL2026/reinforcement_learning/index.md) · [🧪 ICML2026 (110)](../../ICML2026/reinforcement_learning/index.md) · [🤖 AAAI2026 (58)](../../AAAI2026/reinforcement_learning/index.md) · [🧠 NeurIPS2025 (143)](../../NeurIPS2025/reinforcement_learning/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (47)](../../ICLR2027/reinforcement_learning/index.md) · [🤖 AAAI2027 (10)](../../AAAI2027/reinforcement_learning/index.md) · [🧠 NeurIPS2026 (35)](../../NeurIPS2026/reinforcement_learning/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/reinforcement_learning/index.md) · [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md) · [🔬 ICLR2026 (401)](../../ICLR2026/reinforcement_learning/index.md)
 
 🔥 **Top topics:** Reinforcement Learning ×21 · Agents ×7 · Adversarial Robustness ×6 · Reasoning ×4 · Few-/Zero-Shot Learning ×2
+
+**[Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration](controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_.md)**
+
+:   Proposes MICE (Memory-driven Intrinsic Cost Estimation)—a method that stores historical high-cost states through a flashbulb memory mechanism and constructs intrinsic cost signals to correct the underestimation bias of the cost value function, significantly reducing constraint violations during the training of constrained RL.
+
+**[Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning](network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning.md)**
+
+:   This work discovers that simple one-shot random pruning can unlock the scaling potential of deep RL—sparse networks achieve higher parameter efficiency, stronger plasticity preservation, and less gradient interference than dense networks equipped with SOTA architectures.
+
+**[Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning](log-sum-exponential_estimator_for_off-policy_evaluation_and_learning.md)**
+
+:   A novel non-linear estimator based on the log-sum-exponential (LSE) operator is proposed for off-policy evaluation and learning, which significantly reduces variance and provides theoretical guarantees under heavy-tailed rewards and noisy propensity score scenarios.
+
+**[Continual Reinforcement Learning by Planning with Online World Models](continual_reinforcement_learning_by_planning_with_online_world_models.md)**
+
+:   This paper proposes the FTL Online Agent (OA), which achieves continual reinforcement learning through an online-learned Follow-The-Leader shallow world model combined with Model Predictive Control (MPC) planning. This world model is immune to catastrophic forgetting by construction, provides a theoretical regret bound guarantee of $\mathcal{O}(\sqrt{K^2 D \log(T)})$, and comprehensively outperforms deep world model-based methods on a specially designed Continual Bench.
+
+**[Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs](robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs.md)**
+
+:   This paper formalizes the pooling operations of Transformer outputs as a vector quantization problem, demonstrates that AvgPool and MaxPool suffer from performance collapse when the signal-to-noise ratio (SNR) varies, and proposes an adaptive pooling method based on cross-attention (AdaPool). AdaPool is theoretically shown to approximate the signal-optimal quantizer under any SNR and exhibits superior robustness across RL, relational reasoning, and vision tasks.
+
+**[Optimizing Language Models for Inference Time Objectives using Reinforcement Learning](optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea.md)**
+
+:   This paper proposes explicitly optimizing inference-time k-sample objectives (pass@k / majority voting) during the RL training phase. By constructing unbiased, low-variance gradient estimators using a leave-one-out control variate, the approach significantly improves inference-time performance on MATH and CodeContests.
+
+**[Preference Optimization for Combinatorial Optimization Problems](preference_optimization_for_combinatorial_optimization_problems.md)**
+
+:   Introduces the concept of preference optimization from RLHF into Combinatorial Optimization Problems (COPs), transforming quantitative reward signals into qualitative preference signals. Combined with an entropy-regularized objective and local search fine-tuning, the proposed approach achieves a 1.5x-2.5x convergence acceleration and superior solution quality across standard benchmarks such as TSP, CVRP, and FFSP.
+
+**[Wasserstein Policy Optimization](wasserstein_policy_optimization.md)**
+
+:   Wasserstein Policy Optimization (WPO) is proposed, which projects the Wasserstein gradient flow from optimal transport theory onto the parameter space. This yields a closed-form update rule that both enjoys the benefits of deterministic policy gradients (DPG) utilizing action-value gradients and supports arbitrary distributions like classic stochastic policy gradients (SPG), without requiring reparameterization tricks.
+
+**[Optimal and Practical Batched Linear Bandit Algorithm](optimal_and_practical_batched_linear_bandit_algorithm.md)**
+
+:   By deeply integrating the **arm elimination strategy** with **regularized G-optimal design**, BLAE is the first to **simultaneously** achieve minimax optimal regret (up to a $\log T$ factor) under both large-$K$ and small-$K$ regimes in the batched linear bandit problem, while maintaining the minimal batch complexity of $\mathcal{O}(\log\log T)$ and outstanding practical performance.
+
+**[Benchmarking Quantum Reinforcement Learning](benchmarking_quantum_reinforcement_learning.md)**
+
+:   Proposes a rigorous benchmarking methodology for quantum reinforcement learning (QRL)—introducing a statistical estimator based on sample complexity and the concept of "surpassing" defined by statistical significance. Conducts the largest-scale (100 seeds) comparison of QRL vs. classical RL to date on a newly designed 6G beam management environment, revealing that prior claims regarding QRL superiority need to be treated with greater caution.
+
+**[Enhancing Decision-Making of Large Language Models via Actor-Critic](enhancing_decision-making_of_large_language_models_via_actor-critic.md)**
+
+:   This work proposes the LAC (LLM-based Actor-Critic) framework, which constructs a Q-function (Critic) using the ratio of positive/negative outcome probabilities from token logits and achieves gradient-free policy optimization (Actor) via a closed-form solution with a KL constraint. It outperforms GPT-4 + ReAct on three benchmarks (ALFWorld, BabyAI-Text, WebShop) using 7B/8B models.
+
+**[Learning Progress Driven Multi-Agent Curriculum](learning_progress_driven_multi-agent_curriculum.md)**
+
+:   SPMARL is proposed to drive adaptive curriculum distributions over the number of agents using a TD-error-based learning progress (instead of returns), addressing the issues of high variance in return estimation and credit assignment difficulty in multi-agent sparse reward tasks.
+
+**[Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning](stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin.md)**
+
+:   This paper reveals that Dyna-style model-based reinforcement learning algorithms (MBPO, ALM), despite performing exceptionally well on OpenAI Gym, **fail catastrophically** in the DeepMind Control Suite (DMC). Through a systematic analysis of factors including model error, overestimation bias, and loss of plasticity, it shows that even with a perfect model, MBPO cannot consistently outperform SAC, demonstrating that there is "no free lunch."
+
+**[Test-Time Adaptation with Binary Feedback](test-time_adaptation_with_binary_feedback.md)**
+
+:   This paper proposes BiTTA, a test-time adaptation framework utilizing binary feedback (correct/incorrect). Driven by a reinforcement learning-based dual-path optimization strategy, it achieves a 13.3% accuracy improvement under severe domain shift with minimal annotation cost.
+
+**[VinePPO: Refining Credit Assignment in RL Training of LLMs](vineppo_refining_credit_assignment_in_rl_training_of_llms.md)**
+
+:   VinePPO exploits the property that language environments can be reset from any intermediate state. It replaces the value network in PPO with Monte Carlo (MC) rollouts for unbiased value estimation. This approach outperforms the peak performance of PPO/GRPO/RLOO on mathematical reasoning tasks with less wall-clock time (up to 3x speedup) and exhibits a stronger generalization gradient.
 
 **[A Theoretical Study of (Hyper) Self-Attention through the Lens of Interactions: Representation, Training, Generalization](a_theoretical_study_of_hyper_self-attention_through_the_lens_of_interactions_rep.md)**
 
@@ -109,10 +169,6 @@ item_total: 69
 
 :   Proposes the BEAVER benchmark, the first multi-objective contextual reinforcement learning evaluation framework for building energy management. By parameterizing thermal dynamics and climate zones, it constructs controllable environmental variations to systematically evaluate the cross-environment generalization capabilities of existing MORL algorithms.
 
-**[Benchmarking Quantum Reinforcement Learning](benchmarking_quantum_reinforcement_learning.md)**
-
-:   Proposes a rigorous benchmarking methodology for quantum reinforcement learning (QRL)—introducing a statistical estimator based on sample complexity and the concept of "surpassing" defined by statistical significance. Conducts the largest-scale (100 seeds) comparison of QRL vs. classical RL to date on a newly designed 6G beam management environment, revealing that prior claims regarding QRL superiority need to be treated with greater caution.
-
 **[Beyond The Rainbow: High Performance Deep Reinforcement Learning on a Desktop PC](beyond_the_rainbow_high_performance_deep_reinforcement_learning_on_a_desktop_pc.md)**
 
 :   BTR (Beyond The Rainbow) is proposed—integrating 6 RL improvements into Rainbow DQN to train on Atari-60 to an IQM of 7.4 (compared to 1.9 for Rainbow) within 12 hours on a single desktop PC, and successfully training agents to play 3D games like Super Mario Galaxy, Mario Kart, and Mortal Kombat for the first time.
@@ -124,14 +180,6 @@ item_total: 69
 **[Conceptual Belief-Informed Reinforcement Learning](conceptual_belief-informed_reinforcement_learning.md)**
 
 :   Proposes HI-RL (Human Intelligence-RL), which integrates conceptual abstraction and probabilistic prior belief mechanisms from cognitive science into RL. It extracts high-level concepts from experience and constructs concept-associated adaptive priors to guide value function/policy updates, consistently improving the sample efficiency of DQN/PPO/SAC/TD3 as an algorithm-agnostic plug-in.
-
-**[Continual Reinforcement Learning by Planning with Online World Models](continual_reinforcement_learning_by_planning_with_online_world_models.md)**
-
-:   This paper proposes the FTL Online Agent (OA), which achieves continual reinforcement learning through an online-learned Follow-The-Leader shallow world model combined with Model Predictive Control (MPC) planning. This world model is immune to catastrophic forgetting by construction, provides a theoretical regret bound guarantee of $\mathcal{O}(\sqrt{K^2 D \log(T)})$, and comprehensively outperforms deep world model-based methods on a specially designed Continual Bench.
-
-**[Controlling Underestimation Bias in Constrained Reinforcement Learning for Safe Exploration](controlling_underestimation_bias_in_constrained_reinforcement_learning_for_safe_.md)**
-
-:   Proposes MICE (Memory-driven Intrinsic Cost Estimation)—a method that stores historical high-cost states through a flashbulb memory mechanism and constructs intrinsic cost signals to correct the underestimation bias of the cost value function, significantly reducing constraint violations during the training of constrained RL.
 
 **[Counterfactual Effect Decomposition in Multi-Agent Sequential Decision Making](counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making.md)**
 
@@ -145,10 +193,6 @@ item_total: 69
 
 :   This work theoretically demystifies the fundamental reason behind the paradox that "using an estimated history-dependent behavior policy in OPE is paradoxically better than using the true behavior policy"—estimating the behavior policy implicitly projects the IS estimator onto a more constrained space, reducing asymptotic variance at the cost of increasing finite-sample bias.
 
-**[Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning](divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin.md)**
-
-:   GLIDER introduces a parameter-efficient hierarchical structure where a high-level policy learns abstract step-by-step plans to guide a low-level controller. By decomposing complex long-horizon decision-making into coherent Chain-of-Thought (CoT) reasoning subtasks via offline hierarchical RL, it achieves consistent performance improvements and stronger generalization capabilities on ScienceWorld and ALFWorld.
-
 **[Diving into Self-Evolving Training for Multimodal Reasoning](diving_into_self-evolving_training_for_multimodal_reasoning.md)**
 
 :   This paper revisits self-evolving training in multimodal reasoning from a reinforcement learning perspective, systematically analyzing three key factors: training methods, reward models, and prompt variations. It proposes an adaptive temperature adjustment mechanism based on Reward-Pass@K to alleviate training saturation, culminating in the M-STaR framework, which achieves consistent improvements across multiple benchmarks.
@@ -160,10 +204,6 @@ item_total: 69
 **[Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration](enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an.md)**
 
 :   Proposed the SMPE² algorithm, which learns meaningful state belief representations through variational inference and integrates adversarial intrinsic exploration. It significantly enhances coordination in partially observable cooperative multi-agent environments, outperforming SOTA on three benchmarks: MPE, LBF, and RWARE.
-
-**[Enhancing Decision-Making of Large Language Models via Actor-Critic](enhancing_decision-making_of_large_language_models_via_actor-critic.md)**
-
-:   This work proposes the LAC (LLM-based Actor-Critic) framework, which constructs a Q-function (Critic) using the ratio of positive/negative outcome probabilities from token logits and achieves gradient-free policy optimization (Actor) via a closed-form solution with a KL constraint. It outperforms GPT-4 + ReAct on three benchmarks (ALFWorld, BabyAI-Text, WebShop) using 7B/8B models.
 
 **[Ergodic Generative Flows](ergodic_generative_flows.md)**
 
@@ -201,10 +241,6 @@ item_total: 69
 
 :   The paper proposes the Local Weak Mean Field Control (LWMFC) framework, which leverages local weak convergence theory to extend mean field control to extremely sparse graphs with a power-law exponent of $\gamma > 2$. Combined with a two-systems approximation and scalable RL algorithms, this method significantly outperforms Lp-graphon and graphex-based methods on both synthetic and real-world networks.
 
-**[Learning Progress Driven Multi-Agent Curriculum](learning_progress_driven_multi-agent_curriculum.md)**
-
-:   SPMARL is proposed to drive adaptive curriculum distributions over the number of agents using a TD-error-based learning progress (instead of returns), addressing the issues of high variance in return estimation and credit assignment difficulty in multi-agent sparse reward tasks.
-
 **[Learning to Incentivize in Repeated Principal-Agent Problems with Adversarial Agent Arrivals](learning_to_incentivize_in_repeated_principal-agent_problems_with_adversarial_ag.md)**
 
 :   This paper is the first to study repeated principal-agent problems with adversarial agent arrivals. It provides tight upper and lower regret bounds under both greedy and smooth response models, with the core idea of reducing the incentive design problem to adversarial linear bandits.
@@ -217,6 +253,10 @@ item_total: 69
 
 :   This paper introduces the Utility Learning (UL) problem to capture agents' risk attitudes by inferring their utility functions from demonstrations, proposes two provably efficient algorithms, and analyzes their sample complexity and identifiability.
 
+**[LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL](the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning.md)**
+
+:   Proposes Learn to Stop (LEAST), a lightweight adaptive episode early stopping mechanism: it maintains buffers of Q-values and gradient magnitudes for the most recent $K$ episodes, and constructs a quality threshold $\epsilon_i$ and a learning potential weight $\omega_i$ using step-level medians. An episode is terminated and reset when the current Q-value is lower than $\omega_i \times \epsilon_i$. It yields significant improvements for TD3, SAC, and REDQ across four MuJoCo tasks (improving normalized scores from 0.65 to over 0.70) and accelerates convergence by approximately 30% on the Finger Turn Hard task in DMC visual RL.
+
 **[Leveraging Skills from Unlabeled Prior Data for Efficient Online Exploration](leveraging_skills_from_unlabeled_prior_data_for_efficient_online_exploration.md)**
 
 :   This paper proposes SUPE, a method that uses unlabeled offline trajectory data "twice"—both for VAE skill pre-training and as high-level off-policy data via UCB pseudo-labels to accelerate online exploration, comprehensively outperforming prior methods on 42 sparse-reward tasks.
@@ -224,10 +264,6 @@ item_total: 69
 **[LineFlow: A Framework to Learn Active Control of Production Lines](lineflow_a_framework_to_learn_active_control_of_production_lines.md)**
 
 :   Proposes LineFlow, an extensible, open-source Python framework designed to simulate production lines of arbitrary complexity and train RL agents for active production line control (adaptive routing, worker reallocation, dispatching, etc.), while providing mathematical optimal solutions for several sub-problems as benchmarks.
-
-**[Log-Sum-Exponential Estimator for Off-Policy Evaluation and Learning](log-sum-exponential_estimator_for_off-policy_evaluation_and_learning.md)**
-
-:   A novel non-linear estimator based on the log-sum-exponential (LSE) operator is proposed for off-policy evaluation and learning, which significantly reduces variance and provides theoretical guarantees under heavy-tailed rewards and noisy propensity score scenarios.
 
 **[Mastering Massive Multi-Task Reinforcement Learning via Mixture-of-Expert Decision Transformer](mastering_massive_multi-task_reinforcement_learning_via_mixture-of-expert_decisi.md)**
 
@@ -241,10 +277,6 @@ item_total: 69
 
 :   This work establishes a causal relationship between plasticity loss and churn (out-of-batch output drift) through the NTK matrix, and proposes the C-CHAIN method to continuously suppress churn during continual RL training. This mitigates plasticity loss and outperforms existing baselines across 24 continual RL environments.
 
-**[Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning](network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning.md)**
-
-:   This work discovers that simple one-shot random pruning can unlock the scaling potential of deep RL—sparse networks achieve higher parameter efficiency, stronger plasticity preservation, and less gradient interference than dense networks equipped with SOTA architectures.
-
 **[Non-stationary Online Learning for Curved Losses: Improved Dynamic Regret via Mixability](non-stationary_online_learning_for_curved_losses_improved_dynamic_regret_via_mix.md)**
 
 :   By replacing traditional KKT analysis with the concept of mixability, this paper proposes a continuous-space online learning framework based on exponential weights and fixed-share updates, significantly improving the dependence of dynamic regret on dimension $d$ from $O(d^{10/3})$ to $O(d)$ for curved loss functions (such as squared/logistic loss).
@@ -252,18 +284,6 @@ item_total: 69
 **[On the Dynamic Regret of Following the Regularized Leader: Optimism with History Pruning](on_the_dynamic_regret_of_following_the_regularized_leader_optimism_with_history_.md)**
 
 :   This paper proposes the OptFPRL algorithm, which introduces a **history gradient pruning** mechanism into the Follow the Regularized Leader (FTRL) framework. This establishes the first data-dependent dynamic regret guarantee for FTRL on compact sets, where the dynamic regret is fully controlled by the prediction error and can reach zero regret under perfect predictions.
-
-**[Online Pre-Training for Offline-to-Online Reinforcement Learning](online_pre-training_for_offline-to-online_reinforcement_learning.md)**
-
-:   This work proposes the OPT method, which introduces an "online pre-training" phase between offline pre-training and online fine-tuning. By introducing an independent value function trained with a meta-adaptation objective, OPT addresses the performance degradation in online fine-tuning caused by inaccurate value estimation of offline pre-trained agents, achieving an average improvement of around 30% on the D4RL benchmark.
-
-**[Optimal and Practical Batched Linear Bandit Algorithm](optimal_and_practical_batched_linear_bandit_algorithm.md)**
-
-:   By deeply integrating the **arm elimination strategy** with **regularized G-optimal design**, BLAE is the first to **simultaneously** achieve minimax optimal regret (up to a $\log T$ factor) under both large-$K$ and small-$K$ regimes in the batched linear bandit problem, while maintaining the minimal batch complexity of $\mathcal{O}(\log\log T)$ and outstanding practical performance.
-
-**[Optimizing Language Models for Inference Time Objectives using Reinforcement Learning](optimizing_language_models_for_inference_time_objectives_using_reinforcement_lea.md)**
-
-:   This paper proposes explicitly optimizing inference-time k-sample objectives (pass@k / majority voting) during the RL training phase. By constructing unbiased, low-variance gradient estimators using a leave-one-out control variate, the approach significantly improves inference-time performance on MATH and CodeContests.
 
 **[Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer RL](pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_.md)**
 
@@ -277,10 +297,6 @@ item_total: 69
 
 :   This position paper identifies a critical methodological flaw in continual reinforcement learning (RL) research: "lifetime tuning" (hyperparameter tuning over the entire agent lifetime) masks the true continual learning capability of algorithms. It proposes k%-percent tuning as a more reasonable alternative for evaluation.
 
-**[Preference Optimization for Combinatorial Optimization Problems](preference_optimization_for_combinatorial_optimization_problems.md)**
-
-:   Introduces the concept of preference optimization from RLHF into Combinatorial Optimization Problems (COPs), transforming quantitative reward signals into qualitative preference signals. Combined with an entropy-regularized objective and local search fine-tuning, the proposed approach achieves a 1.5x-2.5x convergence acceleration and superior solution quality across standard benchmarks such as TSP, CVRP, and FFSP.
-
 **[Principal-Agent Bandit Games with Self-Interested and Exploratory Learning Agents](principal-agent_bandit_games_with_self-interested_and_exploratory_learning_agent.md)**
 
 :   This paper investigates repeated principal-agent bandit games where agents make decisions based on empirical means (instead of known true means) and potentially explore randomly. It designs incentive algorithms for the principal that achieve regret bounds of $\tilde{O}(\sqrt{T})$ or $\tilde{O}(T^{2/3})$, significantly improving upon the prior $\tilde{O}(T^{11/12})$ results.
@@ -292,10 +308,6 @@ item_total: 69
 **[Reward-free World Models for Online Imitation Learning](reward-free_world_models_for_online_imitation_learning.md)**
 
 :   Proposes IQ-MPC, a reward-free world model online imitation learning method that jointly learns the dynamics model and Q-function in latent space via inverse soft-Q learning, achieving stable expert-level imitation in high-dimensional observation and complex dynamics tasks using MPPI planning.
-
-**[Robust Noise Attenuation via Adaptive Pooling of Transformer Outputs](robust_noise_attenuation_via_adaptive_pooling_of_transformer_outputs.md)**
-
-:   This paper formalizes the pooling operations of Transformer outputs as a vector quantization problem, demonstrates that AvgPool and MaxPool suffer from performance collapse when the signal-to-noise ratio (SNR) varies, and proposes an adaptive pooling method based on cross-attention (AdaPool). AdaPool is theoretically shown to approximate the signal-optimal quantizer under any SNR and exhibits superior robustness across RL, relational reasoning, and vision tasks.
 
 **[Robust Offline Reinforcement Learning with Linearly Structured f-Divergence Regularization](robust_offline_reinforcement_learning_with_linearly_structured_f-divergence_regu.md)**
 
@@ -317,10 +329,6 @@ item_total: 69
 
 :   This work provides the first theoretical guarantee of global convergence to Nash equilibrium for independent policy gradient methods in two-player zero-sum convex Markov games (cMGs). By utilizing non-convex regularization, the problem is reduced to a nonconvex-pPL min-max optimization, and nested/alternate policy gradient algorithms are designed.
 
-**[Stealing That Free Lunch: Exposing the Limits of Dyna-Style Reinforcement Learning](stealing_that_free_lunch_exposing_the_limits_of_dyna-style_reinforcement_learnin.md)**
-
-:   This paper reveals that Dyna-style model-based reinforcement learning algorithms (MBPO, ALM), despite performing exceptionally well on OpenAI Gym, **fail catastrophically** in the DeepMind Control Suite (DMC). Through a systematic analysis of factors including model error, overestimation bias, and loss of plasticity, it shows that even with a perfect model, MBPO cannot consistently outperform SAC, demonstrating that there is "no free lunch."
-
 **[Stochastic Encodings for Active Feature Acquisition](stochastic_encodings_for_active_feature_acquisition.md)**
 
 :   This paper proposes SEFA (Stochastic Encodings for Feature Acquisition), an active feature acquisition method based on stochastic latent variable models. By reasoning across multiple unobserved feature realizations in a regularized latent space instead of relying on RL and greedy CMI maximization, it consistently outperforms all baselines on synthetic and real-world datasets (including cancer classification).
@@ -329,17 +337,9 @@ item_total: 69
 
 :   T1 scales up open-source LLMs' reasoning performance by utilizing synthetic CoT data for initialization, combined with oversampling and entropy rewards during RL training to encourage exploration. This enables open-source models to exhibit inference-time scaling behavior, outperforming QwQ-32B-Preview on challenging mathematical reasoning benchmarks such as MATH500 and AIME2024.
 
-**[Test-Time Adaptation with Binary Feedback](test-time_adaptation_with_binary_feedback.md)**
-
-:   This paper proposes BiTTA, a test-time adaptation framework utilizing binary feedback (correct/incorrect). Driven by a reinforcement learning-based dual-path optimization strategy, it achieves a 13.3% accuracy improvement under severe domain shift with minimal annotation cost.
-
 **[The Challenge of Teaching Reasoning to LLMs Without RL or Distillation](the_challenge_of_teaching_reasoning_to_llms_without_rl_or_distillation.md)**
 
 :   Lightweight fine-tuning of Qwen2.5-32B using only 20 long CoT examples from the reasoning model QwQ-32B-Preview outperforms a 72B math instruction model. However, CoTs generated by non-reasoning models or humans fail to achieve comparable effects, indicating a hard-to-replicate "latent quality" inherent in reasoning CoTs.
-
-**[LEAST: The Courage to Stop — Overcoming Sunk Cost Fallacy in Deep RL](the_courage_to_stop_overcoming_sunk_cost_fallacy_in_deep_reinforcement_learning.md)**
-
-:   Proposes Learn to Stop (LEAST), a lightweight adaptive episode early stopping mechanism: it maintains buffers of Q-values and gradient magnitudes for the most recent $K$ episodes, and constructs a quality threshold $\epsilon_i$ and a learning potential weight $\omega_i$ using step-level medians. An episode is terminated and reset when the current Q-value is lower than $\omega_i \times \epsilon_i$. It yields significant improvements for TD3, SAC, and REDQ across four MuJoCo tasks (improving normalized scores from 0.65 to over 0.70) and accelerates convergence by approximately 30% on the Finger Turn Hard task in DMC visual RL.
 
 **[The Impact of On-Policy Parallelized Data Collection on Deep Reinforcement Learning Networks](the_impact_of_on-policy_parallelized_data_collection_on_deep_reinforcement_learn.md)**
 
@@ -349,14 +349,18 @@ item_total: 69
 
 :   In online reinforcement learning scenarios characterized by information asymmetry (where the agent has private types and private actions functioning as confounders) and requiring cross-distribution knowledge transportability, this paper proposes an algorithm named OPME based on nonparametric instrumental variables (NPIV). It proves that OPME achieves an $\tilde{O}(1/\epsilon^2)$ sample complexity to learn an $\epsilon$-optimal policy, matching the corresponding lower bound.
 
-**[VinePPO: Refining Credit Assignment in RL Training of LLMs](vineppo_refining_credit_assignment_in_rl_training_of_llms.md)**
-
-:   VinePPO exploits the property that language environments can be reset from any intermediate state. It replaces the value network in PPO with Monte Carlo (MC) rollouts for unbiased value estimation. This approach outperforms the peak performance of PPO/GRPO/RLOO on mathematical reasoning tasks with less wall-clock time (up to 3x speedup) and exhibits a stronger generalization gradient.
-
-**[Wasserstein Policy Optimization](wasserstein_policy_optimization.md)**
-
-:   Wasserstein Policy Optimization (WPO) is proposed, which projects the Wasserstein gradient flow from optimal transport theory onto the parameter space. This yields a closed-form update rule that both enjoys the benefits of deterministic policy gradients (DPG) utilizing action-value gradients and supports arbitrary distributions like classic stochastic policy gradients (SPG), without requiring reparameterization tricks.
-
 **[Zero-Shot Generalization of Vision-Based RL Without Data Augmentation](zero-shot_generalization_of_vision-based_rl_without_data_augmentation.md)**
 
 :   Proposes ALDA (Associative Latent DisentAnglement), which achieves zero-shot generalization of visual RL in unseen environments through disentangled representation learning and an associative memory mechanism, performing comparably to methods using tens of millions of external data samples without requiring data augmentation.
+
+**[Divide and Conquer: Grounding LLMs as Efficient Decision-Making Agents via Offline Hierarchical Reinforcement Learning](divide_and_conquer_grounding_llms_as_efficient_decision-making_agents_via_offlin.md)**
+
+:   GLIDER introduces a parameter-efficient hierarchical structure where a high-level policy learns abstract step-by-step plans to guide a low-level controller. By decomposing complex long-horizon decision-making into coherent Chain-of-Thought (CoT) reasoning subtasks via offline hierarchical RL, it achieves consistent performance improvements and stronger generalization capabilities on ScienceWorld and ALFWorld.
+
+**[Of Mice and Machines: A Comparison of Learning Between Real World Mice and RL Agents](of_mice_and_machines_a_comparison_of_learning_between_real_world_mice_and_rl_age.md)**
+
+:   This paper systematically compares the behavioral differences between real mice and RL agents in a predator-prey maze. Revealing that RL agents lack self-preservation instincts, the authors propose two mechanisms: Trauma-Inspired Safety Buffer (TISB) and Variance-Penalized TD learning (VP-TDMPC-2), which improve the state visitation overlap between agents and mice from 20.9% to 86.1%.
+
+**[Online Pre-Training for Offline-to-Online Reinforcement Learning](online_pre-training_for_offline-to-online_reinforcement_learning.md)**
+
+:   This work proposes the OPT method, which introduces an "online pre-training" phase between offline pre-training and online fine-tuning. By introducing an independent value function trained with a meta-adaptation objective, OPT addresses the performance degradation in online fine-tuning caused by inaccurate value estimation of offline pre-trained agents, achieving an average improvement of around 30% on the D4RL benchmark.

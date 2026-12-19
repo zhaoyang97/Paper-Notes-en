@@ -13,12 +13,12 @@ tags:
   - "LLM"
   - "Adversarial Robustness"
 item_list:
+  - u: "tvc_mitigating_visual_forgetting/"
+    t: "Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning"
+  - u: "longdocurl_multimodal_long_doc/"
+    t: "LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating"
   - u: "adammeme_adaptively_probe_the_reasoning_capacity_of_multimodal_large_language_mo/"
     t: "AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness"
-  - u: "answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/"
-    t: "Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge"
-  - u: "benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/"
-    t: "Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning"
   - u: "chart-based_reasoning_transferring_capabilities_from_llms_to_vlms/"
     t: "Chart-based Reasoning: Transferring Capabilities from LLMs to VLMs"
   - u: "fcmr_robust_evaluation_of_financial_cross-modal_multi-hop_reasoning/"
@@ -27,10 +27,6 @@ item_list:
     t: "FinMME: Benchmark Dataset for Financial Multi-Modal Reasoning Evaluation"
   - u: "judging_the_judges_can_large_vision-language_models_fairly_evaluate_chart_compre/"
     t: "Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?"
-  - u: "longdocurl_multimodal_long_doc/"
-    t: "LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating"
-  - u: "mammoth_vl_multimodal_reasoning/"
-    t: "MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale"
   - u: "mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso/"
     t: "MathCoder-VL: Bridging Vision and Code for Enhanced Multimodal Mathematical Reasoning"
   - u: "mmboundary_reasoning_step_confidence/"
@@ -41,14 +37,18 @@ item_list:
     t: "SpaRE: Enhancing Spatial Reasoning in Vision-Language Models with Synthetic Data"
   - u: "the_role_of_visual_modality_in_multimodal_mathematical_reasoning_challenges_and_/"
     t: "The Role of Visual Modality in Multimodal Mathematical Reasoning: Challenges and Insights"
-  - u: "tvc_mitigating_visual_forgetting/"
-    t: "Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning"
   - u: "visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search/"
     t: "VisuoThink: Empowering LVLM Reasoning with Multimodal Tree Search"
   - u: "vrest_tree_search_vlm_reasoning/"
     t: "VReST: Enhancing Reasoning in Large Vision-Language Models through Tree Search and Self-Reward Mechanism"
   - u: "wemath_knowledge_reasoning/"
     t: "We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?"
+  - u: "answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context/"
+    t: "Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge"
+  - u: "benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g/"
+    t: "Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning"
+  - u: "mammoth_vl_multimodal_reasoning/"
+    t: "MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale"
 item_total: 18
 ---
 
@@ -61,17 +61,17 @@ item_total: 18
 
 🔥 **Top topics:** Reasoning ×18 · Multimodal/VLM ×12
 
+**[Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning](tvc_mitigating_visual_forgetting.md)**
+
+:   This paper identifies a severe visual forgetting phenomenon in MLLMs during long CoT reasoning—removing the image halfway through reasoning only causes a ~2% drop in accuracy, indicating that models rely excessively on self-generated text while ignoring visual evidence. To address this, the authors propose a Take-along Visual Conditioning (TVC) strategy. It injects an image review mechanism via Dynamic Visual Reaffirmation (DVR) during the training phase, and compresses and re-injects visual tokens via Periodic Visual Calibration (PVC) during the inference phase. TVC outperforms the previous SOTA by 3.4 points on average (43.4 vs 40.0) across five mathematical reasoning benchmarks.
+
+**[LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating](longdocurl_multimodal_long_doc.md)**
+
+:   This paper proposes the LongDocURL benchmark, which covers 20 subtasks across three primary task categories: understanding, numerical reasoning, and cross-element locating. It contains 2,325 high-quality QA pairs spanning over 33,000 pages of documents. A systematic evaluation of 26 model configurations exposes key performance gaps of current LVLMs in long document understanding.
+
 **[AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness](adammeme_adaptively_probe_the_reasoning_capacity_of_multimodal_large_language_mo.md)**
 
 :   This work proposes AdamMeme—an adaptive evaluation framework based on multi-agent collaboration, which probes the reasoning capabilities and specific weaknesses of Multimodal Large Language Models (mLLMs) in harmful content understanding by iteratively generating more challenging meme samples.
-
-**[Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge](answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context.md)**
-
-:   This paper proposes an adaptive reasoning framework for complex geographic questions. It combines visual context (such as maps and satellite images) with external commonsense knowledge bases for multi-step reasoning, dynamically selecting reasoning paths based on question complexity, and significantly outperforms direct end-to-end answering methods on geographic VQA tasks.
-
-**[Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning](benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g.md)**
-
-:   This paper constructs a systematic evaluation benchmark to assess large vision-language models (LVLMs) on basic visual graph structure understanding and reasoning, finding that existing models perform poorly on such tasks, and proposes targeted improvement methods.
 
 **[Chart-based Reasoning: Transferring Capabilities from LLMs to VLMs](chart-based_reasoning_transferring_capabilities_from_llms_to_vlms.md)**
 
@@ -88,14 +88,6 @@ item_total: 18
 **[Judging the Judges: Can Large Vision-Language Models Fairly Evaluate Chart Comprehension and Reasoning?](judging_the_judges_can_large_vision-language_models_fairly_evaluate_chart_compre.md)**
 
 :   This work systematically evaluates 13 open-source small LVLMs ($\le 9\text{B}$ parameters) serving as judges for chart comprehension and reasoning tasks. It finds that some open-source models (e.g., LLaVA-Critic-7B) can achieve evaluation capabilities close to GPT-4 (about 80% agreement rate), though issues like positional bias and length bias remain prevalent.
-
-**[LongDocURL: a Comprehensive Multimodal Long Document Benchmark Integrating Understanding, Reasoning, and Locating](longdocurl_multimodal_long_doc.md)**
-
-:   This paper proposes the LongDocURL benchmark, which covers 20 subtasks across three primary task categories: understanding, numerical reasoning, and cross-element locating. It contains 2,325 high-quality QA pairs spanning over 33,000 pages of documents. A systematic evaluation of 26 model configurations exposes key performance gaps of current LVLMs in long document understanding.
-
-**[MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale](mammoth_vl_multimodal_reasoning.md)**
-
-:   Proposes a scalable, low-cost method to construct MAmmoTH-VL-Instruct, a multimodal instruction tuning database of 12 million instances rich in Chain-of-Thought (CoT) reasoning, using only open-source models. The resulting model, MAmmoTH-VL-8B, achieves state-of-the-art (SOTA) performance on multimodal reasoning benchmarks (e.g., MathVerse +8.1%, MMMU-Pro +7%, MuirBench +13.3%).
 
 **[MathCoder-VL: Bridging Vision and Code for Enhanced Multimodal Mathematical Reasoning](mathcoder-vl_bridging_vision_and_code_for_enhanced_multimodal_mathematical_reaso.md)**
 
@@ -117,10 +109,6 @@ item_total: 18
 
 :   This study systematically reveals that existing multimodal mathematical reasoning models utilize visual information to an extremely limited extent—shuffling or removing training images has negligible impact on model performance—and proposes the HC-M3D benchmark to genuinely test visual dependency, showing that mainstream models fail to identify subtle variations in images.
 
-**[Mitigating Visual Forgetting via Take-along Visual Conditioning for Multi-modal Long CoT Reasoning](tvc_mitigating_visual_forgetting.md)**
-
-:   This paper identifies a severe visual forgetting phenomenon in MLLMs during long CoT reasoning—removing the image halfway through reasoning only causes a ~2% drop in accuracy, indicating that models rely excessively on self-generated text while ignoring visual evidence. To address this, the authors propose a Take-along Visual Conditioning (TVC) strategy. It injects an image review mechanism via Dynamic Visual Reaffirmation (DVR) during the training phase, and compresses and re-injects visual tokens via Periodic Visual Calibration (PVC) during the inference phase. TVC outperforms the previous SOTA by 3.4 points on average (43.4 vs 40.0) across five mathematical reasoning benchmarks.
-
 **[VisuoThink: Empowering LVLM Reasoning with Multimodal Tree Search](visuothink_empowering_lvlm_reasoning_with_multimodal_tree_search.md)**
 
 :   This paper proposes the VisuoThink framework, which dynamically integrates visual aids during reasoning and explores multiple reasoning paths through vision-text interleaved reasoning and predictive rollout tree search. Without fine-tuning, VisuoThink achieves SOTA performance on geometric and spatial reasoning tasks (reaching up to 48.5% Accuracy@1 on Geomverse-109, a 21.8% improvement over the best baseline).
@@ -132,3 +120,15 @@ item_total: 18
 **[We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?](wemath_knowledge_reasoning.md)**
 
 :   This paper proposes the We-Math benchmark, containing 6.5K visual mathematical problems and 67 hierarchical knowledge concepts. By decomposing composite problems into sub-problems, it introduces a four-dimensional evaluation metric (Insufficient Knowledge (IK), Insufficient Generalization (IG), Complete Mastery (CM), and Rote Memorization (RM)), systematically evaluating the mathematical reasoning process of LMMs from the perspective of knowledge mastery for the first time, rather than focusing solely on the final results.
+
+**[Answering Complex Geographic Questions by Adaptive Reasoning with Visual Context and External Commonsense Knowledge](answering_complex_geographic_questions_by_adaptive_reasoning_with_visual_context.md)**
+
+:   This paper proposes an adaptive reasoning framework for complex geographic questions. It combines visual context (such as maps and satellite images) with external commonsense knowledge bases for multi-step reasoning, dynamically selecting reasoning paths based on question complexity, and significantly outperforms direct end-to-end answering methods on geographic VQA tasks.
+
+**[Benchmarking and Improving Large Vision-Language Models for Fundamental Visual Graph Understanding and Reasoning](benchmarking_and_improving_large_vision-language_models_for_fundamental_visual_g.md)**
+
+:   This paper constructs a systematic evaluation benchmark to assess large vision-language models (LVLMs) on basic visual graph structure understanding and reasoning, finding that existing models perform poorly on such tasks, and proposes targeted improvement methods.
+
+**[MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale](mammoth_vl_multimodal_reasoning.md)**
+
+:   Proposes a scalable, low-cost method to construct MAmmoTH-VL-Instruct, a multimodal instruction tuning database of 12 million instances rich in Chain-of-Thought (CoT) reasoning, using only open-source models. The resulting model, MAmmoTH-VL-8B, achieves state-of-the-art (SOTA) performance on multimodal reasoning benchmarks (e.g., MathVerse +8.1%, MMMU-Pro +7%, MuirBench +13.3%).

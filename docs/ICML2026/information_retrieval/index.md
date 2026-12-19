@@ -12,56 +12,56 @@ tags:
   - "Adversarial Robustness"
   - "Alignment/RLHF"
 item_list:
-  - u: "blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/"
-    t: "BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs"
-  - u: "care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/"
-    t: "CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels"
-  - u: "graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/"
-    t: "Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning"
-  - u: "hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/"
-    t: "HGMem: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling"
-  - u: "hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/"
-    t: "Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation"
-  - u: "how_can_embedding_models_bind_concepts/"
-    t: "How can embedding models bind concepts?"
-  - u: "lare_low-attention_region_encoding_for_text-image_retrieval/"
-    t: "LARE: Low-Attention Region Encoding for Text–Image Retrieval"
-  - u: "lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/"
-    t: "LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding"
-  - u: "lemur_learned_multi-vector_retrieval/"
-    t: "LEMUR: Learned Multi-Vector Retrieval"
-  - u: "less_is_more_elevating_rag_via_performance-driven_context_compression/"
-    t: "Less Is More: Elevating RAG via Performance-Driven Context Compression"
   - u: "linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_/"
     t: "Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG"
-  - u: "ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/"
-    t: "ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World"
+  - u: "how_can_embedding_models_bind_concepts/"
+    t: "How can embedding models bind concepts?"
+  - u: "graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/"
+    t: "Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning"
   - u: "pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms/"
     t: "ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs"
-  - u: "predictive_prefetching_for_retrieval-augmented_generation/"
-    t: "Predictive Prefetching for Retrieval-Augmented Generation"
+  - u: "understanding_lora_as_knowledge_memory_an_empirical_analysis/"
+    t: "Understanding LoRA as Knowledge Memory: An Empirical Analysis"
   - u: "ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/"
     t: "Ranking-Free RAG: Replacing Re-Ranking with Selection in RAG for Sensitive Domains"
-  - u: "real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer/"
-    t: "REAL: Resolving Knowledge Conflicts in Knowledge-Intensive Visual Question Answering via Reasoning-Pivot Alignment"
-  - u: "reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/"
-    t: "Position: Reliable AI Needs to Externalize Implicit Knowledge: A Human-AI Collaboration Perspective"
   - u: "reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards/"
     t: "ReSeek: A Self-Correcting Framework for Search Agents with Instructive Rewards"
+  - u: "lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_/"
+    t: "LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding"
+  - u: "hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context/"
+    t: "HGMem: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling"
+  - u: "lemur_learned_multi-vector_retrieval/"
+    t: "LEMUR: Learned Multi-Vector Retrieval"
+  - u: "self-augmenting_retrieval_for_diffusion_language_models/"
+    t: "Self-Augmenting Retrieval for Diffusion Language Models"
+  - u: "through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/"
+    t: "Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG"
+  - u: "blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs/"
+    t: "BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs"
+  - u: "less_is_more_elevating_rag_via_performance-driven_context_compression/"
+    t: "Less Is More: Elevating RAG via Performance-Driven Context Compression"
+  - u: "predictive_prefetching_for_retrieval-augmented_generation/"
+    t: "Predictive Prefetching for Retrieval-Augmented Generation"
+  - u: "ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world/"
+    t: "ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World"
+  - u: "understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/"
+    t: "Understand and Accelerate Memory Processing Pipeline for Large Language Model Inference"
+  - u: "care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois/"
+    t: "CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels"
+  - u: "hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/"
+    t: "Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation"
+  - u: "real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer/"
+    t: "REAL: Resolving Knowledge Conflicts in Knowledge-Intensive Visual Question Answering via Reasoning-Pivot Alignment"
   - u: "retriever_portfolios_a_principled_approach_to_adaptive_rag/"
     t: "Retriever Portfolios: A Principled Approach to Adaptive RAG"
   - u: "seeing_to_generalize_how_visual_data_corrects_binding_shortcuts/"
     t: "Seeing to Generalize: How Visual Data Corrects Binding Shortcuts"
-  - u: "self-augmenting_retrieval_for_diffusion_language_models/"
-    t: "Self-Augmenting Retrieval for Diffusion Language Models"
+  - u: "lare_low-attention_region_encoding_for_text-image_retrieval/"
+    t: "LARE: Low-Attention Region Encoding for Text–Image Retrieval"
+  - u: "reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per/"
+    t: "Position: Reliable AI Needs to Externalize Implicit Knowledge: A Human-AI Collaboration Perspective"
   - u: "temporal_preference_optimization_for_unsupervised_retrieval/"
     t: "Temporal Preference Optimization for Unsupervised Retrieval"
-  - u: "through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag/"
-    t: "Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG"
-  - u: "understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer/"
-    t: "Understand and Accelerate Memory Processing Pipeline for Large Language Model Inference"
-  - u: "understanding_lora_as_knowledge_memory_an_empirical_analysis/"
-    t: "Understanding LoRA as Knowledge Memory: An Empirical Analysis"
   - u: "vector_linking_via_cross-model_local_isometric_consistency/"
     t: "Vector Linking based on Cross-Model Local Isometric Consistency"
 item_total: 26
@@ -76,77 +76,85 @@ item_total: 26
 
 🔥 **Top topics:** RAG ×9 · Adversarial Robustness ×2 · Alignment/RLHF ×2
 
-**[BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs](blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs.md)**
+**[Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG](linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_.md)**
 
-:   Ours proposes BlitzRank, a zero-shot reranking framework based on tournament graphs. By accumulating $\binom{k}{2}$ preference pairs generated by each $k$-wise comparison into a global preference graph and utilizing transitive closure to infer additional ranking relations, it achieves Pareto optimality across 14 benchmarks and 5 LLM oracles—reducing token consumption by 25–40% while matching or exceeding the accuracy of existing methods.
-
-**[CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels](care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois.md)**
-
-:   The CARE framework is proposed, which leverages three-way complementary experts—VLM text embeddings, image features, and original labels—to achieve reliable label correction in long-tailed noisy label scenarios through a class-adaptive Top-$K$ consensus mechanism, consistently surpassing SOTA by up to 3.0% on synthetic and real-world benchmarks.
-
-**[Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning](graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin.md)**
-
-:   Graph-R1 reformulates GraphRAG as an end-to-end RL framework featuring a "knowledge hypergraph environment + multi-turn think–query–retrieve–answer agent + outcome-oriented GRPO." By utilizing lightweight n-ary hypergraph construction and dual-path hyperedge retrieval with RRF fusion, it improves the F1 score of 7B models from Search-R1's 46.19 to 57.82 across six standard RAG datasets.
-
-**[HGMem: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling](hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context.md)**
-
-:   This paper reconstructs the working memory in multi-step RAG from a "flat list of facts" into a **hypergraph**. Each hyperedge serves as a memory point that can be updated, inserted, or merged. By leveraging the inherent ability of hyperedges to connect $n \geq 2$ entities, the system allows memory to continuously consolidate low-order facts into high-order concepts during interactions, significantly improving performance in long-context QA tasks that require "global sense-making."
-
-**[Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation](hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation.md)**
-
-:   Ψ-RAG replaces RAPTOR's k-means with a "merge-collapse" hierarchical clustering to construct cross-document abstraction trees. It incorporates a retrieval-response Agent with multi-turn rewriting capabilities and a hybrid BM25 index, enabling Tree-RAG to match or exceed Graph-RAG in corpus-level, multi-hop QA for the first time. The average F1 score is 25.9% higher than RAPTOR and 7.4% higher than HippoRAG 2.
+:   This paper designs a controllable method to measure "language preference" in multilingual RAG using internal signals (next-token citation prediction probability). It finds that six open-source LLMs systematically prefer citing English documents during long-form generation, even when English documents are irrelevant—suggesting language itself influences citation selection more than document relevance.
 
 **[How can embedding models bind concepts?](how_can_embedding_models_bind_concepts.md)**
 
 :   This paper formalizes the question of "why embedding models fail to bind concepts" as a "complexity problem of the binding function." Through geometric analysis, it demonstrates that CLIP's scene embeddings decompose additively into objects and concepts (explaining why they are probeable in unimodal settings but fail cross-modally). Furthermore, it proves on controlled Transformers that with sufficient data coverage, models learn low-complexity binding dominated by **multiplicative interactions** between concepts, achieving systematic generalization to unseen object combinations.
 
-**[LARE: Low-Attention Region Encoding for Text–Image Retrieval](lare_low-attention_region_encoding_for_text-image_retrieval.md)**
+**[Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning](graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin.md)**
 
-:   LARE is a **training-free** text–image retrieval framework: it extracts "low-attention" regions from a frozen vision encoder, re-encodes them, and integrates them into global similarity scores via confidence gating. This significantly improves recall for CLIP/SigLIP-style dual-encoders in crowded scenes with small or rare objects while maintaining performance on standard datasets.
-
-**[LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding](lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_.md)**
-
-:   LazyAttention defers RoPE positional encoding from the KV cache write stage to on-the-fly execution within the attention kernel. This allows a single physical KV copy to be reused by any logical position. On skewed RAG workloads, it reduces TTFT by 1.37× and improves throughput by 1.40× compared to SOTA Block-Attention, with negligible loss in generation quality.
-
-**[LEMUR: Learned Multi-Vector Retrieval](lemur_learned_multi-vector_retrieval.md)**
-
-:   Lemur transforms multi-vector similarity search into a supervised learning problem. By using a two-layer MLP to map token-level embeddings to a low-dimensional latent space and leveraging existing single-vector ANNS indices for retrieval, it achieves speeds an order of magnitude faster than methods like PLAID and MUVERA.
-
-**[Less Is More: Elevating RAG via Performance-Driven Context Compression](less_is_more_elevating_rag_via_performance-driven_context_compression.md)**
-
-:   CORE-RAG trains a 1.5B small compressor using GRPO reinforcement learning with "performance-as-reward," compressing retrieved top-k documents into summaries of ~3% original length. It not only avoids performance degradation but also achieves an average improvement of 3.3 EM over full-context RAG across four QA benchmarks.
-
-**[Linguistic Nepotism: Trading-off Quality for Language Preference in Multilingual RAG](linguistic_nepotism_trading-off_quality_for_language_preference_in_multilingual_.md)**
-
-:   This paper designs a controllable method to measure "language preference" in multilingual RAG using internal signals (next-token citation prediction probability). It finds that six open-source LLMs systematically prefer citing English documents during long-form generation, even when English documents are irrelevant—suggesting language itself influences citation selection more than document relevance.
-
-**[ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World](ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world.md)**
-
-:   ML-Embed extends the Matryoshka concept from one dimension (representation dimension) to **three dimensions**—implementing full-stack nested training across embedding parameters (MEL), model depth (MLL), and representation dimension (MRL). Simultaneously, it constructs a multilingual training set of 50 million samples covering 282 natural languages and 40 programming languages. A family of open-source models (140M-8B) is released, achieving first place on 9 out of 17 MTEB benchmarks, with improvements of $+22.89$ in Polish and $+6.88$ in Vietnamese.
+:   Graph-R1 reformulates GraphRAG as an end-to-end RL framework featuring a "knowledge hypergraph environment + multi-turn think–query–retrieve–answer agent + outcome-oriented GRPO." By utilizing lightweight n-ary hypergraph construction and dual-path hyperedge retrieval with RRF fusion, it improves the F1 score of 7B models from Search-R1's 46.19 to 57.82 across six standard RAG datasets.
 
 **[ParisKV: Fast and Drift-Robust KV-Cache Retrieval for Long-Context LLMs](pariskv_fast_and_drift-robust_kv-cache_retrieval_for_long-context_llms.md)**
 
 :   ParisKV reduces Top-$k$ KV retrieval decoding latency by 17–44× compared to MagicPIG/PQCache on million-token contexts by normalizing and randomly rotating keys/queries onto a unit hypersphere and replacing prefill-learned centroids with "data-independent analytical centroids." Combined with a two-stage GPU-native "collision voting + 4-bit quantized reranking" pipeline and UVA-based on-demand KV fetching, it achieves or exceeds full attention accuracy in 7 out of 9 long-generation tasks.
 
-**[Predictive Prefetching for Retrieval-Augmented Generation](predictive_prefetching_for_retrieval-augmented_generation.md)**
+**[Understanding LoRA as Knowledge Memory: An Empirical Analysis](understanding_lora_as_knowledge_memory_an_empirical_analysis.md)**
 
-:   By learning "semantic precursors appearing 8–16 tokens before uncertainty" from transformer hidden states and attention patterns, this paper introduces a trio consisting of RetrievalPredictor + ContextMonitor + QueryGenerator. This transforms RAG retrieval from a synchronous blocking process into predictive asynchronous prefetching. On benchmarks such as HotpotQA, it reduces end-to-end latency by 43.5% and Time to First Token (TTFT) by 62.4%, while maintaining answer quality within 1% of synchronous RAG.
+:   The authors perform a systematic empirical audit using PhoneBook and a newly constructed PaperQA benchmark, treating LoRA as a knowledge memory unit that can be independently trained, loaded, and combined. They quantitatively provide full-link design guidelines covering "Rank $\rightarrow$ Capacity $\rightarrow$ Efficiency $\rightarrow$ Multi-module Combination $\rightarrow$ Complementarity with RAG/ICL."
 
 **[Ranking-Free RAG: Replacing Re-Ranking with Selection in RAG for Sensitive Domains](ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain.md)**
 
 :   This paper introduces METEORA, a trio consisting of a DPO-trained rationale generator, statistical elbow detection, and a shared-framework Verifier. It replaces the uninterpretable, top-$k$-dependent re-ranker in RAG, achieving higher recall, an 80% reduction in evidence volume, and a 4.4× improvement in adversarial robustness across six sensitive domain datasets.
 
-**[REAL: Resolving Knowledge Conflicts in Knowledge-Intensive Visual Question Answering via Reasoning-Pivot Alignment](real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer.md)**
-
-:   This paper proposes the REAL framework, which redefines knowledge conflicts in KI-VQA using "Reasoning-Pivots" (atomic nodes/edges in a reasoning chain that must rely on external evidence for completion). By training a pivot-aware conflict discriminator via RPA-SFT and a training-free contrastive decoding strategy via RPGD, it achieves improvements of +3.8%, +1.6%, and +3.6% on E-VQA, InfoSeek, and A-OKVQA, respectively.
-
-**[Position: Reliable AI Needs to Externalize Implicit Knowledge: A Human-AI Collaboration Perspective](reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per.md)**
-
-:   This ICML position paper argues that current AI reliability methods (RAG / Self-consistency / RLHF / Agent Memory) only verify explicit knowledge, whereas AI's true power stems from "implicit knowledge"—the $80-95\%$ of information in training data not formally recorded by humans. The authors propose Knowledge Objects (KOs) as an infrastructure to externalize AI's implicit reasoning into structured products that are human-checkable, verifiable, and endorsable, allowing the cost of a single human verification to yield long-term compounding benefits for a community.
-
 **[ReSeek: A Self-Correcting Framework for Search Agents with Instructive Rewards](reseek_a_self-correcting_framework_for_search_agents_with_instructive_rewards.md)**
 
 :   ReSeek adds a JUDGE action to RL-trained search agents and utilizes BGE-reranker to calculate "ideal judgments" as process rewards. This enables agents to "soft-mask" invalid information and re-query after each retrieval. It also proposes FictionalHot, an anti-contamination benchmark based on fictional entities, achieving an average EM of 0.377 on Qwen2.5-7B, outperforming ZeroSearch by +3.1.
+
+**[LazyAttention: Efficient Retrieval-Augmented Generation with Deferred Positional Encoding](lazyattention_efficient_retrieval-augmented_generation_with_deferred_positional_.md)**
+
+:   LazyAttention defers RoPE positional encoding from the KV cache write stage to on-the-fly execution within the attention kernel. This allows a single physical KV copy to be reused by any logical position. On skewed RAG workloads, it reduces TTFT by 1.37× and improves throughput by 1.40× compared to SOTA Block-Attention, with negligible loss in generation quality.
+
+**[HGMem: Hypergraph-based Working Memory to Improve Multi-step RAG for Long-Context Complex Relational Modeling](hgmem_hypergraph-based_working_memory_to_improve_multi-step_rag_for_long-context.md)**
+
+:   This paper reconstructs the working memory in multi-step RAG from a "flat list of facts" into a **hypergraph**. Each hyperedge serves as a memory point that can be updated, inserted, or merged. By leveraging the inherent ability of hyperedges to connect $n \geq 2$ entities, the system allows memory to continuously consolidate low-order facts into high-order concepts during interactions, significantly improving performance in long-context QA tasks that require "global sense-making."
+
+**[LEMUR: Learned Multi-Vector Retrieval](lemur_learned_multi-vector_retrieval.md)**
+
+:   Lemur transforms multi-vector similarity search into a supervised learning problem. By using a two-layer MLP to map token-level embeddings to a low-dimensional latent space and leveraging existing single-vector ANNS indices for retrieval, it achieves speeds an order of magnitude faster than methods like PLAID and MUVERA.
+
+**[Self-Augmenting Retrieval for Diffusion Language Models](self-augmenting_retrieval_for_diffusion_language_models.md)**
+
+:   By leveraging "tentative predictions" provided simultaneously for all positions during the denoising process of Diffusion Language Models as look-ahead signals, the authors propose SARDI: a training-free and retriever-agnostic dynamic RAG framework. SARDI re-retrieves evidence using uncommitted tokens at each denoising step, outperforming both diffusion and autoregressive training-free retrieval baselines on 5 multi-hop QA benchmarks while achieving up to 8x higher throughput.
+
+**[Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG](through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag.md)**
+
+:   This paper points out that while existing RAG poisoning attacks can manipulate LLM outputs using a small number of malicious passages, they are **not truly stealthy**. Successful low-budget attacks inevitably cause the model to focus excessive attention on malicious passages. Consequently, the authors filter out anomalous passages using a Normalized Passage Attention Score (NPAS) and a variance-based AV Filter. Across a setup of 4 datasets × 5 LLMs × 5 attacks, it improves RACC by up to 20% compared to Certified Robust RAG.
+
+**[BlitzRank: Principled Zero-shot Ranking Agents with Tournament Graphs](blitzrank_principled_zero-shot_ranking_agents_with_tournament_graphs.md)**
+
+:   Ours proposes BlitzRank, a zero-shot reranking framework based on tournament graphs. By accumulating $\binom{k}{2}$ preference pairs generated by each $k$-wise comparison into a global preference graph and utilizing transitive closure to infer additional ranking relations, it achieves Pareto optimality across 14 benchmarks and 5 LLM oracles—reducing token consumption by 25–40% while matching or exceeding the accuracy of existing methods.
+
+**[Less Is More: Elevating RAG via Performance-Driven Context Compression](less_is_more_elevating_rag_via_performance-driven_context_compression.md)**
+
+:   CORE-RAG trains a 1.5B small compressor using GRPO reinforcement learning with "performance-as-reward," compressing retrieved top-k documents into summaries of ~3% original length. It not only avoids performance degradation but also achieves an average improvement of 3.3 EM over full-context RAG across four QA benchmarks.
+
+**[Predictive Prefetching for Retrieval-Augmented Generation](predictive_prefetching_for_retrieval-augmented_generation.md)**
+
+:   By learning "semantic precursors appearing 8–16 tokens before uncertainty" from transformer hidden states and attention patterns, this paper introduces a trio consisting of RetrievalPredictor + ContextMonitor + QueryGenerator. This transforms RAG retrieval from a synchronous blocking process into predictive asynchronous prefetching. On benchmarks such as HotpotQA, it reduces end-to-end latency by 43.5% and Time to First Token (TTFT) by 62.4%, while maintaining answer quality within 1% of synchronous RAG.
+
+**[ML-Embed: Inclusive and Efficient Embeddings for a Multilingual World](ml-embed_inclusive_and_efficient_embeddings_for_a_multilingual_world.md)**
+
+:   ML-Embed extends the Matryoshka concept from one dimension (representation dimension) to **three dimensions**—implementing full-stack nested training across embedding parameters (MEL), model depth (MLL), and representation dimension (MRL). Simultaneously, it constructs a multilingual training set of 50 million samples covering 282 natural languages and 40 programming languages. A family of open-source models (140M-8B) is released, achieving first place on 9 out of 17 MTEB benchmarks, with improvements of $+22.89$ in Polish and $+6.88$ in Vietnamese.
+
+**[Understand and Accelerate Memory Processing Pipeline for Large Language Model Inference](understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer.md)**
+
+:   This paper unifies optimizations for modern long-context LLM inference—such as sparse attention, RAG, and compressed context memory—into a four-stage "Prepare Memory → Compute Relevancy → Retrieval → Apply to Inference" memory processing pipeline. It quantitatively demonstrates that this pipeline accounts for 22%-97% of total latency and exhibits highly heterogeneous computational characteristics across stages. Based on these insights, a GPU-FPGA heterogeneous system is proposed: compute-intensive/regular operations remain on the GPU, while memory-intensive/sparse/irregular operations are offloaded to the FPGA. Evaluated on MI210 + Alveo U55C, the system achieves up to 2.2× end-to-end acceleration and a 4.7× reduction in energy consumption.
+
+**[CARE: Class-Adaptive Expert Consensus for Reliable Learning with Long-Tailed Noisy Labels](care_class-adaptive_expert_consensus_for_reliable_learning_with_long-tailed_nois.md)**
+
+:   The CARE framework is proposed, which leverages three-way complementary experts—VLM text embeddings, image features, and original labels—to achieve reliable label correction in long-tailed noisy label scenarios through a class-adaptive Top-$K$ consensus mechanism, consistently surpassing SOTA by up to 3.0% on synthetic and real-world benchmarks.
+
+**[Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation](hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation.md)**
+
+:   Ψ-RAG replaces RAPTOR's k-means with a "merge-collapse" hierarchical clustering to construct cross-document abstraction trees. It incorporates a retrieval-response Agent with multi-turn rewriting capabilities and a hybrid BM25 index, enabling Tree-RAG to match or exceed Graph-RAG in corpus-level, multi-hop QA for the first time. The average F1 score is 25.9% higher than RAPTOR and 7.4% higher than HippoRAG 2.
+
+**[REAL: Resolving Knowledge Conflicts in Knowledge-Intensive Visual Question Answering via Reasoning-Pivot Alignment](real_resolving_knowledge_conflicts_in_knowledge-intensive_visual_question_answer.md)**
+
+:   This paper proposes the REAL framework, which redefines knowledge conflicts in KI-VQA using "Reasoning-Pivots" (atomic nodes/edges in a reasoning chain that must rely on external evidence for completion). By training a pivot-aware conflict discriminator via RPA-SFT and a training-free contrastive decoding strategy via RPGD, it achieves improvements of +3.8%, +1.6%, and +3.6% on E-VQA, InfoSeek, and A-OKVQA, respectively.
 
 **[Retriever Portfolios: A Principled Approach to Adaptive RAG](retriever_portfolios_a_principled_approach_to_adaptive_rag.md)**
 
@@ -156,25 +164,17 @@ item_total: 26
 
 :   This paper replicates the anomalous phenomenon of "VLMs outperforming their base LLMs on pure text tasks" using a controlled synthetic "color-shape-item" retrieval task. Mechanistic interpretability proves that image training shifts the model's variable binding strategy from "positional shortcuts" to "symbolic matching." This shift is retained upon returning to text-only inputs, increasing OOD retrieval accuracy from 37.2% to 69.5%. A consistent "symbolic/positional ratio increase" is observed across the real Qwen2/2.5/3 families.
 
-**[Self-Augmenting Retrieval for Diffusion Language Models](self-augmenting_retrieval_for_diffusion_language_models.md)**
+**[LARE: Low-Attention Region Encoding for Text–Image Retrieval](lare_low-attention_region_encoding_for_text-image_retrieval.md)**
 
-:   By leveraging "tentative predictions" provided simultaneously for all positions during the denoising process of Diffusion Language Models as look-ahead signals, the authors propose SARDI: a training-free and retriever-agnostic dynamic RAG framework. SARDI re-retrieves evidence using uncommitted tokens at each denoising step, outperforming both diffusion and autoregressive training-free retrieval baselines on 5 multi-hop QA benchmarks while achieving up to 8x higher throughput.
+:   LARE is a **training-free** text–image retrieval framework: it extracts "low-attention" regions from a frozen vision encoder, re-encodes them, and integrates them into global similarity scores via confidence gating. This significantly improves recall for CLIP/SigLIP-style dual-encoders in crowded scenes with small or rare objects while maintaining performance on standard datasets.
+
+**[Position: Reliable AI Needs to Externalize Implicit Knowledge: A Human-AI Collaboration Perspective](reliable_ai_needs_to_externalize_implicit_knowledge_a_human-ai_collaboration_per.md)**
+
+:   This ICML position paper argues that current AI reliability methods (RAG / Self-consistency / RLHF / Agent Memory) only verify explicit knowledge, whereas AI's true power stems from "implicit knowledge"—the $80-95\%$ of information in training data not formally recorded by humans. The authors propose Knowledge Objects (KOs) as an infrastructure to externalize AI's implicit reasoning into structured products that are human-checkable, verifiable, and endorsable, allowing the cost of a single human verification to yield long-term compounding benefits for a community.
 
 **[Temporal Preference Optimization for Unsupervised Retrieval](temporal_preference_optimization_for_unsupervised_retrieval.md)**
 
 :   This paper proposes TPOUR, which transplants DPO-style preference learning to the **temporal dimension** of retrieval. This enables unsupervised dense retrievers to prioritize "temporally aligned" documents among semantically similar but misaligned versions, while achieving zero-shot generalization to unseen years using temporal vector interpolation.
-
-**[Through the Stealth Lens: Attention-Aware Defenses Against Poisoning in RAG](through_the_stealth_lens_attention-aware_defenses_against_poisoning_in_rag.md)**
-
-:   This paper points out that while existing RAG poisoning attacks can manipulate LLM outputs using a small number of malicious passages, they are **not truly stealthy**. Successful low-budget attacks inevitably cause the model to focus excessive attention on malicious passages. Consequently, the authors filter out anomalous passages using a Normalized Passage Attention Score (NPAS) and a variance-based AV Filter. Across a setup of 4 datasets × 5 LLMs × 5 attacks, it improves RACC by up to 20% compared to Certified Robust RAG.
-
-**[Understand and Accelerate Memory Processing Pipeline for Large Language Model Inference](understand_and_accelerate_memory_processing_pipeline_for_disaggregated_llm_infer.md)**
-
-:   This paper unifies optimizations for modern long-context LLM inference—such as sparse attention, RAG, and compressed context memory—into a four-stage "Prepare Memory → Compute Relevancy → Retrieval → Apply to Inference" memory processing pipeline. It quantitatively demonstrates that this pipeline accounts for 22%-97% of total latency and exhibits highly heterogeneous computational characteristics across stages. Based on these insights, a GPU-FPGA heterogeneous system is proposed: compute-intensive/regular operations remain on the GPU, while memory-intensive/sparse/irregular operations are offloaded to the FPGA. Evaluated on MI210 + Alveo U55C, the system achieves up to 2.2× end-to-end acceleration and a 4.7× reduction in energy consumption.
-
-**[Understanding LoRA as Knowledge Memory: An Empirical Analysis](understanding_lora_as_knowledge_memory_an_empirical_analysis.md)**
-
-:   The authors perform a systematic empirical audit using PhoneBook and a newly constructed PaperQA benchmark, treating LoRA as a knowledge memory unit that can be independently trained, loaded, and combined. They quantitatively provide full-link design guidelines covering "Rank $\rightarrow$ Capacity $\rightarrow$ Efficiency $\rightarrow$ Multi-module Combination $\rightarrow$ Complementarity with RAG/ICL."
 
 **[Vector Linking based on Cross-Model Local Isometric Consistency](vector_linking_via_cross-model_local_isometric_consistency.md)**
 

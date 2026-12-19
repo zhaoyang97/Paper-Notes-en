@@ -2,39 +2,39 @@
 title: >-
   AAAI2026 Social Computing Papers · 10 Notes
 description: >-
-  10 AAAI2026 papers in the Social Computing area, covering Reasoning, LLM, Sentiment Analysis, Adversarial Robustness, Personalized Generation, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  10 AAAI2026 papers in the Social Computing area, covering Reasoning, Sentiment Analysis, Adversarial Robustness, Multimodal/VLM, Agents, LLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "AAAI2026"
   - "Social Computing"
   - "AI paper notes"
   - "paper summaries"
   - "Reasoning"
-  - "LLM"
   - "Sentiment Analysis"
   - "Adversarial Robustness"
-  - "Personalized Generation"
   - "Multimodal/VLM"
+  - "Agents"
+  - "LLM"
 item_list:
-  - u: "argumentative_debates_for_transparent_bias_detection_technic/"
-    t: "Argumentative Debates for Transparent Bias Detection"
-  - u: "bias_association_discovery_framework_for_open-ended_llm_generations/"
-    t: "Bias Association Discovery Framework for Open-Ended LLM Generations"
   - u: "cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition/"
     t: "Cross-modal Prompting for Balanced Incomplete Multi-modal Emotion Recognition"
   - u: "fact2fiction_targeted_poisoning_attack_to_agentic_fact-check/"
     t: "Fact2Fiction: Targeted Poisoning Attack to Agentic Fact-checking System"
+  - u: "reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/"
+    t: "Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference"
+  - u: "t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/"
+    t: "T2Agent: A Tool-augmented Multimodal Misinformation Detection Agent with Monte Carlo Tree Search"
   - u: "factguard_event-centric_and_commonsense-guided_fake_news_detection/"
     t: "FactGuard: Event-Centric and Commonsense-Guided Fake News Detection"
+  - u: "bias_association_discovery_framework_for_open-ended_llm_generations/"
+    t: "Bias Association Discovery Framework for Open-Ended LLM Generations"
+  - u: "scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval/"
+    t: "SceneJailEval: A Scenario-Adaptive Multi-Dimensional Framework for Jailbreak Evaluation"
+  - u: "argumentative_debates_for_transparent_bias_detection_technic/"
+    t: "Argumentative Debates for Transparent Bias Detection"
   - u: "from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha/"
     t: "From Imitation to Discrimination: Toward A Generalized Curriculum Advantage Mechanism Enhancing Cross-Domain Reasoning Tasks"
   - u: "multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering/"
     t: "Multi-modal Dynamic Proxy Learning for Personalized Multiple Clustering"
-  - u: "reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in/"
-    t: "Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference"
-  - u: "scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval/"
-    t: "SceneJailEval: A Scenario-Adaptive Multi-Dimensional Framework for Jailbreak Evaluation"
-  - u: "t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca/"
-    t: "T2Agent: A Tool-augmented Multimodal Misinformation Detection Agent with Monte Carlo Tree Search"
 item_total: 10
 ---
 
@@ -47,14 +47,6 @@ item_total: 10
 
 🔥 **Top topics:** Reasoning ×2
 
-**[Argumentative Debates for Transparent Bias Detection](argumentative_debates_for_transparent_bias_detection_technic.md)**
-
-:   This paper proposes ABIDE (Argumentative BIas Detection by DEbate), which constructs Quantitative Bipolar Argumentation Frameworks (QBAFs) via neighborhood-based argument schemes, models the bias detection process as a structured debate, enables transparent bias reasoning from individual neighborhoods to the global level, and formally proves the correspondence between QBAF semantics and the expected behavior of bias detection.
-
-**[Bias Association Discovery Framework for Open-Ended LLM Generations](bias_association_discovery_framework_for_open-ended_llm_generations.md)**
-
-:   This paper proposes the Bias Association Discovery Framework (BADF), which systematically extracts both known and unknown bias associations between demographic identities and descriptive concepts from LLM open-ended story generation, overcoming the limitation of prior methods that rely on predefined bias concepts.
-
 **[Cross-modal Prompting for Balanced Incomplete Multi-modal Emotion Recognition](cross-modal_prompting_for_balanced_incomplete_multi-modal_emotion_recognition.md)**
 
 :   This paper proposes Cross-modal Prompting (ComP), which addresses the modality imbalance problem in incomplete multi-modal emotion recognition (IMER) via progressive prompt generation, cross-modal knowledge propagation, and a dynamic scheduler, achieving state-of-the-art performance across 4 datasets and 7 missing rates.
@@ -63,9 +55,29 @@ item_total: 10
 
 :   This paper proposes Fact2Fiction, the first poisoning attack framework targeting agentic fact-checking systems (e.g., DEFAME, InFact). It employs a Planner Agent to simulate claim decomposition and generate sub-questions, reverse-engineers key reasoning points from system justifications to craft targeted malicious evidence, and allocates the poisoning budget according to sub-claim importance. At a poisoning rate of only 1%, Fact2Fiction achieves 8.9%–21.2% higher attack success rate (ASR) than the state-of-the-art PoisonedRAG.
 
+**[Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference](reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in.md)**
+
+:   This paper proposes OmiGraph, the first omission-aware misinformation detection framework. By constructing omission-aware graphs, leveraging LLMs to reason about omission intent, and employing omission-guided message passing and aggregation mechanisms, OmiGraph extracts deception patterns from "what is unsaid," achieving average gains of +5.4% F1 and +5.3% ACC on bilingual datasets.
+
+**[T2Agent: A Tool-augmented Multimodal Misinformation Detection Agent with Monte Carlo Tree Search](t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca.md)**
+
+:   This paper proposes T2Agent, a misinformation detection agent integrating an extensible toolset with Monte Carlo Tree Search (MCTS). By decomposing detection into sub-tasks targeting distinct forgery sources via a multi-source verification mechanism, T2Agent achieves a new state of the art on MMfakebench, improving the accuracy of the baseline MMDAgent by 28.7% using GPT-4o as the backbone.
+
 **[FactGuard: Event-Centric and Commonsense-Guided Fake News Detection](factguard_event-centric_and_commonsense-guided_fake_news_detection.md)**
 
 :   This paper proposes FactGuard, a framework that leverages LLMs to extract event-centric content (with style removed) and generate commonsense rationales. A Rationale Usability Evaluator dynamically assesses the reliability of LLM suggestions. Knowledge distillation yields a lightweight variant, FactGuard-D, that operates without LLM inference, achieving both robustness and efficiency in fake news detection.
+
+**[Bias Association Discovery Framework for Open-Ended LLM Generations](bias_association_discovery_framework_for_open-ended_llm_generations.md)**
+
+:   This paper proposes the Bias Association Discovery Framework (BADF), which systematically extracts both known and unknown bias associations between demographic identities and descriptive concepts from LLM open-ended story generation, overcoming the limitation of prior methods that rely on predefined bias concepts.
+
+**[SceneJailEval: A Scenario-Adaptive Multi-Dimensional Framework for Jailbreak Evaluation](scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval.md)**
+
+:   This paper proposes SceneJailEval, a scenario-adaptive multi-dimensional jailbreak evaluation framework that defines 14 jailbreak scenarios and 10 evaluation dimensions. Through a pipeline of scenario classification → dynamic dimension selection → multi-dimensional detection → weighted harm scoring, it achieves F1 of 0.917 on a self-constructed dataset (surpassing SOTA by 6%) and 0.995 on JBB (surpassing SOTA by 3%), while supporting harm severity quantification beyond binary classification.
+
+**[Argumentative Debates for Transparent Bias Detection](argumentative_debates_for_transparent_bias_detection_technic.md)**
+
+:   This paper proposes ABIDE (Argumentative BIas Detection by DEbate), which constructs Quantitative Bipolar Argumentation Frameworks (QBAFs) via neighborhood-based argument schemes, models the bias detection process as a structured debate, enables transparent bias reasoning from individual neighborhoods to the global level, and formally proves the correspondence between QBAF semantics and the expected behavior of bias detection.
 
 **[From Imitation to Discrimination: Toward A Generalized Curriculum Advantage Mechanism Enhancing Cross-Domain Reasoning Tasks](from_imitation_to_discrimination_toward_a_generalized_curriculum_advantage_mecha.md)**
 
@@ -74,15 +86,3 @@ item_total: 10
 **[Multi-modal Dynamic Proxy Learning for Personalized Multiple Clustering](multi-modal_dynamic_proxy_learning_for_personalized_multiple_clustering.md)**
 
 :   This paper proposes the Multi-DProxy framework, which leverages learnable textual proxies for personalized multiple clustering through three key innovations: gated cross-modal fusion, dual-constraint proxy optimization, and dynamic candidate management, achieving state-of-the-art performance on all public benchmarks.
-
-**[Reasoning About the Unsaid: Misinformation Detection with Omission-Aware Graph Inference](reasoning_about_the_unsaid_misinformation_detection_with_omission-aware_graph_in.md)**
-
-:   This paper proposes OmiGraph, the first omission-aware misinformation detection framework. By constructing omission-aware graphs, leveraging LLMs to reason about omission intent, and employing omission-guided message passing and aggregation mechanisms, OmiGraph extracts deception patterns from "what is unsaid," achieving average gains of +5.4% F1 and +5.3% ACC on bilingual datasets.
-
-**[SceneJailEval: A Scenario-Adaptive Multi-Dimensional Framework for Jailbreak Evaluation](scenejaileval_a_scenario-adaptive_multi-dimensional_framework_for_jailbreak_eval.md)**
-
-:   This paper proposes SceneJailEval, a scenario-adaptive multi-dimensional jailbreak evaluation framework that defines 14 jailbreak scenarios and 10 evaluation dimensions. Through a pipeline of scenario classification → dynamic dimension selection → multi-dimensional detection → weighted harm scoring, it achieves F1 of 0.917 on a self-constructed dataset (surpassing SOTA by 6%) and 0.995 on JBB (surpassing SOTA by 3%), while supporting harm severity quantification beyond binary classification.
-
-**[T2Agent: A Tool-augmented Multimodal Misinformation Detection Agent with Monte Carlo Tree Search](t2agent_a_tool-augmented_multimodal_misinformation_detection_agent_with_monte_ca.md)**
-
-:   This paper proposes T2Agent, a misinformation detection agent integrating an extensible toolset with Monte Carlo Tree Search (MCTS). By decomposing detection into sub-tasks targeting distinct forgery sources via a multi-source verification mechanism, T2Agent achieves a new state of the art on MMfakebench, improving the accuracy of the baseline MMDAgent by 28.7% using GPT-4o as the backbone.

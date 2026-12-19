@@ -67,7 +67,7 @@ item_total: 23
 
 **🔬 ICLR2027** · **23** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/model_compression/index.md) · [🧠 NeurIPS2026 (222)](../../NeurIPS2026/model_compression/index.md) · [💬 EMNLP2026 (98)](../../EMNLP2026/model_compression/index.md) · [🎞️ ECCV2026 (94)](../../ECCV2026/model_compression/index.md) · [📷 CVPR2026 (111)](../../CVPR2026/model_compression/index.md) · [🔬 ICLR2026 (243)](../../ICLR2026/model_compression/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/model_compression/index.md) · [🧠 NeurIPS2026 (44)](../../NeurIPS2026/model_compression/index.md) · [💬 EMNLP2026 (11)](../../EMNLP2026/model_compression/index.md) · [📷 CVPR2026 (112)](../../CVPR2026/model_compression/index.md) · [🔬 ICLR2026 (243)](../../ICLR2026/model_compression/index.md) · [💬 ACL2026 (59)](../../ACL2026/model_compression/index.md)
 
 🔥 **Top topics:** Model Compression ×9 · LLM ×4
 

@@ -1,110 +1,137 @@
 ---
 title: >-
-  AAAI2026 Physics & Scientific Computing Papers · 15 Notes
+  AAAI2026 Physics & Scientific Computing Papers · 19 Notes
 description: >-
-  15 AAAI2026 papers in the Physics & Scientific Computing area. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  19 AAAI2026 papers in the Physics & Scientific Computing area, covering Multimodal/VLM, Domain Adaptation, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "AAAI2026"
   - "Physics & Scientific Computing"
   - "AI paper notes"
   - "paper summaries"
+  - "Multimodal/VLM"
+  - "Domain Adaptation"
+  - "Adversarial Robustness"
 item_list:
-  - u: "adaptive_fidelity_estimation_for_quantum_programs_with_graph/"
-    t: "Adaptive Fidelity Estimation for Quantum Programs with Graph-Guided Noise Awareness"
-  - u: "catastrophic_forgetting_in_kolmogorov-arnold_networks/"
-    t: "Catastrophic Forgetting in Kolmogorov-Arnold Networks"
-  - u: "data_verification_is_the_future_of_quantum_computing_copilots/"
-    t: "Data Verification is the Future of Quantum Computing Copilots"
-  - u: "fast_3d_surrogate_modeling_for_data_center_thermal_management/"
-    t: "Fast 3D Surrogate Modeling for Data Center Thermal Management"
-  - u: "flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/"
-    t: "FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer"
-  - u: "just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/"
-    t: "Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems"
-  - u: "knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang/"
-    t: "Knowledge-Guided Masked Autoencoder with Linear Spectral Mixing and Spectral-Angle-Aware Reconstruction"
-  - u: "learning_fair_representations_with_kolmogorov-arnold_networks/"
-    t: "Learning Fair Representations with Kolmogorov-Arnold Networks"
-  - u: "phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/"
-    t: "Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids"
   - u: "physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations/"
     t: "PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations"
-  - u: "pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/"
-    t: "PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics"
-  - u: "saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/"
-    t: "SAOT: An Enhanced Locality-Aware Spectral Transformer for Solving PDEs"
-  - u: "scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/"
-    t: "Scientific Knowledge-Guided Machine Learning for Vessel Power Prediction: A Comparative Study"
+  - u: "phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_/"
+    t: "Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids"
   - u: "svd-no_learning_pde_solution_operators_with_svd_integral_kernels/"
     t: "SVD-NO: Learning PDE Solution Operators with SVD Integral Kernels"
+  - u: "pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g/"
+    t: "Pb4U-GNet: Resolution-Adaptive Garment Simulation via Propagation-before-Update Graph Network"
+  - u: "balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio/"
+    t: "Balancing Multimodal Domain Generalization via Gradient Modulation and Projection"
   - u: "towards_a_foundation_model_for_partial_differential_equations_across_physics_dom/"
     t: "Towards a Foundation Model for Partial Differential Equations Across Physics Domains"
-item_total: 15
+  - u: "saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes/"
+    t: "SAOT: An Enhanced Locality-Aware Spectral Transformer for Solving PDEs"
+  - u: "knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang/"
+    t: "Knowledge-Guided Masked Autoencoder with Linear Spectral Mixing and Spectral-Angle-Aware Reconstruction"
+  - u: "catastrophic_forgetting_in_kolmogorov-arnold_networks/"
+    t: "Catastrophic Forgetting in Kolmogorov-Arnold Networks"
+  - u: "flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-/"
+    t: "FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer"
+  - u: "fast_3d_surrogate_modeling_for_data_center_thermal_management/"
+    t: "Fast 3D Surrogate Modeling for Data Center Thermal Management"
+  - u: "pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote/"
+    t: "PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics"
+  - u: "adaptive_fidelity_estimation_for_quantum_programs_with_graph/"
+    t: "Adaptive Fidelity Estimation for Quantum Programs with Graph-Guided Noise Awareness"
+  - u: "data_verification_is_the_future_of_quantum_computing_copilots/"
+    t: "Data Verification is the Future of Quantum Computing Copilots"
+  - u: "just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical/"
+    t: "Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems"
+  - u: "learning_fair_representations_with_kolmogorov-arnold_networks/"
+    t: "Learning Fair Representations with Kolmogorov-Arnold Networks"
+  - u: "scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa/"
+    t: "Scientific Knowledge-Guided Machine Learning for Vessel Power Prediction: A Comparative Study"
+  - u: "mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_/"
+    t: "MdaIF: Robust One-Stop Multi-Degradation-Aware Image Fusion with Language-Driven Semantics"
+  - u: "task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_/"
+    t: "Task Aware Modulation Using Representation Learning for Upscaling of Terrestrial Carbon Fluxes"
+item_total: 19
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # ⚛️ Physics & Scientific Computing
 
-**🤖 AAAI2026** · **15** paper notes
+**🤖 AAAI2026** · **19** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (2)](../../CVPR2026/physics/index.md) · [🔬 ICLR2026 (69)](../../ICLR2026/physics/index.md) · [🧪 ICML2026 (33)](../../ICML2026/physics/index.md) · [🧠 NeurIPS2025 (57)](../../NeurIPS2025/physics/index.md) · [📹 ICCV2025 (2)](../../ICCV2025/physics/index.md) · [🧪 ICML2025 (20)](../../ICML2025/physics/index.md)
-
-**[Adaptive Fidelity Estimation for Quantum Programs with Graph-Guided Noise Awareness](adaptive_fidelity_estimation_for_quantum_programs_with_graph.md)**
-
-:   This paper proposes QuFid, a framework that models quantum circuits as directed acyclic graphs (DAGs), characterizes noise propagation via control-flow-aware random walks, quantifies circuit complexity through spectral features of the propagation operator, and achieves adaptive measurement budget allocation — significantly reducing the number of measurement shots while maintaining fidelity accuracy.
-
-**[Catastrophic Forgetting in Kolmogorov-Arnold Networks](catastrophic_forgetting_in_kolmogorov-arnold_networks.md)**
-
-:   The first systematic study of catastrophic forgetting in Kolmogorov-Arnold Networks (KANs): establishes a theoretical framework linking forgetting to activation support overlap and intrinsic data dimensionality, and proposes KAN-LoRA for continual fine-tuning knowledge editing in language models.
-
-**[Data Verification is the Future of Quantum Computing Copilots](data_verification_is_the_future_of_quantum_computing_copilots.md)**
-
-:   This position paper argues that data verification must be elevated from a post-hoc filtering step to a foundational architectural principle in quantum computing AI copilots. Three positions are advanced: (1) verified data is a minimum requirement; (2) prior constraints outperform posterior filtering; (3) scientific domains governed by physical laws require verification-aware architectures. Experiments demonstrate that LLMs trained without verified data achieve at most 79% accuracy on circuit optimization tasks.
-
-**[Fast 3D Surrogate Modeling for Data Center Thermal Management](fast_3d_surrogate_modeling_for_data_center_thermal_management.md)**
-
-:   This paper develops a vision-based 3D surrogate modeling framework for data centers. Server workloads, fan speeds, and air-conditioning temperature setpoints are encoded as 3D voxel representations, and architectures including 3D CNN U-Net, 3D Fourier Neural Operator, and 3D Vision Transformer are employed for real-time temperature field prediction. The proposed framework achieves inference speeds up to 20,000× faster than traditional CFD solvers while enabling a 7% reduction in energy consumption.
-
-**[FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer](flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-.md)**
-
-:   This paper provides an in-depth analysis of the root cause behind KAT (Kolmogorov-Arnold Transformer) training being 123× slower than ViT. The bottleneck is identified not as FLOPs but as **memory stalls caused by gradient accumulation during backpropagation** (global memory contention from atomic add operations). The proposed FlashKAT restructures GPU kernels to achieve an **86.5× training speedup** and reduces gradient rounding errors by nearly an order of magnitude.
-
-**[Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems](just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical.md)**
-
-:   This paper proposes a randomized sparse feedback control framework in which the controller accesses only a random subset of the state vector at each time step. Feedback gain matrices and Bernoulli sparsification parameters are jointly designed via LMIs to guarantee asymptotic mean-square stability (AMSS) while minimizing the required number of active sensors. Experiments demonstrate that as few as 0.3% of state components suffice to achieve performance comparable to full-state feedback.
-
-**[Knowledge-Guided Masked Autoencoder with Linear Spectral Mixing and Spectral-Angle-Aware Reconstruction](knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang.md)**
-
-:   This paper proposes KARMA, a framework that embeds the Linear Spectral Mixing Model (LSMM) as a physics constraint within the ViT-MAE decoder, combined with a Spectral Angle Mapper (SAM) loss, to improve reconstruction fidelity and downstream transfer performance for hyperspectral remote sensing imagery.
-
-**[Learning Fair Representations with Kolmogorov-Arnold Networks](learning_fair_representations_with_kolmogorov-arnold_networks.md)**
-
-:   This paper proposes integrating Kolmogorov-Arnold Networks (KAN) into an adversarial debiasing framework, leveraging KAN's spline-based architecture to provide theoretical guarantees of Lipschitz continuity and smoothness. An adaptive $\lambda$ update mechanism is introduced to dynamically balance fairness and accuracy. The approach achieves significant improvements on fairness metrics on the UCI college admissions dataset.
-
-**[Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids](phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_.md)**
-
-:   This work introduces the Phys-Liquid dataset (97,200 physics-simulated images with 3D meshes), which models dynamic deformation of liquids inside transparent containers based on the Navier-Stokes equations, and proposes a four-stage reconstruction pipeline (segmentation → multi-view mask generation → 3D reconstruction → scaling) to achieve high-accuracy liquid geometry and volume estimation in both simulated and real-world scenes.
+📌 **Same area in other venues:** [🔬 ICLR2027 (23)](../../ICLR2027/physics/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/physics/index.md) · [🧠 NeurIPS2026 (12)](../../NeurIPS2026/physics/index.md) · [📷 CVPR2026 (16)](../../CVPR2026/physics/index.md) · [🔬 ICLR2026 (85)](../../ICLR2026/physics/index.md) · [🧪 ICML2026 (38)](../../ICML2026/physics/index.md)
 
 **[PhysicsCorrect: A Training-Free Approach for Stable Neural PDE Simulations](physicscorrect_a_training-free_approach_for_stable_neural_pde_simulations.md)**
 
 :   This paper proposes PhysicsCorrect, a training-free correction framework that models PDE residual correction as a linearized inverse problem and precomputes a cached pseudoinverse. At inference time, it achieves up to 100× error reduction with less than 5% computational overhead, and is applicable to arbitrary pretrained neural operators including FNO, UNet, and ViT.
 
-**[PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics](pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote.md)**
+**[Phys-Liquid: A Physics-Informed Dataset for Estimating 3D Geometry and Volume of Transparent Deformable Liquids](phys-liquid_a_physics-informed_dataset_for_estimating_3d_geometry_and_volume_of_.md)**
 
-:   This paper proposes PIMRL, a framework for learning from burst-sampled (short high-frequency bursts followed by long intervals) sparse spatiotemporal data. It features a dual-module architecture combining macro-scale latent-space reasoning and micro-scale physics correction, integrated via cross-scale message passing, achieving up to 80% error reduction across 5 PDE benchmarks.
-
-**[SAOT: An Enhanced Locality-Aware Spectral Transformer for Solving PDEs](saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes.md)**
-
-:   This paper proposes SAOT (Spectral Attention Operator Transformer), which captures high-frequency local details via linear-complexity Wavelet Attention (WA) and complements it with the global receptive field of Fourier Attention (FA) through a gated fusion mechanism. SAOT achieves state-of-the-art performance on 6 operator learning benchmarks, reducing the relative error on Navier-Stokes by 22.3% compared to Transolver.
-
-**[Scientific Knowledge-Guided Machine Learning for Vessel Power Prediction: A Comparative Study](scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa.md)**
-
-:   A hybrid modeling framework combining a physics baseline with a data-driven residual is proposed. The sea trial power curve (propeller law $P=cV^n$) serves as the baseline, and XGBoost/NN/PINN models learn the residual correction, significantly improving extrapolation stability and physical consistency in sparse data regions.
+:   This work introduces the Phys-Liquid dataset (97,200 physics-simulated images with 3D meshes), which models dynamic deformation of liquids inside transparent containers based on the Navier-Stokes equations, and proposes a four-stage reconstruction pipeline (segmentation → multi-view mask generation → 3D reconstruction → scaling) to achieve high-accuracy liquid geometry and volume estimation in both simulated and real-world scenes.
 
 **[SVD-NO: Learning PDE Solution Operators with SVD Integral Kernels](svd-no_learning_pde_solution_operators_with_svd_integral_kernels.md)**
 
 :   This paper proposes SVD-NO, a neural operator that explicitly parameterizes the SVD decomposition of integral kernels, achieving $O(ndL)$ linear computational complexity while maintaining high expressiveness, and attaining new state-of-the-art performance on 5 PDE benchmarks.
 
+**[Pb4U-GNet: Resolution-Adaptive Garment Simulation via Propagation-before-Update Graph Network](pb4u-gnet_resolution-adaptive_garment_simulation_via_propagation-before-update_g.md)**
+
+:   Pb4U-GNet is proposed, which decouples message propagation from feature updating (Propagation-before-Update). By combining resolution-aware propagation depth control and an update scaling mechanism, it achieves garment simulation that generalizes to high-resolution meshes after training only on low-resolution meshes.
+
+**[Balancing Multimodal Domain Generalization via Gradient Modulation and Projection](balancing_multimodal_domain_generalization_via_gradient_modulation_and_projectio.md)**
+
+:   This paper proposes a Gradient Modulation Projection (GMP) strategy that addresses inter-modality optimization imbalance and inter-task gradient conflicts in multimodal domain generalization (MMDG) through two components: Inter-modality Gradient Decoupled Modulation (IGDM) and Conflict-Adaptive Gradient Projection (CAGP), achieving state-of-the-art performance on multiple benchmarks.
+
 **[Towards a Foundation Model for Partial Differential Equations Across Physics Domains](towards_a_foundation_model_for_partial_differential_equations_across_physics_dom.md)**
 
 :   This paper proposes PDE-FM, a modular PDE foundation model combining spatial-spectral dual-modal tokenization, FiLM-based physics modulation, and a Mamba state-space backbone. It achieves an average 46% reduction in VRMSE across 12 heterogeneous physics-domain datasets from The Well benchmark.
+
+**[SAOT: An Enhanced Locality-Aware Spectral Transformer for Solving PDEs](saot_an_enhanced_locality-aware_spectral_transformer_for_solving_pdes.md)**
+
+:   This paper proposes SAOT (Spectral Attention Operator Transformer), which captures high-frequency local details via linear-complexity Wavelet Attention (WA) and complements it with the global receptive field of Fourier Attention (FA) through a gated fusion mechanism. SAOT achieves state-of-the-art performance on 6 operator learning benchmarks, reducing the relative error on Navier-Stokes by 22.3% compared to Transolver.
+
+**[Knowledge-Guided Masked Autoencoder with Linear Spectral Mixing and Spectral-Angle-Aware Reconstruction](knowledge-guided_masked_autoencoder_with_linear_spectral_mixing_and_spectral-ang.md)**
+
+:   This paper proposes KARMA, a framework that embeds the Linear Spectral Mixing Model (LSMM) as a physics constraint within the ViT-MAE decoder, combined with a Spectral Angle Mapper (SAM) loss, to improve reconstruction fidelity and downstream transfer performance for hyperspectral remote sensing imagery.
+
+**[Catastrophic Forgetting in Kolmogorov-Arnold Networks](catastrophic_forgetting_in_kolmogorov-arnold_networks.md)**
+
+:   The first systematic study of catastrophic forgetting in Kolmogorov-Arnold Networks (KANs): establishes a theoretical framework linking forgetting to activation support overlap and intrinsic data dimensionality, and proposes KAN-LoRA for continual fine-tuning knowledge editing in language models.
+
+**[FlashKAT: Understanding and Addressing Performance Bottlenecks in the Kolmogorov-Arnold Transformer](flashkat_understanding_and_addressing_performance_bottlenecks_in_the_kolmogorov-.md)**
+
+:   This paper provides an in-depth analysis of the root cause behind KAT (Kolmogorov-Arnold Transformer) training being 123× slower than ViT. The bottleneck is identified not as FLOPs but as **memory stalls caused by gradient accumulation during backpropagation** (global memory contention from atomic add operations). The proposed FlashKAT restructures GPU kernels to achieve an **86.5× training speedup** and reduces gradient rounding errors by nearly an order of magnitude.
+
+**[Fast 3D Surrogate Modeling for Data Center Thermal Management](fast_3d_surrogate_modeling_for_data_center_thermal_management.md)**
+
+:   This paper develops a vision-based 3D surrogate modeling framework for data centers. Server workloads, fan speeds, and air-conditioning temperature setpoints are encoded as 3D voxel representations, and architectures including 3D CNN U-Net, 3D Fourier Neural Operator, and 3D Vision Transformer are employed for real-time temperature field prediction. The proposed framework achieves inference speeds up to 20,000× faster than traditional CFD solvers while enabling a 7% reduction in energy consumption.
+
+**[PIMRL: Physics-Informed Multi-Scale Recurrent Learning for Burst-Sampled Spatiotemporal Dynamics](pimrl_physics-informed_multi-scale_recurrent_learning_for_burst-sampled_spatiote.md)**
+
+:   This paper proposes PIMRL, a framework for learning from burst-sampled (short high-frequency bursts followed by long intervals) sparse spatiotemporal data. It features a dual-module architecture combining macro-scale latent-space reasoning and micro-scale physics correction, integrated via cross-scale message passing, achieving up to 80% error reduction across 5 PDE benchmarks.
+
+**[Adaptive Fidelity Estimation for Quantum Programs with Graph-Guided Noise Awareness](adaptive_fidelity_estimation_for_quantum_programs_with_graph.md)**
+
+:   This paper proposes QuFid, a framework that models quantum circuits as directed acyclic graphs (DAGs), characterizes noise propagation via control-flow-aware random walks, quantifies circuit complexity through spectral features of the propagation operator, and achieves adaptive measurement budget allocation — significantly reducing the number of measurement shots while maintaining fidelity accuracy.
+
+**[Data Verification is the Future of Quantum Computing Copilots](data_verification_is_the_future_of_quantum_computing_copilots.md)**
+
+:   This position paper argues that data verification must be elevated from a post-hoc filtering step to a foundational architectural principle in quantum computing AI copilots. Three positions are advanced: (1) verified data is a minimum requirement; (2) prior constraints outperform posterior filtering; (3) scientific domains governed by physical laws require verification-aware architectures. Experiments demonstrate that LLMs trained without verified data achieve at most 79% accuracy on circuit optimization tasks.
+
+**[Just Few States are Enough: Randomized Sparse Feedback for Stability of Dynamical Systems](just_few_states_are_enough_randomized_sparse_feedback_for_stability_of_dynamical.md)**
+
+:   This paper proposes a randomized sparse feedback control framework in which the controller accesses only a random subset of the state vector at each time step. Feedback gain matrices and Bernoulli sparsification parameters are jointly designed via LMIs to guarantee asymptotic mean-square stability (AMSS) while minimizing the required number of active sensors. Experiments demonstrate that as few as 0.3% of state components suffice to achieve performance comparable to full-state feedback.
+
+**[Learning Fair Representations with Kolmogorov-Arnold Networks](learning_fair_representations_with_kolmogorov-arnold_networks.md)**
+
+:   This paper proposes integrating Kolmogorov-Arnold Networks (KAN) into an adversarial debiasing framework, leveraging KAN's spline-based architecture to provide theoretical guarantees of Lipschitz continuity and smoothness. An adaptive $\lambda$ update mechanism is introduced to dynamically balance fairness and accuracy. The approach achieves significant improvements on fairness metrics on the UCI college admissions dataset.
+
+**[Scientific Knowledge-Guided Machine Learning for Vessel Power Prediction: A Comparative Study](scientific_knowledge-guided_machine_learning_for_vessel_power_prediction_a_compa.md)**
+
+:   A hybrid modeling framework combining a physics baseline with a data-driven residual is proposed. The sea trial power curve (propeller law $P=cV^n$) serves as the baseline, and XGBoost/NN/PINN models learn the residual correction, significantly improving extrapolation stability and physical consistency in sparse data regions.
+
+**[MdaIF: Robust One-Stop Multi-Degradation-Aware Image Fusion with Language-Driven Semantics](mdaif_robust_one-stop_multi-degradation-aware_image_fusion_with_language-driven_.md)**
+
+:   This paper proposes MdaIF, a framework that leverages a vision-language model (VLM) to extract degradation-aware semantic priors for guiding mixture-of-experts (MoE) routing and channel attention modulation, enabling one-stop infrared-visible image fusion across multiple degradation scenarios without requiring degradation-type annotations.
+
+**[Task Aware Modulation Using Representation Learning for Upscaling of Terrestrial Carbon Fluxes](task_aware_modulation_using_representation_learning_for_upsaling_of_terrestrial_.md)**
+
+:   This paper proposes TAM-RL, a framework that formulates terrestrial carbon flux upscaling as a zero-shot regression transfer learning problem. By combining a BiLSTM task encoder with FiLM modulation and a knowledge-guided loss derived from the carbon balance equation, the method achieves a 9.6% reduction in GPP RMSE and a 43.8% improvement in NEE R² over FLUXCOM-X-BASE across 150+ flux tower sites.

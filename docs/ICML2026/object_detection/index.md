@@ -2,18 +2,20 @@
 title: >-
   ICML2026 Object Detection Papers · 6 Notes
 description: >-
-  6 ICML2026 papers in the Object Detection area, covering Anomaly Detection, Adversarial Robustness, Reasoning, Reinforcement Learning, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  6 ICML2026 papers in the Object Detection area, covering Anomaly Detection, Multimodal/VLM, Adversarial Robustness, Reasoning, Reinforcement Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2026"
   - "Object Detection"
   - "AI paper notes"
   - "paper summaries"
   - "Anomaly Detection"
+  - "Multimodal/VLM"
   - "Adversarial Robustness"
   - "Reasoning"
   - "Reinforcement Learning"
-  - "Multimodal/VLM"
 item_list:
+  - u: "omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/"
+    t: "OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration"
   - u: "adversarially_robust_approximate_furthest_neighbor/"
     t: "Adversarially Robust Approximate Furthest Neighbor"
   - u: "earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/"
@@ -22,8 +24,6 @@ item_list:
     t: "FOCUS: Forcing In-Context Object Localization through Visual Support Constraints and Policy Optimization"
   - u: "mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection/"
     t: "Mixture Prototype Flow Matching for Open-Set Supervised Anomaly Detection"
-  - u: "omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration/"
-    t: "OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration"
   - u: "testing_the_test_score-direction_instability_in_class-split_anomaly_detection/"
     t: "Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection"
 item_total: 6
@@ -37,6 +37,10 @@ item_total: 6
 📌 **Same area in other venues:** [📷 CVPR2026 (99)](../../CVPR2026/object_detection/index.md) · [🔬 ICLR2026 (31)](../../ICLR2026/object_detection/index.md) · [🤖 AAAI2026 (29)](../../AAAI2026/object_detection/index.md) · [🧠 NeurIPS2025 (27)](../../NeurIPS2025/object_detection/index.md) · [📹 ICCV2025 (28)](../../ICCV2025/object_detection/index.md) · [🧪 ICML2025 (12)](../../ICML2025/object_detection/index.md)
 
 🔥 **Top topics:** Anomaly Detection ×2
+
+**[OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration](omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration.md)**
+
+:   Aiming at the issues that multimodal visual verifiers output binary signals (True/False) that are too coarse and that textual explanations are prone to reward-hacking, this paper proposes OmniVerifier-M1. It utilizes symbolic outputs such as bounding boxes as meta-verification rationales instead of text to support rule-based rewards like IoU. Theoretically and experimentally, it proves that decoupling binary judgment and meta-verification into two independent reward streams (rather than a multiplicative joint reward) significantly improves SNR. Ultimately, the verifier is upgraded to an agentic system, M1-TTS, capable of driving region-level self-recalibration.
 
 **[Adversarially Robust Approximate Furthest Neighbor](adversarially_robust_approximate_furthest_neighbor.md)**
 
@@ -53,10 +57,6 @@ item_total: 6
 **[Mixture Prototype Flow Matching for Open-Set Supervised Anomaly Detection](mixture_prototype_flow_matching_for_open-set_supervised_anomaly_detection.md)**
 
 :   MPFM replaces the traditional "unimodal Gaussian prototypes" in OSAD with a learnable **Gaussian Mixture Model (GMM) prototype space**. It uses flow matching to directly regress a velocity field in GMM form, augmented by a mutual information maximization regularization to prevent prototype collapse. The method outperforms all SOTA methods, including DRA, AHL, and DPDL, across 9 industrial and medical AD datasets under the 10/1 anomaly sample setting.
-
-**[OmniVerifier-M1: Multimodal Meta-Verifier with Explicit Structured Recalibration](omniverifier-m1_multimodal_meta-verifier_with_explicit_structured_recalibration.md)**
-
-:   Aiming at the issues that multimodal visual verifiers output binary signals (True/False) that are too coarse and that textual explanations are prone to reward-hacking, this paper proposes OmniVerifier-M1. It utilizes symbolic outputs such as bounding boxes as meta-verification rationales instead of text to support rule-based rewards like IoU. Theoretically and experimentally, it proves that decoupling binary judgment and meta-verification into two independent reward streams (rather than a multiplicative joint reward) significantly improves SNR. Ultimately, the verifier is upgraded to an agentic system, M1-TTS, capable of driving region-level self-recalibration.
 
 **[Testing the Test: Score-Direction Instability in Class-Split Anomaly Detection](testing_the_test_score-direction_instability_in_class-split_anomaly_detection.md)**
 

@@ -80,7 +80,7 @@ item_total: 45
 
 **🔬 ICLR2027** · **45** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (13)](../../AAAI2027/llm_agent/index.md) · [🧠 NeurIPS2026 (360)](../../NeurIPS2026/llm_agent/index.md) · [💬 EMNLP2026 (192)](../../EMNLP2026/llm_agent/index.md) · [🎞️ ECCV2026 (36)](../../ECCV2026/llm_agent/index.md) · [📷 CVPR2026 (45)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (209)](../../ICLR2026/llm_agent/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (13)](../../AAAI2027/llm_agent/index.md) · [🧠 NeurIPS2026 (156)](../../NeurIPS2026/llm_agent/index.md) · [💬 EMNLP2026 (34)](../../EMNLP2026/llm_agent/index.md) · [📷 CVPR2026 (45)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (211)](../../ICLR2026/llm_agent/index.md) · [💬 ACL2026 (125)](../../ACL2026/llm_agent/index.md)
 
 🔥 **Top topics:** Agents ×12 · LLM ×7 · Reinforcement Learning ×2
 

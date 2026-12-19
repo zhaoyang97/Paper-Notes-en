@@ -2,27 +2,27 @@
 title: >-
   ICML2025 Remote Sensing Papers · 7 Notes
 description: >-
-  7 ICML2025 papers in the Remote Sensing area, covering Multimodal/VLM, Reasoning, Self-Supervised Learning, Time-Series Forecasting, Remote Sensing and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  7 ICML2025 papers in the Remote Sensing area, covering Reasoning, Multimodal/VLM, Self-Supervised Learning, Time-Series Forecasting, Remote Sensing and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Remote Sensing"
   - "AI paper notes"
   - "paper summaries"
-  - "Multimodal/VLM"
   - "Reasoning"
+  - "Multimodal/VLM"
   - "Self-Supervised Learning"
   - "Time-Series Forecasting"
 item_list:
+  - u: "mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/"
+    t: "MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models"
+  - u: "high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/"
+    t: "High-Resolution Live Fuel Moisture Content (LFMC) Maps for Wildfire Risk from Multimodal Earth Observation Data"
   - u: "causal_foundation_models_disentangling_physics_from_instrument_properties/"
     t: "Causal Foundation Models: Disentangling Physics from Instrument Properties"
   - u: "explora_parameter-efficient_extended_pre-training_to_adapt_vision_transformers_u/"
     t: "ExPLoRA: Parameter-Efficient Extended Pre-Training to Adapt Vision Transformers under Domain Shifts"
-  - u: "high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult/"
-    t: "High-Resolution Live Fuel Moisture Content (LFMC) Maps for Wildfire Risk from Multimodal Earth Observation Data"
   - u: "lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_/"
     t: "LIGHTHOUSE: Fast and Precise Distance to Shoreline Calculations from Anywhere on Earth"
-  - u: "mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models/"
-    t: "MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models"
   - u: "neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning/"
     t: "Neural Augmented Kalman Filters for Road Network Assisted GNSS Positioning"
   - u: "resampling_augmentation_for_time_series_contrastive_learning_application_to_remo/"
@@ -37,6 +37,14 @@ item_total: 7
 
 📌 **Same area in other venues:** [📷 CVPR2026 (63)](../../CVPR2026/remote_sensing/index.md) · [🔬 ICLR2026 (11)](../../ICLR2026/remote_sensing/index.md) · [🧪 ICML2026 (3)](../../ICML2026/remote_sensing/index.md) · [🤖 AAAI2026 (7)](../../AAAI2026/remote_sensing/index.md) · [🧠 NeurIPS2025 (12)](../../NeurIPS2025/remote_sensing/index.md) · [📹 ICCV2025 (11)](../../ICCV2025/remote_sensing/index.md)
 
+**[MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models](mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models.md)**
+
+:   This paper proposes the MapEval benchmark, which systematically evaluates the geo-spatial reasoning capabilities of 30 foundation models in map scenarios using 700 multiple-choice questions across textual, API, and visual tasks. The results show that the strongest model achieves an accuracy of no more than 67%, and all models lag behind human performance by over 20%.
+
+**[High-Resolution Live Fuel Moisture Content (LFMC) Maps for Wildfire Risk from Multimodal Earth Observation Data](high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult.md)**
+
+:   Fine-tuning the pretrained multimodal Earth observation model Galileo generates 10-meter resolution Live Fuel Moisture Content (LFMC) maps, reducing RMSE by 20%+ compared to randomly initialized models, with the pipeline's utility validated by a 2025 Los Angeles wildfire case study.
+
 **[Causal Foundation Models: Disentangling Physics from Instrument Properties](causal_foundation_models_disentangling_physics_from_instrument_properties.md)**
 
 :   Introduces a causally-driven foundation model that disentangles physical signals and instrumental effects from astronomical time series using a dual-encoder architecture and structured contrastive learning. By leveraging naturally occurring observational triplets (the same target observed by different instruments, or different targets observed by the same instrument), the proposed model significantly outperforms single latent space approaches in low-data regimes.
@@ -45,17 +53,9 @@ item_total: 7
 
 :   ExPLoRA is proposed to continue self-supervised pre-training on a target domain in a parameter-efficient manner by unfreezing 1-2 ViT blocks and applying LoRA to the remaining layers. Under domain shift scenarios like remote sensing, it outperforms SOTAs that undergo full pre-training from scratch, while utilizing <10% of the parameters.
 
-**[High-Resolution Live Fuel Moisture Content (LFMC) Maps for Wildfire Risk from Multimodal Earth Observation Data](high-resolution_live_fuel_moisture_content_lfmc_maps_for_wildfire_risk_from_mult.md)**
-
-:   Fine-tuning the pretrained multimodal Earth observation model Galileo generates 10-meter resolution Live Fuel Moisture Content (LFMC) maps, reducing RMSE by 20%+ compared to randomly initialized models, with the pipeline's utility validated by a 2025 Los Angeles wildfire case study.
-
 **[LIGHTHOUSE: Fast and Precise Distance to Shoreline Calculations from Anywhere on Earth](lighthouse_fast_and_precise_distance_to_shoreline_calculations_from_anywhere_on_.md)**
 
 :   This work introduces Lighthouse, a global shoreline dataset with a 10-meter resolution and a millisecond-level query library. By fusing ESA WorldCover and OpenStreetMap data, and combining a hierarchical BallTree with spherical Voronoi indexing, it enables real-time shoreline distance queries requiring only 1 CPU and 2GB RAM, improving accuracy by over 100 times compared to existing datasets.
-
-**[MapEval: A Map-Based Evaluation of Geo-Spatial Reasoning in Foundation Models](mapeval_a_map-based_evaluation_of_geo-spatial_reasoning_in_foundation_models.md)**
-
-:   This paper proposes the MapEval benchmark, which systematically evaluates the geo-spatial reasoning capabilities of 30 foundation models in map scenarios using 700 multiple-choice questions across textual, API, and visual tasks. The results show that the strongest model achieves an accuracy of no more than 67%, and all models lag behind human performance by over 20%.
 
 **[Neural Augmented Kalman Filters for Road Network Assisted GNSS Positioning](neural_augmented_kalman_filters_for_road_network_assisted_gnss_positioning.md)**
 

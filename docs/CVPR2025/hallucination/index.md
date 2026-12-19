@@ -12,22 +12,22 @@ tags:
   - "LLM"
   - "Robotics"
 item_list:
+  - u: "seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/"
+    t: "Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding"
+  - u: "phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/"
+    t: "PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset"
+  - u: "octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/"
+    t: "Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding"
   - u: "3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall/"
     t: "3D-GRAND: A Million-Scale Dataset for 3D-LLMs with Better Grounding and Less Hallucination"
   - u: "antidote_a_unified_framework_for_mitigating_lvlm_hallucinations_in_counterfactua/"
     t: "Antidote: A Unified Framework for Mitigating LVLM Hallucinations in Counterfactual Presupposition and Object Perception"
   - u: "halloc_token-level_localization_of_hallucinations_for_vision_language_models/"
     t: "HalLoc: Token-Level Localization of Hallucinations for Vision Language Models"
-  - u: "octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/"
-    t: "Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding"
   - u: "ode_open-set_evaluation_of_hallucinations_in_multimodal_large_language_models/"
     t: "ODE: Open-Set Evaluation of Hallucinations in Multimodal Large Language Models"
   - u: "one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml/"
     t: "One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination"
-  - u: "phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset/"
-    t: "PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset"
-  - u: "seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_/"
-    t: "Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding"
   - u: "stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination/"
     t: "Stop Learning It All to Mitigate Visual Hallucination, Focus on the Hallucination Target"
 item_total: 9
@@ -42,6 +42,18 @@ item_total: 9
 
 🔥 **Top topics:** Multimodal/VLM ×2
 
+**[Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding](seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_.md)**
+
+:   FarSight is proposed as a plug-and-play, training-free decoding strategy. It introduces attention registers into the upper triangle matrix of the causal mask to absorb excessive attention on anomalous tokens, and designs positional awareness encoding with diminishing masking rates to enhance information propagation for distant visual tokens, thereby effectively mitigating initial and snowball hallucinations in Multimodal Large Language Models (MLLMs).
+
+**[PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset](phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset.md)**
+
+:   This paper proposes PhD, a large-scale visual hallucination evaluation dataset constructed with the assistance of ChatGPT. It contains 14K+ everyday images, 750 counter-commonsense images, and 102K VQA triplets. Through 4 evaluation modes $\times$ 5 visual tasks, it systematically evaluates the hallucination issues of multimodal large language models (MLLMs), far exceeding existing benchmarks in scale and difficulty.
+
+**[Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding](octopus_alleviating_hallucination_via_dynamic_contrastive_decoding.md)**
+
+:   Through extensive experiments, this paper reveals the hybrid nature of hallucination causes in LVLMs—different samples and different generation steps face different flags of hallucination challenges. Consequently, the Octopus framework is proposed, which utilizes a learnable decision token and a transformer block to adaptively select the most appropriate contrastive decoding (CD) strategy at each generation step. Optimized via DPO, Octopus outperforms existing CD methods across four benchmarks.
+
 **[3D-GRAND: A Million-Scale Dataset for 3D-LLMs with Better Grounding and Less Hallucination](3d-grand_a_million-scale_dataset_for_3d-llms_with_better_grounding_and_less_hall.md)**
 
 :   This work constructs 3D-GRAND, the first million-scale **densely grounded** 3D scene-language dataset (40K scenes, 6.2M instructions), and proposes the 3D-POPE hallucination evaluation benchmark. It demonstrates that densely grounded instruction tuning significantly enhances the grounding capability of 3D-LLMs and reduces hallucinations, while also showcasing effective sim-to-real transfer.
@@ -54,10 +66,6 @@ item_total: 9
 
 :   This work proposes HalLoc, a token-level hallucination annotation dataset with 155K samples covering three categories of tasks: VQA, instruction following, and image captioning. Based on this, a lightweight hallucination detection model named HalLocalizer is trained, which can be integrated into existing VLMs in a plug-and-play manner to achieve real-time probabilistic hallucination detection without sacrificing efficiency.
 
-**[Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding](octopus_alleviating_hallucination_via_dynamic_contrastive_decoding.md)**
-
-:   Through extensive experiments, this paper reveals the hybrid nature of hallucination causes in LVLMs—different samples and different generation steps face different flags of hallucination challenges. Consequently, the Octopus framework is proposed, which utilizes a learnable decision token and a transformer block to adaptively select the most appropriate contrastive decoding (CD) strategy at each generation step. Optimized via DPO, Octopus outperforms existing CD methods across four benchmarks.
-
 **[ODE: Open-Set Evaluation of Hallucinations in Multimodal Large Language Models](ode_open-set_evaluation_of_hallucinations_in_multimodal_large_language_models.md)**
 
 :   This paper proposes the ODE (Open-set Dynamic Evaluation) protocol, which models real-world object concepts and their distribution associations using a graph structure. It dynamically extracts concept combinations and generates synthetic test images to realize open-set, continuously updated multimodal hallucination evaluation, effectively avoiding the data contamination issues potentially present in current static benchmarks.
@@ -65,14 +73,6 @@ item_total: 9
 **[One Token, Two Fates: A Unified Framework via Vision Token Manipulation Against MLLMs Hallucination](one_token_two_fates_a_unified_framework_via_vision_token_manipulation_against_ml.md)**
 
 :   Proposes the first unified, training-free framework for mitigating MLLM hallucinations, operating synergistically within the hidden representation layers based on the dual roles of vision tokens—enhancement (SVC) and suppression (CRC). It improves POPE accuracy by ~2% on LLaVA-1.5 with only a 1.06× increase in inference latency.
-
-**[PhD: A ChatGPT-Prompted Visual Hallucination Evaluation Dataset](phd_a_chatgpt-prompted_visual_hallucination_evaluation_dataset.md)**
-
-:   This paper proposes PhD, a large-scale visual hallucination evaluation dataset constructed with the assistance of ChatGPT. It contains 14K+ everyday images, 750 counter-commonsense images, and 102K VQA triplets. Through 4 evaluation modes $\times$ 5 visual tasks, it systematically evaluates the hallucination issues of multimodal large language models (MLLMs), far exceeding existing benchmarks in scale and difficulty.
-
-**[Seeing Far and Clearly: Mitigating Hallucinations in MLLMs with Attention Causal Decoding](seeing_far_and_clearly_mitigating_hallucinations_in_mllms_with_attention_causal_.md)**
-
-:   FarSight is proposed as a plug-and-play, training-free decoding strategy. It introduces attention registers into the upper triangle matrix of the causal mask to absorb excessive attention on anomalous tokens, and designs positional awareness encoding with diminishing masking rates to enhance information propagation for distant visual tokens, thereby effectively mitigating initial and snowball hallucinations in Multimodal Large Language Models (MLLMs).
 
 **[Stop Learning It All to Mitigate Visual Hallucination, Focus on the Hallucination Target](stop_learning_it_all_to_mitigate_visual_hallucination_focus_on_the_hallucination.md)**
 

@@ -25,7 +25,7 @@ item_total: 3
 
 **🔬 ICLR2027** · **3** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/3d_understanding/index.md) · [🧠 NeurIPS2026 (28)](../../NeurIPS2026/3d_understanding/index.md) · [🎞️ ECCV2026 (57)](../../ECCV2026/3d_understanding/index.md) · [📷 CVPR2026 (100)](../../CVPR2026/3d_understanding/index.md) · [🔬 ICLR2026 (21)](../../ICLR2026/3d_understanding/index.md) · [🧪 ICML2026 (4)](../../ICML2026/3d_understanding/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/3d_understanding/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/3d_understanding/index.md) · [📷 CVPR2026 (101)](../../CVPR2026/3d_understanding/index.md) · [🔬 ICLR2026 (21)](../../ICLR2026/3d_understanding/index.md) · [🧪 ICML2026 (4)](../../ICML2026/3d_understanding/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/3d_understanding/index.md)
 
 **[Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection](argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md)**
 

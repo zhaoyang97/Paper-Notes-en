@@ -13,28 +13,28 @@ tags:
   - "Model Compression"
   - "LLM"
 item_list:
-  - u: "aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/"
-    t: "AirCache: Activating Inter-Modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference"
-  - u: "aircache_activating_inter_modal_relevancy_kv_cache_compression_for_efficient_large_vision_language_model/"
-    t: "AirCache: Activating Inter-modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference"
-  - u: "dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/"
-    t: "Dynamic-VLM: Simple Dynamic Visual Token Compression for VideoLLM"
+  - u: "llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models/"
+    t: "LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models"
   - u: "feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a/"
     t: "Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration"
+  - u: "dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/"
+    t: "Dynamic-VLM: Simple Dynamic Visual Token Compression for VideoLLM"
   - u: "folder_accelerating_multi-modal_large_language_models_with_enhanced_performance/"
     t: "FOLDER: Accelerating Multi-modal Large Language Models with Enhanced Performance"
   - u: "growing_a_twig_to_accelerate_large_vision-language_models/"
     t: "Growing a Twig to Accelerate Large Vision-Language Models"
-  - u: "llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models/"
-    t: "LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models"
-  - u: "matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/"
-    t: "MaTVLM: Hybrid Mamba-Transformer for Efficient Vision-Language Modeling"
-  - u: "meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/"
-    t: "METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models"
-  - u: "shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/"
-    t: "ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers"
   - u: "sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference/"
     t: "SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference"
+  - u: "meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m/"
+    t: "METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models"
+  - u: "aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar/"
+    t: "AirCache: Activating Inter-Modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference"
+  - u: "aircache_activating_inter_modal_relevancy_kv_cache_compression_for_efficient_large_vision_language_model/"
+    t: "AirCache: Activating Inter-modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference"
+  - u: "matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling/"
+    t: "MaTVLM: Hybrid Mamba-Transformer for Efficient Vision-Language Modeling"
+  - u: "shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i/"
+    t: "ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers"
 item_total: 11
 ---
 
@@ -47,21 +47,17 @@ item_total: 11
 
 🔥 **Top topics:** Multimodal/VLM ×10 · Compression ×3 · Model Compression ×2 · LLM ×2
 
-**[AirCache: Activating Inter-Modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference](aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar.md)**
+**[LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models](llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models.md)**
 
-:   This paper proposes AirCache, a KV Cache compression method for LVLMs that evaluates visual token importance via an Elite Observation Window, combined with adaptive layer-wise budget allocation based on the intensity and skewness of importance score distributions. At only 10% visual KV Cache retention, performance degradation remains within 1%, while decoding latency is reduced by 29%–66%.
-
-**[AirCache: Activating Inter-modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference](aircache_activating_inter_modal_relevancy_kv_cache_compression_for_efficient_large_vision_language_model.md)**
-
-:   This paper proposes AirCache, which achieves model performance retention with only 10% of the visual KV cache—reducing decoding latency by 29%–66%—through an elite observation window (leveraging text self-attention to select critical text tokens for evaluating visual token importance) and adaptive inter-layer budget allocation (based on the intensity and skewness of importance score distributions).
-
-**[Dynamic-VLM: Simple Dynamic Visual Token Compression for VideoLLM](dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm.md)**
-
-:   This paper proposes Dynamic-VLM, which employs a dynamic visual token compressor to flexibly adjust the number of tokens per frame according to video length. Combined with a 2-million-scale high-quality synthetic video QA dataset, the method achieves a 2.7% improvement over LLaVA-OneVision on VideoMME and a 10.7% improvement on MuirBench.
+:   By exploiting the sparsity of attention scores between the CLS token and spatial tokens in the visual encoder, this work adaptively prunes and merges visual tokens, maintaining comparable LMM performance while retaining only 5.5% of visual tokens.
 
 **[Feather the Throttle: Revisiting Visual Token Pruning for Vision-Language Model Acceleration](feather_the_throttle_revisiting_visual_token_pruning_for_vision-language_model_a.md)**
 
 :   This paper identifies a systematic positional bias in early visual token pruning for VLMs—caused by RoPE, which tends to retain tokens from the bottom of the image—and proposes FEATHER, which addresses this issue via RoPE-free attention, uniform sampling, and multi-stage pruning, achieving over 5× performance improvement on visual grounding tasks.
+
+**[Dynamic-VLM: Simple Dynamic Visual Token Compression for VideoLLM](dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm.md)**
+
+:   This paper proposes Dynamic-VLM, which employs a dynamic visual token compressor to flexibly adjust the number of tokens per frame according to video length. Combined with a 2-million-scale high-quality synthetic video QA dataset, the method achieves a 2.7% improvement over LLaVA-OneVision on VideoMME and a 10.7% improvement on MuirBench.
 
 **[FOLDER: Accelerating Multi-modal Large Language Models with Enhanced Performance](folder_accelerating_multi-modal_large_language_models_with_enhanced_performance.md)**
 
@@ -71,22 +67,26 @@ item_total: 11
 
 :   This paper proposes TwigVLM, which attaches a lightweight twig module to the early layers of a VLM to simultaneously enable twig-guided visual token pruning (TTP, for prefilling acceleration) and self-speculative decoding (SSD, for decoding acceleration). On LLaVA-1.5-7B, TwigVLM retains 96% accuracy after pruning 88.9% of visual tokens and achieves a 154% speedup in long-answer generation, substantially outperforming existing methods in both accuracy and speed.
 
-**[LLaVA-PruMerge: Adaptive Token Reduction for Efficient Large Multimodal Models](llava-prumerge_adaptive_token_reduction_for_efficient_large_multimodal_models.md)**
+**[SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference](sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference.md)**
 
-:   By exploiting the sparsity of attention scores between the CLS token and spatial tokens in the visual encoder, this work adaptively prunes and merges visual tokens, maintaining comparable LMM performance while retaining only 5.5% of visual tokens.
-
-**[MaTVLM: Hybrid Mamba-Transformer for Efficient Vision-Language Modeling](matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling.md)**
-
-:   This paper proposes MaTVLM, which replaces a portion of Transformer layers in a pretrained VLM with Mamba-2 layers and trains the resulting model via single-stage knowledge distillation, achieving 3.6× inference speedup and 27.5% memory reduction while maintaining competitive performance.
+:   This paper proposes SparseVILA—the first VLM inference acceleration framework that decouples visual sparsity between the prefill and decode stages: query-agnostic redundant token pruning during prefill, and query-aware relevant token retrieval during decode. The approach achieves up to 4.0× prefill speedup, 2.5× decode throughput improvement, and 2.6× end-to-end acceleration, while maintaining accuracy in multi-turn conversation settings where existing methods suffer severe degradation due to permanent token deletion.
 
 **[METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models](meteor_multi-encoder_collaborative_token_pruning_for_efficient_vision_language_m.md)**
 
 :   METEOR proposes the first three-stage progressive token pruning framework for multi-encoder MLLMs: at the encoding stage, feature rank is used to allocate sparsity ratios across encoders; at the fusion stage, collaborative pruning eliminates cross-encoder redundancy; at the decoding stage, pruning ratios are adaptively adjusted based on text prompts. The framework reduces visual tokens by 76% with only a 0.3% performance drop.
 
+**[AirCache: Activating Inter-Modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference](aircache_activating_inter-modal_relevancy_kv_cache_compression_for_efficient_lar.md)**
+
+:   This paper proposes AirCache, a KV Cache compression method for LVLMs that evaluates visual token importance via an Elite Observation Window, combined with adaptive layer-wise budget allocation based on the intensity and skewness of importance score distributions. At only 10% visual KV Cache retention, performance degradation remains within 1%, while decoding latency is reduced by 29%–66%.
+
+**[AirCache: Activating Inter-modal Relevancy KV Cache Compression for Efficient Large Vision-Language Model Inference](aircache_activating_inter_modal_relevancy_kv_cache_compression_for_efficient_large_vision_language_model.md)**
+
+:   This paper proposes AirCache, which achieves model performance retention with only 10% of the visual KV cache—reducing decoding latency by 29%–66%—through an elite observation window (leveraging text self-attention to select critical text tokens for evaluating visual token importance) and adaptive inter-layer budget allocation (based on the intensity and skewness of importance score distributions).
+
+**[MaTVLM: Hybrid Mamba-Transformer for Efficient Vision-Language Modeling](matvlm_hybrid_mamba-transformer_for_efficient_vision-language_modeling.md)**
+
+:   This paper proposes MaTVLM, which replaces a portion of Transformer layers in a pretrained VLM with Mamba-2 layers and trains the resulting model via single-stage knowledge distillation, achieving 3.6× inference speedup and 27.5% memory reduction while maintaining competitive performance.
+
 **[ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers](shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i.md)**
 
 :   This work identifies significant **layer-level redundancy** in MLLMs—most layers contribute minimally to the transformation of visual tokens—and proposes ShortV: freezing visual tokens (skipping their attention and FFN computations) in approximately 60% of layers. On LLaVA-NeXT-13B, this achieves a 50% reduction in FLOPs with negligible performance degradation. The method is training-free and orthogonal to token pruning approaches, allowing them to be combined.
-
-**[SparseVILA: Decoupling Visual Sparsity for Efficient VLM Inference](sparsevila_decoupling_visual_sparsity_for_efficient_vlm_inference.md)**
-
-:   This paper proposes SparseVILA—the first VLM inference acceleration framework that decouples visual sparsity between the prefill and decode stages: query-agnostic redundant token pruning during prefill, and query-aware relevant token retrieval during decode. The approach achieves up to 4.0× prefill speedup, 2.5× decode throughput improvement, and 2.6× end-to-end acceleration, while maintaining accuracy in multi-turn conversation settings where existing methods suffer severe degradation due to permanent token deletion.

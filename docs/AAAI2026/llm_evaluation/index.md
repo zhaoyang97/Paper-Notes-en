@@ -1,8 +1,8 @@
 ---
 title: >-
-  AAAI2026 LLM Evaluation Papers · 16 Notes
+  AAAI2026 LLM Evaluation Papers · 17 Notes
 description: >-
-  16 AAAI2026 papers in the LLM Evaluation area, covering LLM, Reasoning, Agents, Translation, Robotics, Sentiment Analysis and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  17 AAAI2026 papers in the LLM Evaluation area, covering LLM, Reasoning, Sentiment Analysis, Translation, Agents, Robotics and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "AAAI2026"
   - "LLM Evaluation"
@@ -10,102 +10,84 @@ tags:
   - "paper summaries"
   - "LLM"
   - "Reasoning"
-  - "Agents"
-  - "Translation"
-  - "Robotics"
   - "Sentiment Analysis"
+  - "Translation"
+  - "Agents"
+  - "Robotics"
 item_list:
-  - u: "bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/"
-    t: "BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction"
-  - u: "benchmarking_llms_for_political_science_a_united_nations_perspective/"
-    t: "Benchmarking LLMs for Political Science: A United Nations Perspective"
-  - u: "beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/"
-    t: "Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents"
-  - u: "coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/"
-    t: "ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions"
-  - u: "dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/"
-    t: "DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning"
-  - u: "do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/"
-    t: "Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy"
-  - u: "gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/"
-    t: "Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment"
-  - u: "llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/"
-    t: "LLM-as-a-Judge for Scalable Test Coverage Evaluation"
   - u: "lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon/"
     t: "Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory"
-  - u: "low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/"
-    t: "Low-Rank Curvature for Zeroth-Order Optimization in LLM Fine-Tuning"
-  - u: "mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/"
-    t: "MCTS-SQL: Light-Weight LLMs can Master the Text-to-SQL through Monte Carlo Tree Search"
+  - u: "benchmarking_llms_for_political_science_a_united_nations_perspective/"
+    t: "Benchmarking LLMs for Political Science: A United Nations Perspective"
   - u: "mindvote_when_ai_meets_the_wild_west_of_social_media_opinion/"
     t: "MindVote: When AI Meets the Wild West of Social Media Opinion"
+  - u: "towards_a_common_framework_for_autoformalization/"
+    t: "Towards a Common Framework for Autoformalization"
+  - u: "low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning/"
+    t: "Low-Rank Curvature for Zeroth-Order Optimization in LLM Fine-Tuning"
+  - u: "coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio/"
+    t: "ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions"
+  - u: "mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s/"
+    t: "MCTS-SQL: Light-Weight LLMs can Master the Text-to-SQL through Monte Carlo Tree Search"
   - u: "optscale_probabilistic_optimality_for_inference-time_scaling/"
     t: "OptScale: Probabilistic Optimality for Inference-time Scaling"
   - u: "test-time_diverse_reasoning_by_riemannian_activation_steering/"
     t: "Test-time Diverse Reasoning by Riemannian Activation Steering"
-  - u: "towards_a_common_framework_for_autoformalization/"
-    t: "Towards a Common Framework for Autoformalization"
+  - u: "bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore/"
+    t: "BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction"
+  - u: "dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le/"
+    t: "DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning"
+  - u: "do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no/"
+    t: "Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy"
+  - u: "llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab/"
+    t: "LLM-as-a-Judge for Scalable Test Coverage Evaluation"
   - u: "where_norms_and_references_collide_evaluating_llms_on_normative_reasoning/"
     t: "Where Norms and References Collide: Evaluating LLMs on Normative Reasoning"
-item_total: 16
+  - u: "beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c/"
+    t: "Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents"
+  - u: "gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/"
+    t: "Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment"
+  - u: "auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene/"
+    t: "Auto-PRE: An Automatic and Cost-Efficient Peer-Review Framework for Language Generation Evaluation"
+item_total: 17
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 📊 LLM Evaluation
 
-**🤖 AAAI2026** · **16** paper notes
+**🤖 AAAI2026** · **17** paper notes
 
-📌 **Same area in other venues:** [🔬 ICLR2026 (131)](../../ICLR2026/llm_evaluation/index.md) · [💬 ACL2026 (97)](../../ACL2026/llm_evaluation/index.md) · [🧪 ICML2026 (40)](../../ICML2026/llm_evaluation/index.md) · [🧠 NeurIPS2025 (38)](../../NeurIPS2025/llm_evaluation/index.md) · [📹 ICCV2025 (27)](../../ICCV2025/llm_evaluation/index.md) · [🧪 ICML2025 (22)](../../ICML2025/llm_evaluation/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (23)](../../ICLR2027/llm_evaluation/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/llm_evaluation/index.md) · [🧠 NeurIPS2026 (36)](../../NeurIPS2026/llm_evaluation/index.md) · [💬 EMNLP2026 (10)](../../EMNLP2026/llm_evaluation/index.md) · [🔬 ICLR2026 (132)](../../ICLR2026/llm_evaluation/index.md) · [💬 ACL2026 (100)](../../ACL2026/llm_evaluation/index.md)
 
 🔥 **Top topics:** LLM ×4 · Reasoning ×2
-
-**[BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction](bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore.md)**
-
-:   This paper introduces BCWildfire, a multimodal wildfire risk prediction dataset covering 240 million hectares of British Columbia, Canada over a 25-year span, encompassing 38 driving factors. It conducts a systematic benchmark evaluation of time series forecasting models across four paradigms—CNN, Linear, Transformer, and Mamba—revealing the performance ceiling of current models and the key influential factors in wildfire prediction.
-
-**[Benchmarking LLMs for Political Science: A United Nations Perspective](benchmarking_llms_for_political_science_a_united_nations_perspective.md)**
-
-:   This paper presents UNBench, the first comprehensive LLM evaluation benchmark for political science grounded in UN Security Council records from 1994 to 2024. It encompasses four interrelated tasks—resolution drafting, voting simulation, adoption prediction, and representative statement generation—to systematically assess LLMs' ability to understand and simulate complex political dynamics.
-
-**[Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents](beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c.md)**
-
-:   Drawing on Cognitive Load Theory (CLT) from psychology, this work decomposes the complexity of tool-use tasks into intrinsic load (structural complexity of the solution path) and extraneous load (ambiguity of problem formulation). It constructs ToolLoad-Bench, a benchmark with parametrically adjustable cognitive load, and employs an exponential decay model $\text{Acc} \approx e^{-(k \cdot CL + b)}$ to precisely characterize the capability boundaries of different agents.
-
-**[ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions](coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio.md)**
-
-:   This paper proposes ConInstruct, a benchmark for evaluating LLMs' ability to detect and resolve conflicting constraints in instructions. Results show that most proprietary models can detect conflicts reasonably well but rarely notify users explicitly, with DeepSeek-R1 and Claude-4.5-Sonnet achieving the best conflict detection performance (F1 of 91.5% and 87.3%, respectively).
-
-**[DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning](dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le.md)**
-
-:   This paper proposes DiCaP (Distribution-Calibrated Pseudo-labeling), which estimates the posterior correctness rate of pseudo-labels to calibrate their weights, introduces a dual-threshold mechanism to separate confident and ambiguous regions with differentiated strategies, and surpasses the state of the art by up to 4.27% in semi-supervised multi-label learning.
-
-**[Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy](do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no.md)**
-
-:   This paper critically examines existing evaluation methodologies for natural language to first-order logic (FOL) translation — specifically FOLIO and MALLS — exposing fundamental flaws in their datasets and evaluation protocols. The authors propose a novel benchmarking strategy that decomposes the translation task into ontology extraction (OE) and logical translation (LT), augmented with "most similar selection" and "ranking" subtasks. Experiments demonstrate that conversational LLMs (o3-mini, GPT-4o-mini, Qwen3 series) exhibit strong NL-FOL translation capabilities and genuine logical semantic understanding, while embedding-based models perform significantly worse.
-
-**[Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment](gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated.md)**
-
-:   This paper systematically evaluates three text manipulation strategies—verbosity, strategic multi-answer embedding, and correct-answer-first with contradictory suffix—against LLM-based answer-matching judges. The results show that these manipulations **do not improve scores and often reduce them**. Binary scoring proves more robust than continuous scoring, demonstrating that answer matching is resistant to low-cost text manipulation as an evaluation method.
-
-**[LLM-as-a-Judge for Scalable Test Coverage Evaluation](llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab.md)**
-
-:   This paper applies the LLM-as-Judge paradigm to Gherkin acceptance test coverage evaluation, systematically quantifying accuracy–reliability–cost trade-offs across 20 model configurations × 500 evaluations. It finds that GPT-4o Mini achieves the optimal production balance with a MAAE of 6.07, an ECR@1 of 96.6%, and a cost of \$1.01 per 1K evaluations—approximately 1/78th the cost of GPT-5 at high reasoning effort.
 
 **[Lost in Benchmarks? Rethinking Large Language Model Benchmarking with Item Response Theory](lost_in_benchmarks_rethinking_large_language_model_benchmarking_with_item_respon.md)**
 
 :   This paper proposes PSN-IRT (Pseudo-Siamese Network for IRT), an enhanced Item Response Theory framework that jointly estimates LLM ability parameters and four-parameter item characteristics (difficulty / discrimination / guessing / feasibility). Applied to 41,871 items across 11 benchmarks, the framework reveals systemic issues including widespread saturation, insufficient difficulty ceilings, and data contamination. Item subsets selected by PSN-IRT achieve a ranking consistency of Kendall $\tau = 1.00$.
 
+**[Benchmarking LLMs for Political Science: A United Nations Perspective](benchmarking_llms_for_political_science_a_united_nations_perspective.md)**
+
+:   This paper presents UNBench, the first comprehensive LLM evaluation benchmark for political science grounded in UN Security Council records from 1994 to 2024. It encompasses four interrelated tasks—resolution drafting, voting simulation, adoption prediction, and representative statement generation—to systematically assess LLMs' ability to understand and simulate complex political dynamics.
+
+**[MindVote: When AI Meets the Wild West of Social Media Opinion](mindvote_when_ai_meets_the_wild_west_of_social_media_opinion.md)**
+
+:   MindVote uses 3,918 real Reddit and Weibo polls across 23 topics to test whether 15 large language models can predict vote shares given platform and topic context; survey-tuned models trail general-purpose models, and performance varies by platform.
+
+**[Towards a Common Framework for Autoformalization](towards_a_common_framework_for_autoformalization.md)**
+
+:   This paper systematically surveys existing work on autoformalization across mathematics, logical reasoning, planning, and knowledge representation, and proposes a unified cross-disciplinary definitional framework. Autoformalization is defined as the semantically equivalent transformation from informal language to formal reasoning languages, with the goal of facilitating methodology sharing across research communities and accelerating the development of next-generation AI reasoning systems.
+
 **[Low-Rank Curvature for Zeroth-Order Optimization in LLM Fine-Tuning](low-rank_curvature_for_zeroth-order_optimization_in_llm_fine-tuning.md)**
 
 :   This paper proposes LOREN, a curvature-aware zeroth-order optimization method that captures the anisotropic curvature of the loss landscape via a low-rank block-diagonal preconditioner, combined with REINFORCE Leave-One-Out (RLOO) variance reduction. LOREN achieves higher accuracy and faster convergence in LLM fine-tuning while reducing peak memory by up to 27.3% compared to MeZO-Adam.
 
+**[ConInstruct: Evaluating Large Language Models on Conflict Detection and Resolution in Instructions](coninstruct_evaluating_large_language_models_on_conflict_detection_and_resolutio.md)**
+
+:   This paper proposes ConInstruct, a benchmark for evaluating LLMs' ability to detect and resolve conflicting constraints in instructions. Results show that most proprietary models can detect conflicts reasonably well but rarely notify users explicitly, with DeepSeek-R1 and Claude-4.5-Sonnet achieving the best conflict detection performance (F1 of 91.5% and 87.3%, respectively).
+
 **[MCTS-SQL: Light-Weight LLMs can Master the Text-to-SQL through Monte Carlo Tree Search](mcts-sql_light-weight_llms_can_master_the_text-to-sql_through_monte_carlo_tree_s.md)**
 
 :   This paper proposes MCTS-SQL, enabling lightweight LLMs (e.g., Qwen-1.5B) to achieve strong Text-to-SQL performance via Monte Carlo Tree Search — a three-component architecture (Selector for schema pruning + Direct Generator for initial SQL generation + MCTS-Refiner for iterative refinement), combined with a prefix caching mechanism that reduces inference time by 53%. Qwen-1.5B achieves 40.69% execution accuracy on BIRD, surpassing ChatGPT-3.5.
-
-**[MindVote: When AI Meets the Wild West of Social Media Opinion](mindvote_when_ai_meets_the_wild_west_of_social_media_opinion.md)**
-
-:   This paper introduces MindVote — the first LLM opinion prediction benchmark grounded in real social media poll data, comprising 3,918 naturally occurring polls (across 23 topics) collected from Reddit and Weibo, enriched with platform- and topic-level context. Evaluation of 15 LLMs reveals: the best model (o3-medium) achieves a 1-Wasserstein score of only 0.892 versus an upper bound of 0.972; survey-specialized fine-tuned models underperform general-purpose models (the "survey specialization trap"); and models exhibit strong cultural alignment — Western models excel on Reddit while Chinese models excel on Weibo.
 
 **[OptScale: Probabilistic Optimality for Inference-time Scaling](optscale_probabilistic_optimality_for_inference-time_scaling.md)**
 
@@ -115,10 +97,34 @@ item_total: 16
 
 :   This paper proposes SPREAD, an unsupervised test-time activation steering framework that maximizes the total volume spanned by hidden activations across multiple reasoning paths by solving a Riemannian optimization problem on a product of spherical manifolds. SPREAD improves reasoning diversity and accuracy in Best-of-N sampling, outperforming temperature sampling baselines on mathematical reasoning benchmarks.
 
-**[Towards a Common Framework for Autoformalization](towards_a_common_framework_for_autoformalization.md)**
+**[BCWildfire: A Long-term Multi-factor Dataset and Deep Learning Benchmark for Boreal Wildfire Risk Prediction](bcwildfire_a_long-term_multi-factor_dataset_and_deep_learning_benchmark_for_bore.md)**
 
-:   This paper systematically surveys existing work on autoformalization across mathematics, logical reasoning, planning, and knowledge representation, and proposes a unified cross-disciplinary definitional framework. Autoformalization is defined as the semantically equivalent transformation from informal language to formal reasoning languages, with the goal of facilitating methodology sharing across research communities and accelerating the development of next-generation AI reasoning systems.
+:   This paper introduces BCWildfire, a multimodal wildfire risk prediction dataset covering 240 million hectares of British Columbia, Canada over a 25-year span, encompassing 38 driving factors. It conducts a systematic benchmark evaluation of time series forecasting models across four paradigms—CNN, Linear, Transformer, and Mamba—revealing the performance ceiling of current models and the key influential factors in wildfire prediction.
+
+**[DiCaP: Distribution-Calibrated Pseudo-labeling for Semi-Supervised Multi-Label Learning](dicap_distribution-calibrated_pseudo-labeling_for_semi-supervised_multi-label_le.md)**
+
+:   This paper proposes DiCaP (Distribution-Calibrated Pseudo-labeling), which estimates the posterior correctness rate of pseudo-labels to calibrate their weights, introduces a dual-threshold mechanism to separate confident and ambiguous regions with differentiated strategies, and surpasses the state of the art by up to 4.27% in semi-supervised multi-label learning.
+
+**[Do LLMs Really Struggle at NL-FOL Translation? Revealing Their Strengths via a Novel Benchmarking Strategy](do_llms_really_struggle_at_nl-fol_translation_revealing_their_strengths_via_a_no.md)**
+
+:   This paper critically examines existing evaluation methodologies for natural language to first-order logic (FOL) translation — specifically FOLIO and MALLS — exposing fundamental flaws in their datasets and evaluation protocols. The authors propose a novel benchmarking strategy that decomposes the translation task into ontology extraction (OE) and logical translation (LT), augmented with "most similar selection" and "ranking" subtasks. Experiments demonstrate that conversational LLMs (o3-mini, GPT-4o-mini, Qwen3 series) exhibit strong NL-FOL translation capabilities and genuine logical semantic understanding, while embedding-based models perform significantly worse.
+
+**[LLM-as-a-Judge for Scalable Test Coverage Evaluation](llm-as-a-judge_for_scalable_test_coverage_evaluation_accuracy_operational_reliab.md)**
+
+:   This paper applies the LLM-as-Judge paradigm to Gherkin acceptance test coverage evaluation, systematically quantifying accuracy–reliability–cost trade-offs across 20 model configurations × 500 evaluations. It finds that GPT-4o Mini achieves the optimal production balance with a MAAE of 6.07, an ECR@1 of 96.6%, and a cost of \$1.01 per 1K evaluations—approximately 1/78th the cost of GPT-5 at high reasoning effort.
 
 **[Where Norms and References Collide: Evaluating LLMs on Normative Reasoning](where_norms_and_references_collide_evaluating_llms_on_normative_reasoning.md)**
 
 :   This paper proposes SNIC, a diagnostic testbed comprising 9,000 instances across 51 scenarios, designed to evaluate whether LLMs can leverage implicit social norms to resolve ambiguous reference expressions (e.g., "hand me the cup" when multiple cups are present). Results show that LLMs achieve an average accuracy of only 44% given scene descriptions alone; adding Prolog-based formal logic yields negligible improvement (44.2%), whereas explicitly providing a list of norms dramatically raises accuracy to 70.5% (GPT-4.1 reaches 99.6%). This demonstrates that LLMs lack implicit physical norm knowledge yet can effectively exploit explicit norms.
+
+**[Beyond Accuracy: A Cognitive Load Framework for Mapping the Capability Boundaries of Tool-use Agents](beyond_accuracy_a_cognitive_load_framework_for_mapping_the_c.md)**
+
+:   Drawing on Cognitive Load Theory (CLT) from psychology, this work decomposes the complexity of tool-use tasks into intrinsic load (structural complexity of the solution path) and extraneous load (ambiguity of problem formulation). It constructs ToolLoad-Bench, a benchmark with parametrically adjustable cognitive load, and employs an exponential decay model $\text{Acc} \approx e^{-(k \cdot CL + b)}$ to precisely characterize the capability boundaries of different agents.
+
+**[Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment](gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated.md)**
+
+:   This paper systematically evaluates three text manipulation strategies—verbosity, strategic multi-answer embedding, and correct-answer-first with contradictory suffix—against LLM-based answer-matching judges. The results show that these manipulations **do not improve scores and often reduce them**. Binary scoring proves more robust than continuous scoring, demonstrating that answer matching is resistant to low-cost text manipulation as an evaluation method.
+
+**[Auto-PRE: An Automatic and Cost-Efficient Peer-Review Framework for Language Generation Evaluation](auto-pre_an_automatic_and_cost-efficient_peer-review_framework_for_language_gene.md)**
+
+:   This paper proposes the Auto-PRE framework, which selects qualified LLM evaluators through an automatic qualification exam across three dimensions—consistency, pertinence, and self-confidence—achieving state-of-the-art evaluation performance without human annotation while significantly reducing costs.

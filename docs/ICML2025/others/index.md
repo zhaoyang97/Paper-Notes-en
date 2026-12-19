@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICML2025 Others Papers · 90 Notes
+  ICML2025 Others Papers · 91 Notes
 description: >-
-  90 ICML2025 papers in the Others area, covering Adversarial Robustness, Domain Adaptation, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  91 ICML2025 papers in the Others area, covering Adversarial Robustness, Domain Adaptation, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Others"
@@ -12,8 +12,54 @@ tags:
   - "Domain Adaptation"
   - "Few-/Zero-Shot Learning"
 item_list:
+  - u: "score_matching_with_missing_data/"
+    t: "Score Matching with Missing Data"
+  - u: "fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/"
+    t: "Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time"
+  - u: "hierarchical_refinement_optimal_transport_to_infinity_and_beyond/"
+    t: "Hierarchical Refinement: Optimal Transport to Infinity and Beyond"
+  - u: "feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g/"
+    t: "Feature Learning beyond the Lazy-Rich Dichotomy: Insights from Representational Geometry"
+  - u: "discrepancy_minimization_in_input-sparsity_time/"
+    t: "Discrepancy Minimization in Input-Sparsity Time"
+  - u: "fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/"
+    t: "Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator"
+  - u: "modern_methods_in_associative_memory/"
+    t: "Modern Methods in Associative Memory"
+  - u: "revisiting_the_predictability_of_performative_social_events/"
+    t: "Revisiting the Predictability of Performative, Social Events"
+  - u: "position_ai_evaluation_should_learn_from_how_we_test_humans/"
+    t: "Position: AI Evaluation Should Learn from How We Test Humans"
+  - u: "lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti/"
+    t: "LapSum -- One Method to Differentiate Them All: Ranking, Sorting and Top-k Selection"
+  - u: "position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen/"
+    t: "Position: Solve Layerwise Linear Models First to Understand Neural Dynamical Phenomena"
+  - u: "general_agents_contain_world_models/"
+    t: "General Agents Contain World Models"
+  - u: "truly_self-improving_agents_require_intrinsic_metacognitive_learning/"
+    t: "Truly Self-Improving Agents Require Intrinsic Metacognitive Learning"
+  - u: "on_the_importance_of_gaussianizing_representations/"
+    t: "On the Importance of Gaussianizing Representations"
+  - u: "democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/"
+    t: "Democratic AI is Possible. The Democracy Levels Framework Shows How It Might Work"
+  - u: "feedforward_few-shot_species_range_estimation/"
+    t: "Feedforward Few-shot Species Range Estimation"
+  - u: "improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves/"
+    t: "Improved Learning via k-DTW: A Novel Dissimilarity Measure for Curves"
   - u: "access_controls_will_solve_the_dual-use_dilemma/"
     t: "Access Controls Will Solve the Dual-Use Dilemma"
+  - u: "discrete_neural_algorithmic_reasoning/"
+    t: "Discrete Neural Algorithmic Reasoning"
+  - u: "dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/"
+    t: "DSP: Dynamic Sequence Parallelism for Multi-Dimensional Transformers"
+  - u: "nonparametric_modern_hopfield_models/"
+    t: "Nonparametric Modern Hopfield Models"
+  - u: "provably_improving_generalization_of_few-shot_models_with_synthetic_data/"
+    t: "Provably Improving Generalization of Few-Shot Models with Synthetic Data"
+  - u: "set_valued_predictions_for_robust_domain_generalization/"
+    t: "Set-Valued Predictions for Robust Domain Generalization"
+  - u: "softmax_is_not_enough_for_sharp_size_generalisation/"
+    t: "Softmax is not Enough (for Sharp Size Generalisation)"
   - u: "addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora/"
     t: "Addressing Imbalanced Domain-Incremental Learning through Dual-Balance Collaborative Experts (DCE)"
   - u: "adversarial_combinatorial_semi-bandits_with_graph_feedback/"
@@ -26,67 +72,113 @@ item_list:
     t: "Bipartite Ranking From Multiple Labels: On Loss Versus Label Aggregation"
   - u: "constrained_hamiltonian_systems_on_observation-induced_fiber_bundles_theory_of_s/"
     t: "Constrained Hamiltonian Systems on Observation-Induced Fiber Bundles: Theory of Symmetry and Integrability"
-  - u: "continuous-time_analysis_of_heavy_ball_momentum_in_min-max_games/"
-    t: "Continuous-Time Analysis of Heavy Ball Momentum in Min-Max Games"
-  - u: "cross-regularization_adaptive_model_complexity_through_validation_gradients/"
-    t: "Cross-regularization: Adaptive Model Complexity through Validation Gradients"
-  - u: "curvature_enhanced_data_augmentation_for_regression/"
-    t: "Curvature Enhanced Data Augmentation for Regression"
-  - u: "decision_making_under_the_exponential_family_distributionally_robust_optimisatio/"
-    t: "DRO-BAS: Decision Making under the Exponential Family DRO with Bayesian Ambiguity Sets"
-  - u: "democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work/"
-    t: "Democratic AI is Possible. The Democracy Levels Framework Shows How It Might Work"
-  - u: "dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different/"
-    t: "DiLQR: Differentiable Iterative Linear Quadratic Regulator via Implicit Differentiation"
-  - u: "discrepancy_minimization_in_input-sparsity_time/"
-    t: "Discrepancy Minimization in Input-Sparsity Time"
-  - u: "discrete_neural_algorithmic_reasoning/"
-    t: "Discrete Neural Algorithmic Reasoning"
-  - u: "diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt/"
-    t: "Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization"
-  - u: "dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/"
-    t: "DSP: Dynamic Sequence Parallelism for Multi-Dimensional Transformers"
-  - u: "efficient_network_automatic_relevance_determination/"
-    t: "Efficient Network Automatic Relevance Determination"
-  - u: "efficient_optimization_with_orthogonality_constraint_a_randomized_riemannian_sub/"
-    t: "Efficient Optimization with Orthogonality Constraint: a Randomized Riemannian Submanifold Method"
-  - u: "exploiting_similarity_for_computation_and_communication-efficient_decentralized_/"
-    t: "Exploiting Similarity for Computation and Communication-Efficient Decentralized Optimization"
-  - u: "faster_and_stronger_when_ann-snn_conversion_meets_parallel_spiking_calculation/"
-    t: "Faster and Stronger: When ANN-SNN Conversion Meets Parallel Spiking Calculation"
-  - u: "feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g/"
-    t: "Feature Learning beyond the Lazy-Rich Dichotomy: Insights from Representational Geometry"
-  - u: "fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie/"
-    t: "FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching"
-  - u: "feedforward_few-shot_species_range_estimation/"
-    t: "Feedforward Few-shot Species Range Estimation"
-  - u: "fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq/"
-    t: "Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator"
-  - u: "fixed-confidence_multiple_change_point_identification_under_bandit_feedback/"
-    t: "Fixed-Confidence Multiple Change Point Identification under Bandit Feedback"
-  - u: "fixing_the_loose_brake_exponential-tailed_stopping_time_in_best_arm_identificati/"
-    t: "Fixing the Loose Brake: Exponential-Tailed Stopping Time in Best Arm Identification"
-  - u: "fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/"
-    t: "Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time"
-  - u: "function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces/"
-    t: "Function Encoders: A Principled Approach to Transfer Learning in Hilbert Spaces"
-  - u: "general_agents_contain_world_models/"
-    t: "General Agents Contain World Models"
-item_total: 90
+item_total: 91
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 📂 Others
 
-**🧪 ICML2025** · **90** paper notes
+**🧪 ICML2025** · **91** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (105)](../../CVPR2026/others/index.md) · [🔬 ICLR2026 (116)](../../ICLR2026/others/index.md) · [💬 ACL2026 (4)](../../ACL2026/others/index.md) · [🧪 ICML2026 (70)](../../ICML2026/others/index.md) · [🤖 AAAI2026 (117)](../../AAAI2026/others/index.md) · [🧠 NeurIPS2025 (121)](../../NeurIPS2025/others/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (3)](../../ICLR2027/others/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/others/index.md) · [🧠 NeurIPS2026 (7)](../../NeurIPS2026/others/index.md) · [📷 CVPR2026 (125)](../../CVPR2026/others/index.md) · [🔬 ICLR2026 (122)](../../ICLR2026/others/index.md) · [💬 ACL2026 (3)](../../ACL2026/others/index.md)
 
-🔥 **Top topics:** Adversarial Robustness ×5 · Domain Adaptation ×3 · Few-/Zero-Shot Learning ×2
+🔥 **Top topics:** Adversarial Robustness ×6 · Domain Adaptation ×3 · Few-/Zero-Shot Learning ×2
+
+**[Score Matching with Missing Data](score_matching_with_missing_data.md)**
+
+:   This paper adapts score matching and its major extensions to missing data scenarios, proposing two variants—the Importance Weighting (IW) method and the variational method—and demonstrating their respective advantages in various scenarios such as graphical model estimation.
+
+**[Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time](fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time.md)**
+
+:   This work presents the first fully dynamic sublinear update algorithm for the Euclidean bi-chromatic matching problem. For any fixed $\varepsilon > 0$, it achieves an $O(1/\varepsilon)$ approximation ratio and $O(n^{\varepsilon})$ update time, which can be utilized to efficiently monitor distribution shifts (Wasserstein distance).
+
+**[Hierarchical Refinement: Optimal Transport to Infinity and Beyond](hierarchical_refinement_optimal_transport_to_infinity_and_beyond.md)**
+
+:   Proposes the Hierarchical Refinement (HiRef) algorithm, which dynamically constructs multi-scale data partitions by recursively solving low-rank optimal transport subproblems to obtain a full bijective Monge map in log-linear time and linear space complexity, scaling optimal transport to million-scale datasets.
+
+**[Feature Learning beyond the Lazy-Rich Dichotomy: Insights from Representational Geometry](feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g.md)**
+
+:   This paper proposes using **manifold capacity** and its associated geometric metrics (GLUE) to characterize the richness of feature learning. This approach goes beyond the traditional lazy vs. rich dichotomy, revealing new insights into different learning phases, learning strategies, computational neuroscience, and OOD generalization.
+
+**[Discrepancy Minimization in Input-Sparsity Time](discrepancy_minimization_in_input-sparsity_time.md)**
+
+:   Proposed is the first input-sparsity time algorithm for real-valued discrepancy minimization—a combinatorial version running in $\widetilde{O}(\mathrm{nnz}(A)+n^3)$ time and a fast matrix multiplication (FMM) version in $\widetilde{O}(\mathrm{nnz}(A)+n^{2.53})$ time. The logarithmic approximation guarantee relative to $\mathrm{herdisc}$ remains unchanged, nearly bridging the computational gap between real-valued and binary matrices.
+
+**[Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator](fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq.md)**
+
+:   This paper systematically analyzes the theoretical connection between the squared gradient accumulator (Squisher) of the Adam optimizer and the diagonal of the Fisher Information Matrix. It demonstrates that Squisher can serve as a zero-cost approximation of the Fisher diagonal, performing comparably to Fisher across five major applications, including model merging, continual learning, and sparsification.
+
+**[Modern Methods in Associative Memory](modern_methods_in_associative_memory.md)**
+
+:   A systematic tutorial by the IBM & MIT team, extending Dense Associative Memory (DenseAM) from classic Hopfield networks to modern AI architectures. It unifies AM with Transformer attention and diffusion models through an energy function framework, revealing deep connections, accompanied by mathematical derivations and programming exercises.
+
+**[Revisiting the Predictability of Performative, Social Events](revisiting_the_predictability_of_performative_social_events.md)**
+
+:   This paper leverages modern learning theory tools (performative prediction + outcome indistinguishability) to answer a classic 20th-century question in social science: Can social events still be accurately predicted when predictions actively influence outcomes? The answer is affirmative—yet such "accurate" predictions can be entirely useless.
+
+**[Position: AI Evaluation Should Learn from How We Test Humans](position_ai_evaluation_should_learn_from_how_we_test_humans.md)**
+
+:   Proposes systematically introducing the adaptive testing paradigm from human psychometrics into AI evaluation, achieving efficient and reliable model capability assessment by estimating item characteristics (difficulty, discrimination, and guessing factor), reconstructing full benchmark scores with only 3% of the questions.
+
+**[LapSum -- One Method to Differentiate Them All: Ranking, Sorting and Top-k Selection](lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti.md)**
+
+:   The authors propose LapSum, a unified framework for four major differentiable sorting tasks (differentiable ranking, sorting, top-k selection, and permutation matrices) based on a closed-form invertible formula of the sum of cumulative density functions of the Laplace distribution. It operates with a time complexity of only $O(n\log n)$ and $O(n)$ space complexity, significantly outperforming existing methods in large-scale scenarios.
+
+**[Position: Solve Layerwise Linear Models First to Understand Neural Dynamical Phenomena](position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen.md)**
+
+:   Proposes the **Dynamical Feedback Principle** and demonstrates that layerwise linear models are sufficient to provide a unified explanation for four major deep learning dynamical phenomena: neural collapse, emergence, lazy/rich regimes, and grokking. The authors advocate prioritizing the study of layerwise structures over non-linear activations.
+
+**[General Agents Contain World Models](general_agents_contain_world_models.md)**
+
+:   This work theoretically proves that any agent capable of generalizing across multi-step goal-conditioned tasks must implicitly learn a predictive model of its environment (a world model), and this model can be extracted from the agent's policy—the stronger the agent and the more complex the goals, the more accurate its implicit world model.
+
+**[Truly Self-Improving Agents Require Intrinsic Metacognitive Learning](truly_self-improving_agents_require_intrinsic_metacognitive_learning.md)**
+
+:   This paper proposes a formal framework demonstrating that truly self-improving agents require intrinsic metacognitive learning capabilities (rather than extrinsic, human-designed fixed loops). The framework comprises three components: metacognitive knowledge, metacognitive planning, and metacognitive evaluation. It also analyzes the limitations of existing self-improving agents and outlines paths toward achieving intrinsic metacognition.
+
+**[On the Importance of Gaussianizing Representations](on_the_importance_of_gaussianizing_representations.md)**
+
+:   Based on information-theoretic motivations (the normal distribution is simultaneously the optimal signal and the worst-case noise distribution), this paper proposes the Normality Normalization layer. After conventional normalization, activation values are Gaussianized using a Power Transform, and scaled Gaussian noise is injected for regularization. This universally improves generalization and robustness across ViTs and ResNets without introducing additional learnable parameters.
+
+**[Democratic AI is Possible. The Democracy Levels Framework Shows How It Might Work](democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work.md)**
+
+:   This paper proposes the "Democracy Levels" framework, which categorizes the transfer of AI decision-making authority from unilateral power to democratic systems into six levels (L0–L5). Equipped with a multidimensional evaluation system and practical tools, it provides a systematic roadmap for the democratization of AI governance.
+
+**[Feedforward Few-shot Species Range Estimation](feedforward_few-shot_species_range_estimation.md)**
+
+:   Proposes FS-SINR (Few-shot Spatial Implicit Neural Representations), a Transformer-based feedforward few-shot species range estimation model. Without requiring retraining for new species, it predicts spatial distributions in a single forward pass from a few (or even zero) observation locations, outperforming retraining-based methods like LE-SINR on IUCN and S&T benchmarks with only 2-6% of the computational time.
+
+**[Improved Learning via k-DTW: A Novel Dissimilarity Measure for Curves](improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves.md)**
+
+:   Proposes $k$-DTW—a novel dissimilarity measure for polygonal curves that focuses only on the **sum of the $k$ largest distances** in a traversal, combining the robustness of DTW with the metric properties of the Fréchet distance, while proving for the first time a **dimension-free** learning bound for curve clustering.
 
 **[Access Controls Will Solve the Dual-Use Dilemma](access_controls_will_solve_the_dual-use_dilemma.md)**
 
 :   Proposes a conceptual framework based on access control to address the dual-use dilemma in AI safety. By obtaining real-world context through user verification and combining it with content classification, the framework achieves fine-grained permission management, simultaneously mitigating over-refusal and under-refusal.
+
+**[Discrete Neural Algorithmic Reasoning](discrete_neural_algorithmic_reasoning.md)**
+
+:   This paper proposes the Discrete Neural Algorithmic Reasoner (DNAR). By leveraging three core components—feature discretization, hard attention, and separate continuous/discrete data flows—DNAR forces neural networks to execute algorithmic trajectories along a finite set of predefined states. It achieves a **100% perfect test score** on tasks such as BFS, DFS, Dijkstra, Prim, and MIS, and allows for formal proofs of the correctness of the learned algorithms.
+
+**[DSP: Dynamic Sequence Parallelism for Multi-Dimensional Transformers](dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers.md)**
+
+:   To address the issue where existing sequence parallelism methods in multi-dimensional Transformers (e.g., spatio-temporal attention models in video generation) can only shard along a single dimension, leading to massive redundant communication, this paper proposes Dynamic Sequence Parallelism (DSP). By dynamically switching the parallel dimension between computation stages (instead of communicating inside modules) using efficient all-to-all operations for resharding, DSP achieves a 32.2% to 10× end-to-end throughput improvement and reduces communication overhead by at least 50%.
+
+**[Nonparametric Modern Hopfield Models](nonparametric_modern_hopfield_models.md)**
+
+:   This paper proposes a nonparametric framework for modern Hopfield models, modeling the memory storage and retrieval process as a nonparametric regression problem. This formulation derives the first efficient sparse-structure modern Hopfield model with sub-quadratic complexity, backed by comprehensive theoretical analysis (retrieval error bounds, noise robustness, and exponential memory capacity).
+
+**[Provably Improving Generalization of Few-Shot Models with Synthetic Data](provably_improving_generalization_of_few-shot_models_with_synthetic_data.md)**
+
+:   This paper proposes a theoretical framework to quantify the impact of the distribution gap between synthetic and real data on the generalization capability of few-shot classification. Based on this theory, it designs an algorithm that jointly optimizes data partitioning and model training, surpassing SOTA on 10 benchmark datasets.
+
+**[Set-Valued Predictions for Robust Domain Generalization](set_valued_predictions_for_robust_domain_generalization.md)**
+
+:   A set-valued predictor is proposed to address the robustness issue in domain generalization (DG): it outputs a subset of labels rather than a single label, satisfying predefined coverage requirements on as many unseen domains as possible while minimizing the prediction set size.
+
+**[Softmax is not Enough (for Sharp Size Generalisation)](softmax_is_not_enough_for_sharp_size_generalisation.md)**
+
+:   This work theoretically proves that softmax attention **inevitably undergoes coefficient dispersion** as the input scale increases, failing to maintain sharp focus on a small number of key elements, and proposes adaptive temperature as a mitigation method.
 
 **[Addressing Imbalanced Domain-Incremental Learning through Dual-Balance Collaborative Experts (DCE)](addressing_imbalanced_domain-incremental_learning_through_dual-balance_collabora.md)**
 
@@ -124,33 +216,17 @@ item_total: 90
 
 :   Proposes CEMS (Curvature-Enhanced Manifold Sampling), which utilizes the second-order approximation (curvature information) of the data manifold to generate synthetic samples for data augmentation in regression tasks, achieving state-of-the-art (SOTA) or near-SOTA performance in both in-distribution and out-of-distribution scenarios.
 
-**[DRO-BAS: Decision Making under the Exponential Family DRO with Bayesian Ambiguity Sets](decision_making_under_the_exponential_family_distributionally_robust_optimisatio.md)**
-
-:   Proposes the DRO-BAS framework, which leverages Bayesian posterior beliefs to construct two posterior-informed ambiguity sets (BASPP and BASPE). Under exponential family conjugate models, these can be reformulated as efficient single-stage stochastic programs, Pareto-dominating existing Bayesian DRO methods on the Newsvendor and Portfolio problems.
-
-**[Democratic AI is Possible. The Democracy Levels Framework Shows How It Might Work](democratic_ai_is_possible_the_democracy_levels_framework_shows_how_it_might_work.md)**
-
-:   This paper proposes the "Democracy Levels" framework, which categorizes the transfer of AI decision-making authority from unilateral power to democratic systems into six levels (L0–L5). Equipped with a multidimensional evaluation system and practical tools, it provides a systematic roadmap for the democratization of AI governance.
-
 **[DiLQR: Differentiable Iterative Linear Quadratic Regulator via Implicit Differentiation](dilqr_differentiable_iterative_linear_quadratic_regulator_via_implicit_different.md)**
 
 :   This paper proposes the DiLQR framework, which applies implicit differentiation to the fixed points of the iLQR controller to derive analytical gradient solutions. This reduces the backpropagation computational complexity from linear growth with the number of iterations to a constant $O(1)$, achieving up to a 128× speedup while improving learning performance by up to $10^6$ times compared to conventional neural network policies.
-
-**[Discrepancy Minimization in Input-Sparsity Time](discrepancy_minimization_in_input-sparsity_time.md)**
-
-:   Proposed is the first input-sparsity time algorithm for real-valued discrepancy minimization—a combinatorial version running in $\widetilde{O}(\mathrm{nnz}(A)+n^3)$ time and a fast matrix multiplication (FMM) version in $\widetilde{O}(\mathrm{nnz}(A)+n^{2.53})$ time. The logarithmic approximation guarantee relative to $\mathrm{herdisc}$ remains unchanged, nearly bridging the computational gap between real-valued and binary matrices.
-
-**[Discrete Neural Algorithmic Reasoning](discrete_neural_algorithmic_reasoning.md)**
-
-:   This paper proposes the Discrete Neural Algorithmic Reasoner (DNAR). By leveraging three core components—feature discretization, hard attention, and separate continuous/discrete data flows—DNAR forces neural networks to execute algorithmic trajectories along a finite set of predefined states. It achieves a **100% perfect test score** on tasks such as BFS, DFS, Dijkstra, Prim, and MIS, and allows for formal proofs of the correctness of the learned algorithms.
 
 **[Diversity By Design: Leveraging Distribution Matching for Offline Model-Based Optimization](diversity_by_design_leveraging_distribution_matching_for_offline_model-based_opt.md)**
 
 :   This paper proposes DynAMO, which explicitly models design diversity as a distribution matching problem to simultaneously discover high-quality and highly diverse candidate designs in offline model-based optimization (MBO).
 
-**[DSP: Dynamic Sequence Parallelism for Multi-Dimensional Transformers](dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers.md)**
+**[DRO-BAS: Decision Making under the Exponential Family DRO with Bayesian Ambiguity Sets](decision_making_under_the_exponential_family_distributionally_robust_optimisatio.md)**
 
-:   To address the issue where existing sequence parallelism methods in multi-dimensional Transformers (e.g., spatio-temporal attention models in video generation) can only shard along a single dimension, leading to massive redundant communication, this paper proposes Dynamic Sequence Parallelism (DSP). By dynamically switching the parallel dimension between computation stages (instead of communicating inside modules) using efficient all-to-all operations for resharding, DSP achieves a 32.2% to 10× end-to-end throughput improvement and reduces communication overhead by at least 50%.
+:   Proposes the DRO-BAS framework, which leverages Bayesian posterior beliefs to construct two posterior-informed ambiguity sets (BASPP and BASPE). Under exponential family conjugate models, these can be reformulated as efficient single-stage stochastic programs, Pareto-dominating existing Bayesian DRO methods on the Newsvendor and Portfolio problems.
 
 **[Efficient Network Automatic Relevance Determination](efficient_network_automatic_relevance_determination.md)**
 
@@ -168,21 +244,9 @@ item_total: 90
 
 :   Integrates parallel spiking calculation with ANN-SNN conversion for the first time, establishing a mathematically equivalent mapping. This achieves 72.90% Top-1 accuracy on ImageNet within an ultra-low latency of only 4 steps, accelerating inference by 19x to 38x.
 
-**[Feature Learning beyond the Lazy-Rich Dichotomy: Insights from Representational Geometry](feature_learning_beyond_the_lazy-rich_dichotomy_insights_from_representational_g.md)**
-
-:   This paper proposes using **manifold capacity** and its associated geometric metrics (GLUE) to characterize the richness of feature learning. This approach goes beyond the traditional lazy vs. rich dichotomy, revealing new insights into different learning phases, learning strategies, computational neuroscience, and OOD generalization.
-
 **[FEDTAIL: Federated Long-Tailed Domain Generalization with Sharpness-Guided Gradient Matching](fedtail_federated_long-tailed_domain_generalization_with_sharpness-guided_gradie.md)**
 
 :   FedTAIL proposes a federated domain generalization framework that simultaneously addresses the dual challenges of domain shift and long-tailed class imbalance through three modules: gradient coherence regularization, class-wise sharpness-aware minimization, and curvature-aware dynamic weighting, achieving SOTA performance on multiple benchmarks.
-
-**[Feedforward Few-shot Species Range Estimation](feedforward_few-shot_species_range_estimation.md)**
-
-:   Proposes FS-SINR (Few-shot Spatial Implicit Neural Representations), a Transformer-based feedforward few-shot species range estimation model. Without requiring retraining for new species, it predicts spatial distributions in a single forward pass from a few (or even zero) observation locations, outperforming retraining-based methods like LE-SINR on IUCN and S&T benchmarks with only 2-6% of the computational time.
-
-**[Fishers for Free? Approximating the Fisher Information Matrix by Recycling the Squared Gradient Accumulator](fishers_for_free_approximating_the_fisher_information_matrix_by_recycling_the_sq.md)**
-
-:   This paper systematically analyzes the theoretical connection between the squared gradient accumulator (Squisher) of the Adam optimizer and the diagonal of the Fisher Information Matrix. It demonstrates that Squisher can serve as a zero-cost approximation of the Fisher diagonal, performing comparably to Fisher across five major applications, including model merging, continual learning, and sparsification.
 
 **[Fixed-Confidence Multiple Change Point Identification under Bandit Feedback](fixed-confidence_multiple_change_point_identification_under_bandit_feedback.md)**
 
@@ -192,17 +256,9 @@ item_total: 90
 
 :   This paper reveals that classic fixed-confidence best arm identification algorithms (Successive Elimination, KL-LUCB) have non-zero probability events where they never stop. It proposes two schemes, FC-DSH and the meta-algorithm BrakeBooster, achieving the first guaranteed exponential tail decay for stopping time without losing instance-dependent complexity (only up to log factors).
 
-**[Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time](fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time.md)**
-
-:   This work presents the first fully dynamic sublinear update algorithm for the Euclidean bi-chromatic matching problem. For any fixed $\varepsilon > 0$, it achieves an $O(1/\varepsilon)$ approximation ratio and $O(n^{\varepsilon})$ update time, which can be utilized to efficiently monitor distribution shifts (Wasserstein distance).
-
 **[Function Encoders: A Principled Approach to Transfer Learning in Hilbert Spaces](function_encoders_a_principled_approach_to_transfer_learning_in_hilbert_spaces.md)**
 
 :   Proposes a taxonomy of transfer learning from the geometric perspective of Hilbert spaces (convex hull interpolation / linear span extrapolation / full-space extrapolation), and designs the Function Encoder method utilizing learnable neural network basis functions to achieve all three types of transfer, outperforming methods such as MAML and Transformers on multiple benchmarks.
-
-**[General Agents Contain World Models](general_agents_contain_world_models.md)**
-
-:   This work theoretically proves that any agent capable of generalizing across multi-step goal-conditioned tasks must implicitly learn a predictive model of its environment (a world model), and this model can be extracted from the agent's policy—the stronger the agent and the more complex the goals, the more accurate its implicit world model.
 
 **[Generation from Noisy Examples](generation_from_noisy_examples.md)**
 
@@ -220,13 +276,13 @@ item_total: 90
 
 :   Proposes Gradient Aligned Regression (GAR), which aligns the gradients of the predictive and true functions by introducing two pairwise difference losses (error variance + negative Pearson correlation coefficient) in the label space, and robustly aggregates three sub-losses using DRO. This achieves the same linear complexity as traditional regression losses, while outperforming MAE/MSE and contrastive learning methods on multiple benchmarks.
 
-**[Hierarchical Refinement: Optimal Transport to Infinity and Beyond](hierarchical_refinement_optimal_transport_to_infinity_and_beyond.md)**
-
-:   Proposes the Hierarchical Refinement (HiRef) algorithm, which dynamically constructs multi-scale data partitions by recursively solving low-rank optimal transport subproblems to obtain a full bijective Monge map in log-linear time and linear space complexity, scaling optimal transport to million-scale datasets.
-
 **[How Do Transformers Learn Variable Binding in Symbolic Programs?](how_do_transformers_learn_variable_binding_in_symbolic_programs.md)**
 
 :   By training Transformers to perform variable dereferencing on synthetic programs, a three-stage developmental trajectory is identified: (1) random prediction $\rightarrow$ (2) shallow heuristics $\rightarrow$ (3) systematic dereferencing mechanism. Causal interventions demonstrate that the model learns to utilize the residual stream as an addressable memory space.
+
+**[IBDR: Promoting Ensemble Diversity with Interactive Bayesian Distributional Robustness](promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness.md)**
+
+:   This paper proposes the IBDR Bayesian inference framework. By introducing interactive loss and Wasserstein distributional robustness optimization over the product distribution space, the framework constructs a particle ensemble that balances diversity and low sharpness. Utilizing ViT-B/16, it achieves a 73.6% average accuracy on VTAB-1K, outperforming all baselines.
 
 **[If Open Source Is to Win, It Must Go Public](if_open_source_is_to_win_it_must_go_public.md)**
 
@@ -235,10 +291,6 @@ item_total: 90
 **[Improved Exploration in GFlowNets via Enhanced Epistemic Neural Networks](improved_exploration_in_gflownets_via_enhanced_epistemic_neural_networks.md)**
 
 :   This paper integrates Epistemic Neural Networks (ENN/epinet) into GFlowNets to achieve uncertainty-driven exploration, proposing the ENN-GFN-Enhanced algorithm. It significantly improves mode discovery efficiency and distribution learning quality on HyperGrid and sequence generation tasks.
-
-**[Improved Learning via k-DTW: A Novel Dissimilarity Measure for Curves](improved_learning_via_k-dtw_a_novel_dissimilarity_measure_for_curves.md)**
-
-:   Proposes $k$-DTW—a novel dissimilarity measure for polygonal curves that focuses only on the **sum of the $k$ largest distances** in a traversal, combining the robustness of DTW with the metric properties of the Fréchet distance, while proving for the first time a **dimension-free** learning bound for curve clustering.
 
 **[Improving Generalization with Flat Hilbert Bayesian Inference](improving_generalization_with_flat_hilbert_bayesian_inference.md)**
 
@@ -251,10 +303,6 @@ item_total: 90
 **[K²IE: Kernel Method-based Kernel Intensity Estimators for Inhomogeneous Poisson Processes](k2ie_kernel_method-based_kernel_intensity_estimators_for_inhomogeneous_poisson_p.md)**
 
 :   K²IE is proposed as an RKHS least-squares regularized kernel intensity estimator. By proving that the dual coefficients in its representer theorem are identically 1, the authors theoretically unify classical kernel intensity estimation (KIE) with modern kernel methods, combining the computational efficiency of KIE with the boundary correction advantages of kernel methods.
-
-**[LapSum -- One Method to Differentiate Them All: Ranking, Sorting and Top-k Selection](lapsum_--_one_method_to_differentiate_them_all_ranking_sorting_and_top-k_selecti.md)**
-
-:   The authors propose LapSum, a unified framework for four major differentiable sorting tasks (differentiable ranking, sorting, top-k selection, and permutation matrices) based on a closed-form invertible formula of the sum of cumulative density functions of the Laplace distribution. It operates with a time complexity of only $O(n\log n)$ and $O(n)$ space complexity, significantly outperforming existing methods in large-scale scenarios.
 
 **[Latent Variable Estimation in Bayesian Black-Litterman Models](latent_variable_estimation_in_bayesian_black-litterman_models.md)**
 
@@ -272,10 +320,6 @@ item_total: 90
 
 :   Proposes s-OTDD (sliced optimal transport dataset distance), which maps label distributions to scalars via Moment Transform Projection (MTP) to achieve near-linear complexity dataset distance computation, running significantly faster than OTDD while achieving comparable performance.
 
-**[Modern Methods in Associative Memory](modern_methods_in_associative_memory.md)**
-
-:   A systematic tutorial by the IBM & MIT team, extending Dense Associative Memory (DenseAM) from classic Hopfield networks to modern AI architectures. It unifies AM with Transformer attention and diffusion models through an energy function framework, revealing deep connections, accompanied by mathematical derivations and programming exercises.
-
 **[Modified K-means Algorithm with Local Optimality Guarantees](modified_k-means_algorithm_with_local_optimality_guarantees.md)**
 
 :   This work identifies a long-standing misconception that the classic K-means algorithm always converges to a local optimum. It proposes the LO-K-means modification, which guarantees convergence to a continuous or discrete local optimum without increasing the per-step computational complexity.
@@ -283,14 +327,6 @@ item_total: 90
 **[NeuronTune: Towards Self-Guided Spurious Bias Mitigation](neurontune_towards_self-guided_spurious_bias_mitigation.md)**
 
 :   NeuronTune proposes a **group-label-free** self-guided debiasing method: by comparing the difference in neuron activations between correctly and incorrectly predicted samples in the model's latent space, it identifies the dimensions affected by spurious biases and sets them to zero. It then retrains the final classification layer, significantly improving the worst-group accuracy.
-
-**[Nonparametric Modern Hopfield Models](nonparametric_modern_hopfield_models.md)**
-
-:   This paper proposes a nonparametric framework for modern Hopfield models, modeling the memory storage and retrieval process as a nonparametric regression problem. This formulation derives the first efficient sparse-structure modern Hopfield model with sub-quadratic complexity, backed by comprehensive theoretical analysis (retrieval error bounds, noise robustness, and exponential memory capacity).
-
-**[On the Importance of Gaussianizing Representations](on_the_importance_of_gaussianizing_representations.md)**
-
-:   Based on information-theoretic motivations (the normal distribution is simultaneously the optimal signal and the worst-case noise distribution), this paper proposes the Normality Normalization layer. After conventional normalization, activation values are Gaussianized using a Power Transform, and scaled Gaussian noise is injected for regularization. This universally improves generalization and robustness across ViTs and ResNets without introducing additional learnable parameters.
 
 **[Online Sparsification of Bipartite-Like Clusters in Graphs](online_sparsification_of_bipartite-like_clusters_in_graphs.md)**
 
@@ -316,41 +352,25 @@ item_total: 90
 
 :   This work presents the first study on permutation equivariant neural networks with symmetric tensors as inputs. It provides two complete characterizations of all linear permutation equivariant functions between symmetric power spaces, and experimentally demonstrates that this method significantly outperforms standard MLPs in terms of data efficiency and generalization capability.
 
-**[Position: AI Evaluation Should Learn from How We Test Humans](position_ai_evaluation_should_learn_from_how_we_test_humans.md)**
-
-:   Proposes systematically introducing the adaptive testing paradigm from human psychometrics into AI evaluation, achieving efficient and reliable model capability assessment by estimating item characteristics (difficulty, discrimination, and guessing factor), reconstructing full benchmark scores with only 3% of the questions.
-
-**[Position: Solve Layerwise Linear Models First to Understand Neural Dynamical Phenomena](position_solve_layerwise_linear_models_first_to_understand_neural_dynamical_phen.md)**
-
-:   Proposes the **Dynamical Feedback Principle** and demonstrates that layerwise linear models are sufficient to provide a unified explanation for four major deep learning dynamical phenomena: neural collapse, emergence, lazy/rich regimes, and grokking. The authors advocate prioritizing the study of layerwise structures over non-linear activations.
-
 **[Practical Principles for AI Cost and Compute Accounting](practical_principles_for_ai_cost_and_compute_accounting.md)**
 
 :   To address the ambiguity of accounting standards for compute/cost thresholds in AI regulation, this paper proposes seven principles to close evasion loopholes (such as the distillation loophole), avoid disincentivizing safety measures, and achieve consistent implementation across firms, providing a theoretical framework for operationalizing regulations like the EU AI Act.
-
-**[Prediction-Powered Adaptive Shrinkage Estimation](prediction-powered_adaptive_shrinkage_estimation.md)**
-
-:   By organically combining Prediction-Powered Inference (PPI) with Empirical Bayes shrinkage, this work proposes the PAS two-stage estimation method. It first utilizes ML predictions for within-problem variance reduction, and then performs across-problem adaptive shrinkage with the ML predictions as shrinkage targets. The shrinkage parameters are automatically tuned via the Correlation-Unbiased Risk Estimator (CURE), with theoretical guarantees of asymptotic optimality.
 
 **[Prediction via Shapley Value Regression (ViaSHAP)](prediction_via_shapley_value_regression.md)**
 
 :   Proposes ViaSHAP, which integrates Shapley value computation into the model training process, allowing prediction to be obtained directly via summing the Shapley values during inference. It requires no post-hoc explainer, achieves XGBoost-level predictive accuracy on tabular data, and yields Shapley value approximation quality significantly superior to FastSHAP.
 
+**[Prediction-Powered Adaptive Shrinkage Estimation](prediction-powered_adaptive_shrinkage_estimation.md)**
+
+:   By organically combining Prediction-Powered Inference (PPI) with Empirical Bayes shrinkage, this work proposes the PAS two-stage estimation method. It first utilizes ML predictions for within-problem variance reduction, and then performs across-problem adaptive shrinkage with the ML predictions as shrinkage targets. The shrinkage parameters are automatically tuned via the Correlation-Unbiased Risk Estimator (CURE), with theoretical guarantees of asymptotic optimality.
+
 **[Probably Approximately Global Robustness Certification](probably_approximately_global_robustness_certification.md)**
 
 :   A probabilistic approximately global robustness (PAG) certification framework based on ε-net sampling is proposed. The required sample complexity is independent of the input dimension, number of classes, and model architecture, enabling the efficient certification of global robustness for large-scale neural networks.
 
-**[IBDR: Promoting Ensemble Diversity with Interactive Bayesian Distributional Robustness](promoting_ensemble_diversity_with_interactive_bayesian_distributional_robustness.md)**
-
-:   This paper proposes the IBDR Bayesian inference framework. By introducing interactive loss and Wasserstein distributional robustness optimization over the product distribution space, the framework constructs a particle ensemble that balances diversity and low sharpness. Utilizing ViT-B/16, it achieves a 73.6% average accuracy on VTAB-1K, outperforming all baselines.
-
 **[Provably Cost-Sensitive Adversarial Defense via Randomized Smoothing](provably_cost-sensitive_adversarial_defense_via_randomized_smoothing.md)**
 
 :   A "cost-sensitive certified radius" is proposed based on the randomized smoothing framework, achieving the first scalable cost-sensitive adversarial robustness certification and training for large models and high-dimensional data. This significantly improves robustness against high-cost misclassifications while maintaining overall accuracy.
-
-**[Provably Improving Generalization of Few-Shot Models with Synthetic Data](provably_improving_generalization_of_few-shot_models_with_synthetic_data.md)**
-
-:   This paper proposes a theoretical framework to quantify the impact of the distribution gap between synthetic and real data on the generalization capability of few-shot classification. Based on this theory, it designs an algorithm that jointly optimizes data partitioning and model training, surpassing SOTA on 10 benchmark datasets.
 
 **[Randomized Dimensionality Reduction for Euclidean Maximization and Diversity Measures](randomized_dimensionality_reduction_for_euclidean_maximization_and_diversity_mea.md)**
 
@@ -376,10 +396,6 @@ item_total: 90
 
 :   For the Labeled Stochastic Block Model (LSBM), this work proposes the IAC (Instance-Adaptive Clustering) algorithm. Using a two-stage strategy of a single spectral clustering followed by iterative likelihood refinement, it is the first to achieve community recovery matching the instance-specific information-theoretic lower bound with an $\mathcal{O}(n(\log n)^3)$ complexity, while simultaneously providing dual guarantees in expectation and with high probability.
 
-**[Revisiting the Predictability of Performative, Social Events](revisiting_the_predictability_of_performative_social_events.md)**
-
-:   This paper leverages modern learning theory tools (performative prediction + outcome indistinguishability) to answer a classic 20th-century question in social science: Can social events still be accurately predicted when predictions actively influence outcomes? The answer is affirmative—yet such "accurate" predictions can be entirely useless.
-
 **[Runtime Analysis of Evolutionary NAS for Multiclass Classification](runtime_analysis_of_evolutionary_nas_for_multiclass_classification.md)**
 
 :   This work presents the first theoretical runtime analysis of evolutionary neural architecture search (ENAS) on multiclass classification. It proves that the (1+1)-ENAS algorithms with both one-bit and bit-wise mutations scale with an expected runtime of $O(rM\ln rM)$ to find the optimal architecture, demonstrating that simple one-bit mutation can perform on par with complex bit-wise mutation.
@@ -387,22 +403,6 @@ item_total: 90
 **[Sampling from Binary Quadratic Distributions via Stochastic Localization](sampling_from_binary_quadratic_distributions_via_stochastic_localization.md)**
 
 :   This work represents the first application of the Stochastic Localization (SL) framework to sampling from general Binary Quadratic Distributions (BQDs). It proves that after a sufficient number of SL iterations, the posterior distribution almost surely satisfies the Poincaré inequality, thereby guaranteeing polynomial-time mixing for discrete MCMC samplers. Consistent improvements in sampling efficiency are verified on QUBO combinatorial optimization problems.
-
-**[Score Matching with Missing Data](score_matching_with_missing_data.md)**
-
-:   This paper adapts score matching and its major extensions to missing data scenarios, proposing two variants—the Importance Weighting (IW) method and the variational method—and demonstrating their respective advantages in various scenarios such as graphical model estimation.
-
-**[Set-Valued Predictions for Robust Domain Generalization](set_valued_predictions_for_robust_domain_generalization.md)**
-
-:   A set-valued predictor is proposed to address the robustness issue in domain generalization (DG): it outputs a subset of labels rather than a single label, satisfying predefined coverage requirements on as many unseen domains as possible while minimizing the prediction set size.
-
-**[Softmax is not Enough (for Sharp Size Generalisation)](softmax_is_not_enough_for_sharp_size_generalisation.md)**
-
-:   This work theoretically proves that softmax attention **inevitably undergoes coefficient dispersion** as the input scale increases, failing to maintain sharp focus on a small number of key elements, and proposes adaptive temperature as a mitigation method.
-
-**[Sparse Training from Random Initialization: Aligning Lottery Ticket Masks using Weight Symmetry](sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w.md)**
-
-:   This work explains why Lottery Ticket Hypothesis (LTH) masks cannot transfer to new initializations from the perspective of weight symmetry, and proposes to achieve sparse training by aligning LTH masks with the optimization basins of new initializations via permutation matching.
 
 **[Suitability Filter: A Statistical Framework for Classifier Evaluation in Real-World Settings](suitability_filter_a_statistical_framework_for_classifier_evaluation_in_real-wor.md)**
 
@@ -436,10 +436,14 @@ item_total: 90
 
 :   This paper proposes a post-hoc optimal decoding framework for probabilistic hierarchical classifiers. It derives optimal decision rules for various evaluation metrics (such as hierarchical $F_\beta$) and provides general algorithms when the prediction candidate set is restricted to the node set. Furthermore, it derives a dedicated optimal strategy for hierarchical $hF_\beta$ in subset prediction.
 
-**[Truly Self-Improving Agents Require Intrinsic Metacognitive Learning](truly_self-improving_agents_require_intrinsic_metacognitive_learning.md)**
-
-:   This paper proposes a formal framework demonstrating that truly self-improving agents require intrinsic metacognitive learning capabilities (rather than extrinsic, human-designed fixed loops). The framework comprises three components: metacognitive knowledge, metacognitive planning, and metacognitive evaluation. It also analyzes the limitations of existing self-improving agents and outlines paths toward achieving intrinsic metacognition.
-
 **[UnHiPPO: Uncertainty-Aware Initialization for State Space Models](unhippo_uncertainty-aware_initialization_for_state_space_models.md)**
 
 :   This work extends the HiPPO framework to handle noisy measurements. By reformulating the initialization of State Space Models (SSMs) as a linear stochastic control/estimation problem, the authors derive an uncertainty-aware initialization scheme for SSM dynamics, which significantly enhances noise robustness without increasing runtime overhead.
+
+**[Diverse Prototypical Ensembles Improve Robustness to Subpopulation Shift](diverse_prototypical_ensembles_improve_robustness_to_subpopulation_shift.md)**
+
+:   The paper proposes Diversified Prototypical Ensemble (DPE), which replaces the standard linear classification head with multiple diverse prototype classifiers. By utilizing both explicit (inter-prototype similarity loss) and implicit (bootstrap sampling) diversification strategies, DPE adaptively discovers subpopulation decision boundaries without requiring subpopulation annotations, significantly improving worst-group accuracy.
+
+**[Sparse Training from Random Initialization: Aligning Lottery Ticket Masks using Weight Symmetry](sparse_training_from_random_initialization_aligning_lottery_ticket_masks_using_w.md)**
+
+:   This work explains why Lottery Ticket Hypothesis (LTH) masks cannot transfer to new initializations from the perspective of weight symmetry, and proposes to achieve sparse training by aligning LTH masks with the optimization basins of new initializations via permutation matching.

@@ -12,20 +12,20 @@ tags:
   - "Text-to-Image"
   - "Few-/Zero-Shot Learning"
 item_list:
-  - u: "a_unified_agentic_framework_for_evaluating_conditional_image_generation/"
-    t: "A Unified Agentic Framework for Evaluating Conditional Image Generation"
+  - u: "multimodal_pragmatic_jailbreak_on_text-to-image_models/"
+    t: "Multimodal Pragmatic Jailbreak on Text-to-image Models"
   - u: "d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_/"
     t: "D-GEN: Automatic Distractor Generation and Evaluation for Reliable Assessment of Generative Models"
-  - u: "difftod_diffusion_dialogue_planning/"
-    t: "Planning with Diffusion Models for Target-Oriented Dialogue Systems"
+  - u: "a_unified_agentic_framework_for_evaluating_conditional_image_generation/"
+    t: "A Unified Agentic Framework for Evaluating Conditional Image Generation"
   - u: "flashaudio_rectified_flow_tta/"
     t: "FlashAudio: Rectified Flows for Fast and High-Fidelity Text-to-Audio Generation"
   - u: "generating_pedagogically_meaningful_visuals_for_math_word_problems_a_new_benchma/"
     t: "Generating Pedagogically Meaningful Visuals for Math Word Problems: A New Benchmark and Analysis of Text-to-Image Models"
-  - u: "multimodal_pragmatic_jailbreak_on_text-to-image_models/"
-    t: "Multimodal Pragmatic Jailbreak on Text-to-image Models"
   - u: "ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow/"
     t: "OZSpeech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching"
+  - u: "difftod_diffusion_dialogue_planning/"
+    t: "Planning with Diffusion Models for Target-Oriented Dialogue Systems"
   - u: "rvc_rhythm_voice_conversion/"
     t: "R-VC: Rhythm Controllable and Efficient Zero-Shot Voice Conversion via Shortcut Flow Matching"
   - u: "synthia_novel_concept_design_with_affordance_composition/"
@@ -42,17 +42,17 @@ item_total: 9
 
 🔥 **Top topics:** Speech & Audio ×3 · Text-to-Image ×2 · Few-/Zero-Shot Learning ×2
 
-**[A Unified Agentic Framework for Evaluating Conditional Image Generation](a_unified_agentic_framework_for_evaluating_conditional_image_generation.md)**
+**[Multimodal Pragmatic Jailbreak on Text-to-image Models](multimodal_pragmatic_jailbreak_on_text-to-image_models.md)**
 
-:   CIGEval is proposed as a unified evaluation framework based on Large Multimodal Model (LMM) Agents. By integrating various tools (Grounding, Highlight, Difference, Scene Graph) and adopting a divide-and-conquer evaluation strategy, it achieves correlation comparable to human annotators (0.4625 vs. human-to-human 0.47) across 7 conditional image generation tasks, and surpasses the SOTA GPT-4o baseline by fine-tuning a 7B model on only 2.3K training samples.
+:   This paper proposes a new type of attack called "Multimodal Pragmatic Jailbreak" (MPJ). By generating images containing visual text through T2I models, the image content and text content are safe when evaluated individually but yield unsafe content when combined. This study reveals that all tested models, including DALL·E 3, are vulnerable to this attack.
 
 **[D-GEN: Automatic Distractor Generation and Evaluation for Reliable Assessment of Generative Models](d-gen_automatic_distractor_generation_and_evaluation_for_reliable_assessment_of_.md)**
 
 :   Proposes D-GEN—the first open-source distractor generation model (fine-tuned LLaMA, 8B/70B) that automatically converts open-ended evaluation questions into multiple-choice formats, paired with two evaluation methods (ranking alignment and entropy analysis) to verify distractor quality, maintaining model ranking consistency with Spearman's ρ=0.99 on MMLU.
 
-**[Planning with Diffusion Models for Target-Oriented Dialogue Systems](difftod_diffusion_dialogue_planning.md)**
+**[A Unified Agentic Framework for Evaluating Conditional Image Generation](a_unified_agentic_framework_for_evaluating_conditional_image_generation.md)**
 
-:   DiffTOD models dialogue planning as a trajectory generation problem, leveraging a masked diffusion language model to achieve non-sequential dialogue planning. It designs three guidance mechanisms (word-level/semantic-level/search-based) to flexibly control the dialogue toward the target, significantly outperforming baselines in negotiation, recommendation, and chitchat scenarios.
+:   CIGEval is proposed as a unified evaluation framework based on Large Multimodal Model (LMM) Agents. By integrating various tools (Grounding, Highlight, Difference, Scene Graph) and adopting a divide-and-conquer evaluation strategy, it achieves correlation comparable to human annotators (0.4625 vs. human-to-human 0.47) across 7 conditional image generation tasks, and surpasses the SOTA GPT-4o baseline by fine-tuning a 7B model on only 2.3K training samples.
 
 **[FlashAudio: Rectified Flows for Fast and High-Fidelity Text-to-Audio Generation](flashaudio_rectified_flow_tta.md)**
 
@@ -62,13 +62,13 @@ item_total: 9
 
 :   Math2Visual proposes a framework to automatically generate pedagogical visualizations from textual descriptions of math word problems (MWPs). It defines a visual language and design space based on teacher interviews, constructs a labeled dataset of 1,903 images, and evaluates and fine-tunes multiple TTI models, revealing key deficiencies of current models in representing mathematical relationships.
 
-**[Multimodal Pragmatic Jailbreak on Text-to-image Models](multimodal_pragmatic_jailbreak_on_text-to-image_models.md)**
-
-:   This paper proposes a new type of attack called "Multimodal Pragmatic Jailbreak" (MPJ). By generating images containing visual text through T2I models, the image content and text content are safe when evaluated individually but yield unsafe content when combined. This study reveals that all tested models, including DALL·E 3, are vulnerable to this attack.
-
 **[OZSpeech: One-step Zero-shot Speech Synthesis with Learned-Prior-Conditioned Flow Matching](ozspeech_one-step_zero-shot_speech_synthesis_with_learned-prior-conditioned_flow.md)**
 
 :   This paper proposes OZSpeech, the first zero-shot TTS system that combines Optimal Transport Conditional Flow Matching (OT-CFM) with a learned prior distribution to achieve one-step sampling. It significantly outperforms existing approaches in content accuracy (WER), inference speed, and model size.
+
+**[Planning with Diffusion Models for Target-Oriented Dialogue Systems](difftod_diffusion_dialogue_planning.md)**
+
+:   DiffTOD models dialogue planning as a trajectory generation problem, leveraging a masked diffusion language model to achieve non-sequential dialogue planning. It designs three guidance mechanisms (word-level/semantic-level/search-based) to flexibly control the dialogue toward the target, significantly outperforming baselines in negotiation, recommendation, and chitchat scenarios.
 
 **[R-VC: Rhythm Controllable and Efficient Zero-Shot Voice Conversion via Shortcut Flow Matching](rvc_rhythm_voice_conversion.md)**
 

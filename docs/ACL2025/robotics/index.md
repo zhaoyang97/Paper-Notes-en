@@ -2,7 +2,7 @@
 title: >-
   ACL2025 Robotics & Embodied AI Papers · 7 Notes
 description: >-
-  7 ACL2025 papers in the Robotics & Embodied AI area, covering Robotics, Sentiment Analysis, LLM, RAG, Continual Learning, Dialogue and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  7 ACL2025 papers in the Robotics & Embodied AI area, covering Robotics, Sentiment Analysis, LLM, RAG, Dialogue, Continual Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ACL2025"
   - "Robotics & Embodied AI"
@@ -12,23 +12,23 @@ tags:
   - "Sentiment Analysis"
   - "LLM"
   - "RAG"
-  - "Continual Learning"
   - "Dialogue"
+  - "Continual Learning"
 item_list:
   - u: "cheer-ekman_fine-grained_embodied_emotion_classification/"
     t: "CHEER-Ekman: Fine-grained Embodied Emotion Classification"
-  - u: "dice_idiomaticity/"
-    t: "Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context"
   - u: "do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/"
     t: "Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks"
   - u: "drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/"
     t: "DRAE: Dynamic Retrieval-Augmented Expert Networks for Lifelong Learning and Task Adaptation in Robotics"
-  - u: "hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/"
-    t: "Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning"
   - u: "self_percept_manipulation_detection/"
     t: "SELF-PERCEPT: Introspection Improves LLMs' Detection of Multi-Person Mental Manipulation in Conversations"
+  - u: "hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo/"
+    t: "Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning"
   - u: "vulnerability_of_llms_to_vertically_aligned_text_manipulations/"
     t: "Vulnerability of LLMs to Vertically Aligned Text Manipulations"
+  - u: "dice_idiomaticity/"
+    t: "Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context"
 item_total: 7
 ---
 
@@ -45,10 +45,6 @@ item_total: 7
 
 :   This paper proposes the CHEER-Ekman dataset, extending the binary embodied emotion annotations of the CHEER dataset into Ekman's six basic emotions. It employs an LLM-based automatic Best-Worst Scaling (BWS) technique to achieve fine-grained emotion classification without task-specific training, outperforming supervised BERT.
 
-**[Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context](dice_idiomaticity.md)**
-
-:   This work proposes the DICE dataset (2066 sentences, 402 idioms) to reveal systematic flaws in LLMs when contextual understanding is required to disambiguate idioms (literal vs. figurative meanings), achieved through highly controlled contrastive evaluation with identical idiom forms.
-
 **[Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks](do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba.md)**
 
 :   This paper proposes a dynamic framework inspired by psychological manipulation checks, utilizing LLMs to modulate the emotional intensity of arguments and systematically investigate the causal impact of emotion on argument convincingness. The findings reveal that in more than half of the cases, human judgments of convincingness are unaffected by emotional changes; when emotion does have an effect, it is more likely to enhance rather than diminish convincingness.
@@ -57,14 +53,18 @@ item_total: 7
 
 :   This paper proposes the DRAE framework, which integrates dynamic MoE routing, parametric RAG (P-RAG), a three-layer cognitive control architecture (ReflexNet-SchemaPlanner-HyperOptima), and DPMM lifelong knowledge retention. It achieves an average success rate of 82.5% on robotic manipulation and autonomous driving tasks, effectively mitigating catastrophic forgetting.
 
-**[Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning](hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo.md)**
-
-:   This paper proposes a Hierarchical Embodied Continual Learning (HEC) setting, which divides agent learning into high-level instructions and low-level actions. It designs the Task-aware MoILE method—which automatically identifies tasks through cross-modal clustering, selects LoRA experts using dual routers, and retains past knowledge via SVD orthogonal training. It reduces the forgetting rate to 3.37% across 5 incremental learning scenarios (vs. 7.44% for the previous SOTA).
-
 **[SELF-PERCEPT: Introspection Improves LLMs' Detection of Multi-Person Mental Manipulation in Conversations](self_percept_manipulation_detection.md)**
 
 :   This paper proposes the SELF-PERCEPT two-stage prompting framework, drawing on psychological Self-Perception Theory. It guides LLMs to first observe the behavioral cues of conversational participants before inferring their internal attitudes, significantly improving the detection of mental manipulation in multi-person, multi-turn dialogues.
 
+**[Task-aware MoILE: Hierarchical-Task-Aware Multi-modal Mixture of Incremental LoRA Experts for Embodied Continual Learning](hierarchical-task-aware_multi-modal_mixture_of_incremental_lora_experts_for_embo.md)**
+
+:   This paper proposes a Hierarchical Embodied Continual Learning (HEC) setting, which divides agent learning into high-level instructions and low-level actions. It designs the Task-aware MoILE method—which automatically identifies tasks through cross-modal clustering, selects LoRA experts using dual routers, and retains past knowledge via SVD orthogonal training. It reduces the forgetting rate to 3.37% across 5 incremental learning scenarios (vs. 7.44% for the previous SOTA).
+
 **[Vulnerability of LLMs to Vertically Aligned Text Manipulations](vulnerability_of_llms_to_vertically_aligned_text_manipulations.md)**
 
 :   This paper systematically reveals the severe vulnerability of LLMs to vertically aligned text inputs: vertically aligning only a small number of keywords can lead to a drop of 25-45 percentage points in text classification accuracy. While CoT reasoning fails to mitigate this issue, a well-designed few-shot learning paradigm can effectively recover performance.
+
+**[Rolling the DICE on Idiomaticity: How LLMs Fail to Grasp Context](dice_idiomaticity.md)**
+
+:   This work proposes the DICE dataset (2066 sentences, 402 idioms) to reveal systematic flaws in LLMs when contextual understanding is required to disambiguate idioms (literal vs. figurative meanings), achieved through highly controlled contrastive evaluation with identical idiom forms.

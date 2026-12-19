@@ -36,7 +36,7 @@ item_total: 8
 
 **🔬 ICLR2027** · **8** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (7)](../../AAAI2027/vlm_reasoning/index.md) · [🧠 NeurIPS2026 (84)](../../NeurIPS2026/vlm_reasoning/index.md) · [💬 EMNLP2026 (27)](../../EMNLP2026/vlm_reasoning/index.md) · [🎞️ ECCV2026 (164)](../../ECCV2026/vlm_reasoning/index.md) · [📷 CVPR2026 (150)](../../CVPR2026/vlm_reasoning/index.md) · [🔬 ICLR2026 (112)](../../ICLR2026/vlm_reasoning/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (7)](../../AAAI2027/vlm_reasoning/index.md) · [🧠 NeurIPS2026 (30)](../../NeurIPS2026/vlm_reasoning/index.md) · [💬 EMNLP2026 (3)](../../EMNLP2026/vlm_reasoning/index.md) · [📷 CVPR2026 (150)](../../CVPR2026/vlm_reasoning/index.md) · [🔬 ICLR2026 (112)](../../ICLR2026/vlm_reasoning/index.md) · [💬 ACL2026 (32)](../../ACL2026/vlm_reasoning/index.md)
 
 🔥 **Top topics:** Reasoning ×6 · Multimodal/VLM ×2
 

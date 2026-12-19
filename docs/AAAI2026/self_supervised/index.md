@@ -2,48 +2,48 @@
 title: >-
   AAAI2026 Self-Supervised Learning Papers · 16 Notes
 description: >-
-  16 AAAI2026 papers in the Self-Supervised Learning area, covering Adversarial Robustness, Continual Learning, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  16 AAAI2026 papers in the Self-Supervised Learning area, covering Adversarial Robustness, Alignment/RLHF, Continual Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "AAAI2026"
   - "Self-Supervised Learning"
   - "AI paper notes"
   - "paper summaries"
   - "Adversarial Robustness"
-  - "Continual Learning"
   - "Alignment/RLHF"
+  - "Continual Learning"
 item_list:
+  - u: "spikingformer_a_key_foundation_model_for_spiking_neural_networks/"
+    t: "Spikingformer: A Key Foundation Model for Spiking Neural Networks"
+  - u: "improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/"
+    t: "Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision"
+  - u: "fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/"
+    t: "FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients"
+  - u: "from_pretrain_to_pain_adversarial_vulnerability_of_video_foundation_models_witho/"
+    t: "From Pretrain to Pain: Adversarial Vulnerability of Video Foundation Models without Finetuning"
+  - u: "finextrol_controllable_motion_generation_via_fine-grained_text/"
+    t: "FineXtrol: Controllable Motion Generation via Fine-Grained Text"
+  - u: "towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/"
+    t: "Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space"
+  - u: "goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/"
+    t: "GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery"
+  - u: "robust_tabular_foundation_models/"
+    t: "Robust Tabular Foundation Models"
   - u: "bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed/"
     t: "BCE3S: Binary Cross-Entropy Based Tripartite Synergistic Learning for Long-tailed Recognition"
   - u: "catformer_when_continual_learning_meets_spiking_transformers_with_dynamic_thresh/"
     t: "CATFormer: When Continual Learning Meets Spiking Transformers With Dynamic Thresholds"
-  - u: "expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/"
-    t: "Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning"
   - u: "explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/"
     t: "Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning"
-  - u: "fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/"
-    t: "FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients"
-  - u: "finextrol_controllable_motion_generation_via_fine-grained_text/"
-    t: "FineXtrol: Controllable Motion Generation via Fine-Grained Text"
-  - u: "from_pretrain_to_pain_adversarial_vulnerability_of_video_foundation_models_witho/"
-    t: "From Pretrain to Pain: Adversarial Vulnerability of Video Foundation Models without Finetuning"
-  - u: "goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/"
-    t: "GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery"
   - u: "hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre/"
     t: "HiLoMix: Robust High- and Low-Frequency Graph Learning Framework for Mixing Address Association"
-  - u: "improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/"
-    t: "Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision"
+  - u: "expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e/"
+    t: "Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning"
   - u: "improving_sustainability_of_adversarial_examples_in_class-incremental_learning/"
     t: "Improving Sustainability of Adversarial Examples in Class-Incremental Learning"
   - u: "let_the_void_be_void_robust_open-set_semi-supervised_learning_via_selective_non-/"
     t: "Let the Void Be Void: Robust Open-Set Semi-Supervised Learning via Selective Non-Alignment"
-  - u: "robust_tabular_foundation_models/"
-    t: "Robust Tabular Foundation Models"
   - u: "self-supervised_inductive_logic_programming/"
     t: "Self-Supervised Inductive Logic Programming"
-  - u: "spikingformer_a_key_foundation_model_for_spiking_neural_networks/"
-    t: "Spikingformer: A Key Foundation Model for Spiking Neural Networks"
-  - u: "towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al/"
-    t: "Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space"
 item_total: 16
 ---
 
@@ -54,7 +54,39 @@ item_total: 16
 
 📌 **Same area in other venues:** [📷 CVPR2026 (92)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (81)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md) · [🧠 NeurIPS2025 (35)](../../NeurIPS2025/self_supervised/index.md) · [📹 ICCV2025 (13)](../../ICCV2025/self_supervised/index.md)
 
-🔥 **Top topics:** Adversarial Robustness ×5 · Continual Learning ×3 · Alignment/RLHF ×3
+🔥 **Top topics:** Adversarial Robustness ×5 · Alignment/RLHF ×3 · Continual Learning ×3
+
+**[Spikingformer: A Key Foundation Model for Spiking Neural Networks](spikingformer_a_key_foundation_model_for_spiking_neural_networks.md)**
+
+:   This paper proposes Spikingformer, which integrates MS Residual with Self-Attention in a spike-driven manner to address the non-spike computation introduced by SEW Residual in Spikformer, while preserving global modeling capability.
+
+**[Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision](improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt.md)**
+
+:   This paper proposes UrbanLN, a framework that improves urban region representation learning from LLM-generated captions via a long-caption-aware positional encoding interpolation strategy and a dual-level (data and model) noise suppression mechanism.
+
+**[FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients](fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_.md)**
+
+:   This paper proposes FedGRPO, which reformulates foundation model optimization as a reward-based evaluation process. Through competence-aware expert selection and federated group-relative policy optimization (transmitting only scalar reward signals), FedGRPO achieves privacy-preserving, communication-efficient federated foundation model optimization, approaching or surpassing centralized GRPO on mathematical reasoning and question-answering tasks.
+
+**[From Pretrain to Pain: Adversarial Vulnerability of Video Foundation Models without Finetuning](from_pretrain_to_pain_adversarial_vulnerability_of_video_foundation_models_witho.md)**
+
+:   This paper proposes Transferable Video Attack (TVA), which generates adversarial perturbations solely by exploiting the embedding space of open-source Video Foundation Models (VFMs), without any knowledge of downstream tasks, and effectively attacks downstream models and multimodal LLMs across 24 video tasks.
+
+**[FineXtrol: Controllable Motion Generation via Fine-Grained Text](finextrol_controllable_motion_generation_via_fine-grained_text.md)**
+
+:   This paper proposes FineXtrol, a framework that leverages temporally annotated, fine-grained body-part text descriptions as control signals. By combining a dual-branch ControlNet architecture with hierarchical contrastive learning to enhance the discriminability of the text encoder, FineXtrol achieves efficient, user-friendly, and precise controllable human motion generation, significantly outperforming existing methods on multi-body-part control benchmarks on HumanML3D.
+
+**[Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space](towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al.md)**
+
+:   This paper proposes L-HAKT, a framework that for the first time integrates LLM dual-agent design with hyperbolic geometry for knowledge tracing. A Teacher Agent parses exercise semantics and constructs a hierarchical knowledge graph, while a Student Agent simulates individual learning behaviors to generate synthetic interaction data. Hyperbolic contrastive learning is employed to calibrate the distributional gap between synthetic and real data. L-HAKT achieves an AUC of up to 80.29% across four educational datasets, with an AUC improvement of 13.03% over the GKT baseline on EdNet.
+
+**[GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery](goal_geometrically_optimal_alignment_for_continual_generalized_category_discover.md)**
+
+:   Grounded in Neural Collapse theory, this paper replaces dynamic classifiers with a fixed Equiangular Tight Frame (ETF) classifier and achieves continual generalized category discovery via supervised alignment and confidence-guided unsupervised alignment, reducing forgetting by 16.1% and improving novel category discovery by 3.2% across four benchmarks.
+
+**[Robust Tabular Foundation Models](robust_tabular_foundation_models.md)**
+
+:   This paper proposes RTFM — a model-agnostic adversarial training framework that performs min-max optimization over the parameter space of a synthetic data generator, maximizing the "optimality gap" between a tabular foundation model (TFM) and classical tree-based models. Using fewer than 100,000 additional synthetic datasets, RTFM significantly improves TabPFN V2 across multiple tabular benchmarks.
 
 **[BCE3S: Binary Cross-Entropy Based Tripartite Synergistic Learning for Long-tailed Recognition](bce3s_binary_cross-entropy_based_tripartite_synergistic_learning_for_long-tailed.md)**
 
@@ -64,37 +96,17 @@ item_total: 16
 
 :   This paper proposes CATFormer, a data-replay-free continual learning framework built upon a spiking Vision Transformer, which achieves task-specific neuronal excitability modulation via context-adaptive dynamic firing thresholds. Over sequences of up to 100 tasks, the model not only avoids forgetting but actually improves in accuracy — a phenomenon the authors term "reverse forgetting."
 
-**[Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning](expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e.md)**
-
-:   This paper proposes **EDD (Expandable and Differentiable Dual Memory)**, an exemplar-free continual learning method that decomposes data into reusable sub-features via **differentiable shared and task-specific memories**, combined with **memory expansion-pruning** and **orthogonal regularization** mechanisms. EDD surpasses 14 state-of-the-art methods on CIFAR-10/100 and Tiny-ImageNet, achieving final accuracies of 55.13%, 37.24%, and 30.11%, respectively.
-
 **[Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning](explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea.md)**
 
 :   This paper proposes EPA-GRL (Explanation-Preserving Augmentation for Graph Representation Learning), which employs a GNN explainer trained with a small number of labels to identify semantic subgraphs (explanation subgraphs). During augmentation, only the non-semantic portions (marginal subgraphs) are perturbed, achieving semantics-preserving graph augmentation. EPA-GRL significantly outperforms semantics-agnostic random augmentation methods across 6 benchmarks.
-
-**[FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients](fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_.md)**
-
-:   This paper proposes FedGRPO, which reformulates foundation model optimization as a reward-based evaluation process. Through competence-aware expert selection and federated group-relative policy optimization (transmitting only scalar reward signals), FedGRPO achieves privacy-preserving, communication-efficient federated foundation model optimization, approaching or surpassing centralized GRPO on mathematical reasoning and question-answering tasks.
-
-**[FineXtrol: Controllable Motion Generation via Fine-Grained Text](finextrol_controllable_motion_generation_via_fine-grained_text.md)**
-
-:   This paper proposes FineXtrol, a framework that leverages temporally annotated, fine-grained body-part text descriptions as control signals. By combining a dual-branch ControlNet architecture with hierarchical contrastive learning to enhance the discriminability of the text encoder, FineXtrol achieves efficient, user-friendly, and precise controllable human motion generation, significantly outperforming existing methods on multi-body-part control benchmarks on HumanML3D.
-
-**[From Pretrain to Pain: Adversarial Vulnerability of Video Foundation Models without Finetuning](from_pretrain_to_pain_adversarial_vulnerability_of_video_foundation_models_witho.md)**
-
-:   This paper proposes Transferable Video Attack (TVA), which generates adversarial perturbations solely by exploiting the embedding space of open-source Video Foundation Models (VFMs), without any knowledge of downstream tasks, and effectively attacks downstream models and multimodal LLMs across 24 video tasks.
-
-**[GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery](goal_geometrically_optimal_alignment_for_continual_generalized_category_discover.md)**
-
-:   Grounded in Neural Collapse theory, this paper replaces dynamic classifiers with a fixed Equiangular Tight Frame (ETF) classifier and achieves continual generalized category discovery via supervised alignment and confidence-guided unsupervised alignment, reducing forgetting by 16.1% and improving novel category discovery by 3.2% across four benchmarks.
 
 **[HiLoMix: Robust High- and Low-Frequency Graph Learning Framework for Mixing Address Association](hilomix_robust_high-_and_low-frequency_graph_learning_framework_for_mixing_addre.md)**
 
 :   This paper proposes HiLoMix, a robust graph learning framework for the mixing address association task. It addresses three core challenges—graph sparsity, label scarcity, and label noise—through a Heterogeneous Attribute Mixing Interaction Graph (HAMIG), frequency-aware graph contrastive learning, and confidence-based label weighting supervision, respectively. HiLoMix surpasses the second-best baseline by 5.69%, 7.34%, and 15.61% on F1, AUC, and MRR.
 
-**[Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision](improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt.md)**
+**[Expandable and Differentiable Dual Memories with Orthogonal Regularization for Exemplar-free Continual Learning](expandable_and_differentiable_dual_memories_with_orthogonal_regularization_for_e.md)**
 
-:   This paper proposes UrbanLN, a framework that improves urban region representation learning from LLM-generated captions via a long-caption-aware positional encoding interpolation strategy and a dual-level (data and model) noise suppression mechanism.
+:   This paper proposes **EDD (Expandable and Differentiable Dual Memory)**, an exemplar-free continual learning method that decomposes data into reusable sub-features via **differentiable shared and task-specific memories**, combined with **memory expansion-pruning** and **orthogonal regularization** mechanisms. EDD surpasses 14 state-of-the-art methods on CIFAR-10/100 and Tiny-ImageNet, achieving final accuracies of 55.13%, 37.24%, and 30.11%, respectively.
 
 **[Improving Sustainability of Adversarial Examples in Class-Incremental Learning](improving_sustainability_of_adversarial_examples_in_class-incremental_learning.md)**
 
@@ -104,18 +116,6 @@ item_total: 16
 
 :   This paper proposes SkipAlign, a framework that introduces a third "skip" operation alongside the conventional pull/push operations in contrastive learning. Low-confidence samples are selectively excluded from alignment and subjected only to mild repulsion, allowing in-distribution (ID) classes to form compact "galaxies" while OOD samples naturally disperse into the "interstellar void." The approach achieves an average AUC improvement of +3.1 on unseen OOD detection, with a maximum gain of +7.1.
 
-**[Robust Tabular Foundation Models](robust_tabular_foundation_models.md)**
-
-:   This paper proposes RTFM — a model-agnostic adversarial training framework that performs min-max optimization over the parameter space of a synthetic data generator, maximizing the "optimality gap" between a tabular foundation model (TFM) and classical tree-based models. Using fewer than 100,000 additional synthetic datasets, RTFM significantly improves TabPFN V2 across multiple tabular benchmarks.
-
 **[Self-Supervised Inductive Logic Programming](self-supervised_inductive_logic_programming.md)**
 
 :   This paper proposes a new self-supervised inductive logic programming (SS-ILP) setting and the Poker system, which starts from a small number of positive labeled examples and unlabeled examples, automatically generates positive and negative examples, and employs a maximally general second-order normal form (SONF) background theory to learn logic programs with recursion and predicate invention in the absence of negative examples.
-
-**[Spikingformer: A Key Foundation Model for Spiking Neural Networks](spikingformer_a_key_foundation_model_for_spiking_neural_networks.md)**
-
-:   This paper proposes Spikingformer, which integrates MS Residual with Self-Attention in a spike-driven manner to address the non-spike computation introduced by SEW Residual in Spikformer, while preserving global modeling capability.
-
-**[Towards LLM-Empowered Knowledge Tracing via LLM-Student Hierarchical Behavior Alignment in Hyperbolic Space](towards_llm-empowered_knowledge_tracing_via_llm-student_hierarchical_behavior_al.md)**
-
-:   This paper proposes L-HAKT, a framework that for the first time integrates LLM dual-agent design with hyperbolic geometry for knowledge tracing. A Teacher Agent parses exercise semantics and constructs a hierarchical knowledge graph, while a Student Agent simulates individual learning behaviors to generate synthetic interaction data. Hyperbolic contrastive learning is employed to calibrate the distributional gap between synthetic and real data. L-HAKT achieves an AUC of up to 80.29% across four educational datasets, with an AUC improvement of 13.03% over the GKT baseline on EdNet.

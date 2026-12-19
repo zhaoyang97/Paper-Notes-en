@@ -11,22 +11,22 @@ tags:
   - "Speech & Audio"
   - "Face & Gaze"
 item_list:
-  - u: "action2sound_ambientaware_generation_of_action_sounds_from_e/"
-    t: "Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos"
   - u: "beat-it_beat-synchronized_multi-condition_3d_dance_generation/"
     t: "Beat-It: Beat-Synchronized Multi-Condition 3D Dance Generation"
-  - u: "coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/"
-    t: "CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing"
+  - u: "action2sound_ambientaware_generation_of_action_sounds_from_e/"
+    t: "Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos"
   - u: "controlllm_augment_language_models_with_tools_by_searching_on_graphs/"
     t: "ControlLLM: Augment Language Models with Tools by Searching on Graphs"
   - u: "label-anticipated_event_disentanglement_for_audio-visual_video_parsing/"
     t: "Label-Anticipated Event Disentanglement for Audio-Visual Video Parsing"
-  - u: "latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/"
-    t: "Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics"
   - u: "listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation/"
     t: "Listen to Look into the Future: Audio-Visual Egocentric Gaze Anticipation"
   - u: "siamese_vision_transformers_are_scalable_audio-visual_learners/"
     t: "Siamese Vision Transformers are Scalable Audio-Visual Learners"
+  - u: "coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi/"
+    t: "CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing"
+  - u: "latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc/"
+    t: "Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics"
 item_total: 8
 ---
 
@@ -39,17 +39,13 @@ item_total: 8
 
 🔥 **Top topics:** Speech & Audio ×4
 
-**[Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos](action2sound_ambientaware_generation_of_action_sounds_from_e.md)**
-
-:   AV-LDM is proposed to implicitly disentangle foreground action sounds and background ambient sounds by introducing audio from different time segments of the same video as an ambient sound condition during training. Combined with retrieval-augmented generation (RAG) to select appropriate ambient sound conditions during inference, it significantly outperforms existing methods on Ego4D and EPIC-KITCHENS.
-
 **[Beat-It: Beat-Synchronized Multi-Condition 3D Dance Generation](beat-it_beat-synchronized_multi-condition_3d_dance_generation.md)**
 
 :   The Beat-It framework is proposed to achieve beat-synchronized and keyframe-controllable 3D dance generation by decoupling beat conditions from music and designing a hierarchical multi-condition fusion mechanism, significantly outperforming existing methods on AIST++.
 
-**[CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing](coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi.md)**
+**[Action2Sound: Ambient-Aware Generation of Action Sounds from Egocentric Videos](action2sound_ambientaware_generation_of_action_sounds_from_e.md)**
 
-:   This work proposes the CoLeaF dual-branch learning framework, which explicitly optimizes the integration of cross-modal context through event-aware contrastive learning, achieving an average improvement of 1.9% F-score on the weakly supervised audio-visual video parsing task.
+:   AV-LDM is proposed to implicitly disentangle foreground action sounds and background ambient sounds by introducing audio from different time segments of the same video as an ambient sound condition during training. Combined with retrieval-augmented generation (RAG) to select appropriate ambient sound conditions during inference, it significantly outperforms existing methods on Ego4D and EPIC-KITCHENS.
 
 **[ControlLLM: Augment Language Models with Tools by Searching on Graphs](controlllm_augment_language_models_with_tools_by_searching_on_graphs.md)**
 
@@ -59,10 +55,6 @@ item_total: 8
 
 :   This paper proposes the LEAP (Label semantic-based Projection) decoding paradigm, which utilizes the text embeddings of event categories as semantic anchors. Using a cross-modal attention mechanism, potentially overlapping event semantics within audio/visual latent features are disentangled into independent label embeddings. Combined with an EIoU-based audio-visual semantic similarity loss, LEAP achieves SOTA performance on the AVVP task.
 
-**[Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics](latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc.md)**
-
-:   This paper proposes the Latent-INR framework. By learning an implicit latent code for each video frame and combining it with a hypernetwork for low-rank weight modulation, the framework decouples the spatial and temporal modeling of video INR. While maintaining competitive compression performance, it equips video representations with semantic discriminative capabilities, supporting various downstream tasks such as retrieval, video frame interpolation, and arbitrary-resolution inference.
-
 **[Listen to Look into the Future: Audio-Visual Egocentric Gaze Anticipation](listen_to_look_into_the_future_audio-visual_egocentric_gaze_anticipation.md)**
 
 :   This paper proposes CSTS (Contrastive Spatial-Temporal Separable), an audio-visual fusion method that introduces audio signals to egocentric gaze anticipation for the first time. It models spatial co-occurrence and temporal correlation of audio-visual signals separately through spatial and temporal separable fusion modules, and enhances representations using post-fusion contrastive learning, surpassing SOTA on Ego4D and Aria datasets.
@@ -70,3 +62,11 @@ item_total: 8
 **[Siamese Vision Transformers are Scalable Audio-Visual Learners](siamese_vision_transformers_are_scalable_audio-visual_learners.md)**
 
 :   The AVSiam framework is proposed, which uses a single weight-shared ViT backbone to simultaneously process both audio and visual inputs. Combined with a multi-ratio random masking strategy and a dual-objective pre-training scheme (contrastive plus reconstruction), AVSiam achieves state-of-the-art (SOTA) performance on audio-visual classification and retrieval at an extremely low cost (28.9 times faster than MAViL).
+
+**[CoLeaF: A Contrastive-Collaborative Learning Framework for Weakly Supervised Audio-Visual Video Parsing](coleaf_a_contrastive-collaborative_learning_framework_for_weakly_supervised_audi.md)**
+
+:   This work proposes the CoLeaF dual-branch learning framework, which explicitly optimizes the integration of cross-modal context through event-aware contrastive learning, achieving an average improvement of 1.9% F-score on the weakly supervised audio-visual video parsing task.
+
+**[Latent-INR: A Flexible Framework for Implicit Representations of Videos with Discriminative Semantics](latent-inr_a_flexible_framework_for_implicit_representations_of_videos_with_disc.md)**
+
+:   This paper proposes the Latent-INR framework. By learning an implicit latent code for each video frame and combining it with a hypernetwork for low-rank weight modulation, the framework decouples the spatial and temporal modeling of video INR. While maintaining competitive compression performance, it equips video representations with semantic discriminative capabilities, supporting various downstream tasks such as retrieval, video frame interpolation, and arbitrary-resolution inference.

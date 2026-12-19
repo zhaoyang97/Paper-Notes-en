@@ -2,24 +2,24 @@
 title: >-
   ECCV2024 LLM Agent Papers · 3 Notes
 description: >-
-  3 ECCV2024 papers in the LLM Agent area, covering Agents, Few-/Zero-Shot Learning, Layout & Composition, Reasoning, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  3 ECCV2024 papers in the LLM Agent area, covering Agents, Multimodal/VLM, Few-/Zero-Shot Learning, Layout & Composition, Reasoning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ECCV2024"
   - "LLM Agent"
   - "AI paper notes"
   - "paper summaries"
   - "Agents"
+  - "Multimodal/VLM"
   - "Few-/Zero-Shot Learning"
   - "Layout & Composition"
   - "Reasoning"
-  - "Multimodal/VLM"
 item_list:
+  - u: "videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/"
+    t: "VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding"
   - u: "agent3d-zero_an_agent_for_zero-shot_3d_understanding/"
     t: "Agent3D-Zero: An Agent for Zero-shot 3D Understanding"
   - u: "hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning/"
     t: "HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning"
-  - u: "videoagent_a_memory-augmented_multimodal_agent_for_video_understanding/"
-    t: "VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding"
 item_total: 3
 ---
 
@@ -32,6 +32,10 @@ item_total: 3
 
 🔥 **Top topics:** Agents ×3
 
+**[VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding](videoagent_a_memory-augmented_multimodal_agent_for_video_understanding.md)**
+
+:   This paper proposes VideoAgent, a memory-augmented multimodal Agent. By constructing structured memory (temporal memory storing event descriptions and object memory storing object tracking states) and utilizing four tools to interact with the memory, it performs zero-shot long video QA tasks. It achieves an average gain of +6.6% on NExT-QA and +26.0% on EgoSchema, approaching the performance of Gemini 1.5 Pro.
+
 **[Agent3D-Zero: An Agent for Zero-shot 3D Understanding](agent3d-zero_an_agent_for_zero-shot_3d_understanding.md)**
 
 :   Agent3D-Zero proposes a VLM-based zero-shot 3D scene understanding agent framework. By utilizing Set-of-Line visual prompting on the bird's-eye view (BEV) to guide the VLM to actively select observation viewpoints and synthesizing multi-view images for 3D reasoning, it outperforms fine-tuned 3D-LLM methods on tasks like ScanQA.
@@ -39,7 +43,3 @@ item_total: 3
 **[HYDRA: A Hyper Agent for Dynamic Compositional Visual Reasoning](hydra_a_hyper_agent_for_dynamic_compositional_visual_reasoning.md)**
 
 :   (Note: Brief note based on abstract) This paper proposes HYDRA, a multi-stage dynamic compositional visual reasoning framework. Through the collaboration of three modules—a Planner, a reinforcement learning cognitive controller (RL Agent), and a Reasoner—it achieves reliable and progressive visual reasoning, reaching SOTA performance on multiple datasets including RefCOCO/RefCOCO+, OK-VQA, and GQA.
-
-**[VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding](videoagent_a_memory-augmented_multimodal_agent_for_video_understanding.md)**
-
-:   This paper proposes VideoAgent, a memory-augmented multimodal Agent. By constructing structured memory (temporal memory storing event descriptions and object memory storing object tracking states) and utilizing four tools to interact with the memory, it performs zero-shot long video QA tasks. It achieves an average gain of +6.6% on NExT-QA and +26.0% on EgoSchema, approaching the performance of Gemini 1.5 Pro.

@@ -12,16 +12,16 @@ tags:
   - "Compression"
   - "Model Compression"
 item_list:
-  - u: "apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/"
-    t: "APB-V: Accelerating Long-Video Understanding via Sequence-Parallelism-aware Approximate Attention"
-  - u: "from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/"
-    t: "From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration"
   - u: "hermes_kv_cache_as_hierarchical_memory_for_efficient_streaming_video_understandi/"
     t: "HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding"
   - u: "hiprune_hierarchical_attention_for_efficient_token_pruning_in_vision-language_mo/"
     t: "HiPrune: Hierarchical Attention for Efficient Token Pruning in Vision-Language Models"
   - u: "macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference/"
     t: "MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference"
+  - u: "from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_/"
+    t: "From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration"
+  - u: "apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro/"
+    t: "APB-V: Accelerating Long-Video Understanding via Sequence-Parallelism-aware Approximate Attention"
   - u: "regate_learning_faster_and_better_with_fewer_tokens_in_mllms/"
     t: "ReGATE: Learning Faster and Better with Fewer Tokens in MLLMs"
 item_total: 6
@@ -36,14 +36,6 @@ item_total: 6
 
 🔥 **Top topics:** Multimodal/VLM ×2
 
-**[APB-V: Accelerating Long-Video Understanding via Sequence-Parallelism-aware Approximate Attention](apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro.md)**
-
-:   APB-V accelerates long-video LMM inference using sequence-parallelism-aware approximate attention and system-level load balancing. While preserving full visual embeddings, it achieves speedups of 12.72×, 1.70×, and 1.18× compared to FlashAttn, ZigZagRing, and APB, respectively, under a 64-frame 1440p setting without significant performance loss.
-
-**[From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration](from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_.md)**
-
-:   This work reveals two sources of visual redundancy in MLLM inference: Inherited Visual Redundancy (IVR) caused by dense ViT tokenization and Secondary Saturation Redundancy (SSR) caused by deep semantic saturation, which manifests differently across backbone architectures. The proposed HalfV framework handles these two types of redundancy separately, achieving a 4.1x FLOPs acceleration on Qwen2.5-VL while preserving 96.8% of the performance.
-
 **[HERMES: KV Cache as Hierarchical Memory for Efficient Streaming Video Understanding](hermes_kv_cache_as_hierarchical_memory_for_efficient_streaming_video_understandi.md)**
 
 :   This paper proposes HERMES, which conceptualizes KV cache as a hierarchical memory framework (shallow = sensory memory, middle = working memory, deep = long-term memory) based on a mechanistic analysis of MLLM decoder hierarchical attention preferences. It achieves training-free efficient streaming video understanding, maintaining or improving accuracy while reducing video tokens by 68%. The TTFT latency is <30ms, 10x faster than the previous SOTA.
@@ -55,6 +47,14 @@ item_total: 6
 **[MACS: Modality-Aware Capacity Scaling for Efficient Multimodal MoE Inference](macs_modality-aware_capacity_scaling_for_efficient_multimodal_moe_inference.md)**
 
 :   To address the "straggler" problem where Multimodal MoE models are bottlenecked by the "slowest expert" during Expert Parallelism (EP) inference, MACS re-estimates expert load using the Shannon entropy of visual tokens as semantic importance weights. It dynamically scales expert capacity based on the real-time modality composition of the batch. MACS is a training-free inference framework that maintains nearly identical performance (averaging 99.7% of vanilla MoE) across 12 multimodal benchmarks, significantly outperforming token-counting methods like CAI-MoE.
+
+**[From Inheritance to Saturation: Disentangling the Evolution of Visual Redundancy for Architecture-Aware MLLM Inference Acceleration](from_inheritance_to_saturation_disentangling_the_evolution_of_visual_redundancy_.md)**
+
+:   This work reveals two sources of visual redundancy in MLLM inference: Inherited Visual Redundancy (IVR) caused by dense ViT tokenization and Secondary Saturation Redundancy (SSR) caused by deep semantic saturation, which manifests differently across backbone architectures. The proposed HalfV framework handles these two types of redundancy separately, achieving a 4.1x FLOPs acceleration on Qwen2.5-VL while preserving 96.8% of the performance.
+
+**[APB-V: Accelerating Long-Video Understanding via Sequence-Parallelism-aware Approximate Attention](apb-v_accelerating_long-video_understanding_via_sequence-parallelism-aware_appro.md)**
+
+:   APB-V accelerates long-video LMM inference using sequence-parallelism-aware approximate attention and system-level load balancing. While preserving full visual embeddings, it achieves speedups of 12.72×, 1.70×, and 1.18× compared to FlashAttn, ZigZagRing, and APB, respectively, under a 64-frame 1440p setting without significant performance loss.
 
 **[ReGATE: Learning Faster and Better with Fewer Tokens in MLLMs](regate_learning_faster_and_better_with_fewer_tokens_in_mllms.md)**
 

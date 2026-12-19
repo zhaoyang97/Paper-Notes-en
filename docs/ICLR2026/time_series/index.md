@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 Time Series Papers · 121 Notes
+  ICLR2026 Time Series Papers · 123 Notes
 description: >-
-  121 ICLR2026 papers in the Time Series area, covering Time-Series Forecasting, Diffusion Models, Anomaly Detection, LLM, Medical Imaging, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  123 ICLR2026 papers in the Time Series area, covering Time-Series Forecasting, Diffusion Models, Anomaly Detection, LLM, Medical Imaging, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Time Series"
@@ -13,79 +13,235 @@ tags:
   - "Anomaly Detection"
   - "LLM"
   - "Medical Imaging"
-  - "Alignment/RLHF"
+  - "Few-/Zero-Shot Learning"
 item_list:
-  - u: "a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/"
-    t: "A General Spatio-Temporal Backbone with Scalable Contextual Pattern Bank for Urban Continual Forecasting"
-  - u: "a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/"
-    t: "A Spectral-Grassmann Wasserstein metric for operator representations of dynamical systems"
-  - u: "a_study_of_posterior_stability_in_time-series_latent_diffusion/"
-    t: "A Study of Posterior Stability in Time-Series Latent Diffusion"
-  - u: "a_unified_federated_framework_for_trajectory_data_preparation_via_llms/"
-    t: "A Unified Federated Framework for Trajectory Data Preparation via LLMs"
-  - u: "adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_/"
-    t: "Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models"
-  - u: "are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro/"
-    t: "Are Global Dependencies Necessary? Scalable Time Series Forecasting via Local Cross-Variate Modeling"
-  - u: "astgi_adaptive_spatio-temporal_graph_interactions_for_irregular_multivariate_tim/"
-    t: "ASTGI: Adaptive Spatio-Temporal Graph Interactions for Irregular Multivariate Time Series Forecasting"
-  - u: "aurora_towards_universal_generative_multimodal_time_series_forecasting/"
-    t: "Aurora: Towards Universal Generative Multimodal Time Series Forecasting"
-  - u: "autoda-timeseries_automated_data_augmentation_for_time_series/"
-    t: "AutoDA-Timeseries: Automated Data Augmentation for Time Series"
-  - u: "battery_fault_a_comprehensive_dataset_and_benchmark_for_battery_fault_diagnosis/"
-    t: "Battery Fault: A Comprehensive Dataset and Benchmark for Battery Fault Diagnosis"
-  - u: "benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/"
-    t: "Benchmarking ECG FMs: A Reality Check Across Clinical Tasks"
-  - u: "beyond_accuracy_are_time_series_foundation_models_well-calibrated/"
-    t: "Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?"
-  - u: "brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/"
-    t: "Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model"
-  - u: "bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin/"
-    t: "Bridging Past and Future: Distribution-Aware Alignment for Time Series Forecasting"
-  - u: "can_we_generate_portable_representations_for_clinical_time_series_data_using_llm/"
-    t: "Can we generate portable representations for clinical time series data using LLMs?"
-  - u: "cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/"
-    t: "CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data"
-  - u: "characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti/"
-    t: "Characteristic Root Analysis and Regularization for Linear Time Series Forecasting"
-  - u: "context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/"
-    t: "Context parroting: A simple but tough-to-beat baseline for foundation models in scientific machine learning"
-  - u: "convt3_structured_state_kernels_for_convolutional_state_space_models/"
-    t: "ConvT3: Structured State Kernels for Convolutional State Space Models"
-  - u: "cora_boosting_time_series_foundation_models_for_multivariate_forecasting_through/"
-    t: "CoRA: Boosting Time Series Foundation Models for Multivariate Forecasting through Correlation-aware Adapter"
-  - u: "cosa_context-aware_output-space_adapter_for_test-time_adaptation_in_time_series_/"
-    t: "COSA: Context-aware Output-Space Adapter for Test-Time Adaptation in Time Series Forecasting"
-  - u: "cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/"
-    t: "CPiRi: Channel Permutation-Invariant Relational Interaction for Multivariate Time Series Forecasting"
-  - u: "ctbench_cryptocurrency_time_series_generation_benchmark/"
-    t: "CTBench: Cryptocurrency Time Series Generation Benchmark"
   - u: "decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me/"
     t: "Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series"
-  - u: "deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/"
-    t: "DeepFRC: An End-to-End Deep Learning Model for Functional Registration and Classification"
-  - u: "deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio/"
-    t: "DeepPrim: a Physics-Driven 3D Short-term Weather Forecaster via Primitive Equation Learning"
-  - u: "delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/"
-    t: "Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring"
+  - u: "cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet/"
+    t: "CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data"
+  - u: "language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp/"
+    t: "Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative"
+  - u: "relational_transformer_toward_zero-shot_foundation_models_for_relational_data/"
+    t: "Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data"
+  - u: "timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo/"
+    t: "TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models"
+  - u: "uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/"
+    t: "Uni-NTFM: A Unified Foundation Model for EEG Signal Representation Learning"
+  - u: "scits_scientific_time_series_understanding_and_generation_with_llms/"
+    t: "SciTS: Scientific Time Series Understanding and Generation with LLMs"
+  - u: "tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time/"
+    t: "TSPulse: Tiny Pre-Trained Models with Disentangled Representations for Rapid Time Series"
+  - u: "edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial/"
+    t: "EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements"
+  - u: "fedal_federated_dataset_learning_for_general_time_series_foundation_models/"
+    t: "FeDaL: Federated Dataset Learning for General Time Series Foundation Models"
+  - u: "benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/"
+    t: "Benchmarking ECG FMs: A Reality Check Across Clinical Tasks"
   - u: "denots_stable_deep_neural_odes_for_time_series/"
     t: "DeNOTS: Stable Deep Neural ODEs for Time Series"
-  - u: "detection_of_unknown_unknowns_in_autonomous_systems/"
-    t: "Detection of Unknown Unknowns in Autonomous Systems"
-  - u: "distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment/"
-    t: "DistDF: Time-series Forecasting Needs Joint-distribution Wasserstein Alignment"
-item_total: 121
+  - u: "from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/"
+    t: "From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting"
+  - u: "flow-based_conformal_prediction_for_multi-dimensional_time_series/"
+    t: "Flow-based Conformal Prediction for Multi-dimensional Time Series"
+  - u: "learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s/"
+    t: "Learning Recursive Multi-Scale Representations for Irregular Multivariate Time Series Forecasting"
+  - u: "weight-space_linear_recurrent_neural_networks/"
+    t: "Weight-Space Linear Recurrent Neural Networks"
+  - u: "omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re/"
+    t: "Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research"
+  - u: "online_time_series_prediction_using_feature_adjustment/"
+    t: "Online Time Series Prediction Using Feature Adjustment"
+  - u: "efficient_autoregressive_inference_for_transformer_probabilistic_models/"
+    t: "Efficient Autoregressive Inference for Transformer Probabilistic Models"
+  - u: "reasoning_on_time-series_for_financial_technical_analysis/"
+    t: "Reasoning on Time-Series for Financial Technical Analysis"
+  - u: "relational_feature_caching_for_accelerating_diffusion_transformers/"
+    t: "Relational Feature Caching for Accelerating Diffusion Transformers"
+  - u: "tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries/"
+    t: "Tensor learning with orthogonal, Lorentz, and symplectic symmetries"
+  - u: "timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat/"
+    t: "TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification"
+  - u: "brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled/"
+    t: "Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model"
+  - u: "t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation/"
+    t: "T1: One-to-One Channel-Head Binding for Multivariate Time-Series Imputation"
+  - u: "tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe/"
+    t: "Tuning the burn-in phase in training recurrent neural networks improves their performance"
+  - u: "cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se/"
+    t: "CPiRi: Channel Permutation-Invariant Relational Interaction for Multivariate Time Series Forecasting"
+  - u: "delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/"
+    t: "Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring"
+  - u: "gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series/"
+    t: "GTM: A General Time-series Model for Enhanced Representation Learning"
+  - u: "rescp_reservoir_conformal_prediction_for_time_series_forecasting/"
+    t: "ResCP: Reservoir Conformal Prediction for Time Series Forecasting"
+item_total: 123
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 📈 Time Series
 
-**🔬 ICLR2026** · **121** paper notes
+**🔬 ICLR2026** · **123** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (7)](../../CVPR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (45)](../../ICML2026/time_series/index.md) · [🤖 AAAI2026 (31)](../../AAAI2026/time_series/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/time_series/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/time_series/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (13)](../../ICLR2027/time_series/index.md) · [🤖 AAAI2027 (14)](../../AAAI2027/time_series/index.md) · [🧠 NeurIPS2026 (14)](../../NeurIPS2026/time_series/index.md) · [📷 CVPR2026 (11)](../../CVPR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (46)](../../ICML2026/time_series/index.md)
 
-🔥 **Top topics:** Time-Series Forecasting ×77 · Diffusion Models ×8 · Anomaly Detection ×5 · LLM ×5 · Medical Imaging ×4
+🔥 **Top topics:** Time-Series Forecasting ×79 · Diffusion Models ×8 · Anomaly Detection ×7 · LLM ×5 · Medical Imaging ×4
+
+**[Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series](decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me.md)**
+
+:   The TeCh framework is proposed, utilizing a Core Token Aggregation-Redistribution (CoTAR) module to replace standard attention in Transformers for modeling channel dependencies in medical time series. By introducing a global "core token" as a proxy to aggregate and redistribute channel information, complexity is reduced from $O(n^2)$ to $O(n)$. It achieves 86.86% accuracy on the APAVA dataset (outperforming Medformer by 12.13%), using only 33% memory and 20% inference time.
+
+**[CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data](cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet.md)**
+
+:   CauKer combines Gaussian Process (GP) kernel compositions with Structural Causal Models (SCM) to generate purely synthetic time series that possess both realistic structures and inherent cluster properties. Using only this data for pretraining classification Time Series Foundation Models (TSFMs), the method nearly matches the performance of original models trained on real-world datasets orders of magnitude larger across 128 UCR datasets, while demonstrating clean data/model scaling laws for the first time.
+
+**[Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative](language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp.md)**
+
+:   This work discovers that text paired with time series exhibits a periodicity similar to the time series itself (Chronological Textual Resonance). It proposes the TaTS framework, which transforms textual representations into auxiliary variables to enhance the forecasting and imputation performance of any existing time series model in a plug-and-play manner.
+
+**[Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](relational_transformer_toward_zero-shot_foundation_models_for_relational_data.md)**
+
+:   The paper proposes the Relational Transformer (RT) architecture. Through task table prompting, cell tokenization, and Relational Attention mechanisms, the model can be pre-trained on multiple relational databases and transferred zero-shot to unseen datasets and tasks. A 22M parameter model achieves a zero-shot AUROC of 93% compared to fully supervised methods, significantly outperforming a 27B LLM (84%).
+
+**[TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models](timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo.md)**
+
+:   TimeOmni-1 proposes the first unified time series reasoning model. Through TSR-Suite (the first reasoning-oriented time series dataset suite) and a two-stage training process (SFT for injecting time series priors + RL for refining reasoning), it significantly outperforms GPT-4.1 across multiple time series reasoning tasks.
+
+**[Uni-NTFM: A Unified Foundation Model for EEG Signal Representation Learning](uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning.md)**
+
+:   Starting from neuroscience first principles, Uni-NTFM designs Heterogeneous Feature Projection (HFPM) to decouple time-frequency encoding, Hierarchical Topological Embedding (TE) to unify heterogeneous electrode configurations, and MoE Transformer to achieve functional modularity and sparse coding. Pretrained on 28,000 hours of EEG data with 1.9B parameters, it achieves SOTA in linear probing and fine-tuning across 9 downstream tasks.
+
+**[SciTS: Scientific Time Series Understanding and Generation with LLMs](scits_scientific_time_series_understanding_and_generation_with_llms.md)**
+
+:   The authors propose the SciTS benchmark, covering 43 tasks and 54K+ instances across 12 scientific fields (with lengths from $10^0$ to $10^7$ and frequencies up to 10MHz). Systematic evaluation of 17 models reveals that general LLMs generalize better than specialized time series models, though text/image encodings have limitations. Accordingly, the TimeOmni framework is designed using Multi-Patch Experts, a routing mechanism, and Patch Reprogramming to explicitly model temporal dynamics and train jointly with LLMs.
+
+**[TSPulse: Tiny Pre-Trained Models with Disentangled Representations for Rapid Time Series](tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time.md)**
+
+:   Ours proposes TSPulse, an ultra-lightweight time series pre-trained model with only 1M parameters. Through dual-space masked reconstruction and dual-embedding disentanglement strategies, it outperforms models 10-100 times larger in four major tasks: classification (+5-16%), anomaly detection (+20%), imputation (+50%), and similarity retrieval (+25%).
+
+**[EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements](edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial.md)**
+
+:   The study constructs EDINET-Bench, a financial benchmark based on ten years of Japanese EDINET annual reports. It includes three expert-level tasks: accounting fraud detection, earnings forecasting, and industry classification, finding that even SOTA LLMs only slightly outperform logistic regression.
+
+**[FeDaL: Federated Dataset Learning for General Time Series Foundation Models](fedal_federated_dataset_learning_for_general_time_series_foundation_models.md)**
+
+:   Ours proposes the FeDaL federated framework, which trains a general time series foundation model from scratch through client-side Domain Bias Elimination (DBE) and server-side Global Bias Elimination (GBE). It achieves competitive or superior performance on 8 types of downstream tasks with significantly fewer parameters than centralized TSFMs.
+
+**[Benchmarking ECG FMs: A Reality Check Across Clinical Tasks](benchmarking_ecg_fms_a_reality_check_across_clinical_tasks.md)**
+
+:   A comprehensive "reality check" benchmarking of eight ECG foundation models across 12 datasets and 26 clinical tasks reveals that ECG-CPC, a compact Structured State Space Model (SSM), outperforms large-scale Transformers in five out of seven task categories, proving that architectural design is more critical than model scale.
+
+**[DeNOTS: Stable Deep Neural ODEs for Time Series](denots_stable_deep_neural_odes_for_time_series.md)**
+
+:   DeNOTS shifts the "depth" of Neural CDE from decreasing solver tolerance to explicitly lengthening integration time, and stabilizes long-duration integration with anti-phase negative feedback, achieving stronger expressivity, more stable trajectories, and lower discretization error accumulation across irregular time series classification, regression, and forecasting tasks.
+
+**[From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting](from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting.md)**
+
+:   The authors propose the Probabilistic Scenarios paradigm, which replaces sampling by directly outputting a finite set of {scenario, probability} pairs. Using TimePrism—a model consisting of only three parallel linear layers—they achieve 9/10 SOTA results across 5 benchmark datasets.
+
+**[Flow-based Conformal Prediction for Multi-dimensional Time Series](flow-based_conformal_prediction_for_multi-dimensional_time_series.md)**
+
+:   This paper proposes FCP, which utilizes flows with classifier-free guidance to learn multi-dimensional predictive residual distributions conditioned on historical context. It maps probability balls in a Gaussian source space into flexible prediction sets, maintaining target coverage while significantly reducing set volume on wind power, traffic, and solar radiation data.
+
+**[Learning Recursive Multi-Scale Representations for Irregular Multivariate Time Series Forecasting](learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s.md)**
+
+:   The authors propose ReIMTS, which preserves the original sampling patterns of irregular multivariate time series (IMTS) through period-based recursive splitting (rather than resampling). Combined with an irregularity-aware representation fusion mechanism for multi-scale modeling, it achieves an average improvement of 27.1% across six IMTS backbones as a plug-in.
+
+**[Weight-Space Linear Recurrent Neural Networks](weight-space_linear_recurrent_neural_networks.md)**
+
+:   Ours proposes WARP (Weight-space Adaptive Recurrent Prediction), which explicitly parameterizes the hidden state of a linear RNN as the weights and biases of an auxiliary MLP. It utilizes input differences to drive linear recurrence for weight updates, combined with non-linear decoding to achieve efficient sequence modeling, reaching SOTA on tasks including classification, prediction, and dynamical system reconstruction.
+
+**[Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research](omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re.md)**
+
+:   This paper constructs the Omni-iEEG dataset (302 patients, 178 hours of high-resolution intracranial EEG recordings), defines standardized benchmark tasks and evaluation metrics based on clinical priors, and demonstrates that end-to-end modeling can match or surpass traditional biomarker-based methods in epilepsy surgical planning.
+
+**[Online Time Series Prediction Using Feature Adjustment](online_time_series_prediction_using_feature_adjustment.md)**
+
+:   This paper proposes ADAPT-Z (Automatic Delta Adjustment via Persistent Tracking in Z-space), shifting the adaptation target of online time series forecasting from model parameter updates to feature space correction. By using a lightweight adapter to fuse current features with historical gradients, it addresses the delayed feedback issue in multi-step forecasting and consistently outperforms existing online learning methods across 13 datasets.
+
+**[Efficient Autoregressive Inference for Transformer Probabilistic Models](efficient_autoregressive_inference_for_transformer_probabilistic_models.md)**
+
+:   The paper proposes a Causal AR Buffer that decouples "one-time encoding of static context" from "autoregressive modeling of dependencies between targets." Without significant loss in prediction quality, it transforms the high-cost process of joint sampling and joint density evaluation—which typically requires repeated re-encoding—into an efficient, cacheable, and parallelizable workflow. This achieves up to approximately 20x inference acceleration and 7x memory savings across multiple tasks.
+
+**[Reasoning on Time-Series for Financial Technical Analysis](reasoning_on_time-series_for_financial_technical_analysis.md)**
+
+:   This paper proposes the Verbal Technical Analysis (VTA) framework, which combines the linguistic reasoning capabilities of LLMs with the pattern-capturing abilities of time-series models. By optimizing the reasoning chain through Time-GRPO reinforcement learning and conditioning time-series forecasting on reasoning attributes, the framework achieves financial time-series prediction that is both accurate and interpretable.
+
+**[Relational Feature Caching for Accelerating Diffusion Transformers](relational_feature_caching_for_accelerating_diffusion_transformers.md)**
+
+:   The Relational Feature Caching (RFC) framework is proposed to enhance the precision of cached feature prediction by leveraging the strong correlation between input and output features of DiT modules. It includes Relational Feature Estimation (RFE) to estimate output change magnitudes from input changes and Relational Cache Scheduling (RCS) to trigger full computation using input errors as a proxy. RFC significantly outperforms existing temporal extrapolation-based caching methods in image and video generation tasks.
+
+**[Tensor learning with orthogonal, Lorentz, and symplectic symmetries](tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries.md)**
+
+:   This paper provides a complete parametrization of equivariant polynomial functions under the diagonal action of the orthogonal group $O(d)$, indefinite orthogonal groups (including the Lorentz group), and the symplectic group $Sp(d)$ on tensors. These characterizations are applied to design learnable sparse vector recovery algorithms that outperform existing sum-of-squares spectral methods across various data-generating assumptions.
+
+**[TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification](timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat.md)**
+
+:   The authors propose TimeSliver, an interpretability-driven deep learning framework that jointly utilizes raw time series data and symbolic abstractions (binning) to construct representations aligned with the original temporal structure. Each element linearly encodes the contribution of the corresponding time interval to the final prediction, enabling the derivation of positive/negative attribution scores for each time point. The method exceeds other approaches by 11% in temporal attribution accuracy across 7 datasets while matching SOTA prediction performance on 26 UEA benchmarks.
+
+**[Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model](brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled.md)**
+
+:   Brain-Semantoks is proposed as an fMRI foundation model based on a semantic tokenizer and a self-distillation objective. It aggregates brain functional networks into robust semantic tokens and learns abstract brain dynamic representations through consistency across temporal views, achieving SOTA performance under linear probing settings.
+
+**[T1: One-to-One Channel-Head Binding for Multivariate Time-Series Imputation](t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation.md)**
+
+:   T1 is proposed as a CNN-Transformer hybrid architecture. Its core innovation is Channel-Head Binding (CHead Attention): a shared Depthwise Conv extracts $C$ types of temporal features (trend, periodicity, abrupt changes, etc.) for each variable, followed by a one-to-one binding of each CNN channel with an attention head. This ensures that cross-variable information transfer occurs independently at the feature level. When missing data prevents a channel from extracting valid patterns, the corresponding attention head is automatically down-weighted, achieving adaptive missing value processing without explicit design. On 11 benchmark datasets, the MSE is reduced by an average of 46%, with even greater advantages under 70% extreme missingness.
+
+**[Tuning the burn-in phase in training recurrent neural networks improves their performance](tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe.md)**
+
+:   This work provides a theoretical proof of the critical impact of burn-in phase length $m$ on Truncated Backpropagation Through Time (TBPTT) performance in RNN training. It establishes upper bound estimates for training regret and validates through system identification and time series prediction experiments that proper tuning of the burn-in phase can reduce prediction error by over 60%.
+
+**[CPiRi: Channel Permutation-Invariant Relational Interaction for Multivariate Time Series Forecasting](cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se.md)**
+
+:   The CPiRi framework is proposed, which achieves Channel Permutation Invariance (CPI) without sacrificing cross-channel modeling capabilities by combining a frozen pre-trained temporal encoder, a trainable permutation-equivariant spatial module, and a channel-shuffled training strategy. It achieves SOTA performance on several traffic benchmarks.
+
+**[Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring](delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s.md)**
+
+:   A unified Delta-XAI framework is proposed to adapt 14 existing XAI methods to the scenario of explaining prediction changes in online time series via a wrapper function. Furthermore, the SWING (Shifted Window Integrated Gradients) method is introduced, which utilizes past observations to construct integration paths for capturing temporal dependencies, consistently outperforming existing methods across multiple evaluation metrics.
+
+**[GTM: A General Time-series Model for Enhanced Representation Learning](gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series.md)**
+
+:   GTM is proposed as a general time-series foundation model that captures time-granularity-aware features through a frequency-domain attention mechanism and unifies reconstruction and autoregressive pre-training objectives via hybrid masking. It achieves SOTA performance across multiple tasks, including forecasting, imputation, anomaly detection, and classification.
+
+**[ResCP: Reservoir Conformal Prediction for Time Series Forecasting](rescp_reservoir_conformal_prediction_for_time_series_forecasting.md)**
+
+:   This paper introduces Reservoir Computing (Echo State Network) into Conformal Prediction for the first time. By encoding temporal dynamics of residual sequences using a randomly initialized ESN and utilizing state similarity to adaptively reweight historical residuals, it constructs local prediction intervals. Without any training, it achieves SOTA Winkler scores on four real-world datasets and is 20-80× faster than HopCPT.
+
+**[Routing Channel-Patch Dependencies in Time Series Forecasting with Graph Spectral Decomposition](routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra.md)**
+
+:   Ours proposes xCPD, a plug-and-play plugin that refines modeling units from "channels" to "channel-patches" in multivariate time series. By utilizing shared graph Fourier bases for spectral embedding, it groups units by frequency energy response into low, medium, and high bands. Dynamic MoE routing adaptively selects frequency-specific filtering experts, enabling seamless integration into any existing CI/CD models to consistently improve long-term and short-term forecasting performance and support zero-shot transfer.
+
+**[SwiftTS: A Swift Selection Framework for Time Series Pre-trained Models via Multi-task Meta-Learning](swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi.md)**
+
+:   SwiftTS is introduced as the first model selection framework for time series pre-trained models. It employs a dual-encoder architecture to independently embed dataset patch-level temporal features and model meta-information (architecture, topology, and functionality). Compatibility scores are computed via patch-level cross-attention, combined with a horizon-adaptive Mixture-of-Experts (MoE) and cross-domain/cross-horizon meta-learning. Across 14 datasets and 8 models, it significantly outperforms all baselines with a mean weighted Kendall $\tau_\omega = 0.442$.
+
+**[Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models](adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_.md)**
+
+:   The TATO framework is proposed to adapt frozen Large Time-series Models (LTMs) to diverse downstream domains without fine-tuning by automatically optimizing data preprocessing pipelines (including context trimming, scale normalization, and outlier correction), achieving an average MSE reduction of 13.6% and up to 65.4%.
+
+**[Free Energy Mixer](free_energy_mixer.md)**
+
+:   This work proposes the Free Energy Mixer (FEM), which reformulates the reading of attention values as a free energy (log-sum-exp) optimization problem. By achieving channel-wise value-aware posterior selection, it overcomes the inherent bottleneck of standard attention, characterized as "lossless storage but lossy retrieval." FEM can serve as a plug-and-play replacement for softmax/linear attention, RNNs, and SSMs, delivering consistent improvements across NLP, vision, and time-series tasks.
+
+**[HiVid: LLM-Guided Video Saliency For Content-Aware VOD And Live Streaming](hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming.md)**
+
+:   The HiVid framework is proposed, marking the first use of LLMs as human proxies to generate content importance weights for video chunks. Through a perception module (sliding window scoring), a ranking module (LLM-guided merge sort to remove scoring bias), and a prediction module (multimodal time series forecasting for adaptive latency), it achieves content-aware streaming. HiVid improves VOD PLCC by 11.5%, live streaming prediction by 26%, and human MOS correlation by 14.7%.
+
+**[Rating Quality of Diverse Time Series Data by Meta-learning from LLM Judgment](rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment.md)**
+
+:   Ours proposes the TSRating framework, which utilizes LLMs to perform pairwise quality comparisons of time series (TS) data blocks across four dimensions: trend, frequency, amplitude, and pattern. These comparisons are converted into scalar quality scores using the Bradley-Terry model. A TSRater model (comprising a MOMENT encoder and an MLP) is then trained via MAML meta-learning across 22 subsets in 9 domains, achieving efficient and unified cross-domain TS data quality assessment.
+
+**[Towards Generalizable PDE Dynamics Forecasting via Physics-Guided Invariant Learning](towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear.md)**
+
+:   The iMOOE framework is proposed, which explicitly defines the two-level physical invariance principle of "operator invariance + compositional invariance" in PDE systems. By designing an aligned Mixture of Operator Experts (MOOE) network and a frequency-enhanced risk equality objective, the method achieves SOTA zero-shot PDE dynamics forecasting under various OOD scenarios without requiring any test-time adaptation.
+
+**[Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework](towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo.md)**
+
+:   ChannelTokenFormer (CTF) is proposed as a unified Transformer framework to simultaneously address three major challenges in real-world multivariate time series forecasting: (1) complex cross-channel dependencies—addressed via inter-channel cross-attention with channel tokens; (2) asynchronous sampling—addressed via frequency-domain dynamic patching to maintain original resolution; and (3) block-wise missingness during testing—addressed by patch masking during training and direct removal of missing patches during inference. The framework achieves State-of-The-Art (SOTA) performance across six datasets, including ETT, SolarWind, Weather, EPA, and CHS.
+
+**[Unlocking the Value of Text: Event-Driven Reasoning and Multi-Level Alignment for Time Series Forecasting](unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for.md)**
+
+:   VoT is proposed, a multi-modal time series forecasting method that fully exploits text value through event-driven reasoning (utilizing LLMs for structured reasoning on exogenous text to obtain numerical predictions) and multi-level alignment (representation-level endogenous text alignment + prediction-level adaptive frequency fusion). It comprehensively outperforms existing methods across 10 real-world domains.
 
 **[A General Spatio-Temporal Backbone with Scalable Contextual Pattern Bank for Urban Continual Forecasting](a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb.md)**
 
@@ -103,9 +259,9 @@ item_total: 121
 
 :   FedTDP unifies "Trajectory Data Preparation" (ten categories of tasks including denoising, completion, and map matching) into a cross-regional federated learning problem without sharing raw data. It utilizes a lightweight privacy autoencoder for data protection, a trajectory knowledge enhancer to transform general LLMs into "trajectory cleaning brains" with spatio-temporal awareness, and parallel optimization to reduce communication costs. It outperforms 13 SOTA methods across 10 tasks on 6 datasets.
 
-**[Adapt Data to Model: Adaptive Transformation Optimization for Domain-shared Time Series Foundation Models](adapt_data_to_model_adaptive_transformation_optimization_for_domain-shared_time_.md)**
+**[Adaptive Conformal Anomaly Detection with Time Series Foundation Models for Signal Monitoring](adaptive_conformal_anomaly_detection_with_time_series_foundation_models_for_sign.md)**
 
-:   The TATO framework is proposed to adapt frozen Large Time-series Models (LTMs) to diverse downstream domains without fine-tuning by automatically optimizing data preprocessing pipelines (including context trimming, scale normalization, and outlier correction), achieving an average MSE reduction of 13.6% and up to 65.4%.
+:   The authors propose W1-ACAS: a post-hoc, tuning-free adaptive conformal anomaly detection framework. It maps prediction errors from pre-trained Time Series Foundation Models (TSFMs) into anomaly scores directly interpretable as false positive rates (p-values) and learns weights online by minimizing the Wasserstein distance to maintain stable false positive control under non-stationary data.
 
 **[Are Global Dependencies Necessary? Scalable Time Series Forecasting via Local Cross-Variate Modeling](are_global_dependencies_necessary_scalable_time_series_forecasting_via_local_cro.md)**
 
@@ -127,17 +283,9 @@ item_total: 121
 
 :   This paper constructs CH-BatteryGen, the first battery system fault diagnosis dataset for electric vehicles (EVs) under real-world operating conditions. By combining "real vehicle data + mechanism-constrained generation models," it balances authenticity and scale, covering 1000 vehicles, two mainstream chemical systems, four fault labels, and three severity levels, accompanied by two benchmark tasks: fault classification and fault grading.
 
-**[Benchmarking ECG FMs: A Reality Check Across Clinical Tasks](benchmarking_ecg_fms_a_reality_check_across_clinical_tasks.md)**
-
-:   A comprehensive "reality check" benchmarking of eight ECG foundation models across 12 datasets and 26 clinical tasks reveals that ECG-CPC, a compact Structured State Space Model (SSM), outperforms large-scale Transformers in five out of seven task categories, proving that architectural design is more critical than model scale.
-
 **[Beyond Accuracy: Are Time Series Foundation Models Well-Calibrated?](beyond_accuracy_are_time_series_foundation_models_well-calibrated.md)**
 
 :   The authors evaluate 5 Time Series Foundation Models (TSFMs) and 2 traditional baselines using a metric system specifically designed to measure "calibration rather than sharpness." They find that TSFMs not only provide more accurate point predictions but also consistently outperform baselines in probabilistic calibration, without exhibiting the systematic overconfidence typical of vision or language foundation models.
-
-**[Brain-Semantoks: Learning Semantic Tokens of Brain Dynamics with a Self-Distilled Foundation Model](brain-semantoks_learning_semantic_tokens_of_brain_dynamics_with_a_self-distilled.md)**
-
-:   Brain-Semantoks is proposed as an fMRI foundation model based on a semantic tokenizer and a self-distillation objective. It aggregates brain functional networks into robust semantic tokens and learns abstract brain dynamic representations through consistency across temporal views, achieving SOTA performance under linear probing settings.
 
 **[Bridging Past and Future: Distribution-Aware Alignment for Time Series Forecasting](bridging_past_and_future_distribution-aware_alignment_for_time_series_forecastin.md)**
 
@@ -146,10 +294,6 @@ item_total: 121
 **[Can we generate portable representations for clinical time series data using LLMs?](can_we_generate_portable_representations_for_clinical_time_series_data_using_llm.md)**
 
 :   This paper proposes **Record2Vec**: using a frozen LLM to convert irregular ICU time-series records into concise clinical handoff-style natural language summaries, then encoding these summaries into fixed-length vectors using a frozen text embedding model for a standard predictor. Across three hospital cohorts and five task categories, it is not only competitive in-distribution but, more importantly, experiences less performance decay during cross-hospital transfer, requires less data for few-shot scenarios, and does not increase demographic privacy leakage.
-
-**[CauKer: Classification Time Series Foundation Models Can Be Pretrained on Synthetic Data](cauker_classification_time_series_foundation_models_can_be_pretrained_on_synthet.md)**
-
-:   CauKer combines Gaussian Process (GP) kernel compositions with Structural Causal Models (SCM) to generate purely synthetic time series that possess both realistic structures and inherent cluster properties. Using only this data for pretraining classification Time Series Foundation Models (TSFMs), the method nearly matches the performance of original models trained on real-world datasets orders of magnitude larger across 128 UCR datasets, while demonstrating clean data/model scaling laws for the first time.
 
 **[Characteristic Root Analysis and Regularization for Linear Time Series Forecasting](characteristic_root_analysis_and_regularization_for_linear_time_series_forecasti.md)**
 
@@ -171,17 +315,9 @@ item_total: 121
 
 :   COSA attaches a lightweight linear adapter that operates **exclusively in the output space** to a frozen time series forecasting model. It computes a residual using "base model predictions + recent ground truth statistics," constrained by a gating mechanism for calibration. During deployment, these few parameters are updated only on ground truth that arrives with a delay. This approach is much simpler than existing "input + output" dual-adapter schemes, yet it reduces MSE by 13.91–17.03% relative to non-TTA baselines and 10.48–13.05% relative to SOTA TTA methods across 6 datasets, while being 88–90% faster in inference.
 
-**[CPiRi: Channel Permutation-Invariant Relational Interaction for Multivariate Time Series Forecasting](cpiri_channel_permutation-invariant_relational_interaction_for_multivariate_time_se.md)**
-
-:   The CPiRi framework is proposed, which achieves Channel Permutation Invariance (CPI) without sacrificing cross-channel modeling capabilities by combining a frozen pre-trained temporal encoder, a trainable permutation-equivariant spatial module, and a channel-shuffled training strategy. It achieves SOTA performance on several traffic benchmarks.
-
 **[CTBench: Cryptocurrency Time Series Generation Benchmark](ctbench_cryptocurrency_time_series_generation_benchmark.md)**
 
 :   CTBench is the first benchmark specifically designed for time series generation (TSG) in cryptocurrency markets. Utilizing hourly data from 452 coins, 13 financial metrics, and a "Predictive Utility + Statistical Arbitrage" dual-task evaluation framework, it systematically benchmarks 8 SOTA generative models across 5 families. The study reveals a core trade-off: "high statistical fidelity $\neq$ actual profitability," and provides a practical guide for model selection based on market conditions.
-
-**[Decentralized Attention Fails Centralized Signals: Rethinking Transformers for Medical Time Series](decentralized_attention_fails_centralized_signals_rethinking_transformers_for_me.md)**
-
-:   The TeCh framework is proposed, utilizing a Core Token Aggregation-Redistribution (CoTAR) module to replace standard attention in Transformers for modeling channel dependencies in medical time series. By introducing a global "core token" as a proxy to aggregate and redistribute channel information, complexity is reduced from $O(n^2)$ to $O(n)$. It achieves 86.86% accuracy on the APAVA dataset (outperforming Medformer by 12.13%), using only 33% memory and 20% inference time.
 
 **[DeepFRC: An End-to-End Deep Learning Model for Functional Registration and Classification](deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi.md)**
 
@@ -190,14 +326,6 @@ item_total: 121
 **[DeepPrim: a Physics-Driven 3D Short-term Weather Forecaster via Primitive Equation Learning](deepprim_a_physics-driven_3d_short-term_weather_forecaster_via_primitive_equatio.md)**
 
 :   DeepPrim explicitly incorporates advection, force terms, and source-sink terms from atmospheric primitive equations into a Neural ODE forecasting framework. By utilizing 3D-BiViT to learn the coupled dynamics across longitude, latitude, and pressure levels, it significantly outperforms most data-driven baselines in global and regional weather forecasting for 6-24 hour horizons.
-
-**[Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring](delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s.md)**
-
-:   A unified Delta-XAI framework is proposed to adapt 14 existing XAI methods to the scenario of explaining prediction changes in online time series via a wrapper function. Furthermore, the SWING (Shifted Window Integrated Gradients) method is introduced, which utilizes past observations to construct integration paths for capturing temporal dependencies, consistently outperforming existing methods across multiple evaluation metrics.
-
-**[DeNOTS: Stable Deep Neural ODEs for Time Series](denots_stable_deep_neural_odes_for_time_series.md)**
-
-:   DeNOTS shifts the "depth" of Neural CDE from decreasing solver tolerance to explicitly lengthening integration time, and stabilizes long-duration integration with anti-phase negative feedback, achieving stronger expressivity, more stable trajectories, and lower discretization error accumulation across irregular time series classification, regression, and forecasting tasks.
 
 **[Detection of Unknown Unknowns in Autonomous Systems](detection_of_unknown_unknowns_in_autonomous_systems.md)**
 
@@ -210,14 +338,6 @@ item_total: 121
 **[ECHO: Toward Contextual Seq2Seq Paradigms in Large EEG Models](echo_toward_contextual_seq2seq_paradigms_in_large_eeg_models.md)**
 
 :   ECHO shifts Electroencephalogram (EEG) modeling from the "encoder-centric representation + lightweight classification head" paradigm to a "decoder-centric sequence-to-sequence generation" approach. By utilizing a series of support samples as in-context examples, a unified model can automatically identify task types and predict labels without fine-tuning, outperforming task-specific Large EEG Models in multi-task settings.
-
-**[EDINET-Bench: Evaluating LLMs on Complex Financial Tasks using Japanese Financial Statements](edinet-bench_evaluating_llms_on_complex_financial_tasks_using_japanese_financial.md)**
-
-:   The study constructs EDINET-Bench, a financial benchmark based on ten years of Japanese EDINET annual reports. It includes three expert-level tasks: accounting fraud detection, earnings forecasting, and industry classification, finding that even SOTA LLMs only slightly outperform logistic regression.
-
-**[Efficient Autoregressive Inference for Transformer Probabilistic Models](efficient_autoregressive_inference_for_transformer_probabilistic_models.md)**
-
-:   The paper proposes a Causal AR Buffer that decouples "one-time encoding of static context" from "autoregressive modeling of dependencies between targets." Without significant loss in prediction quality, it transforms the high-cost process of joint sampling and joint density evaluation—which typically requires repeated re-encoding—into an efficient, cacheable, and parallelizable workflow. This achieves up to approximately 20x inference acceleration and 7x memory savings across multiple tasks.
 
 **[Enabling Arbitrary Inference in Spatio-Temporal Dynamic Systems: A Physics-Inspired Perspective](enabling_arbitrary_inference_in_spatio-temporal_dynamic_systems_a_physics-inspir.md)**
 
@@ -239,22 +359,6 @@ item_total: 121
 
 :   A deterministic nowcasting framework, exPreCast, is proposed. By utilizing local spatiotemporal attention, Cubic Dual-path Upsampling (CDU), and a Temporal Extractor (TE), it approaches the extreme precipitation prediction accuracy of diffusion ensemble models on SEVIR/MeteoNet and a newly constructed balanced KMA radar dataset with only 1/30 of the computational cost.
 
-**[FeDaL: Federated Dataset Learning for General Time Series Foundation Models](fedal_federated_dataset_learning_for_general_time_series_foundation_models.md)**
-
-:   Ours proposes the FeDaL federated framework, which trains a general time series foundation model from scratch through client-side Domain Bias Elimination (DBE) and server-side Global Bias Elimination (GBE). It achieves competitive or superior performance on 8 types of downstream tasks with significantly fewer parameters than centralized TSFMs.
-
-**[Flow-based Conformal Prediction for Multi-dimensional Time Series](flow-based_conformal_prediction_for_multi-dimensional_time_series.md)**
-
-:   This paper proposes FCP, which utilizes flows with classifier-free guidance to learn multi-dimensional predictive residual distributions conditioned on historical context. It maps probability balls in a Gaussian source space into flexible prediction sets, maintaining target coverage while significantly reducing set volume on wind power, traffic, and solar radiation data.
-
-**[Free Energy Mixer](free_energy_mixer.md)**
-
-:   This work proposes the Free Energy Mixer (FEM), which reformulates the reading of attention values as a free energy (log-sum-exp) optimization problem. By achieving channel-wise value-aware posterior selection, it overcomes the inherent bottleneck of standard attention, characterized as "lossless storage but lossy retrieval." FEM can serve as a plug-and-play replacement for softmax/linear attention, RNNs, and SSMs, delivering consistent improvements across NLP, vision, and time-series tasks.
-
-**[From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting](from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting.md)**
-
-:   The authors propose the Probabilistic Scenarios paradigm, which replaces sampling by directly outputting a finite set of {scenario, probability} pairs. Using TimePrism—a model consisting of only three parallel linear layers—they achieve 9/10 SOTA results across 5 benchmark datasets.
-
 **[GARLIC: Graph Attention-based Relational Learning of Multivariate Time Series in Intensive Care](garlic_graph_attention-based_relational_learning_of_multivariate_time_series_in_.md)**
 
 :   GARLIC chains "exponential decay imputation + time-lagged signal graph message passing + cross-dimensional sequence attention" into an end-to-end pipeline. It not only achieves a new SOTA for ICU irregular multivariate time series prognosis but also provides endogenous explanations at the observation, signal, and edge levels using learned attention weights and graph edges.
@@ -262,14 +366,6 @@ item_total: 121
 **[GCGNet: Graph-Consistent Generative Network for Time Series Forecasting with Exogenous Variables](gcgnet_graph-consistent_generative_network_for_time_series_forecasting_with_exog.md)**
 
 :   GCGNet addresses time series forecasting with exogenous variables by converting both generated and ground-truth complete sequences into patch-level graph structures. It constrains the generator with graph consistency and refines predictions using sparse graph convolutions. It achieves top performance across most metrics on 12 real-world datasets and maintains strong robustness when future exogenous variables are missing or masked.
-
-**[GTM: A General Time-series Model for Enhanced Representation Learning](gtm_a_general_time-series_model_for_enhanced_representation_learning_of_time-series.md)**
-
-:   GTM is proposed as a general time-series foundation model that captures time-granularity-aware features through a frequency-domain attention mechanism and unifies reconstruction and autoregressive pre-training objectives via hybrid masking. It achieves SOTA performance across multiple tasks, including forecasting, imputation, anomaly detection, and classification.
-
-**[HiVid: LLM-Guided Video Saliency For Content-Aware VOD And Live Streaming](hivid_llm-guided_video_saliency_for_content-aware_vod_and_live_streaming.md)**
-
-:   The HiVid framework is proposed, marking the first use of LLMs as human proxies to generate content importance weights for video chunks. Through a perception module (sliding window scoring), a ranking module (LLM-guided merge sort to remove scoring bias), and a prediction module (multimodal time series forecasting for adaptive latency), it achieves content-aware streaming. HiVid improves VOD PLCC by 11.5%, live streaming prediction by 26%, and human MOS correlation by 14.7%.
 
 **[ICDiffAD: Implicit Conditioning Diffusion Model for Time Series Anomaly Detection](icdiffad_implicit_conditioning_diffusion_model_for_time_series_anomaly_detection.md)**
 
@@ -287,10 +383,6 @@ item_total: 121
 
 :   JAPAN uses Normalising Flows (NF) to estimate (conditional) density and employs log-density as the conformal score. By thresholding the density, it constructs prediction areas that are **geometry-independent, potentially disconnected, and context-adaptive**. While maintaining finite-sample coverage guarantees, it compresses the prediction area volume significantly more than various residual-based baselines.
 
-**[Language in the Flow of Time: Time-Series-Paired Texts Weaved into a Unified Temporal Narrative](language_in_the_flow_of_time_time-series-paired_texts_weaved_into_a_unified_temp.md)**
-
-:   This work discovers that text paired with time series exhibits a periodicity similar to the time series itself (Chronological Textual Resonance). It proposes the TaTS framework, which transforms textual representations into auxiliary variables to enhance the forecasting and imputation performance of any existing time series model in a plug-and-play manner.
-
 **[Latent-to-Data Cascaded Diffusion Models for Unconditional Time Series Generation](latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio.md)**
 
 :   Ours proposes L2D-Diff—a cascaded (latent-to-data) dual-space framework that decomposes unconditional time series generation into two steps: modeling the high-level representation distribution in latent space and using these representations as conditions to guide the refinement of local details in data space, thereby balancing representation consistency and local fidelity.
@@ -307,10 +399,6 @@ item_total: 121
 
 :   This paper proposes a hybrid Tensor-EM framework for learning "Mixtures of Linear Dynamical Systems (MoLDS)." It utilizes a tensor method of moments based on Simultaneous Matrix Diagonalization (SMD) for globally consistent initialization, followed by a full Kalman filter-smoother EM for local refinement. This approach balances global identifiability with statistical optimality and marks the first successful application of MoLDS to real neural data from non-human primates.
 
-**[Learning Recursive Multi-Scale Representations for Irregular Multivariate Time Series Forecasting](learning_recursive_multi-scale_representations_for_irregular_multivariate_time_s.md)**
-
-:   The authors propose ReIMTS, which preserves the original sampling patterns of irregular multivariate time series (IMTS) through period-based recursive splitting (rather than resampling). Combined with an irregularity-aware representation fusion mechanism for multi-scale modeling, it achieves an average improvement of 27.1% across six IMTS backbones as a plug-in.
-
 **[Local Geometry Attention for Time Series Forecasting under Realistic Corruptions](local_geometry_attention_for_time_series_forecasting_under_realistic_corruptions.md)**
 
 :   By using local Gaussian Processes, the attention scoring is transformed from Euclidean dot-product to a "query-adaptive negative Mahalanobis distance." This prevents Transformers from being biased by outliers under realistic corruptions like spikes or level-shifts. Simultaneously, the first statistically grounded robustness benchmark for time series, TSRBench, is proposed.
@@ -322,6 +410,10 @@ item_total: 121
 **[Lost in the Non-convex Loss Landscape: How to Fine-tune the Large Time Series Model?](lost_in_the_non-convex_loss_landscape_how_to_fine-tune_the_large_time_series_mod.md)**
 
 :   By linearly interpolating the weights of a pre-trained large time series model with a randomly initialized "sparring" model, the smooth loss landscape of the latter is used to "level out" the sharp, non-convex landscape of the former. This allows full fine-tuning to truly benefit from pre-training without increasing any memory or computational overhead.
+
+**[Low Rank Transformer for Multivariate Time Series Anomaly Detection and Localization](low_rank_transformer_for_multivariate_time_series_anomaly_detection_and_localiza.md)**
+
+:   This paper theoretically maps the learning process of Transformer encoders on multivariate time series to the classical STAR statistical model. It proposes ALoRa-T, which applies low-rank regularization to self-attention, using the "rank" of the attention matrix as an anomaly signal for detection and tracing anomalies back to specific variables for localization using interpretable contribution weights.
 
 **[MambaSL: Exploring Single-Layer Mamba for Time Series Classification](mambasl_exploring_single-layer_mamba_for_time_series_classification.md)**
 
@@ -338,14 +430,6 @@ item_total: 121
 **[Multi-Scale Hypergraph Meets LLMs: Aligning Large Language Models for Time Series Analysis](multi-scale_hypergraph_meets_llms_aligning_large_language_models_for_time_series.md)**
 
 :   MSH-LLM supplements time series with semantics using "learnable hyperedges," aligns temporal features to LLM lexical prototypes across multiple scales via cross-modal attention, and activates the temporal reasoning of LLMs through "Mixture of Prompts," achieving SOTA performance on 27 datasets across 5 task categories.
-
-**[Omni-iEEG: A Large-Scale, Comprehensive iEEG Dataset and Benchmark for Epilepsy Research](omni-ieeg_a_large-scale_comprehensive_ieeg_dataset_and_benchmark_for_epilepsy_re.md)**
-
-:   This paper constructs the Omni-iEEG dataset (302 patients, 178 hours of high-resolution intracranial EEG recordings), defines standardized benchmark tasks and evaluation metrics based on clinical priors, and demonstrates that end-to-end modeling can match or surpass traditional biomarker-based methods in epilepsy surgical planning.
-
-**[Online Time Series Prediction Using Feature Adjustment](online_time_series_prediction_using_feature_adjustment.md)**
-
-:   This paper proposes ADAPT-Z (Automatic Delta Adjustment via Persistent Tracking in Z-space), shifting the adaptation target of online time series forecasting from model parameter updates to feature space correction. By using a lightweight adapter to fuse current features with historical gradients, it addresses the delayed feedback issue in multi-step forecasting and consistently outperforms existing online learning methods across 13 datasets.
 
 **[Panda: A Pretrained Forecast Model for Chaotic Dynamics](panda_a_pretrained_forecast_model_for_chaotic_dynamics.md)**
 
@@ -383,22 +467,6 @@ item_total: 121
 
 :   By utilizing a large collection of Controlled Differential Equations (CDEs) / Rough Differential Equations (RDEs) with **random parameters** as a continuous-time reservoir and training only a final linear readout layer, a fast, scalable time-series classifier is obtained. It strictly converges to the "signature kernel" in the infinite-width limit, preserving the inductive bias of path signature methods while eliminating the overhead of explicit signature calculation and kernel matrix inversion.
 
-**[Rating Quality of Diverse Time Series Data by Meta-learning from LLM Judgment](rating_quality_of_diverse_time_series_data_by_meta-learning_from_llm_judgment.md)**
-
-:   Ours proposes the TSRating framework, which utilizes LLMs to perform pairwise quality comparisons of time series (TS) data blocks across four dimensions: trend, frequency, amplitude, and pattern. These comparisons are converted into scalar quality scores using the Bradley-Terry model. A TSRater model (comprising a MOMENT encoder and an MLP) is then trained via MAML meta-learning across 22 subsets in 9 domains, achieving efficient and unified cross-domain TS data quality assessment.
-
-**[Reasoning on Time-Series for Financial Technical Analysis](reasoning_on_time-series_for_financial_technical_analysis.md)**
-
-:   This paper proposes the Verbal Technical Analysis (VTA) framework, which combines the linguistic reasoning capabilities of LLMs with the pattern-capturing abilities of time-series models. By optimizing the reasoning chain through Time-GRPO reinforcement learning and conditioning time-series forecasting on reasoning attributes, the framework achieves financial time-series prediction that is both accurate and interpretable.
-
-**[Relational Feature Caching for Accelerating Diffusion Transformers](relational_feature_caching_for_accelerating_diffusion_transformers.md)**
-
-:   The Relational Feature Caching (RFC) framework is proposed to enhance the precision of cached feature prediction by leveraging the strong correlation between input and output features of DiT modules. It includes Relational Feature Estimation (RFE) to estimate output change magnitudes from input changes and Relational Cache Scheduling (RCS) to trigger full computation using input errors as a proxy. RFC significantly outperforms existing temporal extrapolation-based caching methods in image and video generation tasks.
-
-**[Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data](relational_transformer_toward_zero-shot_foundation_models_for_relational_data.md)**
-
-:   The paper proposes the Relational Transformer (RT) architecture. Through task table prompting, cell tokenization, and Relational Attention mechanisms, the model can be pre-trained on multiple relational databases and transferred zero-shot to unseen datasets and tasks. A 22M parameter model achieves a zero-shot AUROC of 93% compared to fully supervised methods, significantly outperforming a 27B LLM (84%).
-
 **[Reliable Probabilistic Forecasting of Irregular Time Series via Marginal Consistent Flows](reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat.md)**
 
 :   This paper proposes MOSES (Mixtures of Separable Flows), which uses a mixture of normalizing flows—combining a "multivariate Gaussian source distribution + variable-wise separable spline transformations"—to perform probabilistic forecasting for irregular time series. This approach ensures "marginal consistency," where predictions for subset queries are perfectly self-consistent with the margins integrated from the joint distribution. It significantly outperforms the previous SOTA ProFITi in marginal prediction while maintaining near-SOTA joint prediction performance.
@@ -406,18 +474,6 @@ item_total: 121
 **[Repurposing Foundation Model for Generalizable Medical Time Series Classification](repurposing_foundation_model_for_generalizable_medical_time_series_classificatio.md)**
 
 :   FORMED freezes a forecasting foundation model (TimesFM) pre-trained on general time series to serve as a feature extractor, appending a novel classification head composed of "Channel Embedding + Label Query + Shared Decoding Attention." By jointly training on multiple MedTS datasets, medical domain knowledge is consolidated into the shared layers. This enables adaptation to new medical time series datasets with arbitrary channel counts, sequence lengths, and class numbers using only 0.1% of the parameters, achieving a maximum absolute F1 improvement of 35% on ADFTD.
-
-**[ResCP: Reservoir Conformal Prediction for Time Series Forecasting](rescp_reservoir_conformal_prediction_for_time_series_forecasting.md)**
-
-:   This paper introduces Reservoir Computing (Echo State Network) into Conformal Prediction for the first time. By encoding temporal dynamics of residual sequences using a randomly initialized ESN and utilizing state similarity to adaptively reweight historical residuals, it constructs local prediction intervals. Without any training, it achieves SOTA Winkler scores on four real-world datasets and is 20-80× faster than HopCPT.
-
-**[Routing Channel-Patch Dependencies in Time Series Forecasting with Graph Spectral Decomposition](routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra.md)**
-
-:   Ours proposes xCPD, a plug-and-play plugin that refines modeling units from "channels" to "channel-patches" in multivariate time series. By utilizing shared graph Fourier bases for spectral embedding, it groups units by frequency energy response into low, medium, and high bands. Dynamic MoE routing adaptively selects frequency-specific filtering experts, enabling seamless integration into any existing CI/CD models to consistently improve long-term and short-term forecasting performance and support zero-shot transfer.
-
-**[SciTS: Scientific Time Series Understanding and Generation with LLMs](scits_scientific_time_series_understanding_and_generation_with_llms.md)**
-
-:   The authors propose the SciTS benchmark, covering 43 tasks and 54K+ instances across 12 scientific fields (with lengths from $10^0$ to $10^7$ and frequencies up to 10MHz). Systematic evaluation of 17 models reveals that general LLMs generalize better than specialized time series models, though text/image encodings have limitations. Accordingly, the TimeOmni framework is designed using Multi-Patch Experts, a routing mechanism, and Patch Reprogramming to explicitly model temporal dynamics and train jointly with LLMs.
 
 **[Semantic-Enhanced Time-Series Forecasting via Large Language Models](semantic-enhanced_time-series_forecasting_via_large_language_models.md)**
 
@@ -455,14 +511,6 @@ item_total: 121
 
 :   SuperMAN models "multi-type, irregularly sampled, and asynchronous" sparse temporal data as "a set of implicit graphs." By utilizing an extended Graph Additive Network (ExtGNAN) combined with a subset grouping mechanism, it directly learns from these structures. This approach provides interpretable contribution scores at three granularities (node, graph, and subset) while allowing users to trade fine-grained interpretability for stronger expressivity via "grouping" when domain priors are available. It achieves SOTA results on Crohn’s disease onset prediction, ICU length of stay, and fake news detection.
 
-**[SwiftTS: A Swift Selection Framework for Time Series Pre-trained Models via Multi-task Meta-Learning](swiftts_a_swift_selection_framework_for_time_series_pre-trained_models_via_multi.md)**
-
-:   SwiftTS is introduced as the first model selection framework for time series pre-trained models. It employs a dual-encoder architecture to independently embed dataset patch-level temporal features and model meta-information (architecture, topology, and functionality). Compatibility scores are computed via patch-level cross-attention, combined with a horizon-adaptive Mixture-of-Experts (MoE) and cross-domain/cross-horizon meta-learning. Across 14 datasets and 8 models, it significantly outperforms all baselines with a mean weighted Kendall $\tau_\omega = 0.442$.
-
-**[T1: One-to-One Channel-Head Binding for Multivariate Time-Series Imputation](t1_one-to-one_channel-head_binding_for_multivariate_time-series_imputation.md)**
-
-:   T1 is proposed as a CNN-Transformer hybrid architecture. Its core innovation is Channel-Head Binding (CHead Attention): a shared Depthwise Conv extracts $C$ types of temporal features (trend, periodicity, abrupt changes, etc.) for each variable, followed by a one-to-one binding of each CNN channel with an attention head. This ensures that cross-variable information transfer occurs independently at the feature level. When missing data prevents a channel from extracting valid patterns, the corresponding attention head is automatically down-weighted, achieving adaptive missing value processing without explicit design. On 11 benchmark datasets, the MSE is reduced by an average of 46%, with even greater advantages under 70% extreme missingness.
-
 **[Tackling Time-Series Forecasting Generalization via Mitigating Concept Drift](tackling_time-series_forecasting_generalization_via_mitigating_concept_drift.md)**
 
 :   This paper categorizes distribution shifts in time-series forecasting into "temporal shift" and "concept drift." It proposes a Soft Attention Mask (SAM) to extract stable invariant patterns from exogenous features in both the look-back and prediction windows to mitigate concept drift. Using a model-agnostic framework, ShifTS, which "treats temporal shift first, then concept drift," it consistently improves forecasting accuracy across multiple datasets and models.
@@ -479,10 +527,6 @@ item_total: 121
 
 :   TEN-DM transforms spatio-temporal point processes (STPP) simultaneously into multi-semantic event graphs and multi-scale temporal sequence images. It utilizes graph representations, zigzag topological features, and temporal query attention to jointly condition the diffusion denoising process, enabling more accurate prediction of the time intervals and spatial locations of future events.
 
-**[Tensor learning with orthogonal, Lorentz, and symplectic symmetries](tensor_learning_with_orthogonal_lorentz_and_symplectic_symmetries.md)**
-
-:   This paper provides a complete parametrization of equivariant polynomial functions under the diagonal action of the orthogonal group $O(d)$, indefinite orthogonal groups (including the Lorentz group), and the symplectic group $Sp(d)$ on tensors. These characterizations are applied to design learnable sparse vector recovery algorithms that outperform existing sum-of-squares spectral methods across various data-generating assumptions.
-
 **[The Forecast After the Forecast: A Post-Processing Shift in Time Series](the_forecast_after_the_forecast_a_post-processing_shift_in_time_series.md)**
 
 :   This paper proposes $\delta$-Adapter: a lightweight post-processing module constrained by $\delta$, added before and after a frozen time series forecasting backbone. By utilizing input fine-tuning, output residual correction, sparse feature selection, and uncertainty calibration, it consistently improves prediction accuracy and interval coverage quality without modifying the model architecture or retraining the backbone.
@@ -490,10 +534,6 @@ item_total: 121
 **[Time-Gated Multi-Scale Flow Matching for Time-Series Imputation](time-gated_multi-scale_flow_matching_for_time-series_imputation.md)**
 
 :   This paper models multivariate time-series imputation as a "noise $\to$ data" data-conditional ODE. It utilizes flow matching to learn the velocity field, prevents information leakage via visibility-masked attention, schedules "coarse-to-fine" frequency content through time-gated multi-scale velocity heads, and anchors observed points to a linear bridge using the Heun integrator with data consistency projection. This approach achieves competitive or superior imputation accuracy across ten benchmarks with deterministic, low-compute inference.
-
-**[TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models](timeomni-1_incentivizing_complex_reasoning_with_time_series_in_large_language_mo.md)**
-
-:   TimeOmni-1 proposes the first unified time series reasoning model. Through TSR-Suite (the first reasoning-oriented time series dataset suite) and a two-stage training process (SFT for injecting time series priors + RL for refining reasoning), it significantly outperforms GPT-4.1 across multiple time series reasoning tasks.
 
 **[TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness](timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect.md)**
 
@@ -503,21 +543,9 @@ item_total: 121
 
 :   This paper proposes a "scalable benchmark creation" methodology: first, a domain-agnostic TimeSeriesExam multiple-choice benchmark is constructed using manual templates and synthetic time series. Then, the TimeSeriesExamAgent multi-agent framework extends this paradigm to any real-world dataset. By having a generator LLM write "item templates" (Python functions) and passing them through three-stage verification, the framework automatically generates domain-specific reasoning questions with diversity comparable to manual benchmarks. Experiments reveal that even the strongest VLMs achieve an average accuracy of only 51.5% on these tasks.
 
-**[TimeSliver: Symbolic-Linear Decomposition for Explainable Time Series Classification](timesliver_symbolic-linear_decomposition_for_explainable_time_series_classificat.md)**
-
-:   The authors propose TimeSliver, an interpretability-driven deep learning framework that jointly utilizes raw time series data and symbolic abstractions (binning) to construct representations aligned with the original temporal structure. Each element linearly encodes the contribution of the corresponding time interval to the final prediction, enabling the derivation of positive/negative attribution scores for each time point. The method exceeds other approaches by 11% in temporal attribution accuracy across 7 datasets while matching SOTA prediction performance on 26 UEA benchmarks.
-
-**[Towards Generalizable PDE Dynamics Forecasting via Physics-Guided Invariant Learning](towards_generalizable_pde_dynamics_forecasting_via_physics-guided_invariant_lear.md)**
-
-:   The iMOOE framework is proposed, which explicitly defines the two-level physical invariance principle of "operator invariance + compositional invariance" in PDE systems. By designing an aligned Mixture of Operator Experts (MOOE) network and a frequency-enhanced risk equality objective, the method achieves SOTA zero-shot PDE dynamics forecasting under various OOD scenarios without requiring any test-time adaptation.
-
 **[Towards Multimodal Time Series Anomaly Detection with Semantic Alignment and Condensed Interaction](towards_multimodal_time_series_anomaly_detection_with_semantic_alignment_and_con.md)**
 
 :   MindTS advances time series anomaly detection from unimodal numerical data to "Time Series + Text" multimodality. It aligns endogenous text (statistical descriptions generated from the sequence itself) and exogenous text (external background knowledge) with time series representations via cross-view fusion. A content condenser based on the Information Bottleneck (IB) filters redundant text and utilizes the condensed information to reconstruct masked time series. The method outperforms 17 unimodal and multimodal baselines across 6 real-world datasets.
-
-**[Towards Robust Real-World Multivariate Time Series Forecasting: A Unified Framework](towards_robust_real-world_multivariate_time_series_forecasting_a_unified_framewo.md)**
-
-:   ChannelTokenFormer (CTF) is proposed as a unified Transformer framework to simultaneously address three major challenges in real-world multivariate time series forecasting: (1) complex cross-channel dependencies—addressed via inter-channel cross-attention with channel tokens; (2) asynchronous sampling—addressed via frequency-domain dynamic patching to maintain original resolution; and (3) block-wise missingness during testing—addressed by patch masking during training and direct removal of missing patches during inference. The framework achieves State-of-The-Art (SOTA) performance across six datasets, including ETT, SolarWind, Weather, EPA, and CHS.
 
 **[TrajFlow: Nationwide Pseudo GPS Trajectory Generation with Flow Matching Models](trajflow_nation-wide_pseudo_gps_trajectory_generation_with_flow_matching_models.md)**
 
@@ -527,41 +555,21 @@ item_total: 121
 
 :   TRIDENT utilizes a unified architecture (GCN spatial embedding + Date2Vec temporal embedding + Bi-directional Cross-Attention Encoder + non-linear tanh projection pooling) to simultaneously model continuous GPS trajectories and discrete badminton hit-point trajectories. It introduces a "Distance-Preserving Multi-kernel Triplet Loss" to align distances in the embedding space with the original trajectory space, consistently outperforming strong baselines in retrieval accuracy, training efficiency, and cross-domain generalization.
 
-**[TSPulse: Tiny Pre-Trained Models with Disentangled Representations for Rapid Time Series](tspulse_tiny_pre-trained_models_with_disentangled_representations_for_rapid_time.md)**
-
-:   Ours proposes TSPulse, an ultra-lightweight time series pre-trained model with only 1M parameters. Through dual-space masked reconstruction and dual-embedding disentanglement strategies, it outperforms models 10-100 times larger in four major tasks: classification (+5-16%), anomaly detection (+20%), imputation (+50%), and similarity retrieval (+25%).
-
-**[Tuning the burn-in phase in training recurrent neural networks improves their performance](tuning_the_burn-in_phase_in_training_recurrent_neural_networks_improves_their_pe.md)**
-
-:   This work provides a theoretical proof of the critical impact of burn-in phase length $m$ on Truncated Backpropagation Through Time (TBPTT) performance in RNN training. It establishes upper bound estimates for training regret and validates through system identification and time series prediction experiments that proper tuning of the burn-in phase can reduce prediction error by over 60%.
-
 **[Understanding the Implicit Biases of Design Choices for Time Series Foundation Models](understanding_the_implicit_biases_of_design_choices_for_time_series_foundation_m.md)**
 
 :   This paper does not propose a new model or chase SOTA. Instead, it systematically maps three common design knobs of Time Series Foundation Models (TSFM)—patch size, embedding method (discrete quantization vs. continuous), and training loss (CE vs. L1/L2)—to three types of "implicit biases" (temporal, geometric, and regression-to-the-mean). Through theory and controlled experiments, it illustrates how each knob shapes the model's preference for frequency/periodicity, geometric structure, and predictive form under uncertainty, showing how these biases intertwine in scenarios like outlier handling.
-
-**[Understanding Transformers in Time Series Forecasting: A Case Study on MOIRAI](understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai.md)**
-
-:   This paper theoretically answers "why Transformers (especially MOIRAI) are so powerful in time series forecasting" by proving that a Transformer can fit an autoregressive (AR) model on input sequences via gradient descent through in-context learning. It further demonstrates how MOIRAI's any-variate encoding and attention mechanism automatically parallelize AR regressions of arbitrary numbers of covariates into a single set of weights, providing a pre-training generalization bound of $O(1/\sqrt{nT})$ under Dobrushin conditions.
 
 **[Understanding Transformers for Time Series: Rank Structure, Flow-of-ranks, and Compressibility](understanding_transformers_for_time_series_rank_structure_flow-of-ranks_and_comp.md)**
 
 :   This paper analyzes Time Series Transformers from the perspective of "numerical rank." It proves that patch embeddings of time series naturally fall into extremely low-rank subspaces, allowing $Q/K/V$ attention matrices to be approximated by low-rank counterparts. It proposes the "flow-of-ranks" to explain why rank grows with depth and why shallow layers are most compressible. Based on these insights, the time series foundation model Chronos is compressed to achieve a 65% reduction in inference time and 81% in VRAM with no loss in accuracy.
 
-**[Uni-NTFM: A Unified Foundation Model for EEG Signal Representation Learning](uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning.md)**
+**[Understanding Transformers in Time Series Forecasting: A Case Study on MOIRAI](understanding_transformers_for_time_series_forecasting_a_case_study_on_moirai.md)**
 
-:   Starting from neuroscience first principles, Uni-NTFM designs Heterogeneous Feature Projection (HFPM) to decouple time-frequency encoding, Hierarchical Topological Embedding (TE) to unify heterogeneous electrode configurations, and MoE Transformer to achieve functional modularity and sparse coding. Pretrained on 28,000 hours of EEG data with 1.9B parameters, it achieves SOTA in linear probing and fine-tuning across 9 downstream tasks.
+:   This paper theoretically answers "why Transformers (especially MOIRAI) are so powerful in time series forecasting" by proving that a Transformer can fit an autoregressive (AR) model on input sequences via gradient descent through in-context learning. It further demonstrates how MOIRAI's any-variate encoding and attention mechanism automatically parallelize AR regressions of arbitrary numbers of covariates into a single set of weights, providing a pre-training generalization bound of $O(1/\sqrt{nT})$ under Dobrushin conditions.
 
 **[UniCA: Unified Covariate Adaptation for Time Series Foundation Model](unica_unified_covariate_adaptation_for_time_series_foundation_model.md)**
 
 :   UniCA maps heterogeneous covariates such as categories, images, and text into a unified "implicit time series" representation. It then integrates these via pre-fusion and post-fusion attention modules into a frozen time series foundation model, improving covariate-aware forecasting performance without compromising pre-trained generalization capabilities.
-
-**[Unlocking the Value of Text: Event-Driven Reasoning and Multi-Level Alignment for Time Series Forecasting](unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for.md)**
-
-:   VoT is proposed, a multi-modal time series forecasting method that fully exploits text value through event-driven reasoning (utilizing LLMs for structured reasoning on exogenous text to obtain numerical predictions) and multi-level alignment (representation-level endogenous text alignment + prediction-level adaptive frequency fusion). It comprehensively outperforms existing methods across 10 real-world domains.
-
-**[Weight-Space Linear Recurrent Neural Networks](weight-space_linear_recurrent_neural_networks.md)**
-
-:   Ours proposes WARP (Weight-space Adaptive Recurrent Prediction), which explicitly parameterizes the hidden state of a linear RNN as the weights and biases of an auxiliary MLP. It utilizes input differences to drive linear recurrence for weight updates, combined with non-linear decoding to achieve efficient sequence modeling, reaching SOTA on tasks including classification, prediction, and dynamical system reconstruction.
 
 **[When Foundation Models Are One-Liners: Limitations and Future Directions for Time Series Anomaly Detection](when_foundation_models_are_one-liners_limitations_and_future_directions_for_time.md)**
 

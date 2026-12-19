@@ -41,7 +41,7 @@ item_total: 11
 
 **🔬 ICLR2027** · **11** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/image_restoration/index.md) · [🧠 NeurIPS2026 (34)](../../NeurIPS2026/image_restoration/index.md) · [🎞️ ECCV2026 (78)](../../ECCV2026/image_restoration/index.md) · [📷 CVPR2026 (140)](../../CVPR2026/image_restoration/index.md) · [🔬 ICLR2026 (62)](../../ICLR2026/image_restoration/index.md) · [🧪 ICML2026 (21)](../../ICML2026/image_restoration/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/image_restoration/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/image_restoration/index.md) · [📷 CVPR2026 (140)](../../CVPR2026/image_restoration/index.md) · [🔬 ICLR2026 (65)](../../ICLR2026/image_restoration/index.md) · [🧪 ICML2026 (22)](../../ICML2026/image_restoration/index.md) · [🤖 AAAI2026 (13)](../../AAAI2026/image_restoration/index.md)
 
 🔥 **Top topics:** Super-Resolution ×2
 

@@ -11,18 +11,18 @@ tags:
   - "Robotics"
   - "Model Compression"
 item_list:
+  - u: "learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/"
+    t: "Learning Subgroups with Maximum Treatment Effects without Causal Heuristics"
+  - u: "i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/"
+    t: "I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables"
+  - u: "ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/"
+    t: "KTCF: Actionable Recourse in Knowledge Tracing via Counterfactual Explanations for Education"
   - u: "causal_inference_under_threshold_manipulation_bayesian_mixtu/"
     t: "Causal Inference Under Threshold Manipulation: Bayesian Mixture Modeling and Heterogeneous Treatment Effects"
   - u: "causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/"
     t: "CaDyT: Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis"
   - u: "from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent/"
     t: "From Theory of Mind to Theory of Environment: Counterfactual Simulation of Latent Environmental Dynamics"
-  - u: "i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal/"
-    t: "I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables"
-  - u: "ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo/"
-    t: "KTCF: Actionable Recourse in Knowledge Tracing via Counterfactual Explanations for Education"
-  - u: "learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics/"
-    t: "Learning Subgroups with Maximum Treatment Effects without Causal Heuristics"
   - u: "sparse_additive_model_pruning_for_order-based_causal_structure_learning/"
     t: "Sparse Additive Model Pruning for Order-Based Causal Structure Learning"
 item_total: 7
@@ -35,6 +35,18 @@ item_total: 7
 
 📌 **Same area in other venues:** [📷 CVPR2026 (4)](../../CVPR2026/causal_inference/index.md) · [🔬 ICLR2026 (64)](../../ICLR2026/causal_inference/index.md) · [💬 ACL2026 (7)](../../ACL2026/causal_inference/index.md) · [🧪 ICML2026 (19)](../../ICML2026/causal_inference/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/causal_inference/index.md) · [📹 ICCV2025 (2)](../../ICCV2025/causal_inference/index.md)
 
+**[Learning Subgroups with Maximum Treatment Effects without Causal Heuristics](learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics.md)**
+
+:   Under the SCM framework, the paper proves that the subgroup with maximum treatment effect must exhibit homogeneous pointwise effects (Theorem 1); under the partition model assumption, it proves that optimal subgroup discovery reduces to standard supervised learning (Theorem 2), achievable via CART with the Gini index. On 77 ACIC-2016 semi-synthetic datasets, the proposed method achieves a mean treatment effect of 10.54 (vs. 7.84 for the runner-up), ranking first on 51.9% of datasets.
+
+**[I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables](i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal.md)**
+
+:   This paper proposes I-CAM-UV, a method that enumerates consistent DAGs satisfying structural constraints derived from multiple CAM-UV outputs over non-identical variable sets, recovering causal relations lost due to unobserved variables, and introduces an optimal-first search algorithm exploiting cost monotonicity for efficient combinatorial search.
+
+**[KTCF: Actionable Recourse in Knowledge Tracing via Counterfactual Explanations for Education](ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo.md)**
+
+:   This paper proposes KTCF, a counterfactual explanation generation method for Knowledge Tracing (KT) that leverages inter-concept relationships to produce sparse and actionable counterfactuals, subsequently post-processed into sequentially ordered instructional recommendations. KTCF comprehensively outperforms baseline methods across validity, sparsity, and actionability metrics.
+
 **[Causal Inference Under Threshold Manipulation: Bayesian Mixture Modeling and Heterogeneous Treatment Effects](causal_inference_under_threshold_manipulation_bayesian_mixtu.md)**
 
 :   This paper proposes the BMTM/HBMTM Bayesian mixture model framework. In scenarios where consumers strategically manipulate spending to reach reward thresholds, the framework decomposes the observed distribution into bunching and non-bunching sub-distributions to accurately estimate threshold causal effects and heterogeneous treatment effects across subgroups.
@@ -46,18 +58,6 @@ item_total: 7
 **[From Theory of Mind to Theory of Environment: Counterfactual Simulation of Latent Environmental Dynamics](from_theory_of_mind_to_theory_of_environment_counterfactual_simulation_of_latent.md)**
 
 :   This paper proposes the concept of "Theory of Environment" (ToE), arguing that humans may infer latent environmental dynamics through computational mechanisms shared with Theory of Mind (ToM), thereby expanding the dimensionality of motor exploration and facilitating behavioral innovation.
-
-**[I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables](i-cam-uv_integrating_causal_graphs_over_non-identical_variable_sets_using_causal.md)**
-
-:   This paper proposes I-CAM-UV, a method that enumerates consistent DAGs satisfying structural constraints derived from multiple CAM-UV outputs over non-identical variable sets, recovering causal relations lost due to unobserved variables, and introduces an optimal-first search algorithm exploiting cost monotonicity for efficient combinatorial search.
-
-**[KTCF: Actionable Recourse in Knowledge Tracing via Counterfactual Explanations for Education](ktcf_actionable_recourse_in_knowledge_tracing_via_counterfactual_explanations_fo.md)**
-
-:   This paper proposes KTCF, a counterfactual explanation generation method for Knowledge Tracing (KT) that leverages inter-concept relationships to produce sparse and actionable counterfactuals, subsequently post-processed into sequentially ordered instructional recommendations. KTCF comprehensively outperforms baseline methods across validity, sparsity, and actionability metrics.
-
-**[Learning Subgroups with Maximum Treatment Effects without Causal Heuristics](learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics.md)**
-
-:   Under the SCM framework, the paper proves that the subgroup with maximum treatment effect must exhibit homogeneous pointwise effects (Theorem 1); under the partition model assumption, it proves that optimal subgroup discovery reduces to standard supervised learning (Theorem 2), achievable via CART with the Gini index. On 77 ACIC-2016 semi-synthetic datasets, the proposed method achieves a mean treatment effect of 10.54 (vs. 7.84 for the runner-up), ranking first on 51.9% of datasets.
 
 **[Sparse Additive Model Pruning for Order-Based Causal Structure Learning](sparse_additive_model_pruning_for_order-based_causal_structure_learning.md)**
 

@@ -14,18 +14,18 @@ tags:
 item_list:
   - u: "diffvsgg_diffusion-driven_online_video_scene_graph_generation/"
     t: "DiffVsgg: Diffusion-Driven Online Video Scene Graph Generation"
-  - u: "multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/"
-    t: "Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation"
+  - u: "unsupervised_foundation_model-agnostic_slide-level_representation_learning/"
+    t: "Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning"
   - u: "semantic_and_expressive_variations_in_image_captions_across_languages/"
     t: "Semantic and Expressive Variation in Image Captions Across Languages"
+  - u: "multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_/"
+    t: "Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation"
   - u: "shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica/"
     t: "SHREC: A Spectral Embedding-Based Approach for Ab-Initio Reconstruction of Helical Molecules"
   - u: "synthetic_visual_genome/"
     t: "Synthetic Visual Genome"
   - u: "towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/"
     t: "Towards Spatio-Temporal World Scene Graph Generation from Monocular Videos"
-  - u: "unsupervised_foundation_model-agnostic_slide-level_representation_learning/"
-    t: "Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning"
 item_total: 7
 ---
 
@@ -40,13 +40,17 @@ item_total: 7
 
 :   DiffVsgg is proposed to model Video Scene Graph Generation (VSGG) as an iterative denoising problem along the temporal axis. It unifies object classification, box regression, and relation prediction using a shared feature embedding. Through latent diffusion models for spatial reasoning and using prior-frame predictions as conditioning for temporal reasoning, it achieves the first online VSGG and accomplishes comprehensive SOTA performance across all three evaluation protocols on Action Genome, surpassing DSG-DETR by 3.3 points in R@10.
 
-**[Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation](multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_.md)**
+**[Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning](unsupervised_foundation_model-agnostic_slide-level_representation_learning.md)**
 
-:   This paper proposes the ERBA adapter, which models enzyme kinetic prediction as a staged conditioning process of "substrate recognition $\rightarrow$ conformational adaptation". It injects substrate semantics via MRCA, fuses active-site 3D geometry via G-MoE, and preserves PLM priors via ESDA, consistently outperforming existing methods on three kinetic endpoints: kcat, Km, and Ki.
+:   This work proposes Cobra, an unsupervised foundation model-agnostic (FM-agnostic) whole slide image (WSI)-level representation learning framework. It leverages embeddings from multiple pre-trained patch-level foundation models as feature-space augmentations, training a slide-level encoder using a Mamba-2 encoder and contrastive learning. Pre-trained on only 3,048 WSIs, Cobra outperforms existing slide encoders by at least +4.4% in average AUC across 15 downstream tasks.
 
 **[Semantic and Expressive Variation in Image Captions Across Languages](semantic_and_expressive_variations_in_image_captions_across_languages.md)**
 
 :   This work systematically demonstrates significant distributional differences in semantic content (objects, relations, attributes) and expressive style (concreteness, tone, authenticity) in image captions across different languages. Multilingual caption sets provide richer visual information compared to monolingual ones (+46% objects, +66.1% relations, +66.8% attributes), providing empirical support for training vision models on multilingual data.
+
+**[Multimodal Protein Language Models for Enzyme Kinetic Parameters: From Substrate Recognition to Conformational Adaptation](multimodal_protein_language_models_for_enzyme_kinetic_parameters_from_substrate_.md)**
+
+:   This paper proposes the ERBA adapter, which models enzyme kinetic prediction as a staged conditioning process of "substrate recognition $\rightarrow$ conformational adaptation". It injects substrate semantics via MRCA, fuses active-site 3D geometry via G-MoE, and preserves PLM priors via ESDA, consistently outperforming existing methods on three kinetic endpoints: kcat, Km, and Ki.
 
 **[SHREC: A Spectral Embedding-Based Approach for Ab-Initio Reconstruction of Helical Molecules](shrec_a_spectral_embedding-based_approach_for_ab-initio_reconstruction_of_helica.md)**
 
@@ -59,7 +63,3 @@ item_total: 7
 **[Towards Spatio-Temporal World Scene Graph Generation from Monocular Videos](towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos.md)**
 
 :   This paper proposes the World Scene Graph Generation (WSGG) task and the ActionGenome4D dataset, upgrading video scene graphs from frame-centric 2D representations to world-centric 4D representations. It requires models to perform 3D localization and relation prediction in the world coordinate system for all objects, including invisible ones that are occluded or out of view. Three complementary methods (PWG/MWAE/4DST) are proposed to explore different inductive biases for invisible object reasoning.
-
-**[Unsupervised Foundation Model-Agnostic Slide-Level Representation Learning](unsupervised_foundation_model-agnostic_slide-level_representation_learning.md)**
-
-:   This work proposes Cobra, an unsupervised foundation model-agnostic (FM-agnostic) whole slide image (WSI)-level representation learning framework. It leverages embeddings from multiple pre-trained patch-level foundation models as feature-space augmentations, training a slide-level encoder using a Mamba-2 encoder and contrastive learning. Pre-trained on only 3,048 WSIs, Cobra outperforms existing slide encoders by at least +4.4% in average AUC across 15 downstream tasks.

@@ -24,7 +24,7 @@ item_total: 3
 
 **🔬 ICLR2027** · **3** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (4)](../../AAAI2027/others/index.md) · [🧠 NeurIPS2026 (80)](../../NeurIPS2026/others/index.md) · [💬 EMNLP2026 (5)](../../EMNLP2026/others/index.md) · [🎞️ ECCV2026 (64)](../../ECCV2026/others/index.md) · [📷 CVPR2026 (125)](../../CVPR2026/others/index.md) · [🔬 ICLR2026 (121)](../../ICLR2026/others/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (4)](../../AAAI2027/others/index.md) · [🧠 NeurIPS2026 (7)](../../NeurIPS2026/others/index.md) · [📷 CVPR2026 (125)](../../CVPR2026/others/index.md) · [🔬 ICLR2026 (122)](../../ICLR2026/others/index.md) · [💬 ACL2026 (3)](../../ACL2026/others/index.md) · [🧪 ICML2026 (71)](../../ICML2026/others/index.md)
 
 **[Not Every Correction Helps: Gain-Guided Continual Test-Time Adaptation](not_every_correction_helps_gain-guided_continual_test-time_adaptation.md)**
 

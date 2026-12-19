@@ -2,7 +2,7 @@
 title: >-
   ACL2026 Computational Biology Papers · 5 Notes
 description: >-
-  5 ACL2026 papers in the Computational Biology area, covering Reasoning, Multimodal/VLM, LLM, Medical Imaging, Agents, Biomolecules and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  5 ACL2026 papers in the Computational Biology area, covering Reasoning, Multimodal/VLM, Agents, Biomolecules, LLM, Medical Imaging and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ACL2026"
   - "Computational Biology"
@@ -10,21 +10,21 @@ tags:
   - "paper summaries"
   - "Reasoning"
   - "Multimodal/VLM"
-  - "LLM"
-  - "Medical Imaging"
   - "Agents"
   - "Biomolecules"
+  - "LLM"
+  - "Medical Imaging"
 item_list:
+  - u: "toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/"
+    t: "ToxReason: A Benchmark for Mechanistic Chemical Toxicity Reasoning via Adverse Outcome Pathway"
   - u: "aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti/"
     t: "AROMA: Augmented Reasoning Over a Multimodal Architecture for Virtual Cell Genetic Perturbation Modeling"
+  - u: "protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/"
+    t: "ProtoCycle: Reflective Tool-Augmented Planning for Text-Guided Protein Design"
   - u: "biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti/"
     t: "BioTool: A Comprehensive Tool-Calling Dataset for Enhancing Biomedical Capabilities of Large Language Models"
   - u: "chemamp_amplified_chemistry_tools_via_composable_agents/"
     t: "ChemAmp: Amplified Chemistry Tools via Composable Agents"
-  - u: "protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design/"
-    t: "ProtoCycle: Reflective Tool-Augmented Planning for Text-Guided Protein Design"
-  - u: "toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/"
-    t: "ToxReason: A Benchmark for Mechanistic Chemical Toxicity Reasoning via Adverse Outcome Pathway"
 item_total: 5
 ---
 
@@ -37,9 +37,17 @@ item_total: 5
 
 🔥 **Top topics:** Reasoning ×2
 
+**[ToxReason: A Benchmark for Mechanistic Chemical Toxicity Reasoning via Adverse Outcome Pathway](toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou.md)**
+
+:   This paper introduces ToxReason, a benchmark for mechanistic chemical toxicity reasoning based on the Adverse Outcome Pathway (AOP) framework. It integrates drug-target experimental data with toxicity labels, requiring models to reason from Molecular Initiating Events (MIE) to organ-level Adverse Outcomes (AO). A 4B model trained with GRPO reinforcement learning outperforms large models like GPT-5 in both toxicity prediction (F1 71.4%) and reasoning quality.
+
 **[AROMA: Augmented Reasoning Over a Multimodal Architecture for Virtual Cell Genetic Perturbation Modeling](aroma_augmented_reasoning_over_a_multimodal_architecture_for_virtual_cell_geneti.md)**
 
 :   The AROMA framework is proposed, which integrates text evidence, knowledge graph topology, and protein sequence features in a multimodal architecture. Combined with a two-stage training strategy (SFT + GRPO), it achieves interpretable and precise genetic perturbation effect prediction.
+
+**[ProtoCycle: Reflective Tool-Augmented Planning for Text-Guided Protein Design](protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design.md)**
+
+:   ProtoCycle proposes a **reflective agent framework** that uses an LLM as a planner combined with a lightweight tool environment for text-guided protein sequence design. It replaces one-shot text-to-sequence generation with a multi-round "plan-tool-evaluate-reflect" cycle. On Mol-Instructions, it improves ProTrek to 14.681 and Retrieval to 0.936, achieving language alignment that nears or exceeds specialized protein design models using only ~2,000 SFT trajectories and online RL.
 
 **[BioTool: A Comprehensive Tool-Calling Dataset for Enhancing Biomedical Capabilities of Large Language Models](biotool_a_comprehensive_tool-calling_dataset_for_enhancing_biomedical_capabiliti.md)**
 
@@ -48,11 +56,3 @@ item_total: 5
 **[ChemAmp: Amplified Chemistry Tools via Composable Agents](chemamp_amplified_chemistry_tools_via_composable_agents.md)**
 
 :   This paper proposes the "Tool Amplification" paradigm (distinct from traditional tool orchestration). Through the ChemAmp framework, chemistry-specific tools (UniMol2, Chemformer, etc.) are treated as composable building blocks to dynamically construct task-specific super-agents. It outperforms specialized models and general LLMs on four core chemistry tasks, including molecular design and reaction prediction, while reducing inference token costs by 94%.
-
-**[ProtoCycle: Reflective Tool-Augmented Planning for Text-Guided Protein Design](protocycle_reflective_tool-augmented_planning_for_text-guided_protein_design.md)**
-
-:   ProtoCycle proposes a **reflective agent framework** that uses an LLM as a planner combined with a lightweight tool environment for text-guided protein sequence design. It replaces one-shot text-to-sequence generation with a multi-round "plan-tool-evaluate-reflect" cycle. On Mol-Instructions, it improves ProTrek to 14.681 and Retrieval to 0.936, achieving language alignment that nears or exceeds specialized protein design models using only ~2,000 SFT trajectories and online RL.
-
-**[ToxReason: A Benchmark for Mechanistic Chemical Toxicity Reasoning via Adverse Outcome Pathway](toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou.md)**
-
-:   This paper introduces ToxReason, a benchmark for mechanistic chemical toxicity reasoning based on the Adverse Outcome Pathway (AOP) framework. It integrates drug-target experimental data with toxicity labels, requiring models to reason from Molecular Initiating Events (MIE) to organ-level Adverse Outcomes (AO). A 4B model trained with GRPO reinforcement learning outperforms large models like GPT-5 in both toxicity prediction (F1 71.4%) and reasoning quality.

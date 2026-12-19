@@ -11,10 +11,10 @@ tags:
   - "Layout & Composition"
   - "Reasoning"
 item_list:
-  - u: "a_visual_leap_in_clip_compositionality_reasoning_through_gen/"
-    t: "A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets"
   - u: "social_debiasing_for_fair_multi-modal_llms/"
     t: "Social Debiasing for Fair Multi-modal LLMs"
+  - u: "a_visual_leap_in_clip_compositionality_reasoning_through_gen/"
+    t: "A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets"
 item_total: 2
 ---
 
@@ -25,10 +25,10 @@ item_total: 2
 
 📌 **Same area in other venues:** [📷 CVPR2026 (4)](../../CVPR2026/causal_inference/index.md) · [🔬 ICLR2026 (64)](../../ICLR2026/causal_inference/index.md) · [💬 ACL2026 (7)](../../ACL2026/causal_inference/index.md) · [🧪 ICML2026 (19)](../../ICML2026/causal_inference/index.md) · [🤖 AAAI2026 (7)](../../AAAI2026/causal_inference/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/causal_inference/index.md)
 
-**[A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets](a_visual_leap_in_clip_compositionality_reasoning_through_gen.md)**
-
-:   This paper proposes a block-based diffusion method leveraging LLMs and diffusion models to automatically generate high-quality counterfactual image-text pair datasets, accompanied by a set-aware loss function. Without manual annotation, the approach significantly improves CLIP's compositional reasoning ability, surpassing state-of-the-art methods on ARO/VL-Checklist and other benchmarks with substantially less data.
-
 **[Social Debiasing for Fair Multi-modal LLMs](social_debiasing_for_fair_multi-modal_llms.md)**
 
 :   This paper constructs CMSC, a large-scale counterfactual dataset spanning 18 social concepts, and proposes the Anti-Stereotype Debiasing (ASD) strategy—comprising bias-aware data resampling and a Social Fairness Loss—that effectively reduces social bias across four MLLM architectures with negligible degradation of general multimodal capability.
+
+**[A Visual Leap in CLIP Compositionality Reasoning through Generation of Counterfactual Sets](a_visual_leap_in_clip_compositionality_reasoning_through_gen.md)**
+
+:   This paper proposes a counterfactual image-text pair generation method based on block-based diffusion, treating image entities as "puzzle pieces" for independent generation and assembly. Combined with a two-level intra-set/inter-set loss function for CLIP fine-tuning (LoRA), the method surpasses the previous state of the art—which uses 3M manually annotated samples—using only 10K–300K synthetic samples on multiple compositional reasoning benchmarks including ARO, Winoground, and sDCI.

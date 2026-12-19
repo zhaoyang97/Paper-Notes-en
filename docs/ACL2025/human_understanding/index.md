@@ -11,10 +11,10 @@ tags:
   - "Face & Gaze"
   - "Reasoning"
 item_list:
-  - u: "beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/"
-    t: "Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis"
   - u: "transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in/"
     t: "TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments"
+  - u: "beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm/"
+    t: "Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis"
 item_total: 2
 ---
 
@@ -27,10 +27,10 @@ item_total: 2
 
 🔥 **Top topics:** Face & Gaze ×2
 
-**[Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis](beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm.md)**
-
-:   This paper reveals that commonsense reasoning benchmarks contain issues that appear simple on the surface but actually imply complex hidden reasoning attributes, and proposes a fine-grained diagnostic framework based on hidden reasoning attributes, enabling a more precise analysis and evaluation of models' commonsense reasoning capabilities.
-
 **[TransBench: Breaking Barriers for Transferable Graphical User Interface Agents in Dynamic Digital Environments](transbench_breaking_barriers_for_transferable_graphical_user_interface_agents_in.md)**
 
 :   This paper proposes TransBench, the first benchmark to systematically evaluate the **transferability** (cross-version/cross-platform/cross-app) of GUI Agents. It covers 81 Chinese Apps, 1459 screenshots, and 22K+ annotated instructions. Experiments show that fine-tuning on older versions can effectively transfer to new versions and other platforms, with Android data exhibiting the strongest generalization in cross-platform migration.
+
+**[Beyond Surface Simplicity: Revealing Hidden Reasoning Attributes for Precise Commonsense Diagnosis](beyond_surface_simplicity_revealing_hidden_reasoning_attributes_for_precise_comm.md)**
+
+:   This paper reveals that commonsense reasoning benchmarks contain issues that appear simple on the surface but actually imply complex hidden reasoning attributes, and proposes a fine-grained diagnostic framework based on hidden reasoning attributes, enabling a more precise analysis and evaluation of models' commonsense reasoning capabilities.

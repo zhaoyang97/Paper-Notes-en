@@ -13,20 +13,20 @@ tags:
   - "Multimodal/VLM"
   - "Adversarial Robustness"
 item_list:
+  - u: "parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/"
+    t: "Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation"
   - u: "better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size/"
     t: "Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size"
   - u: "climatecause_complex_and_implicit_causal_structures_in_climate_reports/"
     t: "ClimateCause: Complex and Implicit Causal Structures in Climate Reports"
-  - u: "evaluating_counterfactual_strategic_reasoning_in_large_language_models/"
-    t: "Evaluating Counterfactual Strategic Reasoning in Large Language Models"
   - u: "function_words_as_statistical_cues_for_language_learning/"
     t: "Function Words as Statistical Cues for Language Learning"
+  - u: "evaluating_counterfactual_strategic_reasoning_in_large_language_models/"
+    t: "Evaluating Counterfactual Strategic Reasoning in Large Language Models"
   - u: "itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot/"
     t: "iTAG: Inverse Design for Natural Text Generation with Accurate Causal Graph Annotations"
   - u: "learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/"
     t: "Learning Invariant Modality Representation for Robust Multimodal Learning from a Causal Inference Perspective"
-  - u: "parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili/"
-    t: "Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation"
 item_total: 7
 ---
 
@@ -39,6 +39,10 @@ item_total: 7
 
 🔥 **Top topics:** LLM ×2
 
+**[Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation](parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili.md)**
+
+:   This paper systematically investigates the multilingual counterfactual generation capabilities of LLMs across six languages. By comparing direct generation and translation-based paths, it finds that the translation path yields higher label flip rates but requires more edits. It identifies four common error patterns and validates that multilingual counterfactual data augmentation outperforms cross-lingual augmentation, particularly for low-resource languages.
+
 **[Better and Worse with Scale: How Contextual Entrainment Diverges with Model Size](better_and_worse_with_scale_how_contextual_entrainment_diverges_with_model_size.md)**
 
 :   This paper establishes the first scaling laws for the "contextual entrainment effect," discovering that larger models are more resistant to false information in semantic contexts (negative exponent) but more prone to copying irrelevant tokens in non-semantic contexts (positive exponent), revealing opposing scaling behaviors between semantic filtering and mechanical copying functions.
@@ -47,13 +51,13 @@ item_total: 7
 
 :   ClimateCause constructs the first expert-annotated dataset for complex and implicit causal structures in climate reports (874 causal relations), supporting nested causality, multi-event decomposition, correlation direction, and spatio-temporal context labeling. It proposes a readability metric based on causal graph semantic complexity, with LLM benchmarking revealing that causal chain reasoning remains a significant challenge.
 
-**[Evaluating Counterfactual Strategic Reasoning in Large Language Models](evaluating_counterfactual_strategic_reasoning_in_large_language_models.md)**
-
-:   This paper evaluates the strategic adaptation capabilities of LLMs using label perturbations, payoff perturbations, and joint counterfactual versions of the Repeated Prisoner's Dilemma and Rock-Paper-Scissors. It finds that while many models appear proficient in familiar games, they continue to apply templated strategies even after payoff structures are altered.
-
 **[Function Words as Statistical Cues for Language Learning](function_words_as_statistical_cues_for_language_learning.md)**
 
 :   The authors use Universal Dependencies corpora across 186 languages to demonstrate that three distributional properties—"high frequency + syntactic predictability + phrase boundary alignment"—are cross-linguistically universal. Simultaneously, they construct seven counterfactual variants of English to train GPT-2 small, proving that transformer learners perform best only when all three properties are satisfied. They identify a Goldilocks effect: function words must be both sufficiently frequent and sufficiently diverse to be both reliable and discriminative.
+
+**[Evaluating Counterfactual Strategic Reasoning in Large Language Models](evaluating_counterfactual_strategic_reasoning_in_large_language_models.md)**
+
+:   This paper evaluates the strategic adaptation capabilities of LLMs using label perturbations, payoff perturbations, and joint counterfactual versions of the Repeated Prisoner's Dilemma and Rock-Paper-Scissors. It finds that while many models appear proficient in familiar games, they continue to apply templated strategies even after payoff structures are altered.
 
 **[iTAG: Inverse Design for Natural Text Generation with Accurate Causal Graph Annotations](itag_inverse_design_for_natural_text_generation_with_accurate_causal_graph_annot.md)**
 
@@ -62,7 +66,3 @@ item_total: 7
 **[Learning Invariant Modality Representation for Robust Multimodal Learning from a Causal Inference Perspective](learning_invariant_modality_representation_for_robust_multimodal_learning_from_a.md)**
 
 :   This paper proposes CmIR (Causal Modality Invariant Representation learning), which explicitly disentangles each modality into causal invariant representations and environment-specific spurious representations based on causal inference theory. Through an elegant objective function combining invariance constraints, mutual information constraints, and reconstruction constraints, it ensures that invariant representations maintain stable predictive relationships across environments. It achieves SOTA performance in multimodal sentiment, humor, and sarcasm detection, particularly excelling in OOD and noisy scenarios.
-
-**[Parallel Universes, Parallel Languages: A Comprehensive Study on LLM-based Multilingual Counterfactual Example Generation](parallel_universes_parallel_languages_a_comprehensive_study_on_llm-based_multili.md)**
-
-:   This paper systematically investigates the multilingual counterfactual generation capabilities of LLMs across six languages. By comparing direct generation and translation-based paths, it finds that the translation path yields higher label flip rates but requires more edits. It identifies four common error patterns and validates that multilingual counterfactual data augmentation outperforms cross-lingual augmentation, particularly for low-resource languages.

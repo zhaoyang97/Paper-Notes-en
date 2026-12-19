@@ -31,6 +31,8 @@ item_total: 3
 
 **[COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection](coap_memory-efficient_training_with_correlation-aware_gradient_projection.md)**
 
+:   Low-rank gradient projection saves optimizer memory, but repeatedly refreshing the subspace with SVD is expensive. COAP exploits correlation between successive projection matrices by combining frequent incremental updates with occasional warm-started SVD. In the reported LLaVA-7B fine-tuning comparison, runtime fell from 47.1 to 7.6 hours while accuracy rose from 82.4% to 92.3%.
+
 **[MBQ: Modality-Balanced Quantization for Large Vision-Language Models](mbq_modality-balanced_quantization_for_large_vision-language_models.md)**
 
 :   This work identifies that the sensitivity of vision tokens and language tokens to quantization errors in large VLMs differs by more than tenfold. It proposes MBQ, a post-training quantization method that introduces a gradient-based modality-balancing factor during calibration. Under W3A16 and W4A8 configurations, MBQ improves accuracy by up to 4.4% and 11.6%, respectively, while achieving a 1.4× end-to-end acceleration.

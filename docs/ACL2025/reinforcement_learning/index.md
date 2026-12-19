@@ -2,33 +2,33 @@
 title: >-
   ACL2025 Reinforcement Learning Papers · 8 Notes
 description: >-
-  8 ACL2025 papers in the Reinforcement Learning area, covering Reinforcement Learning, LLM, Model Compression, Dialogue, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  8 ACL2025 papers in the Reinforcement Learning area, covering Reinforcement Learning, LLM, Dialogue, Agents, Model Compression and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ACL2025"
   - "Reinforcement Learning"
   - "AI paper notes"
   - "paper summaries"
   - "LLM"
-  - "Model Compression"
   - "Dialogue"
   - "Agents"
+  - "Model Compression"
 item_list:
-  - u: "align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/"
-    t: "Align-SLM: Textless Spoken Language Models with Reinforcement Learning from AI Feedback"
-  - u: "bypass_back-propagation_optimization-based_structural_pruning_for_large_language/"
-    t: "Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient"
-  - u: "eierl_dialogue_policy/"
-    t: "An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals"
-  - u: "learning_to_generate_structured_output_with_schema_reinforcement_learning/"
-    t: "Learning to Generate Structured Output with Schema Reinforcement Learning"
   - u: "llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym/"
     t: "LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection"
+  - u: "learning_to_generate_structured_output_with_schema_reinforcement_learning/"
+    t: "Learning to Generate Structured Output with Schema Reinforcement Learning"
+  - u: "align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe/"
+    t: "Align-SLM: Textless Spoken Language Models with Reinforcement Learning from AI Feedback"
+  - u: "eierl_dialogue_policy/"
+    t: "An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals"
   - u: "maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/"
     t: "MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning"
   - u: "prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/"
     t: "Prompt-based Personality Profiling: Reinforcement Learning for Relevance Filtering"
   - u: "treerl_tree_search_rl/"
     t: "TreeRL: LLM Reinforcement Learning with On-Policy Tree Search"
+  - u: "bypass_back-propagation_optimization-based_structural_pruning_for_large_language/"
+    t: "Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient"
 item_total: 8
 ---
 
@@ -41,25 +41,21 @@ item_total: 8
 
 🔥 **Top topics:** Reinforcement Learning ×7 · LLM ×4
 
-**[Align-SLM: Textless Spoken Language Models with Reinforcement Learning from AI Feedback](align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe.md)**
+**[LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection](llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym.md)**
 
-:   This paper proposes the Align-SLM framework, which applies preference optimization (DPO + RLAIF) to textless spoken language models (without text injection) for the first time. By utilizing LLMs to automatically evaluate the quality of generated speech continuations to construct preference datasets, combined with curriculum learning, the approach iteratively enhances the semantic understanding of SLMs, setting a new SOTA on benchmarks like ZeroSpeech and StoryCloze.
-
-**[Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient](bypass_back-propagation_optimization-based_structural_pruning_for_large_language.md)**
-
-:   This paper proposes a policy gradient-based structural pruning method for LLMs. By learning Bernoulli pruning masks in the probability space, it directly optimizes the loss function of the pruned model without requiring any backpropagation through the LLM itself, relying solely on forward inference to complete pruning optimization.
-
-**[An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals](eierl_dialogue_policy.md)**
-
-:   This paper is the first to apply Evolutionary Reinforcement Learning (ERL) to the task-oriented dialogue policy task. It proposes the EIERL method, which combines the global exploration of Evolutionary Algorithms (EA) with the local optimization of Deep Reinforcement Learning (DRL). It addresses the slow evolution of EA in the large search space of natural language through an Elite Individual Injection (EII) mechanism, achieving a more efficient exploration-exploitation balance across four datasets.
+:   Formulates e-commerce payment fraud detection as a multi-step MDP and utilizes LLMs (Mixtral/LLaMA/Gemma) to automatically generate and optimize RL reward functions through an evolutionary algorithm, significantly improving dollar-wise precision on real eBay transaction data compared to human-designed rewards and traditional SL baselines.
 
 **[Learning to Generate Structured Output with Schema Reinforcement Learning](learning_to_generate_structured_output_with_schema_reinforcement_learning.md)**
 
 :   Proposes SchemaBench, a benchmark containing approximately 40,000 JSON schemas, and Schema Reinforcement Learning (SRL), a training framework. By utilizing a fine-grained schema validator to provide dense reward signals combined with a Thoughts of Structure (ToS) reasoning mechanism, SRL improves LLM accuracy in complex JSON generation by up to 16% without compromising general reasoning abilities.
 
-**[LLM-Enhanced Self-Evolving Reinforcement Learning for Multi-Step E-Commerce Payment Fraud Risk Detection](llm-enhanced_self-evolving_reinforcement_learning_for_multi-step_e-commerce_paym.md)**
+**[Align-SLM: Textless Spoken Language Models with Reinforcement Learning from AI Feedback](align-slm_textless_spoken_language_models_with_reinforcement_learning_from_ai_fe.md)**
 
-:   Formulates e-commerce payment fraud detection as a multi-step MDP and utilizes LLMs (Mixtral/LLaMA/Gemma) to automatically generate and optimize RL reward functions through an evolutionary algorithm, significantly improving dollar-wise precision on real eBay transaction data compared to human-designed rewards and traditional SL baselines.
+:   This paper proposes the Align-SLM framework, which applies preference optimization (DPO + RLAIF) to textless spoken language models (without text injection) for the first time. By utilizing LLMs to automatically evaluate the quality of generated speech continuations to construct preference datasets, combined with curriculum learning, the approach iteratively enhances the semantic understanding of SLMs, setting a new SOTA on benchmarks like ZeroSpeech and StoryCloze.
+
+**[An Efficient Task-Oriented Dialogue Policy: Evolutionary Reinforcement Learning Injected by Elite Individuals](eierl_dialogue_policy.md)**
+
+:   This paper is the first to apply Evolutionary Reinforcement Learning (ERL) to the task-oriented dialogue policy task. It proposes the EIERL method, which combines the global exploration of Evolutionary Algorithms (EA) with the local optimization of Deep Reinforcement Learning (DRL). It addresses the slow evolution of EA in the large search space of natural language through an Elite Individual Injection (EII) mechanism, achieving a more efficient exploration-exploitation balance across four datasets.
 
 **[MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning](maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with.md)**
 
@@ -72,3 +68,7 @@ item_total: 8
 **[TreeRL: LLM Reinforcement Learning with On-Policy Tree Search](treerl_tree_search_rl.md)**
 
 :   TreeRL is proposed to directly integrate Entropy-Guided Parallel Tree search (EPTree) into on-policy reinforcement learning training for LLMs. By branching at tokens with high uncertainty, it expands the diversity of reasoning paths and utilizes global and local advantages derived from the tree structure as process supervision signals, surpassing traditional multi-chain sampling RL on mathematics and code reasoning tasks.
+
+**[Bypass Back-propagation: Optimization-based Structural Pruning for Large Language Models via Policy Gradient](bypass_back-propagation_optimization-based_structural_pruning_for_large_language.md)**
+
+:   This paper proposes a policy gradient-based structural pruning method for LLMs. By learning Bernoulli pruning masks in the probability space, it directly optimizes the loss function of the pruned model without requiring any backpropagation through the LLM itself, relying solely on forward inference to complete pruning optimization.

@@ -2,7 +2,7 @@
 title: >-
   ICCV2025 Audio & Speech Papers · 11 Notes
 description: >-
-  11 ICCV2025 papers in the Audio & Speech area, covering Speech & Audio, Multimodal/VLM, Diffusion Models, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  11 ICCV2025 papers in the Audio & Speech area, covering Speech & Audio, Multimodal/VLM, Few-/Zero-Shot Learning, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "Audio & Speech"
@@ -10,31 +10,31 @@ tags:
   - "paper summaries"
   - "Speech & Audio"
   - "Multimodal/VLM"
-  - "Diffusion Models"
   - "Few-/Zero-Shot Learning"
+  - "Diffusion Models"
 item_list:
-  - u: "25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/"
-    t: "2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining"
-  - u: "align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/"
-    t: "Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation"
-  - u: "everything_is_a_video_unifying_modalities_through_next-frame_prediction/"
-    t: "Everything is a Video: Unifying Modalities through Next-Frame Prediction"
-  - u: "how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/"
-    t: "How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Objects"
-  - u: "latent_swap_joint_diffusion_for_2d_long-form_latent_generation/"
-    t: "Latent Swap Joint Diffusion for 2D Long-Form Latent Generation"
-  - u: "learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/"
-    t: "Learning to See Inside Opaque Liquid Containers using Speckle Vibrometry"
-  - u: "lyra_an_efficient_and_speechcentric_framework_for_omnicognit/"
-    t: "Lyra: An Efficient and Speech-Centric Framework for Omni-Cognition"
-  - u: "mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/"
-    t: "MUG: Pseudo Labeling Augmented Audio-Visual Mamba Network for Audio-Visual Video Parsing"
   - u: "understanding_co-speech_gestures_in-the-wild/"
     t: "Understanding Co-speech Gestures in-the-wild"
-  - u: "vggsounder_audio-visual_evaluations_for_foundation_models/"
-    t: "VGGSounder: Audio-Visual Evaluations for Foundation Models"
+  - u: "25_years_in_class_a_multimodal_textbook_for_visionlanguage_p/"
+    t: "2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining"
+  - u: "lyra_an_efficient_and_speechcentric_framework_for_omnicognit/"
+    t: "Lyra: An Efficient and Speech-Centric Framework for Omni-Cognition"
   - u: "zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua/"
     t: "Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by Learning Language-Agnostic Speech Representations"
+  - u: "align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy/"
+    t: "Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation"
+  - u: "vggsounder_audio-visual_evaluations_for_foundation_models/"
+    t: "VGGSounder: Audio-Visual Evaluations for Foundation Models"
+  - u: "how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo/"
+    t: "How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Objects"
+  - u: "mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/"
+    t: "MUG: Pseudo Labeling Augmented Audio-Visual Mamba Network for Audio-Visual Video Parsing"
+  - u: "everything_is_a_video_unifying_modalities_through_next-frame_prediction/"
+    t: "Everything is a Video: Unifying Modalities through Next-Frame Prediction"
+  - u: "learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry/"
+    t: "Learning to See Inside Opaque Liquid Containers using Speckle Vibrometry"
+  - u: "latent_swap_joint_diffusion_for_2d_long-form_latent_generation/"
+    t: "Latent Swap Joint Diffusion for 2D Long-Form Latent Generation"
 item_total: 11
 ---
 
@@ -47,46 +47,46 @@ item_total: 11
 
 🔥 **Top topics:** Speech & Audio ×5 · Multimodal/VLM ×2
 
+**[Understanding Co-speech Gestures in-the-wild](understanding_co-speech_gestures_in-the-wild.md)**
+
+:   This paper proposes JEGAL — a joint gesture-audio-language tri-modal embedding space that learns co-speech gesture representations under weak supervision via a global phrase-level contrastive loss and a local gesture-word coupling loss. Three new gesture understanding tasks and benchmarks are introduced, and the method outperforms a range of baselines including large vision-language models.
+
 **[2.5 Years in Class: A Multimodal Textbook for Vision-Language Pretraining](25_years_in_class_a_multimodal_textbook_for_visionlanguage_p.md)**
 
 :   This work collects 2.5 years (22,000 hours) of instructional videos from YouTube and constructs a high-quality interleaved image-text "multimodal textbook" corpus (6.5M keyframes + 0.75B text tokens) via an LLM-driven multi-level extraction and filtering pipeline. The resulting dataset significantly improves VLM pretraining on knowledge-intensive and reasoning tasks, yielding substantial gains on ScienceQA and MathVista in particular.
-
-**[Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation](align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy.md)**
-
-:   This paper proposes Danceba, a framework comprising three core modules — Phase-based Rhythm Extraction (PRE), Temporal Gated Causal Attention (TGCA), and Parallel Mamba Motion Modeling (PMMM) — to achieve music-driven dance generation with high rhythm alignment and diversity, attaining a 48.68% improvement in FIDk and a 12% improvement in BAS on the AIST++ dataset.
-
-**[Everything is a Video: Unifying Modalities through Next-Frame Prediction](everything_is_a_video_unifying_modalities_through_next-frame_prediction.md)**
-
-:   This paper reformulates multimodal learning tasks involving text, images, audio, and video as a unified next-frame prediction problem—rendering all inputs and outputs as sequences of 64×64 video frames—and demonstrates that a single Transformer model without any modality-specific encoders can handle cross-modal tasks, validating the radical yet feasible "everything is a video" unified representation paradigm.
-
-**[How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Objects](how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo.md)**
-
-:   This paper proposes a material-controlled acoustic profile generation task (M-CAPA): given audio-visual observations of an indoor scene and a user-defined target material configuration, the model generates a target room impulse response (RIR) that reflects the material changes. A companion dataset, Acoustic Wonderland, is also introduced.
-
-**[Latent Swap Joint Diffusion for 2D Long-Form Latent Generation](latent_swap_joint_diffusion_for_2d_long-form_latent_generation.md)**
-
-:   This paper proposes SaFa (Swap Forward), a modality-agnostic and efficient method that replaces the averaging operation in conventional joint diffusion with two latent swap operators—Self-Loop Latent Swap and Reference-Guided Latent Swap—to address spectrum aliasing and preserve cross-view consistency, achieving significant improvements over existing methods in both long audio and panoramic image generation.
-
-**[Learning to See Inside Opaque Liquid Containers using Speckle Vibrometry](learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry.md)**
-
-:   This paper proposes a non-contact system based on laser speckle vibrometry that simultaneously senses micro-vibrations on the surfaces of multiple opaque containers via a 2D grid, then employs a Vibration Transformer to infer container type and hidden liquid fill level from vibration spectra — establishing "seeing inside opaque containers" as a novel computer vision task.
 
 **[Lyra: An Efficient and Speech-Centric Framework for Omni-Cognition](lyra_an_efficient_and_speechcentric_framework_for_omnicognit.md)**
 
 :   This paper proposes Lyra, a speech-centric omni-modal MLLM framework consisting of three core components — a DTW-based cross-modality regularizer, multi-modality LoRA, and a latent multi-modality extractor — along with the first 12K long-speech SFT dataset. Using only 2.7M training samples and modest compute, Lyra achieves state-of-the-art performance simultaneously on vision-language, vision-speech, and speech-language benchmarks, while supporting speech inputs of up to 2 hours in length.
 
-**[MUG: Pseudo Labeling Augmented Audio-Visual Mamba Network for Audio-Visual Video Parsing](mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_.md)**
+**[Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by Learning Language-Agnostic Speech Representations](zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua.md)**
 
-:   This paper proposes the MUG framework, which simultaneously improves segment-level and event-level prediction in weakly supervised audio-visual video parsing (AVVP) through a pseudo label-augmented cross-modal random combination data augmentation strategy and an audio-visual Mamba network.
+:   This paper proposes Zero-AVSR, a framework that transcribes speech into language-agnostic romanized text (Roman text) and then leverages an LLM to convert the Roman text into target-language graphemes, enabling zero-shot audio-visual speech recognition without any target-language speech data. The authors also construct the MARC dataset, covering 82 languages and 2,916 hours of audio-visual data.
 
-**[Understanding Co-speech Gestures in-the-wild](understanding_co-speech_gestures_in-the-wild.md)**
+**[Align Your Rhythm: Generating Highly Aligned Dance Poses with Gating-Enhanced Rhythm-Aware Feature Representation](align_your_rhythm_generating_highly_aligned_dance_poses_with_gating-enhanced_rhy.md)**
 
-:   This paper proposes JEGAL — a joint gesture-audio-language tri-modal embedding space that learns co-speech gesture representations under weak supervision via a global phrase-level contrastive loss and a local gesture-word coupling loss. Three new gesture understanding tasks and benchmarks are introduced, and the method outperforms a range of baselines including large vision-language models.
+:   This paper proposes Danceba, a framework comprising three core modules — Phase-based Rhythm Extraction (PRE), Temporal Gated Causal Attention (TGCA), and Parallel Mamba Motion Modeling (PMMM) — to achieve music-driven dance generation with high rhythm alignment and diversity, attaining a 48.68% improvement in FIDk and a 12% improvement in BAS on the AIST++ dataset.
 
 **[VGGSounder: Audio-Visual Evaluations for Foundation Models](vggsounder_audio-visual_evaluations_for_foundation_models.md)**
 
 :   To address the limitations of the VGGSound dataset — including missing multi-labels, category overlap, and modality misalignment — this work constructs VGGSounder, a multi-label audio-visual classification benchmark with modality-level annotations, and proposes a "modality confusion" metric to expose deficiencies in foundation models' multimodal fusion capabilities.
 
-**[Zero-AVSR: Zero-Shot Audio-Visual Speech Recognition with LLMs by Learning Language-Agnostic Speech Representations](zero-avsr_zero-shot_audio-visual_speech_recognition_with_llms_by_learning_langua.md)**
+**[How Would It Sound? Material-Controlled Multimodal Acoustic Profile Generation for Objects](how_would_it_sound_material-controlled_multimodal_acoustic_profile_generation_fo.md)**
 
-:   This paper proposes Zero-AVSR, a framework that transcribes speech into language-agnostic romanized text (Roman text) and then leverages an LLM to convert the Roman text into target-language graphemes, enabling zero-shot audio-visual speech recognition without any target-language speech data. The authors also construct the MARC dataset, covering 82 languages and 2,916 hours of audio-visual data.
+:   This paper proposes a material-controlled acoustic profile generation task (M-CAPA): given audio-visual observations of an indoor scene and a user-defined target material configuration, the model generates a target room impulse response (RIR) that reflects the material changes. A companion dataset, Acoustic Wonderland, is also introduced.
+
+**[MUG: Pseudo Labeling Augmented Audio-Visual Mamba Network for Audio-Visual Video Parsing](mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_.md)**
+
+:   This paper proposes the MUG framework, which simultaneously improves segment-level and event-level prediction in weakly supervised audio-visual video parsing (AVVP) through a pseudo label-augmented cross-modal random combination data augmentation strategy and an audio-visual Mamba network.
+
+**[Everything is a Video: Unifying Modalities through Next-Frame Prediction](everything_is_a_video_unifying_modalities_through_next-frame_prediction.md)**
+
+:   This paper reformulates multimodal learning tasks involving text, images, audio, and video as a unified next-frame prediction problem—rendering all inputs and outputs as sequences of 64×64 video frames—and demonstrates that a single Transformer model without any modality-specific encoders can handle cross-modal tasks, validating the radical yet feasible "everything is a video" unified representation paradigm.
+
+**[Learning to See Inside Opaque Liquid Containers using Speckle Vibrometry](learning_to_see_inside_opaque_liquid_containers_using_speckle_vibrometry.md)**
+
+:   This paper proposes a non-contact system based on laser speckle vibrometry that simultaneously senses micro-vibrations on the surfaces of multiple opaque containers via a 2D grid, then employs a Vibration Transformer to infer container type and hidden liquid fill level from vibration spectra — establishing "seeing inside opaque containers" as a novel computer vision task.
+
+**[Latent Swap Joint Diffusion for 2D Long-Form Latent Generation](latent_swap_joint_diffusion_for_2d_long-form_latent_generation.md)**
+
+:   This paper proposes SaFa (Swap Forward), a modality-agnostic and efficient method that replaces the averaging operation in conventional joint diffusion with two latent swap operators—Self-Loop Latent Swap and Reference-Guided Latent Swap—to address spectrum aliasing and preserve cross-view consistency, achieving significant improvements over existing methods in both long audio and panoramic image generation.

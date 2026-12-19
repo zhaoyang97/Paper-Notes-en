@@ -10,12 +10,12 @@ tags:
   - "paper summaries"
   - "Compression"
 item_list:
-  - u: "a_switching_framework_for_online_interval_scheduling_with_pr/"
-    t: "A Switching Framework for Online Interval Scheduling with Predictions"
-  - u: "generalizing_analogical_inference_from_boolean_to_continuous_domains/"
-    t: "Generalizing Analogical Inference from Boolean to Continuous Domains"
   - u: "streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/"
     t: "Streaming Generated Gaussian Process Experts for Online Learning and Control: Extended Version"
+  - u: "generalizing_analogical_inference_from_boolean_to_continuous_domains/"
+    t: "Generalizing Analogical Inference from Boolean to Continuous Domains"
+  - u: "a_switching_framework_for_online_interval_scheduling_with_pr/"
+    t: "A Switching Framework for Online Interval Scheduling with Predictions"
 item_total: 3
 ---
 
@@ -26,14 +26,14 @@ item_total: 3
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (293)](../../ICLR2026/learning_theory/index.md) · [🧪 ICML2026 (45)](../../ICML2026/learning_theory/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/learning_theory/index.md) · [🧪 ICML2025 (16)](../../ICML2025/learning_theory/index.md)
 
-**[A Switching Framework for Online Interval Scheduling with Predictions](a_switching_framework_for_online_interval_scheduling_with_pr.md)**
+**[Streaming Generated Gaussian Process Experts for Online Learning and Control: Extended Version](streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext.md)**
 
-:   For the irrevocable online interval scheduling problem, this paper proposes the SemiTrust-and-Switch framework and the SmoothMerge randomized algorithm. By switching between or blending a prediction-trusting strategy and a classical greedy algorithm, the approach achieves near-optimal performance when predictions are accurate (consistency) and degrades gracefully when predictions are erroneous (robustness and smoothness). Tightness of the framework on specific instances is also established.
+:   This paper proposes SkyGP (Streaming Kernel-induced Progressively Generated Expert GP), which handles streaming data via **kernel-distance-driven progressive expert generation** and **time-aware configurable aggregation**, inheriting the learning guarantees of exact GP while maintaining bounded computational complexity. SkyGP comprehensively outperforms state-of-the-art methods on both benchmark regression tasks and real-time control experiments.
 
 **[Generalizing Analogical Inference from Boolean to Continuous Domains](generalizing_analogical_inference_from_boolean_to_continuous_domains.md)**
 
 :   This paper revisits the theoretical foundations of analogical inference: it first constructs a counterexample demonstrating the failure of classical generalization bounds in the Boolean domain, then proposes a unified analogical inference framework based on parameterized generalized means, extending discrete classification to continuous regression domains.
 
-**[Streaming Generated Gaussian Process Experts for Online Learning and Control: Extended Version](streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext.md)**
+**[A Switching Framework for Online Interval Scheduling with Predictions](a_switching_framework_for_online_interval_scheduling_with_pr.md)**
 
-:   This paper proposes SkyGP (Streaming Kernel-induced Progressively Generated Expert GP), which handles streaming data via **kernel-distance-driven progressive expert generation** and **time-aware configurable aggregation**, inheriting the learning guarantees of exact GP while maintaining bounded computational complexity. SkyGP comprehensively outperforms state-of-the-art methods on both benchmark regression tasks and real-time control experiments.
+:   For the irrevocable online interval scheduling problem, this paper proposes the SemiTrust-and-Switch framework and the SmoothMerge randomized algorithm. By switching between or blending a prediction-trusting strategy and a classical greedy algorithm, the approach achieves near-optimal performance when predictions are accurate (consistency) and degrades gracefully when predictions are erroneous (robustness and smoothness). Tightness of the framework on specific instances is also established.

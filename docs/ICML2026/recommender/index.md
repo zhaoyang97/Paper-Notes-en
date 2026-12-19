@@ -2,40 +2,40 @@
 title: >-
   ICML2026 Recommender Systems Papers · 11 Notes
 description: >-
-  11 ICML2026 papers in the Recommender Systems area, covering Recommendation, LLM, Adversarial Robustness, Self-Supervised Learning, Personalized Generation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  11 ICML2026 papers in the Recommender Systems area, covering Recommendation, Personalized Generation, LLM, Adversarial Robustness, Self-Supervised Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2026"
   - "Recommender Systems"
   - "AI paper notes"
   - "paper summaries"
   - "Recommendation"
+  - "Personalized Generation"
   - "LLM"
   - "Adversarial Robustness"
   - "Self-Supervised Learning"
-  - "Personalized Generation"
 item_list:
-  - u: "a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/"
-    t: "A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving"
   - u: "can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi/"
     t: "Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control"
-  - u: "gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/"
-    t: "GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation"
-  - u: "incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/"
-    t: "Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System"
-  - u: "learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/"
-    t: "Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design"
-  - u: "position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/"
-    t: "Position: Neglecting the Sustainability of AI is Fuelling a Global AI Arms Race"
-  - u: "position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/"
-    t: "Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI"
-  - u: "prompts_for_public-sector_llms_should_be_governed_as_commons/"
-    t: "Prompts for Public-Sector LLMs Should Be Governed as Commons"
-  - u: "rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/"
-    t: "Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy"
-  - u: "rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/"
-    t: "RGMem: Renormalization Group-Inspired Memory Evolution for Language Agents"
   - u: "t-pop_test-time_personalization_with_online_preference_feedback/"
     t: "T-POP: Test-Time Personalization with Online Preference Feedback"
+  - u: "position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/"
+    t: "Position: Neglecting the Sustainability of AI is Fuelling a Global AI Arms Race"
+  - u: "rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/"
+    t: "RGMem: Renormalization Group-Inspired Memory Evolution for Language Agents"
+  - u: "a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin/"
+    t: "A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving"
+  - u: "prompts_for_public-sector_llms_should_be_governed_as_commons/"
+    t: "Prompts for Public-Sector LLMs Should Be Governed as Commons"
+  - u: "incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design/"
+    t: "Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System"
+  - u: "position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve/"
+    t: "Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI"
+  - u: "gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation/"
+    t: "GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation"
+  - u: "learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design/"
+    t: "Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design"
+  - u: "rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/"
+    t: "Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy"
 item_total: 11
 ---
 
@@ -48,46 +48,46 @@ item_total: 11
 
 🔥 **Top topics:** Recommendation ×3
 
-**[A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving](a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin.md)**
-
-:   This paper treats the batch condition in LLM serving as a treatment variable for safety evaluation. It proposes a testing protocol consisting of safety-capability paired comparisons, scorer/human adjudication, cross-model expansion, continuous batching composition, and batch-invariant kernel ablation. The study concludes that refusal flips are real but low-frequency, model-specific, and dependent on the specific serving stack.
-
 **[Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Control](can_recommender_systems_teach_themselves_a_recursive_self-improving_framework_wi.md)**
 
 :   RSIR enables sequential recommendation models to generate new synthetic user interaction sequences using their own predictive capabilities, train a new model, and filter out samples deviating from the user preference manifold using a rank-based "fidelity check" to prevent self-consuming model collapse. It consistently improves NDCG/Recall by 4–11% across 4 datasets and 3 mainstream backbones, theoretically proving that this process is equivalent to implicit regularization along the tangent space of the user preference manifold.
 
-**[GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation](gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation.md)**
+**[T-POP: Test-Time Personalization with Online Preference Feedback](t-pop_test-time_personalization_with_online_preference_feedback.md)**
 
-:   GCIB employs a dual approach of "Graph Information Bottleneck + Cross-behavior Contrastive Learning." It first prunes edges in auxiliary behavior graphs that are irrelevant to the target task at the structural level (maximizing mutual information with the target behavior and minimizing mutual information with the original auxiliary graph via HSIC surrogates). It then aligns denoised auxiliary representations with sparse target representations using InfoNCE at the feature level, achieving a 7%–40% relative improvement in HR@10 / NDCG@10 across four multi-behavior recommendation benchmarks.
-
-**[Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System](incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design.md)**
-
-:   RCB integrates "exploration-exploitation" and "user incentive compatibility" into a contextual bandit problem under Dynamic Bayesian Incentive Compatibility (DBIC) constraints. It proposes a two-stage algorithm (Cold Start + IPGS), proves $\tilde{O}(\sqrt{KdT})$ regret in stochastic user covariate scenarios, allows for the integration of any offline learning oracle, and quantifies the "incentive price" — showing that the cold start sample size grows as $1/\epsilon^2$ as the $\epsilon$ constraint tightens.
-
-**[Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design](learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design.md)**
-
-:   SkillPCF reformulates the inverse design of Photonic Crystal Fibers (PCF) as a "memory policy learning" problem. A PPO-trained controller selects Top-K memory operations from an evolvable skill library for each trajectory span. An executor implements these in trajectory memory, while MEEP electromagnetic simulation rewards simultaneously optimize both the controller and the skill library. This approach achieves a superior trade-off between design success rate and simulation budget compared to multiple LLM backends and classical optimization baselines.
+:   T-POP integrates "test-time alignment" with "neural dueling bandits." Without modifying LLM parameters, it learns a personalized reward function online using pairwise preference feedback per round, effectively addressing the cold-start problem in personalization for new users.
 
 **[Position: Neglecting the Sustainability of AI is Fuelling a Global AI Arms Race](position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race.md)**
 
 :   Utilizing Karl Marx's "base-superstructure" framework, this position paper argues that current "sustainable AI" discussions are dominated by environmental dimensions while neglecting economic and social ones. It calls for the simultaneous elevation of both **climate awareness** and **resource awareness** axes and proposes the CARAML five-layer action framework (Individual / Community / Industry / Government / Global) to curb the escalating "global AI arms race."
 
-**[Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI](position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve.md)**
+**[RGMem: Renormalization Group-Inspired Memory Evolution for Language Agents](rgmem_renormalization_group-inspired_memory_evolution_for_language_agents.md)**
 
-:   This position paper points out that the ML community has long been "preaching without practicing" regarding "data frugality"—while verbally acknowledging that coresets save energy, almost no one actually reports energy consumption or carbon emissions. Using ImageNet-1K as a case study, the authors calculate a conservative lower bound of approximately 5.82 GWh / 2589 tCO2e for downstream training and storage, calling for data frugality to evolve from a slogan into a measurable, actionable, and rewardable engineering practice.
+:   RGMem draws inspiration from the Renormalization Group (RG) in statistical physics to model the long-term dialogue memory of language agents as a multi-scale system ("Event Layer → Relation Layer → Concept Layer"). It employs threshold-triggered non-linear operators to coarse-grain fragmented dialogues into stable user profiles, thereby breaking the "stability vs. plasticity" trade-off.
+
+**[A Paired Testing Protocol for Batch-Conditioned Refusal Robustness in LLM Serving](a_paired_testing_protocol_for_batch-conditioned_refusal_robustness_in_llm_servin.md)**
+
+:   This paper treats the batch condition in LLM serving as a treatment variable for safety evaluation. It proposes a testing protocol consisting of safety-capability paired comparisons, scorer/human adjudication, cross-model expansion, continuous batching composition, and batch-invariant kernel ablation. The study concludes that refusal flips are real but low-frequency, model-specific, and dependent on the specific serving stack.
 
 **[Prompts for Public-Sector LLMs Should Be Governed as Commons](prompts_for_public-sector_llms_should_be_governed_as_commons.md)**
 
 :   This is a position paper: the authors argue that LLM prompts used by the public sector should be versioned, provenanced, auditable, and vetoable like open-source commons. Based on a pilot benchmark using 443 neighborhood prompts from a North American city (augmented to 3,317) across five governance states, it provides three falsifiable predictions—governed prompts change output distributions, improve auditability, and shorten fault-remediation latency.
 
+**[Incentivized Exploration with Stochastic Covariates: A Two-Stage Mechanism Design for Recommender System](incentivized_exploration_with_stochastic_covariates_a_two-stage_mechanism_design.md)**
+
+:   RCB integrates "exploration-exploitation" and "user incentive compatibility" into a contextual bandit problem under Dynamic Bayesian Incentive Compatibility (DBIC) constraints. It proposes a two-stage algorithm (Cold Start + IPGS), proves $\tilde{O}(\sqrt{KdT})$ regret in stochastic user covariate scenarios, allows for the integration of any offline learning oracle, and quantifies the "incentive price" — showing that the cold start sample size grows as $1/\epsilon^2$ as the $\epsilon$ constraint tightens.
+
+**[Position: Stop Preaching and Start Practising Data Frugality for Responsible Development of AI](position_stop_preaching_and_start_practising_data_frugality_for_responsible_deve.md)**
+
+:   This position paper points out that the ML community has long been "preaching without practicing" regarding "data frugality"—while verbally acknowledging that coresets save energy, almost no one actually reports energy consumption or carbon emissions. Using ImageNet-1K as a case study, the authors calculate a conservative lower bound of approximately 5.82 GWh / 2589 tCO2e for downstream training and storage, calling for data frugality to evolve from a slogan into a measurable, actionable, and rewardable engineering practice.
+
+**[GCIB: Graph Contrastive Information Bottleneck for Multi-Behavior Recommendation](gcib_graph_contrastive_information_bottleneck_for_multi-behavior_recommendation.md)**
+
+:   GCIB employs a dual approach of "Graph Information Bottleneck + Cross-behavior Contrastive Learning." It first prunes edges in auxiliary behavior graphs that are irrelevant to the target task at the structural level (maximizing mutual information with the target behavior and minimizing mutual information with the original auxiliary graph via HSIC surrogates). It then aligns denoised auxiliary representations with sparse target representations using InfoNCE at the feature level, achieving a 7%–40% relative improvement in HR@10 / NDCG@10 across four multi-behavior recommendation benchmarks.
+
+**[Learning Design Skills as Memory Policies for Agentic Photonic Inverse Design](learning_design_skills_as_memory_policies_for_agentic_photonic_inverse_design.md)**
+
+:   SkillPCF reformulates the inverse design of Photonic Crystal Fibers (PCF) as a "memory policy learning" problem. A PPO-trained controller selects Top-K memory operations from an evolvable skill library for each trajectory span. An executor implements these in trajectory memory, while MEEP electromagnetic simulation rewards simultaneously optimize both the controller and the skill library. This approach achieves a superior trade-off between design success rate and simulation budget compared to multiple LLM backends and classical optimization baselines.
+
 **[Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy](rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an.md)**
 
 :   The authors decompose the forward prediction of LightGCN into a "sum of learnable weights of multi-hop neighbor pairs." They find that the Sampled Softmax (SSM) loss only weights based on the structural similarity of the item-side neighbors and treats all four types of neighbor pairs (UU/II/UI/IU) indiscriminately. Consequently, they propose NT-SSM, which incorporates user-side structural similarity into the gradient and calibrates weighting strategies according to neighbor pair types, consistently outperforming SSM across four datasets and various GCF backbones.
-
-**[RGMem: Renormalization Group-Inspired Memory Evolution for Language Agents](rgmem_renormalization_group-inspired_memory_evolution_for_language_agents.md)**
-
-:   RGMem draws inspiration from the Renormalization Group (RG) in statistical physics to model the long-term dialogue memory of language agents as a multi-scale system ("Event Layer → Relation Layer → Concept Layer"). It employs threshold-triggered non-linear operators to coarse-grain fragmented dialogues into stable user profiles, thereby breaking the "stability vs. plasticity" trade-off.
-
-**[T-POP: Test-Time Personalization with Online Preference Feedback](t-pop_test-time_personalization_with_online_preference_feedback.md)**
-
-:   T-POP integrates "test-time alignment" with "neural dueling bandits." Without modifying LLM parameters, it learns a personalized reward function online using pairwise preference feedback per round, effectively addressing the cold-start problem in personalization for new users.

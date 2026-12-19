@@ -2,72 +2,72 @@
 title: >-
   ICCV2025 LLM Evaluation Papers · 27 Notes
 description: >-
-  27 ICCV2025 papers in the LLM Evaluation area, covering Few-/Zero-Shot Learning, Reasoning, Layout & Composition, Diffusion Models, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  27 ICCV2025 papers in the LLM Evaluation area, covering Few-/Zero-Shot Learning, Diffusion Models, Reasoning, Layout & Composition, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "LLM Evaluation"
   - "AI paper notes"
   - "paper summaries"
   - "Few-/Zero-Shot Learning"
+  - "Diffusion Models"
   - "Reasoning"
   - "Layout & Composition"
-  - "Diffusion Models"
   - "Adversarial Robustness"
 item_list:
-  - u: "3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/"
-    t: "3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark"
-  - u: "a_conditional_probability_framework_for_compositional_zerosh/"
-    t: "A Conditional Probability Framework for Compositional Zero-shot Learning"
-  - u: "a_real-world_display_inverse_rendering_dataset/"
-    t: "A Real-world Display Inverse Rendering Dataset"
-  - u: "batclip_bimodal_online_test-time_adaptation_for_clip/"
-    t: "BATCLIP: Bimodal Online Test-Time Adaptation for CLIP"
-  - u: "combinative_matching_for_geometric_shape_assembly/"
-    t: "Combinative Matching for Geometric Shape Assembly"
   - u: "degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/"
     t: "Degradation-Modeled Multipath Diffusion for Tunable Metalens Photography"
-  - u: "discontinuity-aware_normal_integration_for_generic_central_camera_models/"
-    t: "Discontinuity-aware Normal Integration for Generic Central Camera Models"
-  - u: "discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/"
-    t: "DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection"
-  - u: "dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/"
-    t: "DISTA-Net: Dynamic Closely-Spaced Infrared Small Target Unmixing"
   - u: "few-shot_pattern_detection_via_template_matching_and_regression/"
     t: "Few-Shot Pattern Detection via Template Matching and Regression"
-  - u: "forcennet_foreground-centric_network_for_document_image_rectification/"
-    t: "ForCenNet: Foreground-Centric Network for Document Image Rectification"
-  - u: "generative_zoo/"
-    t: "Generative Zoo"
-  - u: "hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/"
-    t: "HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos"
-  - u: "imbalance_in_balance_online_concept_balancing_in_generation_models/"
-    t: "Imbalance in Balance: Online Concept Balancing in Generation Models"
-  - u: "intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/"
-    t: "InterSyn: Interleaved Learning for Dynamic Motion Synthesis in the Wild"
-  - u: "lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/"
-    t: "Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation"
-  - u: "neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/"
-    t: "Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues"
-  - u: "odp-bench_benchmarking_out-of-distribution_performance_prediction/"
-    t: "ODP-Bench: Benchmarking Out-of-Distribution Performance Prediction"
-  - u: "omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/"
-    t: "OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning"
-  - u: "on_the_robustness_tradeoff_in_fine-tuning/"
-    t: "On the Robustness Tradeoff in Fine-Tuning"
-  - u: "phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/"
-    t: "PHATNet: A Physics-guided Haze Transfer Network for Domain-adaptive Real-world Image Dehazing"
-  - u: "rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/"
-    t: "Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting"
-  - u: "sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/"
-    t: "SketchSplat: 3D Edge Reconstruction via Differentiable Multi-view Sketch Splatting"
-  - u: "spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/"
-    t: "Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating"
-  - u: "streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/"
-    t: "StreamMind: Unlocking Full Frame Rate Streaming Video Dialogue through Event-Gated Cognition"
-  - u: "supercharging_floorplan_localization_with_semantic_rays/"
-    t: "Supercharging Floorplan Localization with Semantic Rays"
+  - u: "combinative_matching_for_geometric_shape_assembly/"
+    t: "Combinative Matching for Geometric Shape Assembly"
+  - u: "discontinuity-aware_normal_integration_for_generic_central_camera_models/"
+    t: "Discontinuity-aware Normal Integration for Generic Central Camera Models"
+  - u: "3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/"
+    t: "3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark"
   - u: "svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition/"
     t: "SVTRv2: CTC Beats Encoder-Decoder Models in Scene Text Recognition"
+  - u: "streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate/"
+    t: "StreamMind: Unlocking Full Frame Rate Streaming Video Dialogue through Event-Gated Cognition"
+  - u: "phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im/"
+    t: "PHATNet: A Physics-guided Haze Transfer Network for Domain-adaptive Real-world Image Dehazing"
+  - u: "lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation/"
+    t: "Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation"
+  - u: "omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/"
+    t: "OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning"
+  - u: "supercharging_floorplan_localization_with_semantic_rays/"
+    t: "Supercharging Floorplan Localization with Semantic Rays"
+  - u: "on_the_robustness_tradeoff_in_fine-tuning/"
+    t: "On the Robustness Tradeoff in Fine-Tuning"
+  - u: "dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/"
+    t: "DISTA-Net: Dynamic Closely-Spaced Infrared Small Target Unmixing"
+  - u: "hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen/"
+    t: "HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos"
+  - u: "sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin/"
+    t: "SketchSplat: 3D Edge Reconstruction via Differentiable Multi-view Sketch Splatting"
+  - u: "a_real-world_display_inverse_rendering_dataset/"
+    t: "A Real-world Display Inverse Rendering Dataset"
+  - u: "forcennet_foreground-centric_network_for_document_image_rectification/"
+    t: "ForCenNet: Foreground-Centric Network for Document Image Rectification"
+  - u: "intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild/"
+    t: "InterSyn: Interleaved Learning for Dynamic Motion Synthesis in the Wild"
+  - u: "rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting/"
+    t: "Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting"
+  - u: "a_conditional_probability_framework_for_compositional_zerosh/"
+    t: "A Conditional Probability Framework for Compositional Zero-shot Learning"
+  - u: "odp-bench_benchmarking_out-of-distribution_performance_prediction/"
+    t: "ODP-Bench: Benchmarking Out-of-Distribution Performance Prediction"
+  - u: "imbalance_in_balance_online_concept_balancing_in_generation_models/"
+    t: "Imbalance in Balance: Online Concept Balancing in Generation Models"
+  - u: "batclip_bimodal_online_test-time_adaptation_for_clip/"
+    t: "BATCLIP: Bimodal Online Test-Time Adaptation for CLIP"
+  - u: "neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_/"
+    t: "Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues"
+  - u: "discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist/"
+    t: "DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection"
+  - u: "generative_zoo/"
+    t: "Generative Zoo"
+  - u: "spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating/"
+    t: "Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating"
 item_total: 27
 ---
 
@@ -78,112 +78,112 @@ item_total: 27
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (131)](../../ICLR2026/llm_evaluation/index.md) · [💬 ACL2026 (97)](../../ACL2026/llm_evaluation/index.md) · [🧪 ICML2026 (40)](../../ICML2026/llm_evaluation/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/llm_evaluation/index.md) · [🧠 NeurIPS2025 (38)](../../NeurIPS2025/llm_evaluation/index.md) · [🧪 ICML2025 (22)](../../ICML2025/llm_evaluation/index.md)
 
-🔥 **Top topics:** Few-/Zero-Shot Learning ×3 · Reasoning ×2 · Layout & Composition ×2 · Diffusion Models ×2 · Adversarial Robustness ×2
-
-**[3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark](3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark.md)**
-
-:   This paper introduces 3DSRBench, the first comprehensive 3D spatial reasoning benchmark comprising 2,772 manually annotated VQA pairs across 12 question types. Through balanced data distribution and a novel FlipEval strategy, the benchmark enables robust evaluation. Results reveal that state-of-the-art LMMs—including GPT-4o and Gemini—fall far short of human performance on 3D spatial reasoning (≈52% vs. 95.7%), with substantial performance degradation under uncommon camera viewpoints.
-
-**[A Conditional Probability Framework for Compositional Zero-shot Learning](a_conditional_probability_framework_for_compositional_zerosh.md)**
-
-:   This paper proposes a Conditional Probability Framework (CPF) that decomposes the compositional recognition probability into an object likelihood $p(o|x)$ and a conditional attribute likelihood $p(a|o,x)$. Two dedicated modules — Text-Enhanced Object learning (TEO) and Object-Guided Attribute learning (OGA) — explicitly model attribute-object dependencies, achieving state-of-the-art performance across three CZSL benchmarks.
-
-**[A Real-world Display Inverse Rendering Dataset](a_real-world_display_inverse_rendering_dataset.md)**
-
-:   This paper presents the first real-world inverse rendering dataset built upon an LCD display-camera system, comprising stereo polarization images of 16 objects with diverse materials captured under OLAT illumination patterns alongside high-precision geometric ground truth. A simple yet effective display inverse rendering baseline is proposed, outperforming existing inverse rendering methods.
-
-**[BATCLIP: Bimodal Online Test-Time Adaptation for CLIP](batclip_bimodal_online_test-time_adaptation_for_clip.md)**
-
-:   This paper proposes BATCLIP, a bimodal online test-time adaptation (TTA) method for CLIP that simultaneously adapts the LayerNorm parameters of both the visual and text encoders. By introducing a projection matching loss and an inter-class separability loss to enhance vision-text feature alignment and class discriminability, BATCLIP achieves state-of-the-art performance on CIFAR-10C, CIFAR-100C, and ImageNet-C.
-
-**[Combinative Matching for Geometric Shape Assembly](combinative_matching_for_geometric_shape_assembly.md)**
-
-:   This paper proposes Combinative Matching (CMNet), which jointly models two fundamental properties of interlocking parts — *surface shape consistency* and *volumetric occupancy complementarity* — via an equivariant network trained with three objectives: orientation alignment, shape matching, and occupancy matching, substantially reducing local ambiguity in geometric assembly.
+🔥 **Top topics:** Few-/Zero-Shot Learning ×3 · Diffusion Models ×2 · Reasoning ×2 · Layout & Composition ×2 · Adversarial Robustness ×2
 
 **[Degradation-Modeled Multipath Diffusion for Tunable Metalens Photography](degradation-modeled_multipath_diffusion_for_tunable_metalens_photography.md)**
 
 :   This paper proposes DMDiff, a framework that leverages the natural image priors of pretrained diffusion models. Through a positive/neutral/negative tripath multi-prompt diffusion strategy and a Spatially-Varying Degradation-Aware (SVDA) attention module, DMDiff achieves high-fidelity tunable image reconstruction for millimeter-scale metalens cameras, surpassing existing methods across multiple metrics.
 
-**[Discontinuity-aware Normal Integration for Generic Central Camera Models](discontinuity-aware_normal_integration_for_generic_central_camera_models.md)**
-
-:   This paper proposes a novel normal integration method that supports explicit discontinuity modeling and generic central camera models. By establishing constraints between surface normals and ray directions under a local planarity assumption, the method achieves state-of-the-art performance on standard normal integration benchmarks and, for the first time, directly handles generic central cameras such as fisheye and panoramic cameras.
-
-**[DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection](discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist.md)**
-
-:   This paper proposes DisCoPatch, a framework that exploits the inherent bias of BatchNorm toward batch statistics in adversarial VAEs to distinguish ID from OOD samples. At inference time, multiple patches from the same image are composed into a batch to ensure distributional consistency. The method achieves state-of-the-art performance on covariate-shift OOD detection (ImageNet-1K(-C) 95.5% AUROC) and near-OOD detection (95.0% AUROC), with a model size of only 25 MB and latency an order of magnitude lower than competing methods.
-
-**[DISTA-Net: Dynamic Closely-Spaced Infrared Small Target Unmixing](dista-net_dynamic_closely-spaced_infrared_small_target_unmixing.md)**
-
-:   DISTA-Net proposes a dynamic deep unfolding network that replaces the static nonlinear transform and threshold parameters in ISTA-based sparse reconstruction with input-adaptive counterparts, constituting the first deep learning method for closely-spaced infrared small target (CSIST) unmixing. The work also establishes the first open-source ecosystem encompassing a dataset, evaluation metrics, and a toolkit.
-
 **[Few-Shot Pattern Detection via Template Matching and Regression](few-shot_pattern_detection_via_template_matching_and_regression.md)**
 
 :   This paper proposes TMR, a method that combines classical template matching with support-conditioned bounding box regression to achieve few-shot detection of arbitrary patterns—including non-object-level patterns. The authors also introduce the RPINE dataset to cover a broader range of repetitive patterns. TMR surpasses existing FSCD methods on multiple benchmarks and demonstrates strong cross-dataset generalization.
 
-**[ForCenNet: Foreground-Centric Network for Document Image Rectification](forcennet_foreground-centric_network_for_document_image_rectification.md)**
+**[Combinative Matching for Geometric Shape Assembly](combinative_matching_for_geometric_shape_assembly.md)**
 
-:   This paper proposes ForCenNet, a foreground-centric document rectification network featuring three key contributions: foreground label generation, a mask-guided Transformer decoder, and a curvature consistency loss. The method requires only undistorted images for training and achieves state-of-the-art performance on four benchmarks: DocUNet, DIR300, WarpDoc, and DocReal.
+:   This paper proposes Combinative Matching (CMNet), which jointly models two fundamental properties of interlocking parts — *surface shape consistency* and *volumetric occupancy complementarity* — via an equivariant network trained with three objectives: orientation alignment, shape matching, and occupancy matching, substantially reducing local ambiguity in geometric assembly.
 
-**[Generative Zoo](generative_zoo.md)**
+**[Discontinuity-aware Normal Integration for Generic Central Camera Models](discontinuity-aware_normal_integration_for_generic_central_camera_models.md)**
 
-:   A scalable pipeline is proposed for synthesizing animal 3D pose and shape training data using conditional image generation models (FLUX + ControlNet), producing the million-scale GenZoo dataset. Training exclusively on synthetic data achieves state-of-the-art performance on real-world benchmarks.
+:   This paper proposes a novel normal integration method that supports explicit discontinuity modeling and generic central camera models. By establishing constraints between surface normals and ray directions under a local planarity assumption, the method achieves state-of-the-art performance on standard normal integration benchmarks and, for the first time, directly handles generic central cameras such as fisheye and panoramic cameras.
 
-**[HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos](hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen.md)**
+**[3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark](3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark.md)**
 
-:   This paper proposes HiERO, a weakly supervised hierarchical graph architecture that learns the hierarchy of functional activity cues by aligning video segments with narration text. The resulting segment features encode multi-scale behavioral dependencies. HiERO substantially outperforms fully supervised methods in zero-shot evaluation on procedure learning tasks (F1 +12.5% on EgoProceL) and achieves state-of-the-art performance on video–text alignment benchmarks.
+:   This paper introduces 3DSRBench, the first comprehensive 3D spatial reasoning benchmark comprising 2,772 manually annotated VQA pairs across 12 question types. Through balanced data distribution and a novel FlipEval strategy, the benchmark enables robust evaluation. Results reveal that state-of-the-art LMMs—including GPT-4o and Gemini—fall far short of human performance on 3D spatial reasoning (≈52% vs. 95.7%), with substantial performance degradation under uncommon camera viewpoints.
 
-**[Imbalance in Balance: Online Concept Balancing in Generation Models](imbalance_in_balance_online_concept_balancing_in_generation_models.md)**
+**[SVTRv2: CTC Beats Encoder-Decoder Models in Scene Text Recognition](svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition.md)**
 
-:   Through carefully designed causal experiments, this work reveals that data distribution—rather than model scale or data volume—is the decisive factor for concept composition ability in diffusion models. It further proposes IMBA Loss, an online concept-level balancing loss that adaptively reweights token-level losses via the discrepancy between conditional and unconditional distributions (the IMBA distance). With only a few lines of code modification, the method significantly improves multi-concept generation capability.
-
-**[InterSyn: Interleaved Learning for Dynamic Motion Synthesis in the Wild](intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild.md)**
-
-:   This paper proposes the InterSyn framework, which jointly models single-person and multi-person motions within a unified interleaved sequence via an Interleaved Learning strategy, combined with a Relative Coordination Refinement (REC) module, to generate more natural and coordinated human interaction motions. On the InterHuman test set, FID is reduced by 6.1% and R Precision Top-1 is improved by 2.8% compared to FreeMotion.
-
-**[Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation](lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation.md)**
-
-:   Lay2Story introduces the task of layout-togglable story generation, constructs the Lay2Story-1M dataset of over 1 million high-resolution images, and proposes a global–subject dual-branch framework built on the DiT architecture, achieving comprehensive improvements over existing methods in consistency, semantic relevance, and aesthetic quality.
-
-**[Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues](neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_.md)**
-
-:   This paper proposes an end-to-end neural inverse rendering framework that jointly recovers geometry, spatially-varying reflectance, and lighting parameters from multi-view images captured under varying illumination, requiring neither light source calibration nor intermediate photometric stereo cues (e.g., normal maps). The method outperforms existing multi-stage MVPS approaches.
-
-**[ODP-Bench: Benchmarking Out-of-Distribution Performance Prediction](odp-bench_benchmarking_out-of-distribution_performance_prediction.md)**
-
-:   This paper presents ODP-Bench, the first comprehensive benchmark for OOD performance prediction, covering 29 OOD datasets, 10 prediction algorithms, and 1,444 pretrained models. It reveals a key finding that existing algorithms perform reasonably well on synthetic corruptions but consistently fail under natural distribution shifts.
-
-**[OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning](omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning.md)**
-
-:   This paper introduces OmniDiff, a fine-grained image difference captioning dataset comprising 324 diverse scenes (real-world and 3D synthetic), and proposes a plug-and-play Multi-scale Differential Perception (MDP) module integrated into an MLLM to build the M3Diff model, achieving state-of-the-art performance on OmniDiff and multiple public benchmarks.
-
-**[On the Robustness Tradeoff in Fine-Tuning](on_the_robustness_tradeoff_in_fine-tuning.md)**
-
-:   The first systematic study of the adversarial robustness–accuracy tradeoff during fine-tuning, conducted across 231 models, 7 fine-tuning strategies, and 6 datasets. Key findings: (1) robustness first increases then decreases in the early stages of fine-tuning; (2) different PEFT strategies and task complexities yield distinct Pareto frontiers; (3) OOD robustness exhibits no analogous tradeoff and instead tracks accuracy changes closely.
-
-**[PHATNet: A Physics-guided Haze Transfer Network for Domain-adaptive Real-world Image Dehazing](phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im.md)**
-
-:   This paper proposes PHATNet, a physics-guided haze transfer network that extends the Atmospheric Scattering Model (ASM) to latent space to disentangle and transfer haze patterns, generating domain-adaptive fine-tuning datasets that enable dehazing models to effectively adapt to unseen real-world haze scenes at test time.
-
-**[Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting](rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting.md)**
-
-:   This paper identifies that existing CLIP few-shot classification benchmarks constitute a "partially transductive setting" due to CLIP's exposure to test datasets during pretraining. It proposes an unlearning-based inductive benchmark evaluation framework and introduces a few-shot classification method that achieves stable state-of-the-art performance under the new benchmark.
-
-**[SketchSplat: 3D Edge Reconstruction via Differentiable Multi-view Sketch Splatting](sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin.md)**
-
-:   This paper proposes SketchSplat, which represents 3D edges as parametric sketches (line segments + Bézier curves) and directly optimizes edge parameters via differentiable rendering by sampling Gaussian points from sketches. Combined with adaptive topology control and an improved 2D edge detector, the method achieves state-of-the-art accuracy, completeness, and compactness on CAD datasets.
-
-**[Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating](spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating.md)**
-
-:   A practical method is proposed for estimating camera spectral sensitivity using an uncalibrated diffraction grating film. By jointly estimating spectral sensitivity and grating efficiency, accurate closed-form solutions are obtained from a single capture of a light source with known spectrum. The method significantly outperforms traditional color chart approaches at an equipment cost of under $5 USD.
+:   SVTRv2 is proposed with three key designs — Multi-Size Resize (MSR), Feature Rearrangement Module (FRM), and Semantic Guidance Module (SGM) — enabling a CTC-based model to comprehensively outperform encoder-decoder methods across multi-scene benchmarks for the first time, while retaining inference speed advantages.
 
 **[StreamMind: Unlocking Full Frame Rate Streaming Video Dialogue through Event-Gated Cognition](streammind_unlocking_full_frame_rate_streaming_video_dialogue_through_event-gate.md)**
 
 :   StreamMind proposes an "event-gated LLM invocation" paradigm to replace the existing "per-frame LLM invocation" approach. By inserting a Cognition Gate network between the video encoder and the LLM, the model invokes the LLM only when query-relevant events occur. Combined with an Event-Preserving Feature Extractor (EPFE) based on state space methods that ensures constant perception cost, the system achieves **100 fps** streaming video processing on a single A100 GPU.
 
+**[PHATNet: A Physics-guided Haze Transfer Network for Domain-adaptive Real-world Image Dehazing](phatnet_a_physics-guided_haze_transfer_network_for_domain-adaptive_real-world_im.md)**
+
+:   This paper proposes PHATNet, a physics-guided haze transfer network that extends the Atmospheric Scattering Model (ASM) to latent space to disentangle and transfer haze patterns, generating domain-adaptive fine-tuning datasets that enable dehazing models to effectively adapt to unseen real-world haze scenes at test time.
+
+**[Lay2Story: Extending Diffusion Transformers for Layout-Togglable Story Generation](lay2story_extending_diffusion_transformers_for_layout-togglable_story_generation.md)**
+
+:   Lay2Story introduces the task of layout-togglable story generation, constructs the Lay2Story-1M dataset of over 1 million high-resolution images, and proposes a global–subject dual-branch framework built on the DiT architecture, achieving comprehensive improvements over existing methods in consistency, semantic relevance, and aesthetic quality.
+
+**[OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning](omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning.md)**
+
+:   This paper introduces OmniDiff, a fine-grained image difference captioning dataset comprising 324 diverse scenes (real-world and 3D synthetic), and proposes a plug-and-play Multi-scale Differential Perception (MDP) module integrated into an MLLM to build the M3Diff model, achieving state-of-the-art performance on OmniDiff and multiple public benchmarks.
+
 **[Supercharging Floorplan Localization with Semantic Rays](supercharging_floorplan_localization_with_semantic_rays.md)**
 
 :   A semantics-aware floorplan localization framework is proposed that fuses predicted semantic rays with depth rays into a structural-semantic probability volume. Combined with a coarse-to-fine refinement strategy, the method achieves 2–3× performance improvements on two standard benchmarks.
 
-**[SVTRv2: CTC Beats Encoder-Decoder Models in Scene Text Recognition](svtrv2_ctc_beats_encoder-decoder_models_in_scene_text_recognition.md)**
+**[On the Robustness Tradeoff in Fine-Tuning](on_the_robustness_tradeoff_in_fine-tuning.md)**
 
-:   SVTRv2 is proposed with three key designs — Multi-Size Resize (MSR), Feature Rearrangement Module (FRM), and Semantic Guidance Module (SGM) — enabling a CTC-based model to comprehensively outperform encoder-decoder methods across multi-scene benchmarks for the first time, while retaining inference speed advantages.
+:   The first systematic study of the adversarial robustness–accuracy tradeoff during fine-tuning, conducted across 231 models, 7 fine-tuning strategies, and 6 datasets. Key findings: (1) robustness first increases then decreases in the early stages of fine-tuning; (2) different PEFT strategies and task complexities yield distinct Pareto frontiers; (3) OOD robustness exhibits no analogous tradeoff and instead tracks accuracy changes closely.
+
+**[DISTA-Net: Dynamic Closely-Spaced Infrared Small Target Unmixing](dista-net_dynamic_closely-spaced_infrared_small_target_unmixing.md)**
+
+:   DISTA-Net proposes a dynamic deep unfolding network that replaces the static nonlinear transform and threshold parameters in ISTA-based sparse reconstruction with input-adaptive counterparts, constituting the first deep learning method for closely-spaced infrared small target (CSIST) unmixing. The work also establishes the first open-source ecosystem encompassing a dataset, evaluation metrics, and a toolkit.
+
+**[HiERO: Understanding the Hierarchy of Human Behavior Enhances Reasoning on Egocentric Videos](hiero_understanding_the_hierarchy_of_human_behavior_enhances_reasoning_on_egocen.md)**
+
+:   This paper proposes HiERO, a weakly supervised hierarchical graph architecture that learns the hierarchy of functional activity cues by aligning video segments with narration text. The resulting segment features encode multi-scale behavioral dependencies. HiERO substantially outperforms fully supervised methods in zero-shot evaluation on procedure learning tasks (F1 +12.5% on EgoProceL) and achieves state-of-the-art performance on video–text alignment benchmarks.
+
+**[SketchSplat: 3D Edge Reconstruction via Differentiable Multi-view Sketch Splatting](sketchsplat_3d_edge_reconstruction_via_differentiable_multi-view_sketch_splattin.md)**
+
+:   This paper proposes SketchSplat, which represents 3D edges as parametric sketches (line segments + Bézier curves) and directly optimizes edge parameters via differentiable rendering by sampling Gaussian points from sketches. Combined with adaptive topology control and an improved 2D edge detector, the method achieves state-of-the-art accuracy, completeness, and compactness on CAD datasets.
+
+**[A Real-world Display Inverse Rendering Dataset](a_real-world_display_inverse_rendering_dataset.md)**
+
+:   This paper presents the first real-world inverse rendering dataset built upon an LCD display-camera system, comprising stereo polarization images of 16 objects with diverse materials captured under OLAT illumination patterns alongside high-precision geometric ground truth. A simple yet effective display inverse rendering baseline is proposed, outperforming existing inverse rendering methods.
+
+**[ForCenNet: Foreground-Centric Network for Document Image Rectification](forcennet_foreground-centric_network_for_document_image_rectification.md)**
+
+:   This paper proposes ForCenNet, a foreground-centric document rectification network featuring three key contributions: foreground label generation, a mask-guided Transformer decoder, and a curvature consistency loss. The method requires only undistorted images for training and achieves state-of-the-art performance on four benchmarks: DocUNet, DIR300, WarpDoc, and DocReal.
+
+**[InterSyn: Interleaved Learning for Dynamic Motion Synthesis in the Wild](intersyn_interleaved_learning_for_dynamic_motion_synthesis_in_the_wild.md)**
+
+:   This paper proposes the InterSyn framework, which jointly models single-person and multi-person motions within a unified interleaved sequence via an Interleaved Learning strategy, combined with a Relative Coordination Refinement (REC) module, to generate more natural and coordinated human interaction motions. On the InterHuman test set, FID is reduced by 6.1% and R Precision Top-1 is improved by 2.8% compared to FreeMotion.
+
+**[Rethinking Few Shot CLIP Benchmarks: A Critical Analysis in the Inductive Setting](rethinking_few_shot_clip_benchmarks_a_critical_analysis_in_the_inductive_setting.md)**
+
+:   This paper identifies that existing CLIP few-shot classification benchmarks constitute a "partially transductive setting" due to CLIP's exposure to test datasets during pretraining. It proposes an unlearning-based inductive benchmark evaluation framework and introduces a few-shot classification method that achieves stable state-of-the-art performance under the new benchmark.
+
+**[A Conditional Probability Framework for Compositional Zero-shot Learning](a_conditional_probability_framework_for_compositional_zerosh.md)**
+
+:   This paper proposes a Conditional Probability Framework (CPF) that decomposes the compositional recognition probability into an object likelihood $p(o|x)$ and a conditional attribute likelihood $p(a|o,x)$. Two dedicated modules — Text-Enhanced Object learning (TEO) and Object-Guided Attribute learning (OGA) — explicitly model attribute-object dependencies, achieving state-of-the-art performance across three CZSL benchmarks.
+
+**[ODP-Bench: Benchmarking Out-of-Distribution Performance Prediction](odp-bench_benchmarking_out-of-distribution_performance_prediction.md)**
+
+:   This paper presents ODP-Bench, the first comprehensive benchmark for OOD performance prediction, covering 29 OOD datasets, 10 prediction algorithms, and 1,444 pretrained models. It reveals a key finding that existing algorithms perform reasonably well on synthetic corruptions but consistently fail under natural distribution shifts.
+
+**[Imbalance in Balance: Online Concept Balancing in Generation Models](imbalance_in_balance_online_concept_balancing_in_generation_models.md)**
+
+:   Through carefully designed causal experiments, this work reveals that data distribution—rather than model scale or data volume—is the decisive factor for concept composition ability in diffusion models. It further proposes IMBA Loss, an online concept-level balancing loss that adaptively reweights token-level losses via the discrepancy between conditional and unconditional distributions (the IMBA distance). With only a few lines of code modification, the method significantly improves multi-concept generation capability.
+
+**[BATCLIP: Bimodal Online Test-Time Adaptation for CLIP](batclip_bimodal_online_test-time_adaptation_for_clip.md)**
+
+:   This paper proposes BATCLIP, a bimodal online test-time adaptation (TTA) method for CLIP that simultaneously adapts the LayerNorm parameters of both the visual and text encoders. By introducing a projection matching loss and an inter-class separability loss to enhance vision-text feature alignment and class discriminability, BATCLIP achieves state-of-the-art performance on CIFAR-10C, CIFAR-100C, and ImageNet-C.
+
+**[Neural Multi-View Self-Calibrated Photometric Stereo without Photometric Stereo Cues](neural_multi-view_self-calibrated_photometric_stereo_without_photometric_stereo_.md)**
+
+:   This paper proposes an end-to-end neural inverse rendering framework that jointly recovers geometry, spatially-varying reflectance, and lighting parameters from multi-view images captured under varying illumination, requiring neither light source calibration nor intermediate photometric stereo cues (e.g., normal maps). The method outperforms existing multi-stage MVPS approaches.
+
+**[DisCoPatch: Taming Adversarially-driven Batch Statistics for Improved Out-of-Distribution Detection](discopatch_taming_adversarially-driven_batch_statistics_for_improved_out-of-dist.md)**
+
+:   This paper proposes DisCoPatch, a framework that exploits the inherent bias of BatchNorm toward batch statistics in adversarial VAEs to distinguish ID from OOD samples. At inference time, multiple patches from the same image are composed into a batch to ensure distributional consistency. The method achieves state-of-the-art performance on covariate-shift OOD detection (ImageNet-1K(-C) 95.5% AUROC) and near-OOD detection (95.0% AUROC), with a model size of only 25 MB and latency an order of magnitude lower than competing methods.
+
+**[Generative Zoo](generative_zoo.md)**
+
+:   A scalable pipeline is proposed for synthesizing animal 3D pose and shape training data using conditional image generation models (FLUX + ControlNet), producing the million-scale GenZoo dataset. Training exclusively on synthetic data achieves state-of-the-art performance on real-world benchmarks.
+
+**[Spectral Sensitivity Estimation with an Uncalibrated Diffraction Grating](spectral_sensitivity_estimation_with_an_uncalibrated_diffraction_grating.md)**
+
+:   A practical method is proposed for estimating camera spectral sensitivity using an uncalibrated diffraction grating film. By jointly estimating spectral sensitivity and grating efficiency, accurate closed-form solutions are obtained from a single capture of a light source with known spectrum. The method significantly outperforms traditional color chart approaches at an equipment cost of under $5 USD.

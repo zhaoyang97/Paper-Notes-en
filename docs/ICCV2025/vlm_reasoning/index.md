@@ -2,7 +2,7 @@
 title: >-
   ICCV2025 VLM Reasoning Papers · 15 Notes
 description: >-
-  15 ICCV2025 papers in the VLM Reasoning area, covering Reasoning, Multimodal/VLM, Agents, LLM, Question Answering, Personalized Generation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  15 ICCV2025 papers in the VLM Reasoning area, covering Reasoning, Multimodal/VLM, Question Answering, Agents, LLM, Personalized Generation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "VLM Reasoning"
@@ -10,41 +10,41 @@ tags:
   - "paper summaries"
   - "Reasoning"
   - "Multimodal/VLM"
+  - "Question Answering"
   - "Agents"
   - "LLM"
-  - "Question Answering"
   - "Personalized Generation"
 item_list:
+  - u: "perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/"
+    t: "Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation"
   - u: "boosting_mllm_reasoning_with_text-debiased_hint-grpo/"
     t: "Boosting MLLM Reasoning with Text-Debiased Hint-GRPO"
-  - u: "chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/"
-    t: "ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning"
+  - u: "toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/"
+    t: "ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools"
+  - u: "from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas/"
+    t: "From Easy to Hard: The MIR Benchmark for Progressive Interleaved Multi-Image Reasoning"
   - u: "dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati/"
     t: "DWIM: Towards Tool-aware Visual Reasoning via Discrepancy-aware Workflow Generation & Instruct-Masking Tuning"
   - u: "finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/"
     t: "FinMMR: Make Financial Numerical Reasoning More Multimodal, Comprehensive, and Challenging"
-  - u: "from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas/"
-    t: "From Easy to Hard: The MIR Benchmark for Progressive Interleaved Multi-Image Reasoning"
+  - u: "reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/"
+    t: "ReasonVQA: A Multi-hop Reasoning Benchmark with Structural Knowledge for Visual Question Answering"
+  - u: "chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/"
+    t: "ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning"
+  - u: "taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/"
+    t: "Taming the Untamed: Graph-Based Knowledge Retrieval and Reasoning for MLLMs to Conquer the Unknown"
   - u: "llava-cot_let_vision_language_models_reason_step-by-step/"
     t: "LLaVA-CoT: Let Vision Language Models Reason Step-by-Step"
   - u: "mmat1m_a_large_reasoning_dataset_for_multimodal_agent_tuning/"
     t: "MMAT-1M: A Large Reasoning Dataset for Multimodal Agent Tuning"
-  - u: "perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/"
-    t: "Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation"
+  - u: "understanding_museum_exhibits_using_vision-language_reasoning/"
+    t: "Understanding Museum Exhibits using Vision-Language Reasoning"
   - u: "physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la/"
     t: "Physics Context Builders: A Modular Framework for Physical Reasoning in Vision-Language Models"
   - u: "r1-vl_learning_to_reason_with_multimodal_large_language_models_via_step-wise_gro/"
     t: "R1-VL: Learning to Reason with Multimodal Large Language Models via Step-wise Group Relative Policy Optimization"
-  - u: "reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q/"
-    t: "ReasonVQA: A Multi-hop Reasoning Benchmark with Structural Knowledge for Visual Question Answering"
-  - u: "taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co/"
-    t: "Taming the Untamed: Graph-Based Knowledge Retrieval and Reasoning for MLLMs to Conquer the Unknown"
-  - u: "toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external/"
-    t: "ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools"
   - u: "training-free_personalization_via_retrieval_and_reasoning_on_fingerprints/"
     t: "Training-Free Personalization via Retrieval and Reasoning on Fingerprints"
-  - u: "understanding_museum_exhibits_using_vision-language_reasoning/"
-    t: "Understanding Museum Exhibits using Vision-Language Reasoning"
 item_total: 15
 ---
 
@@ -57,13 +57,21 @@ item_total: 15
 
 🔥 **Top topics:** Reasoning ×13 · Multimodal/VLM ×7
 
+**[Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation](perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat.md)**
+
+:   This paper proposes the Abstract Perspective Change (APC) framework, which leverages visual foundation models to construct an abstract scene representation and perform perspective transformations, enabling VLMs to reason spatially from arbitrary viewpoints. APC substantially outperforms existing VLMs and fine-tuned models on both synthetic and real-image benchmarks.
+
 **[Boosting MLLM Reasoning with Text-Debiased Hint-GRPO](boosting_mllm_reasoning_with_text-debiased_hint-grpo.md)**
 
 :   This paper identifies two critical issues in applying GRPO to MLLM reasoning — low data utilization (invalid gradients when all sampled outputs for a hard question are incorrect) and text bias (the model ignores visual input and relies solely on textual reasoning) — and proposes two corresponding solutions: Hint-GRPO (adaptively providing reasoning hints) and text-debiasing calibration (enhancing image conditioning at test time). The approach achieves significant reasoning improvements across 11 datasets on 3 base MLLMs.
 
-**[ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning](chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning.md)**
+**[ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools](toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external.md)**
 
-:   This paper proposes PointCoT, which integrates reflective visual grounding (bounding boxes) into the chain-of-thought for chart reasoning, enabling MLLMs to interactively verify each reasoning step against the chart's visual content. It also constructs the ChartPoint-SFT-62k dataset containing 19.2K high-quality samples, achieving a +5.04% improvement on ChartBench.
+:   This paper proposes ToolVQA — a large-scale multimodal tool-augmented VQA dataset containing 23K samples. It is automatically constructed via the ToolEngine pipeline, which combines image-guided DFS with LCS-based example matching, to generate multi-step reasoning data in realistic scenarios. LLaVA-7B fine-tuned on this dataset surpasses GPT-3.5-Turbo on 5 OOD benchmarks.
+
+**[From Easy to Hard: The MIR Benchmark for Progressive Interleaved Multi-Image Reasoning](from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas.md)**
+
+:   This paper proposes the MIR benchmark, comprising 22,257 multi-image interleaved reasoning QA pairs with five-stage reasoning steps, and introduces a progressive curriculum learning strategy that trains MLLMs from easy to hard samples to improve multi-image interleaved reasoning capability.
 
 **[DWIM: Towards Tool-aware Visual Reasoning via Discrepancy-aware Workflow Generation & Instruct-Masking Tuning](dwim_towards_tool-aware_visual_reasoning_via_discrepancy-aware_workflow_generati.md)**
 
@@ -73,9 +81,17 @@ item_total: 15
 
 :   This paper proposes FinMMR, a bilingual (Chinese–English) multimodal financial numerical reasoning benchmark containing 4,300 questions and 8,700 images spanning 14 financial sub-domains, requiring models to perform multi-step precise numerical computation. Evaluation of 15 state-of-the-art MLLMs shows that the best model achieves only 53% accuracy on the Hard subset, exposing fundamental bottlenecks in current MLLMs for professional-domain multimodal reasoning.
 
-**[From Easy to Hard: The MIR Benchmark for Progressive Interleaved Multi-Image Reasoning](from_easy_to_hard_the_mir_benchmark_for_progressive_interleaved_multi-image_reas.md)**
+**[ReasonVQA: A Multi-hop Reasoning Benchmark with Structural Knowledge for Visual Question Answering](reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q.md)**
 
-:   This paper proposes the MIR benchmark, comprising 22,257 multi-image interleaved reasoning QA pairs with five-stage reasoning steps, and introduces a progressive curriculum learning strategy that trains MLLMs from easy to hard samples to improve multi-image interleaved reasoning capability.
+:   This paper proposes ReasonVQA, a dataset constructed through a low-cost and scalable framework that automatically integrates structured encyclopedic knowledge (Wikidata) with images, generating 1/2/3-hop multi-hop reasoning questions. The benchmark comprises 598K images and 4.2M questions, posing significant challenges to existing VQA models.
+
+**[ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning](chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning.md)**
+
+:   This paper proposes PointCoT, which integrates reflective visual grounding (bounding boxes) into the chain-of-thought for chart reasoning, enabling MLLMs to interactively verify each reasoning step against the chart's visual content. It also constructs the ChartPoint-SFT-62k dataset containing 19.2K high-quality samples, achieving a +5.04% improvement on ChartBench.
+
+**[Taming the Untamed: Graph-Based Knowledge Retrieval and Reasoning for MLLMs to Conquer the Unknown](taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co.md)**
+
+:   Using *Monster Hunter: World* as a testbed, this paper constructs a multimodal knowledge graph (MH-MMKG) containing text, images, video, and complex entity relations, designs 238 complex queries along with a multi-agent knowledge retrieval method, and reveals the inadequacy of current MLLMs in domain-specific knowledge retrieval and reasoning tasks.
 
 **[LLaVA-CoT: Let Vision Language Models Reason Step-by-Step](llava-cot_let_vision_language_models_reason_step-by-step.md)**
 
@@ -85,9 +101,9 @@ item_total: 15
 
 :   This paper introduces MMAT-1M, the first million-scale multimodal agent tuning dataset, constructed via a four-stage data engine (Foundation → Rationale → Reflection → Integration). It endows MLLMs with CoT reasoning, tool invocation, and self-reflection capabilities, achieving an average improvement of 2.7% on InternVL2.5-8B and 8.8% on RAG tasks.
 
-**[Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation](perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat.md)**
+**[Understanding Museum Exhibits using Vision-Language Reasoning](understanding_museum_exhibits_using_vision-language_reasoning.md)**
 
-:   This paper proposes the Abstract Perspective Change (APC) framework, which leverages visual foundation models to construct an abstract scene representation and perform perspective transformations, enabling VLMs to reason spatially from arbitrary viewpoints. APC substantially outperforms existing VLMs and fine-tuned models on both synthetic and real-image benchmarks.
+:   Constructs Museum-65, a large-scale museum exhibit dataset containing 65 million images and 200 million QA pairs. By fine-tuning BLIP and LLaVA on this dataset, the study demonstrates that domain-specific large-scale datasets significantly outperform zero-shot state-of-the-art (SOTA) VLMs, with the fine-tuned LLaVA achieving 57% and 70% accuracy on exhibit title and origin identification, respectively (compared to 22% and 33% for GPT-4o).
 
 **[Physics Context Builders: A Modular Framework for Physical Reasoning in Vision-Language Models](physics_context_builders_a_modular_framework_for_physical_reasoning_in_vision-la.md)**
 
@@ -97,22 +113,6 @@ item_total: 15
 
 :   This paper proposes StepGRPO, an online reinforcement learning framework that introduces two rule-based step-wise reasoning rewards — StepRAR (Step-wise Reasoning Accuracy Reward) and StepRVR (Step-wise Reasoning Validity Reward) — without requiring a process reward model. The framework addresses the sparse reward problem in RL-based MLLM training, enabling models to autonomously explore and improve their reasoning capabilities.
 
-**[ReasonVQA: A Multi-hop Reasoning Benchmark with Structural Knowledge for Visual Question Answering](reasonvqa_a_multi-hop_reasoning_benchmark_with_structural_knowledge_for_visual_q.md)**
-
-:   This paper proposes ReasonVQA, a dataset constructed through a low-cost and scalable framework that automatically integrates structured encyclopedic knowledge (Wikidata) with images, generating 1/2/3-hop multi-hop reasoning questions. The benchmark comprises 598K images and 4.2M questions, posing significant challenges to existing VQA models.
-
-**[Taming the Untamed: Graph-Based Knowledge Retrieval and Reasoning for MLLMs to Conquer the Unknown](taming_the_untamed_graph-based_knowledge_retrieval_and_reasoning_for_mllms_to_co.md)**
-
-:   Using *Monster Hunter: World* as a testbed, this paper constructs a multimodal knowledge graph (MH-MMKG) containing text, images, video, and complex entity relations, designs 238 complex queries along with a multi-agent knowledge retrieval method, and reveals the inadequacy of current MLLMs in domain-specific knowledge retrieval and reasoning tasks.
-
-**[ToolVQA: A Dataset for Multi-step Reasoning VQA with External Tools](toolvqa_a_dataset_for_multistep_reasoning_vqa_with_external.md)**
-
-:   This paper proposes ToolVQA — a large-scale multimodal tool-augmented VQA dataset containing 23K samples. It is automatically constructed via the ToolEngine pipeline, which combines image-guided DFS with LCS-based example matching, to generate multi-step reasoning data in realistic scenarios. LLaVA-7B fine-tuned on this dataset surpasses GPT-3.5-Turbo on 5 OOD benchmarks.
-
 **[Training-Free Personalization via Retrieval and Reasoning on Fingerprints](training-free_personalization_via_retrieval_and_reasoning_on_fingerprints.md)**
 
 :   This work proposes R2P, the first training-free VLM personalization method. It leverages the inherent world knowledge of VLMs to extract concept "fingerprint" attributes, achieving personal concept recognition through a retrieval-reasoning paradigm and cross-modal attribute verification, without requiring any fine-tuning or large-scale pre-training.
-
-**[Understanding Museum Exhibits using Vision-Language Reasoning](understanding_museum_exhibits_using_vision-language_reasoning.md)**
-
-:   Constructs Museum-65, a large-scale museum exhibit dataset containing 65 million images and 200 million QA pairs. By fine-tuning BLIP and LLaVA on this dataset, the study demonstrates that domain-specific large-scale datasets significantly outperform zero-shot state-of-the-art (SOTA) VLMs, with the fine-tuned LLaVA achieving 57% and 70% accuracy on exhibit title and origin identification, respectively (compared to 22% and 33% for GPT-4o).

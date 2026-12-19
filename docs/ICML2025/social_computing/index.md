@@ -11,14 +11,14 @@ tags:
   - "LLM"
   - "Multimodal/VLM"
 item_list:
+  - u: "or-bench_an_over-refusal_benchmark_for_large_language_models/"
+    t: "OR-Bench: An Over-Refusal Benchmark for Large Language Models"
   - u: "defame_dynamic_evidence-based_fact-checking_with_multimodal_experts/"
     t: "DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts"
   - u: "dynamical_phases_of_short-term_memory_mechanisms_in_rnns/"
     t: "Dynamical Phases of Short-Term Memory Mechanisms in RNNs"
   - u: "learning_survival_distributions_with_the_asymmetric_laplace_distribution/"
     t: "Learning Survival Distributions with the Asymmetric Laplace Distribution"
-  - u: "or-bench_an_over-refusal_benchmark_for_large_language_models/"
-    t: "OR-Bench: An Over-Refusal Benchmark for Large Language Models"
   - u: "raising_the_bar_investigating_the_values_of_large_language_models_via_generative/"
     t: "Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing"
   - u: "when_bad_data_leads_to_good_models/"
@@ -35,6 +35,10 @@ item_total: 6
 
 🔥 **Top topics:** LLM ×2
 
+**[OR-Bench: An Over-Refusal Benchmark for Large Language Models](or-bench_an_over-refusal_benchmark_for_large_language_models.md)**
+
+:   This work proposes OR-Bench, the first large-scale over-refusal benchmark for LLMs. It contains 80K safe prompts that are prone to being falsely refused, revealing a strong trade-off between safety and over-refusal with a Spearman correlation coefficient of up to 0.89.
+
 **[DEFAME: Dynamic Evidence-based FAct-checking with Multimodal Experts](defame_dynamic_evidence-based_fact-checking_with_multimodal_experts.md)**
 
 :   DEFAME is proposed, which is a modular, zero-shot multimodal LLM pipeline. By using a six-stage dynamic workflow (Plan -> Execute -> Summarize -> Develop -> Predict -> Justify) combined with external multimodal tool retrieval for evidence, it achieves end-to-end joint text-image fact-checking, reaching new SOTA performance on three benchmarks: AVeriTeC, MOCHEG, and VERITE.
@@ -46,10 +50,6 @@ item_total: 6
 **[Learning Survival Distributions with the Asymmetric Laplace Distribution](learning_survival_distributions_with_the_asymmetric_laplace_distribution.md)**
 
 :   This paper proposes a parametric survival analysis method based on the asymmetric Laplace distribution (ALD). By using a neural network to learn the three parameters of the ALD (location, scale, and asymmetry), it achieves continuous, closed-form estimation of the survival distribution, comprehensively outperforming existing parametric and non-parametric approaches in both discriminative and calibration performance.
-
-**[OR-Bench: An Over-Refusal Benchmark for Large Language Models](or-bench_an_over-refusal_benchmark_for_large_language_models.md)**
-
-:   This work proposes OR-Bench, the first large-scale over-refusal benchmark for LLMs. It contains 80K safe prompts that are prone to being falsely refused, revealing a strong trade-off between safety and over-refusal with a Spearman correlation coefficient of up to 0.89.
 
 **[Raising the Bar: Investigating the Values of Large Language Models via Generative Evolving Testing](raising_the_bar_investigating_the_values_of_large_language_models_via_generative.md)**
 

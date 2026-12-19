@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 Causal Inference Papers · 64 Notes
 description: >-
-  64 ICLR2026 papers in the Causal Inference area, covering Adversarial Robustness, LLM, Time-Series Forecasting, Reasoning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  64 ICLR2026 papers in the Causal Inference area, covering Adversarial Robustness, LLM, Reasoning, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Causal Inference"
@@ -10,21 +10,53 @@ tags:
   - "paper summaries"
   - "Adversarial Robustness"
   - "LLM"
-  - "Time-Series Forecasting"
   - "Reasoning"
+  - "Time-Series Forecasting"
 item_list:
-  - u: "a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/"
-    t: "A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators"
+  - u: "causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/"
+    t: "Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks"
+  - u: "exploratory_causal_inference_in_saence/"
+    t: "Exploratory Causal Inference in SAEnce"
+  - u: "flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/"
+    t: "Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models"
+  - u: "resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement/"
+    t: "Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement"
+  - u: "on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study/"
+    t: "On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study"
+  - u: "efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/"
+    t: "Efficient Ensemble Conditional Independence Test Framework for Causal Discovery"
+  - u: "selfreflect_can_llms_communicate_their_internal_answer_distribution/"
+    t: "SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?"
+  - u: "function_induction_and_task_generalization_an_interpretability_study_with_off-by/"
+    t: "Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition"
+  - u: "self-supervised_learning_from_structural_invariance/"
+    t: "Self-Supervised Learning from Structural Invariance"
   - u: "action-guided_attention_for_video_action_anticipation/"
     t: "Action-Guided Attention for Video Action Anticipation"
+  - u: "an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/"
+    t: "An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes"
+  - u: "distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/"
+    t: "Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models"
+  - u: "counterfactual_explanations_on_robust_perceptual_geodesics/"
+    t: "Counterfactual Explanations on Robust Perceptual Geodesics"
+  - u: "debiased_front-door_learners_for_heterogeneous_effects/"
+    t: "Debiased Front-Door Learners for Heterogeneous Effects"
+  - u: "synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_/"
+    t: "Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders"
+  - u: "direct_doubly_robust_estimation_of_conditional_quantile_contrasts/"
+    t: "Direct Doubly Robust Estimation of Conditional Quantile Contrasts"
+  - u: "journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_/"
+    t: "Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference"
+  - u: "learning_robust_intervention_representations_with_delta_embeddings/"
+    t: "Learning Robust Intervention Representations with Delta Embeddings"
+  - u: "a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/"
+    t: "A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators"
   - u: "activecq_active_estimation_of_causal_quantities/"
     t: "ActiveCQ: Active Estimation of Causal Quantities"
   - u: "adjusting_prediction_model_through_wasserstein_geodesic_for_causal_inference/"
     t: "Adjusting Prediction Model Through Wasserstein Geodesic for Causal Inference"
   - u: "alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o/"
     t: "ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization"
-  - u: "an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes/"
-    t: "An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes"
   - u: "beyond_dags_a_latent_partial_causal_model_for_multimodal_learning/"
     t: "Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning"
   - u: "carl_preserving_causal_structure_in_representation_learning/"
@@ -39,40 +71,8 @@ item_list:
     t: "Causal Imitation Learning under Expert-Observable and Expert-Unobservable Confounding"
   - u: "causal_score_conditioning_for_multi-resolution_latent_systems/"
     t: "Causal Score Conditioning for Multi-Resolution Latent Systems"
-  - u: "causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net/"
-    t: "Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks"
   - u: "characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/"
     t: "Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data"
-  - u: "coarse-to-fine_learning_of_dynamic_causal_structures/"
-    t: "Coarse-to-Fine Learning of Dynamic Causal Structures"
-  - u: "conditional_independent_component_analysis_for_estimating_causal_structure_with_/"
-    t: "Conditional Independent Component Analysis for Estimating Causal Structure with Latent Variables"
-  - u: "conformalized_survival_counterfactuals_prediction_for_general_right-censored_dat/"
-    t: "Conformalized Survival Counterfactuals Prediction for General Right-Censored Data"
-  - u: "counterfactual_explanations_on_robust_perceptual_geodesics/"
-    t: "Counterfactual Explanations on Robust Perceptual Geodesics"
-  - u: "counterfactual_llm-based_framework_for_measuring_rhetorical_style/"
-    t: "Counterfactual LLM-based Framework for Measuring Rhetorical Style"
-  - u: "counterfactual_structural_causal_bandits/"
-    t: "Counterfactual Structural Causal Bandits"
-  - u: "debiased_front-door_learners_for_heterogeneous_effects/"
-    t: "Debiased Front-Door Learners for Heterogeneous Effects"
-  - u: "designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l/"
-    t: "Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning"
-  - u: "direct_doubly_robust_estimation_of_conditional_quantile_contrasts/"
-    t: "Direct Doubly Robust Estimation of Conditional Quantile Contrasts"
-  - u: "distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_/"
-    t: "Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models"
-  - u: "efficient_and_sharp_off-policy_learning_under_unobserved_confounding/"
-    t: "Efficient and Sharp Off-Policy Learning under Unobserved Confounding"
-  - u: "efficient_ensemble_conditional_independence_test_framework_for_causal_discovery/"
-    t: "Efficient Ensemble Conditional Independence Test Framework for Causal Discovery"
-  - u: "exploratory_causal_inference_in_saence/"
-    t: "Exploratory Causal Inference in SAEnce"
-  - u: "flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere/"
-    t: "Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models"
-  - u: "foundation_models_for_causal_inference_via_prior-data_fitted_networks/"
-    t: "Foundation Models for Causal Inference via Prior-Data Fitted Networks"
 item_total: 64
 ---
 
@@ -83,15 +83,83 @@ item_total: 64
 
 📌 **Same area in other venues:** [📷 CVPR2026 (4)](../../CVPR2026/causal_inference/index.md) · [💬 ACL2026 (7)](../../ACL2026/causal_inference/index.md) · [🧪 ICML2026 (19)](../../ICML2026/causal_inference/index.md) · [🤖 AAAI2026 (7)](../../AAAI2026/causal_inference/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/causal_inference/index.md) · [📹 ICCV2025 (2)](../../ICCV2025/causal_inference/index.md)
 
-🔥 **Top topics:** Adversarial Robustness ×4 · LLM ×3 · Time-Series Forecasting ×2 · Reasoning ×2
+🔥 **Top topics:** Adversarial Robustness ×4 · LLM ×3 · Reasoning ×2 · Time-Series Forecasting ×2
 
-**[A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators](a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es.md)**
+**[Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks](causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net.md)**
 
-:   This paper proposes an HTE estimator evaluation framework based on **relative error**. Through a carefully designed weighted least squares loss + balancing regularization + Dragonnet-style neural network, the relative error estimation remains $\sqrt{n}$-consistent, asymptotically normal, and provides valid confidence intervals even when the **outcome regression model is misspecified** (provided the propensity score model is correct). This allows for reliable comparison of different HTE estimators and yields an aggregated HTE learning algorithm.
+:   When a multivariate Hawkes process contains an unknown number of latent subprocesses at unknown locations, this paper first proves that the Hawkes process is equivalent to a discrete-time linear autoregressive causal model after discretizing continuous-time event sequences using minimal windows. It then utilizes the **rank constraints of the cross-covariance matrix** of observed counts to provide necessary and sufficient conditions for identifying latent confounding subprocesses and all causal edges. Based on this, a two-stage iterative algorithm is designed that does not require prior knowledge of the existence, number, or connections of latent variables.
+
+**[Exploratory Causal Inference in SAEnce](exploratory_causal_inference_in_saence.md)**
+
+:   This paper proposes the "Exploratory Causal Inference" paradigm: rather than requiring scientists to presuppose which effects to measure, it uses foundation models + Sparse Autoencoders (SAEs) to map high-dimensional raw observations (e.g., ant behavior videos) into interpretable neural channels. Then, a recursive hierarchical testing algorithm titled **Neural Effect Search** automatically discovers unknown outcome variables from data that are truly affected by the treatment in Randomized Controlled Trials (RCTs).
+
+**[Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models](flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere.md)**
+
+:   This paper systematically investigates the over-reliance of preference models on five surface features (verbosity, structure, jargon, sycophancy, vagueness). By using causal counterfactual pairs, it quantifies that bias originates from distributional imbalances in training data and proposes **Counterfactual Data Augmentation (CDA)** as a post-training method, reducing the average miscalibration rate between model and human judgment from 39.4% to 32.5%.
+
+**[Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement](resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement.md)**
+
+:   This paper proposes Knowledgeable-R1, a reinforcement learning framework that enables LLMs to resist interference from misleading retrieval contexts in RAG scenarios while preserving the ability to utilize reliable context. This is achieved through joint sampling of parametric knowledge (PK) and contextual knowledge (CK) trajectories, combined with local/global advantage calculation and adaptive asymmetric advantage transformation.
+
+**[On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study](on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study.md)**
+
+:   This paper proposes a decompositional evaluation framework based on Structural Causal Models (SCM), splitting LLM counterfactual reasoning into four stages (causal variable identification → causal graph construction → intervention identification → outcome reasoning). It systematically diagnoses ability bottlenecks across 11 multimodal datasets and suggests tool augmentation and advanced elicitation strategies to improve performance.
+
+**[Efficient Ensemble Conditional Independence Test Framework for Causal Discovery](efficient_ensemble_conditional_independence_test_framework_for_causal_discovery.md)**
+
+:   The E-CIT (Ensemble Conditional Independence Test) framework is proposed. By splitting data into subsets, executing tests independently, and merging results based on a p-value aggregation method for **stable distributions**, it reduces the computational complexity of any conditional independence test to linear with respect to sample size. Simultaneously, it maintains or even enhances test power in complex scenarios such as heavy-tailed noise and real-world data.
+
+**[SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?](selfreflect_can_llms_communicate_their_internal_answer_distribution.md)**
+
+:   The study proposes the SelfReflect metric—an information-theoretic distance measuring the discrepancy between an LLM's self-stated uncertainty summary and its true internal answer distribution. It discovers that modern LLMs generally fail to autonomously reflect their internal uncertainty, but can generate faithful uncertainty summaries by sampling multiple outputs and feeding them back into the context.
+
+**[Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition](function_induction_and_task_generalization_an_interpretability_study_with_off-by.md)**
+
+:   Through the counterfactual task of off-by-one addition (e.g., 1+1=3, 2+2=5), this study utilizes path patching to discover a **function induction** mechanism within Large Language Models—an attention head circuit capable of inductive reasoning at the function level, transcending token-level pattern matching—and demonstrates that this mechanism is reusable across tasks.
+
+**[Self-Supervised Learning from Structural Invariance](self-supervised_learning_from_structural_invariance.md)**
+
+:   AdaSSL is proposed to model conditional uncertainty between positive pairs by introducing latent variables and deriving a variational lower bound of mutual information. This enables SSL to handle complex (multimodal, heteroscedastic) conditional distributions in naturally paired data, outperforming baselines in causal representation learning, fine-grained image understanding, and video world models.
 
 **[Action-Guided Attention for Video Action Anticipation](action-guided_attention_for_video_action_anticipation.md)**
 
 :   The authors propose the Action-Guided Attention (AGA) mechanism, which employs the model's own action prediction sequences as attention Query and Key (rather than pixel features). Combined with adaptive gated fusion of historical context and current frame features, it achieves robust generalization from validation to test sets on EPIC-Kitchens-100 while supporting post-training interpretability analysis.
+
+**[An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes](an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes.md)**
+
+:   This paper systematically introduces semiparametric efficiency theory from causal inference into Q-function estimation in MDPs. It proves that classical Q-regression and FQE are essentially naive learners with plug-in bias and proposes the DRQQ-learner—a meta-learner characterized by double robustness, Neyman orthogonality, and quasi-oracle efficiency. By deriving the Efficient Influence Function (EIF), it constructs a debiased two-stage loss, significantly outperforming baseline methods in Taxi and Frozen Lake environments.
+
+**[Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models](distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_.md)**
+
+:   This work provides the first complete graphical criterion for distributional equivalence between causal graphs containing both latent variables and cycles under the linear non-Gaussian setting without relying on any structural assumptions. The core tool introduced is **edge rank constraints**. Based on this, algorithms for traversing equivalence classes and recovering causal models from data are developed—marking the first equivalence characterization and discovery method for parametric causal models without structural assumptions.
+
+**[Counterfactual Explanations on Robust Perceptual Geodesics](counterfactual_explanations_on_robust_perceptual_geodesics.md)**
+
+:   The PCG (Perceptual Counterfactual Geodesic) method is proposed to generate semantically faithful counterfactual explanations via geodesic optimization on a robust perceptual manifold. A two-stage optimization ensures paths are perceptually natural and reach the target class, achieving an FID of 8.3 on AFHQ, significantly outperforming RSGD's 12.9.
+
+**[Debiased Front-Door Learners for Heterogeneous Effects](debiased_front-door_learners_for_heterogeneous_effects.md)**
+
+:   This paper transplants the mature DR-Learner and R-Learner from back-door settings to **front-door identification** scenarios. It proposes two debiased estimators, FD-DR-Learner and FD-R-Learner, ensuring that the conditional front-door effect $\tau(C)$ achieves quasi-oracle rates even when nuisance functions converge at a slow rate of $n^{-1/4}$.
+
+**[Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders](synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_.md)**
+
+:   The paper proposes L-GMVAE (Label-Conditional Gaussian Mixture VAE) and the LAPACE algorithm. By learning multiple class-specific Gaussian cluster centroids in the latent space and performing linear interpolation from the input latent representation to these target centroids, the method generates path-based counterfactual explanations that simultaneously ensure validity, plausibility, diversity, and perfect robustness to input perturbations.
+
+**[Direct Doubly Robust Estimation of Conditional Quantile Contrasts](direct_doubly_robust_estimation_of_conditional_quantile_contrasts.md)**
+
+:   Ours proposes the first **direct estimation method** for the Conditional Quantile Comparator (CQC). By explicitly parameterizing the CQC and combining it with doubly robust gradient descent, the method maintains theoretical double robustness while consistently outperforming existing indirect inversion methods in estimation accuracy, interpretability, and computational efficiency in experiments.
+
+**[Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference](journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_.md)**
+
+:   To address the high variance issue in GATE estimation during A/B testing under network interference, this paper proposes the Mean-in-Interior (MII) estimator, which averages results only for nodes inside clusters to significantly reduce variance. Furthermore, an augmented AMII estimator is developed using a counterfactual predictor for covariate shift correction, achieving both low bias and low variance.
+
+**[Learning Robust Intervention Representations with Delta Embeddings](learning_robust_intervention_representations_with_delta_embeddings.md)**
+
+:   The authors propose the Causal Delta Embedding (CDE) framework, which represents interventions/actions as the vector difference between pre- and post-intervention states in a latent space. By applying three constraints—independence, sparsity, and invariance—the framework learns robust intervention representations. It significantly outperforms baselines in OOD generalization within the Causal Triplet challenge and automatically discovers the anti-parallel semantic structure of antonymous actions.
+
+**[A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators](a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es.md)**
+
+:   This paper proposes an HTE estimator evaluation framework based on **relative error**. Through a carefully designed weighted least squares loss + balancing regularization + Dragonnet-style neural network, the relative error estimation remains $\sqrt{n}$-consistent, asymptotically normal, and provides valid confidence intervals even when the **outcome regression model is misspecified** (provided the propensity score model is correct). This allows for reliable comparison of different HTE estimators and yields an aggregated HTE learning algorithm.
 
 **[ActiveCQ: Active Estimation of Causal Quantities](activecq_active_estimation_of_causal_quantities.md)**
 
@@ -104,10 +172,6 @@ item_total: 64
 **[ALM-MTA: Front-Door Causal Multi-Touch Attribution Method for Creator-Ecosystem Optimization](alm-mta_front-door_causal_multi-touch_attribution_method_for_creator-ecosystem_o.md)**
 
 :   Addressing the challenge of missing ground truth labels and systemic latent confounding in "consumption-driven production" (CDP) scenarios on short-video platforms, this paper identifies the causal uplift of each consumption touchpoint on "whether the user uploads" using the **front-door criterion + an adversarially learned proxy mediator**. Contrastive learning is employed to ensure overlap in large action spaces. Evaluated on Kuaishou's production system with 400M DAU, the method improves upload AUC to 0.907 (a relative +40% gain over SOTA) and increases per-exposure efficiency by 670%.
-
-**[An Orthogonal Learner for Individualized Outcomes in Markov Decision Processes](an_orthogonal_learner_for_individualized_outcomes_in_markov_decision_processes.md)**
-
-:   This paper systematically introduces semiparametric efficiency theory from causal inference into Q-function estimation in MDPs. It proves that classical Q-regression and FQE are essentially naive learners with plug-in bias and proposes the DRQQ-learner—a meta-learner characterized by double robustness, Neyman orthogonality, and quasi-oracle efficiency. By deriving the Efficient Influence Function (EIF), it constructs a debiased two-stage loss, significantly outperforming baseline methods in Taxi and Frozen Lake environments.
 
 **[Beyond DAGs: A Latent Partial Causal Model for Multimodal Learning](beyond_dags_a_latent_partial_causal_model_for_multimodal_learning.md)**
 
@@ -137,10 +201,6 @@ item_total: 64
 
 :   This paper proposes SVGDM, which embeds score-based diffusion into causal directed graphs. By utilizing "causal score decomposition," it enables information propagation along causal edges across observations with different resolutions and noise levels. This allows for the joint inversion of multiple interdependent latent variables (e.g., earthquake → landslide → building damage) under heterogeneous and incomplete observations.
 
-**[Causal Structure Learning in Hawkes Processes with Complex Latent Confounder Networks](causal_structure_learning_in_hawkes_processes_with_complex_latent_confounder_net.md)**
-
-:   When a multivariate Hawkes process contains an unknown number of latent subprocesses at unknown locations, this paper first proves that the Hawkes process is equivalent to a discrete-time linear autoregressive causal model after discretizing continuous-time event sequences using minimal windows. It then utilizes the **rank constraints of the cross-covariance matrix** of observed counts to provide necessary and sufficient conditions for identifying latent confounding subprocesses and all causal edges. Based on this, a two-stage iterative algorithm is designed that does not require prior knowledge of the existence, number, or connections of latent variables.
-
 **[Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data](characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-.md)**
 
 :   This paper identifies a long-ignored challenge in interventional causal discovery: **post-treatment selection** (e.g., in single-cell experiments, only high-activity cells are retained according to quality control standards after intervention). This selection mimics causal responses, causing existing methods to misclassify the presence and absence of direct causal edges into the same equivalence class. The authors explicitly model selection variables using augmented DAGs, propose **FI-Markov equivalence** (finer than traditional classes) and a new graph representation **F-PAG**, and provide the provably sound and complete **F-FCI** algorithm. This approach simultaneously identifies causal relationships, latent confounders, and post-treatment selection from observational and interventional data.
@@ -157,10 +217,6 @@ item_total: 64
 
 :   In clinical scenarios involving "general right-censoring + multiple treatment options," this paper utilizes the potential outcomes framework combined with weighted conformal prediction to construct a Lower Predictive Bound (LPB) for counterfactual survival times. It upgrades PAC-type approximate coverage from previous methods to **exact marginal coverage** and achieves double robustness against model misspecification.
 
-**[Counterfactual Explanations on Robust Perceptual Geodesics](counterfactual_explanations_on_robust_perceptual_geodesics.md)**
-
-:   The PCG (Perceptual Counterfactual Geodesic) method is proposed to generate semantically faithful counterfactual explanations via geodesic optimization on a robust perceptual manifold. A two-stage optimization ensures paths are perceptually natural and reach the target class, achieving an FID of 8.3 on AFHQ, significantly outperforming RSGD's 12.9.
-
 **[Counterfactual LLM-based Framework for Measuring Rhetorical Style](counterfactual_llm-based_framework_for_measuring_rhetorical_style.md)**
 
 :   This paper proposes a counterfactual LLM measurement framework: while fixing the substantive content $X$ (methods, experiments, results), different rhetorical personas generate counterfactual abstracts for the same paper. These abstracts are then calibrated into continuous "rhetorical strength" $Z$ scores using LLM Judge pairwise comparisons and the Bradley-Terry model. Empirical analysis of 8,485 ICLR submissions shows that stronger visionary rhetoric significantly predicts citations and media attention, and post-2023 rhetorical intensification is highly correlated with the adoption of LLM writing assistance.
@@ -169,37 +225,13 @@ item_total: 64
 
 :   This paper elevates Structural Causal Bandits (SCB) from the L1/L2 (observational/interventional) layers of the Pearl Causal Hierarchy to the L3 (counterfactual) layer. It proposes the CTF-SCB framework, incorporating implementable counterfactual actions—such as "what if a downstream variable had received $x'$ instead of $x$"—into the arm space. Using a set of graph-theoretic characterizations (CTF-MIS / CTF-POMIS / counterfactual regime graphs), the work prunes an exponential arm space down to a representative subset of "possibly optimal" arms, which, when paired with standard bandit solvers, achieves lower cumulative regret.
 
-**[Debiased Front-Door Learners for Heterogeneous Effects](debiased_front-door_learners_for_heterogeneous_effects.md)**
-
-:   This paper transplants the mature DR-Learner and R-Learner from back-door settings to **front-door identification** scenarios. It proposes two debiased estimators, FD-DR-Learner and FD-R-Learner, ensuring that the conditional front-door effect $\tau(C)$ achieves quasi-oracle rates even when nuisance functions converge at a slow rate of $n^{-1/4}$.
-
 **[Designing Time Series Experiments in A/B Testing with Transformer Reinforcement Learning](designing_time_series_experiments_in_ab_testing_with_transformer_reinforcement_l.md)**
 
 :   Addressing the problem of how to allocate treatments (new vs. old strategy) in time-series experiments to minimize the MSE of ATE estimation. The paper proves an impossibility theorem stating that "allocation strategies ignoring full history are necessarily suboptimal." It then uses a Transformer to encode the full history into states and a double deep Q-network to learn the optimal allocation strategy using MSE directly as the (negative) reward. Across synthetic data, dispatch simulators, and real ride-hailing data, the MSE of this approach is consistently lower than various switchback and MDP-based designs.
 
-**[Direct Doubly Robust Estimation of Conditional Quantile Contrasts](direct_doubly_robust_estimation_of_conditional_quantile_contrasts.md)**
-
-:   Ours proposes the first **direct estimation method** for the Conditional Quantile Comparator (CQC). By explicitly parameterizing the CQC and combining it with doubly robust gradient descent, the method maintains theoretical double robustness while consistently outperforming existing indirect inversion methods in estimation accuracy, interpretability, and computational efficiency in experiments.
-
-**[Distributional Equivalence in Linear Non-Gaussian Latent-Variable Cyclic Causal Models](distributional_equivalence_in_linear_non-gaussian_latent-variable_cyclic_causal_.md)**
-
-:   This work provides the first complete graphical criterion for distributional equivalence between causal graphs containing both latent variables and cycles under the linear non-Gaussian setting without relying on any structural assumptions. The core tool introduced is **edge rank constraints**. Based on this, algorithms for traversing equivalence classes and recovering causal models from data are developed—marking the first equivalence characterization and discovery method for parametric causal models without structural assumptions.
-
 **[Efficient and Sharp Off-Policy Learning under Unobserved Confounding](efficient_and_sharp_off-policy_learning_under_unobserved_confounding.md)**
 
 :   This work derives a **closed-form expression + semiparametrically efficient estimator** for the sharp bounds of the value function in personalized off-policy learning under unobserved confounding. It simplifies the originally unstable minimax optimization into a standard minimization problem and proves that minimizing this estimator yields the optimal confounding-robust policy.
-
-**[Efficient Ensemble Conditional Independence Test Framework for Causal Discovery](efficient_ensemble_conditional_independence_test_framework_for_causal_discovery.md)**
-
-:   The E-CIT (Ensemble Conditional Independence Test) framework is proposed. By splitting data into subsets, executing tests independently, and merging results based on a p-value aggregation method for **stable distributions**, it reduces the computational complexity of any conditional independence test to linear with respect to sample size. Simultaneously, it maintains or even enhances test power in complex scenarios such as heavy-tailed noise and real-world data.
-
-**[Exploratory Causal Inference in SAEnce](exploratory_causal_inference_in_saence.md)**
-
-:   This paper proposes the "Exploratory Causal Inference" paradigm: rather than requiring scientists to presuppose which effects to measure, it uses foundation models + Sparse Autoencoders (SAEs) to map high-dimensional raw observations (e.g., ant behavior videos) into interpretable neural channels. Then, a recursive hierarchical testing algorithm titled **Neural Effect Search** automatically discovers unknown outcome variables from data that are truly affected by the treatment in Randomized Controlled Trials (RCTs).
-
-**[Flattery, Fluff, and Fog: Diagnosing and Mitigating Idiosyncratic Biases in Preference Models](flattery_fluff_and_fog_diagnosing_and_mitigating_idiosyncratic_biases_in_prefere.md)**
-
-:   This paper systematically investigates the over-reliance of preference models on five surface features (verbosity, structure, jargon, sycophancy, vagueness). By using causal counterfactual pairs, it quantifies that bias originates from distributional imbalances in training data and proposes **Counterfactual Data Augmentation (CDA)** as a post-training method, reducing the average miscalibration rate between model and human judgment from 39.4% to 32.5%.
 
 **[Foundation Models for Causal Inference via Prior-Data Fitted Networks](foundation_models_for_causal_inference_via_prior-data_fitted_networks.md)**
 
@@ -208,10 +240,6 @@ item_total: 64
 **[Frequency-Domain Better than Time-Domain for Causal Structure Recovery in Dynamical Systems on Networks](frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami.md)**
 
 :   Addressing causal graph recovery for networked dynamical systems, this paper theoretically proves that frequency-domain Wiener filtering is faster than the time-domain ($O(L^2/\log N)$ speedup via FFT). It discovers that **phase information** unique to complex estimations in the frequency domain can directly reveal skeletons and colliders across a large class of networks, leading to the proposed "Wiener-Phase" algorithm that avoids combinatorial CI tests.
-
-**[Function Induction and Task Generalization: An Interpretability Study with Off-by-One Addition](function_induction_and_task_generalization_an_interpretability_study_with_off-by.md)**
-
-:   Through the counterfactual task of off-by-one addition (e.g., 1+1=3, 2+2=5), this study utilizes path patching to discover a **function induction** mechanism within Large Language Models—an attention head circuit capable of inductive reasoning at the function level, transcending token-level pattern matching—and demonstrates that this mechanism is reusable across tasks.
 
 **[GDR-learners: Orthogonal Learning of Generative Models for Potential Outcomes](gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes.md)**
 
@@ -237,10 +265,6 @@ item_total: 64
 
 :   To address spurious causality caused by "ancient historical values directly influencing the present" (long-term carry-over confounding), this paper proves the equivalence between the "OLS score" and the "diagonal of the R matrix from QR decomposition" to identify the true topological order. It eliminates long-term confounding using residuals from limited-step historical regression and proposes the LEVER method, which utilizes a DQN to efficiently search for the optimal variable order using the R matrix as the state.
 
-**[Journey to the Centre of Cluster: Harnessing Interior Nodes for A/B Testing under Network Interference](journey_to_the_centre_of_cluster_harnessing_interior_nodes_for_ab_testing_under_.md)**
-
-:   To address the high variance issue in GATE estimation during A/B testing under network interference, this paper proposes the Mean-in-Interior (MII) estimator, which averages results only for nodes inside clusters to significantly reduce variance. Furthermore, an augmented AMII estimator is developed using a counterfactual predictor for covariate shift correction, achieving both low bias and low variance.
-
 **[Learning Dynamic Causal Graphs Under Parametric Uncertainty via Polynomial Chaos Expansions](learning_dynamic_causal_graphs_under_parametric_uncertainty_via_polynomial_chaos.md)**
 
 :   The strength of each causal edge is upgraded from a "static weight" to a "function of operating parameters $\xi$." This function is learned using Polynomial Chaos Expansion (PCE) to discover causal structures that change dynamically with operating conditions, providing provable identifiability and convergence guarantees.
@@ -248,10 +272,6 @@ item_total: 64
 **[Learning Exposure Mapping Functions for Inferring Heterogeneous Peer Effects](learning_exposure_mapping_functions_for_inferring_heterogeneous_peer_effects.md)**
 
 :   This paper proposes **EGONETGNN**, which uses Graph Neural Networks to **automatically learn** the "exposure mapping function" in network peer effects. It eliminates the need to manually specify counts of treated neighbors, enabling robust estimation of heterogeneous peer effects even when influence mechanisms are unknown or depend on local structures (triangles, clustering coefficients, attribute similarity).
-
-**[Learning Robust Intervention Representations with Delta Embeddings](learning_robust_intervention_representations_with_delta_embeddings.md)**
-
-:   The authors propose the Causal Delta Embedding (CDE) framework, which represents interventions/actions as the vector difference between pre- and post-intervention states in a latent space. By applying three constraints—independence, sparsity, and invariance—the framework learns robust intervention representations. It significantly outperforms baselines in OOD generalization within the Causal Triplet challenge and automatically discovers the anti-parallel semantic structure of antonymous actions.
 
 **[LLMs Struggle to Balance Reasoning and World Knowledge in Causal Narrative Understanding](llms_struggle_to_balance_reasoning_and_world_knowledge_in_causal_narrative_under.md)**
 
@@ -281,10 +301,6 @@ item_total: 64
 
 :   This paper proposes a new influence measure, **influence power (InP)**, for the "Avoiding Undesired Future" (AUF) problem. It measures how much the probability of reaching a target is increased by "actively modifying an actionable variable" compared to "letting it occur naturally." The paper theoretically proves that influence is not equivalent to causal effect (weakly causal or even non-causal variables can be highly useful) and provides a practical algorithm to estimate this quantity from observational data using Monte Carlo Tree Search.
 
-**[On the Eligibility of LLMs for Counterfactual Reasoning: A Decompositional Study](on_the_eligibility_of_llms_for_counterfactual_reasoning_a_decompositional_study.md)**
-
-:   This paper proposes a decompositional evaluation framework based on Structural Causal Models (SCM), splitting LLM counterfactual reasoning into four stages (causal variable identification → causal graph construction → intervention identification → outcome reasoning). It systematically diagnoses ability bottlenecks across 11 multimodal datasets and suggests tool augmentation and advanced elicitation strategies to improve performance.
-
 **[On the Identifiability of Causal Graphs with the Invariance Principle](on_the_identifiability_of_causal_graphs_with_the_invariance_principle.md)**
 
 :   This paper proves that under the conditions of invariant mechanisms and sufficient noise variance scaling across environments, the complete causal graph of any nonlinear invertible structural causal model (SCM) can be uniquely identified using one base environment and two auxiliary environments. This identifiability phenomenon is verified through synthetic experiments following the proof logic.
@@ -305,29 +321,13 @@ item_total: 64
 
 :   This paper proposes a method to **prune edges** from a causal graph using "tiered knowledge" while maintaining the identifiability of (conditional) causal effects. By reducing the identification problem to a smaller subgraph, it designs a query-specific causal discovery algorithm that achieves exponential speedup compared to existing methods.
 
-**[Resisting Contextual Interference in RAG via Parametric-Knowledge Reinforcement](resisting_contextual_interference_in_rag_via_parametric-knowledge_reinforcement.md)**
-
-:   This paper proposes Knowledgeable-R1, a reinforcement learning framework that enables LLMs to resist interference from misleading retrieval contexts in RAG scenarios while preserving the ability to utilize reliable context. This is achieved through joint sampling of parametric knowledge (PK) and contextual knowledge (CK) trajectories, combined with local/global advantage calculation and adaptive asymmetric advantage transformation.
-
 **[Score-based Greedy Search for Structure Identification of Partially Observed Causal Models](score-based_greedy_search_for_structure_identification_of_partially_observed_cau.md)**
 
 :   This paper proposes LGES, the first score-based greedy search method for causal models with latent variables that provides identifiability guarantees. It establishes an "algebraic equivalence" criterion using likelihood score and minimum dimensionality, then tightens this equivalence to the Markov Equivalence Class (MEC) using a weak structural assumption called the Generalized N Factor Model (GNFM). Finally, it employs a two-phase greedy search driven by two edge-deletion operators to efficiently recover the entire structure including latent variables, outperforming existing constraint-based methods on small samples and real-world psychological data.
 
-**[Self-Supervised Learning from Structural Invariance](self-supervised_learning_from_structural_invariance.md)**
-
-:   AdaSSL is proposed to model conditional uncertainty between positive pairs by introducing latent variables and deriving a variational lower bound of mutual information. This enables SSL to handle complex (multimodal, heteroscedastic) conditional distributions in naturally paired data, outperforming baselines in causal representation learning, fine-grained image understanding, and video world models.
-
-**[SelfReflect: Can LLMs Communicate Their Internal Answer Distribution?](selfreflect_can_llms_communicate_their_internal_answer_distribution.md)**
-
-:   The study proposes the SelfReflect metric—an information-theoretic distance measuring the discrepancy between an LLM's self-stated uncertainty summary and its true internal answer distribution. It discovers that modern LLMs generally fail to autonomously reflect their internal uncertainty, but can generate faithful uncertainty summaries by sampling multiple outputs and feeding them back into the context.
-
 **[Stochastic Neural Networks for Causal Inference with Missing Confounders](stochastic_neural_networks_for_causal_inference_with_missing_confounders.md)**
 
 :   This paper proposes CI-StoNet: a stochastic neural network (StoNet) that directly encodes the Markov decomposition of a causal DAG into the network architecture. It employs adaptive Stochastic Gradient Hamiltonian Monte Carlo (SGHMC) to simultaneously impute missing latent confounders and estimate sparse network parameters. This provides causal effect estimation with model-level identifiability guarantees and strong nonlinear modeling capabilities for observational data where not all confounders are observed.
-
-**[Synthesising Counterfactual Explanations via Label-Conditional Gaussian Mixture Variational Autoencoders](synthesising_counterfactual_explanations_via_label-conditional_gaussian_mixture_.md)**
-
-:   The paper proposes L-GMVAE (Label-Conditional Gaussian Mixture VAE) and the LAPACE algorithm. By learning multiple class-specific Gaussian cluster centroids in the latent space and performing linear interpolation from the input latent representation to these target centroids, the method generates path-based counterfactual explanations that simultaneously ensure validity, plausibility, diversity, and perfect robustness to input perturbations.
 
 **[TCD-Arena: Assessing Robustness of Time Series Causal Discovery Methods Against Assumption Violations](tcd-arena_assessing_robustness_of_time_series_causal_discovery_methods_against_a.md)**
 

@@ -14,24 +14,24 @@ tags:
   - "Translation"
   - "Speech & Audio"
 item_list:
-  - u: "bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/"
-    t: "Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages"
+  - u: "mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/"
+    t: "Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering"
+  - u: "how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/"
+    t: "How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective"
+  - u: "vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/"
+    t: "ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation"
+  - u: "nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/"
+    t: "NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages"
+  - u: "x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/"
+    t: "X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework"
   - u: "focusing_on_language_revealing_and_exploiting_language_attention_heads_in_multil/"
     t: "Focusing on Language: Revealing and Exploiting Language Attention Heads in Multilingual Large Language Models"
   - u: "gloctm_cross-lingual_topic_modeling_via_a_global_context_space/"
     t: "GloCTM: Cross-Lingual Topic Modeling via a Global Context Space"
-  - u: "how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per/"
-    t: "How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective"
+  - u: "bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for/"
+    t: "Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages"
   - u: "midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/"
     t: "MIDB: Multilingual Instruction Data Booster for Enhancing Cultural Equality in Multilingual Instruction Synthesis"
-  - u: "mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_/"
-    t: "Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering"
-  - u: "nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi/"
-    t: "NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages"
-  - u: "vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s/"
-    t: "ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation"
-  - u: "x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no/"
-    t: "X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework"
 item_total: 9
 ---
 
@@ -44,9 +44,25 @@ item_total: 9
 
 🔥 **Top topics:** Alignment/RLHF ×2 · LLM ×2
 
-**[Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages](bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for.md)**
+**[Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering](mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_.md)**
 
-:   This paper synthesizes multiple empirical studies to reveal critical failures of LLM safety mechanisms in low-resource and code-mixed settings, and proposes a resource-aware blueprint grounded in parameter-efficient safety steering, culturally driven preference data, and community-participatory alignment.
+:   This paper applies activation steering to mitigate content effects in LLMs — the tendency to conflate content believability with formal logical validity. The proposed K-CAST (kNN-based Conditional Activation Steering) method achieves up to 15% improvement in formal reasoning accuracy on models unresponsive to standard static steering.
+
+**[How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective](how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per.md)**
+
+:   This paper proposes a ternary neuron classification scheme (language-specific / language-related / universal) and decomposes multilingual LLM inference into a four-stage framework. It finds that multilingual alignment improves performance by increasing language-related neurons (while reducing language-specific ones), and further demonstrates a "spontaneous multilingual alignment" effect on untrained languages.
+
+**[ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation](vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s.md)**
+
+:   ViDia2Std constructs the first manually annotated Vietnamese dialect-to-standard parallel corpus covering all 63 provinces of Vietnam (13,000+ sentence pairs), evaluates multiple seq2seq models on the dialect normalization task, and demonstrates that dialect normalization as a preprocessing step significantly improves downstream task performance in machine translation and sentiment analysis.
+
+**[NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages](nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi.md)**
+
+:   This paper proposes NADIR, a non-autoregressive (NAR) multilingual transliteration architecture combining a differential Transformer with a Mixture-of-Experts (MoE) module. NADIR achieves over 13× inference speedup on Indic language transliteration tasks while substantially reducing hallucination errors common in NAR models (repetition, substitution, omission, and insertion), narrowing the accuracy gap with autoregressive counterparts.
+
+**[X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework](x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no.md)**
+
+:   This paper proposes the X-MuTeST framework, which combines LLM semantic reasoning with a two-stage training strategy enhanced by n-gram attention for explainable multilingual hate speech detection. It also introduces the first token-level human-annotated rationale benchmark datasets for Hindi and Telugu.
 
 **[Focusing on Language: Revealing and Exploiting Language Attention Heads in Multilingual Large Language Models](focusing_on_language_revealing_and_exploiting_language_attention_heads_in_multil.md)**
 
@@ -56,26 +72,10 @@ item_total: 9
 
 :   This paper proposes GloCTM, a dual-path VAE architecture (local language path + global context path) that enforces cross-lingual alignment at four levels—Polyglot Augmentation (cross-lingual neighbor-based input expansion), KL divergence internal alignment, unified decoder structural alignment, and CKA semantic alignment—achieving state-of-the-art topic quality and cross-lingual alignment on three cross-lingual datasets.
 
-**[How Does Alignment Enhance LLMs' Multilingual Capabilities? A Language Neurons Perspective](how_does_alignment_enhance_llms_multilingual_capabilities_a_language_neurons_per.md)**
+**[Bridging the Multilingual Safety Divide: Efficient, Culturally-Aware Alignment for Global South Languages](bridging_the_multilingual_safety_divide_efficient_culturally-aware_alignment_for.md)**
 
-:   This paper proposes a ternary neuron classification scheme (language-specific / language-related / universal) and decomposes multilingual LLM inference into a four-stage framework. It finds that multilingual alignment improves performance by increasing language-related neurons (while reducing language-specific ones), and further demonstrates a "spontaneous multilingual alignment" effect on untrained languages.
+:   This paper synthesizes multiple empirical studies to reveal critical failures of LLM safety mechanisms in low-resource and code-mixed settings, and proposes a resource-aware blueprint grounded in parameter-efficient safety steering, culturally driven preference data, and community-participatory alignment.
 
 **[MIDB: Multilingual Instruction Data Booster for Enhancing Cultural Equality in Multilingual Instruction Synthesis](midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu.md)**
 
 :   This paper proposes MIDB (Multilingual Instruction Data Booster), a unified model trained on 36.8k expert-annotated revision samples, which automatically repairs content errors, machine translation defects, and localization deficiencies in multilingual synthetic instruction data, significantly improving instruction data quality across 16 languages and enhancing downstream LLM multilingual/cultural understanding capabilities.
-
-**[Mitigating Content Effects on Reasoning in Language Models through Fine-Grained Activation Steering](mitigating_content_effects_on_reasoning_in_language_models_through_fine-grained_.md)**
-
-:   This paper applies activation steering to mitigate content effects in LLMs — the tendency to conflate content believability with formal logical validity. The proposed K-CAST (kNN-based Conditional Activation Steering) method achieves up to 15% improvement in formal reasoning accuracy on models unresponsive to standard static steering.
-
-**[NADIR: Differential Attention Flow for Non-Autoregressive Transliteration in Indic Languages](nadir_differential_attention_flow_for_non-autoregressive_transliteration_in_indi.md)**
-
-:   This paper proposes NADIR, a non-autoregressive (NAR) multilingual transliteration architecture combining a differential Transformer with a Mixture-of-Experts (MoE) module. NADIR achieves over 13× inference speedup on Indic language transliteration tasks while substantially reducing hallucination errors common in NAR models (repetition, substitution, omission, and insertion), narrowing the accuracy gap with autoregressive counterparts.
-
-**[ViDia2Std: A Parallel Corpus and Methods for Low-Resource Vietnamese Dialect-to-Standard Translation](vidia2std_a_parallel_corpus_and_methods_for_low-resource_vietnamese_dialect-to-s.md)**
-
-:   ViDia2Std constructs the first manually annotated Vietnamese dialect-to-standard parallel corpus covering all 63 provinces of Vietnam (13,000+ sentence pairs), evaluates multiple seq2seq models on the dialect normalization task, and demonstrates that dialect normalization as a preprocessing step significantly improves downstream task performance in machine translation and sentiment analysis.
-
-**[X-MuTeST: A Multilingual Benchmark for Explainable Hate Speech Detection and A Novel LLM-consulted Explanation Framework](x-mutest_a_multilingual_benchmark_for_explainable_hate_speech_detection_and_a_no.md)**
-
-:   This paper proposes the X-MuTeST framework, which combines LLM semantic reasoning with a two-stage training strategy enhanced by n-gram attention for explainable multilingual hate speech detection. It also introduces the first token-level human-annotated rationale benchmark datasets for Hindi and Telugu.

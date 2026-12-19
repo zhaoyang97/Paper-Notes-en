@@ -1,20 +1,36 @@
 ---
 title: >-
-  CVPR2025 Interpretability Papers · 21 Notes
+  CVPR2025 Interpretability Papers · 22 Notes
 description: >-
-  21 CVPR2025 papers in the Interpretability area, covering Few-/Zero-Shot Learning, Domain Adaptation, Continual Learning, Layout & Composition, Watermarking, Self-Supervised Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  22 CVPR2025 papers in the Interpretability area, covering Domain Adaptation, Few-/Zero-Shot Learning, 3D Gaussian Splatting, Continual Learning, Layout & Composition, Watermarking and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2025"
   - "Interpretability"
   - "AI paper notes"
   - "paper summaries"
-  - "Few-/Zero-Shot Learning"
   - "Domain Adaptation"
+  - "Few-/Zero-Shot Learning"
+  - "3D Gaussian Splatting"
   - "Continual Learning"
   - "Layout & Composition"
   - "Watermarking"
-  - "Self-Supervised Learning"
 item_list:
+  - u: "scaling_vision_pre-training_to_4k_resolution/"
+    t: "Scaling Vision Pre-Training to 4K Resolution"
+  - u: "tide_domain_generalization/"
+    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
+  - u: "tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/"
+    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
+  - u: "feat2gs_probing_visual_foundation_models_with_gaussian_splatting/"
+    t: "Feat2GS: Probing Visual Foundation Models with Gaussian Splatting"
+  - u: "towards_human-understandable_multi-dimensional_concept_discovery/"
+    t: "Towards Human-Understandable Multi-Dimensional Concept Discovery"
+  - u: "open_ad-hoc_categorization_with_contextualized_feature_learning/"
+    t: "Open Ad-Hoc Categorization with Contextualized Feature Learning"
+  - u: "prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/"
+    t: "Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis"
+  - u: "language_guided_concept_bottleneck_models_for_interpretable_continual_learning/"
+    t: "Language Guided Concept Bottleneck Models for Interpretable Continual Learning"
   - u: "albm_attribute_concept_space/"
     t: "Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability"
   - u: "attribute-formed_class-specific_concept_space_endowing_language_bottleneck_model/"
@@ -29,45 +45,63 @@ item_list:
     t: "KVQ: Boosting Video Quality Assessment via Saliency-Guided Local Perception"
   - u: "l-swag_layer-sample_wise_activation_with_gradients_information_for_zero-shot_nas/"
     t: "L-SWAG: Layer-Sample Wise Activation with Gradients Information for Zero-Shot NAS on Vision Transformers"
-  - u: "language_guided_concept_bottleneck_models_for_interpretable_continual_learning/"
-    t: "Language Guided Concept Bottleneck Models for Interpretable Continual Learning"
+  - u: "lswag_zero_shot_nas/"
+    t: "L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers"
   - u: "learning_on_model_weights_using_tree_experts/"
     t: "Learning on Model Weights using Tree Experts"
   - u: "learning_visual_composition_through_improved_semantic_guidance/"
     t: "Learning Visual Composition through Improved Semantic Guidance"
-  - u: "lswag_zero_shot_nas/"
-    t: "L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers"
   - u: "on_the_possible_detectability_of_image-in-image_steganography/"
     t: "On the Possible Detectability of Image-in-Image Steganography"
-  - u: "open_ad-hoc_categorization_with_contextualized_feature_learning/"
-    t: "Open Ad-Hoc Categorization with Contextualized Feature Learning"
   - u: "probing_the_mid-level_vision_capabilities_of_self-supervised_learning/"
     t: "Probing the Mid-Level Vision Capabilities of Self-Supervised Learning"
-  - u: "prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis/"
-    t: "Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis"
   - u: "sample-_and_parameter-efficient_auto-regressive_image_models/"
     t: "Sample- and Parameter-Efficient Auto-Regressive Image Models"
-  - u: "scaling_vision_pre-training_to_4k_resolution/"
-    t: "Scaling Vision Pre-Training to 4K Resolution"
-  - u: "tide_domain_generalization/"
-    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
-  - u: "tide_training_locally_interpretable_domain_generalization_models_enables_test-ti/"
-    t: "TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction"
-  - u: "towards_human-understandable_multi-dimensional_concept_discovery/"
-    t: "Towards Human-Understandable Multi-Dimensional Concept Discovery"
   - u: "why_does_it_look_there_structured_explanations_for_image_classification/"
     t: "Why Does It Look There? Structured Explanations for Image Classification"
-item_total: 21
+item_total: 22
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🔬 Interpretability
 
-**📷 CVPR2025** · **21** paper notes
+**📷 CVPR2025** · **22** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md) · [🔬 ICLR2026 (196)](../../ICLR2026/interpretability/index.md) · [💬 ACL2026 (63)](../../ACL2026/interpretability/index.md) · [🧪 ICML2026 (92)](../../ICML2026/interpretability/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/interpretability/index.md) · [🧠 NeurIPS2025 (80)](../../NeurIPS2025/interpretability/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (30)](../../ICLR2027/interpretability/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/interpretability/index.md) · [🧠 NeurIPS2026 (26)](../../NeurIPS2026/interpretability/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/interpretability/index.md) · [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md) · [🔬 ICLR2026 (197)](../../ICLR2026/interpretability/index.md)
 
-🔥 **Top topics:** Few-/Zero-Shot Learning ×2 · Domain Adaptation ×2
+🔥 **Top topics:** Domain Adaptation ×2 · Few-/Zero-Shot Learning ×2
+
+**[Scaling Vision Pre-Training to 4K Resolution](scaling_vision_pre-training_to_4k_resolution.md)**
+
+:   This paper proposes PS3 (Pre-training with Scale-Selective Scaling), which scales CLIP-style vision pre-training to 4K resolution with near-constant computational overhead by replacing global image contrastive learning with localized region and local caption contrastive learning. Combined with top-down/bottom-up patch selection mechanisms, the VILA-HD multimodal large language model is constructed, significantly outperforming GPT-4o and Qwen2.5-VL on high-resolution perception tasks.
+
+**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_domain_generalization.md)**
+
+:   This paper proposes TIDE, which leverages diffusion models and LLMs to automatically generate concept-level saliency map annotations to train locally interpretable domain generalization models. During testing, concept signatures are utilized for prediction correction, yielding an average performance improvement of 12% over SOTA on four standard DG benchmarks.
+
+**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_training_locally_interpretable_domain_generalization_models_enables_test-ti.md)**
+
+:   This paper proposes TIDE, a novel training scheme for single-source domain generalization. It leverages diffusion models and LLMs to automatically generate class-level concept annotations (e.g., "bird = sharp beak + wings + claws"). By training the model to focus on domain-invariant local concepts rather than global background features via a concept saliency alignment loss, the model can automatically correct erroneous predictions caused by domain shift during test time using concept saliency maps.
+
+**[Feat2GS: Probing Visual Foundation Models with Gaussian Splatting](feat2gs_probing_visual_foundation_models_with_gaussian_splatting.md)**
+
+:   This paper proposes Feat2GS, a unified framework that decodes 2D features of Visual Foundation Models (VFMs) into 3D Gaussian attributes via a lightweight MLP. It probes the geometric and texture awareness of VFMs individually on the novel view synthesis task, comprehensively evaluating the 3D awareness of over 10 VFMs on large-scale diverse datasets without requiring 3D ground-truth data.
+
+**[Towards Human-Understandable Multi-Dimensional Concept Discovery](towards_human-understandable_multi-dimensional_concept_discovery.md)**
+
+:   Proposed the HU-MCD framework, which replaces traditional segmentation methods with SAM to discover human-understandable visual concepts, coupled with a CNN-specific input masking scheme to reduce noise interference, achieving concept-level model explanations that balance understandability and faithfulness under the completeness framework of MCD.
+
+**[Open Ad-Hoc Categorization with Contextualized Feature Learning](open_ad-hoc_categorization_with_contextualized_feature_learning.md)**
+
+:   This paper proposes OAK (Open Ad-hoc Categorization with Contextualized Feature Learning). By introducing a few learnable context tokens into the input layer of a frozen CLIP model and combining CLIP's vision-language alignment objective with the visual clustering objective of GCD, the method achieves adaptive ad-hoc category discovery and context switching under few-labeled samples. It achieves an accuracy of 87.4% on novel classes of the Stanford Mood dataset, outperforming CLIP and GCD by over 50%.
+
+**[Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis](prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis.md)**
+
+:   Prompt-CAM is proposed to realize almost "free" interpretable fine-grained analysis. By injecting class-specific learnable prompt tokens into a pre-trained ViT, it utilizes the multi-head attention maps of the last layer to identify and localize critical traits that distinguish fine-grained categories.
+
+**[Language Guided Concept Bottleneck Models for Interpretable Continual Learning](language_guided_concept_bottleneck_models_for_interpretable_continual_learning.md)**
+
+:   This paper introduces language-guided Concept Bottleneck Models (CBMs) into continual learning. It uses ChatGPT to generate human-interpretable concepts and the CLIP text encoder to encode concept embeddings, constructing a concept bottleneck layer. This provides transparent decision explanations while mitigating catastrophic forgetting, outperforming the SOTA on ImageNet-subset by 3.06%.
 
 **[Attribute-formed Class-specific Concept Space: Endowing Language Bottleneck Model with Better Interpretability and Scalability](albm_attribute_concept_space.md)**
 
@@ -97,9 +131,9 @@ item_total: 21
 
 :   This paper proposes L-SWAG (Layer-Sample Wise Activation with Gradients), a new general zero-cost proxy that evaluates network architecture quality by combining layer- and sample-wise activation and gradient information. It is the first to systematically extend zero-cost NAS to the Vision Transformer search space and establishes a new benchmark across 6 tasks in the Autoformer search space.
 
-**[Language Guided Concept Bottleneck Models for Interpretable Continual Learning](language_guided_concept_bottleneck_models_for_interpretable_continual_learning.md)**
+**[L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers](lswag_zero_shot_nas.md)**
 
-:   This paper introduces language-guided Concept Bottleneck Models (CBMs) into continual learning. It uses ChatGPT to generate human-interpretable concepts and the CLIP text encoder to encode concept embeddings, constructing a concept bottleneck layer. This provides transparent decision explanations while mitigating catastrophic forgetting, outperforming the SOTA on ImageNet-subset by 3.06%.
+:   This paper proposes the L-SWAG metric, which characterizes the trainability and expressiveness of CNN and ViT networks through the product of layer-wise gradient variance and the cardinality of activation patterns. It further designs the LIBRA-NAS algorithm to combine complementary proxy metrics, achieving SOTA-level zero-shot NAS performance across ViT search spaces and 14 tasks.
 
 **[Learning on Model Weights using Tree Experts](learning_on_model_weights_using_tree_experts.md)**
 
@@ -109,45 +143,17 @@ item_total: 21
 
 :   This paper proposes to significantly enhance the visual compositional understanding of standard CLIP models by improving the semantic supervision signals of training data (regenerating high-quality captions using foundation models and replacing training-from-scratch with a pre-trained text encoder). This improves performance on the ARO benchmark from CLIP's 59%/63% to 92%/94%, and on DOCCI image retrieval from 58.4% to 94.5% recall@1, without requiring any architectural modifications.
 
-**[L-SWAG: Layer-Sample Wise Activation with Gradients information for Zero-Shot NAS on Vision Transformers](lswag_zero_shot_nas.md)**
-
-:   This paper proposes the L-SWAG metric, which characterizes the trainability and expressiveness of CNN and ViT networks through the product of layer-wise gradient variance and the cardinality of activation patterns. It further designs the LIBRA-NAS algorithm to combine complementary proxy metrics, achieving SOTA-level zero-shot NAS performance across ViT search spaces and 14 tasks.
-
 **[On the Possible Detectability of Image-in-Image Steganography](on_the_possible_detectability_of_image-in-image_steganography.md)**
 
 :   This work theoretically and experimentally reveals that current popular deep learning-based image-in-image steganography schemes suffer from severe detectability vulnerabilities. The embedding process is essentially a mixing process that can be easily identified by Independent Component Analysis (ICA). An 8-dimensional feature vector consisting of the first four moments of independent components in the wavelet domain achieves a detection accuracy of 84.6%, while the classic SRM+SVM method achieves over 99% accuracy.
-
-**[Open Ad-Hoc Categorization with Contextualized Feature Learning](open_ad-hoc_categorization_with_contextualized_feature_learning.md)**
-
-:   This paper proposes OAK (Open Ad-hoc Categorization with Contextualized Feature Learning). By introducing a few learnable context tokens into the input layer of a frozen CLIP model and combining CLIP's vision-language alignment objective with the visual clustering objective of GCD, the method achieves adaptive ad-hoc category discovery and context switching under few-labeled samples. It achieves an accuracy of 87.4% on novel classes of the Stanford Mood dataset, outperforming CLIP and GCD by over 50%.
 
 **[Probing the Mid-Level Vision Capabilities of Self-Supervised Learning](probing_the_mid-level_vision_capabilities_of_self-supervised_learning.md)**
 
 :   Approaching the analysis from the perspective of childhood visual development, this work systematically evaluates the capabilities of 22 self-supervised learning (SSL) models on mid-level vision tasks (depth estimation, surface normals, object segmentation, geometric correspondence, etc.). The study reveals that while a substantial performance gap remains between SSL models and supervised models on high-level semantic tasks, this gap is significantly smaller for mid-level vision capabilities like 3D spatial perception.
 
-**[Prompt-CAM: Making Vision Transformers Interpretable for Fine-Grained Analysis](prompt-cam_making_vision_transformers_interpretable_for_fine-grained_analysis.md)**
-
-:   Prompt-CAM is proposed to realize almost "free" interpretable fine-grained analysis. By injecting class-specific learnable prompt tokens into a pre-trained ViT, it utilizes the multi-head attention maps of the last layer to identify and localize critical traits that distinguish fine-grained categories.
-
 **[Sample- and Parameter-Efficient Auto-Regressive Image Models](sample-_and_parameter-efficient_auto-regressive_image_models.md)**
 
 :   This paper proposes XTRA, which introduces a Block Causal Mask (using $k \times k$ token blocks as the causal unit) into ViT. This allows auto-regressive image models to outperform previous state-of-the-art auto-regressive models on 15 image recognition benchmarks using only 1/152 of the training samples, while achieving superior probing performance with 1/7 to 1/16 of the parameter count.
-
-**[Scaling Vision Pre-Training to 4K Resolution](scaling_vision_pre-training_to_4k_resolution.md)**
-
-:   This paper proposes PS3 (Pre-training with Scale-Selective Scaling), which scales CLIP-style vision pre-training to 4K resolution with near-constant computational overhead by replacing global image contrastive learning with localized region and local caption contrastive learning. Combined with top-down/bottom-up patch selection mechanisms, the VILA-HD multimodal large language model is constructed, significantly outperforming GPT-4o and Qwen2.5-VL on high-resolution perception tasks.
-
-**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_domain_generalization.md)**
-
-:   This paper proposes TIDE, which leverages diffusion models and LLMs to automatically generate concept-level saliency map annotations to train locally interpretable domain generalization models. During testing, concept signatures are utilized for prediction correction, yielding an average performance improvement of 12% over SOTA on four standard DG benchmarks.
-
-**[TIDE: Training Locally Interpretable Domain Generalization Models Enables Test-time Correction](tide_training_locally_interpretable_domain_generalization_models_enables_test-ti.md)**
-
-:   This paper proposes TIDE, a novel training scheme for single-source domain generalization. It leverages diffusion models and LLMs to automatically generate class-level concept annotations (e.g., "bird = sharp beak + wings + claws"). By training the model to focus on domain-invariant local concepts rather than global background features via a concept saliency alignment loss, the model can automatically correct erroneous predictions caused by domain shift during test time using concept saliency maps.
-
-**[Towards Human-Understandable Multi-Dimensional Concept Discovery](towards_human-understandable_multi-dimensional_concept_discovery.md)**
-
-:   Proposed the HU-MCD framework, which replaces traditional segmentation methods with SAM to discover human-understandable visual concepts, coupled with a CNN-specific input masking scheme to reduce noise interference, achieving concept-level model explanations that balance understandability and faithfulness under the completeness framework of MCD.
 
 **[Why Does It Look There? Structured Explanations for Image Classification](why_does_it_look_there_structured_explanations_for_image_classification.md)**
 

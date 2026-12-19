@@ -12,22 +12,22 @@ tags:
   - "LLM"
   - "Alignment/RLHF"
 item_list:
-  - u: "assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity/"
-    t: "ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity"
+  - u: "multilingual_routing_in_mixture-of-experts/"
+    t: "Multilingual Routing in Mixture-of-Experts"
   - u: "atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and/"
     t: "ATLAS: Adaptive Transfer Scaling Laws for Multilingual Pretraining, Finetuning, and Decoding the Curse of Multilinguality"
-  - u: "discox_benchmarking_discourse-level_translation_in_expert_domains/"
-    t: "DiscoX: Benchmarking Discourse-Level Translation in Expert Domains"
+  - u: "assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity/"
+    t: "ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity"
+  - u: "sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/"
+    t: "SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs"
   - u: "from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap/"
     t: "From Utterance to Vividity: Training Expressive Subtitle Translation LLM via Adaptive Local Preference Optimization"
+  - u: "discox_benchmarking_discourse-level_translation_in_expert_domains/"
+    t: "DiscoX: Benchmarking Discourse-Level Translation in Expert Domains"
   - u: "language_confusion_gate_language-aware_decoding_through_model_self-distillation/"
     t: "Language Confusion Gate: Language-Aware Decoding Through Model Self-Distillation"
   - u: "linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them/"
     t: "LinguaMap: Which Layers of LLMs Speak Your Language and How to Tune Them?"
-  - u: "multilingual_routing_in_mixture-of-experts/"
-    t: "Multilingual Routing in Mixture-of-Experts"
-  - u: "sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/"
-    t: "SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs"
 item_total: 8
 ---
 
@@ -40,21 +40,29 @@ item_total: 8
 
 🔥 **Top topics:** Translation ×2
 
-**[ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity](assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity.md)**
+**[Multilingual Routing in Mixture-of-Experts](multilingual_routing_in_mixture-of-experts.md)**
 
-:   Ours proposes the ASSESS framework, centered on the TransTED Similarity metric. By parsing formal mathematical statements into Operator Trees (OPT) and integrating Lean proof tactic-driven semantic transformations into the standard Tree Edit Distance (TED), the method achieves SOTA performance with 70.16% accuracy and a 0.35 Kappa score on the EPLA benchmark, while remaining reproducible using only CPU resources.
+:   This paper systematically analyzes multilingual routing patterns in MoE large language models, discovering that middle layers contain cross-lingually shared experts and that linguistic performance is strongly correlated with alignment to English routing. Based on this, an inference-time routing intervention method is proposed to activate English task-specific experts in middle layers, consistently improving multilingual performance by 1-2% across 3 models, 2 tasks, and 15+ languages.
 
 **[ATLAS: Adaptive Transfer Scaling Laws for Multilingual Pretraining, Finetuning, and Decoding the Curse of Multilinguality](atlas_adaptive_transfer_scaling_laws_for_multilingual_pretraining_finetuning_and.md)**
 
 :   This paper proposes the Adaptive Transfer Scaling Law (ATLAS), which decomposes the effective data volume into three terms: target language, transfer languages, and other languages, while introducing a data repetition saturation function. Validated across 774 multilingual training experiments (10M–8B parameters, 400+ languages), ATLAS significantly outperforms existing scaling laws (multilingual $R^2$ improved from 0.67 to 0.98). It systematically quantifies the cross-lingual transfer matrix, the capacity constraints of the "curse of multilinguality," and the compute crossover point between pretraining and finetuning.
 
-**[DiscoX: Benchmarking Discourse-Level Translation in Expert Domains](discox_benchmarking_discourse-level_translation_in_expert_domains.md)**
+**[ASSESS: A Semantic and Structural Evaluation Framework for Statement Similarity](assess_a_semantic_and_structural_evaluation_framework_for_statement_similarity.md)**
 
-:   DiscoX constructs the first benchmark for **discourse-level + expert-level** ZH-EN translation (200 articles, average 1712 tokens, 7 domains, 1330 person-hours of manual refinement) and proposes a multi-agent reference-free evaluation system Metric-S, revealing a significant gap where even the strongest LLM (GPT-5-high: 76.66) still lags behind human experts (80.16).
+:   Ours proposes the ASSESS framework, centered on the TransTED Similarity metric. By parsing formal mathematical statements into Operator Trees (OPT) and integrating Lean proof tactic-driven semantic transformations into the standard Tree Edit Distance (TED), the method achieves SOTA performance with 70.16% accuracy and a 0.35 Kappa score on the EPLA benchmark, while remaining reproducible using only CPU resources.
+
+**[SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs](sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod.md)**
+
+:   Utilizing Sparse Autoencoders (SAEs), it is discovered that unexpected code-switching in LLMs is correlated with abnormally high pre-activation values of target language features. This paper proposes SASFT, a method that constrains target language feature pre-activations during SFT training, reducing unexpected code-switching by more than 50%.
 
 **[From Utterance to Vividity: Training Expressive Subtitle Translation LLM via Adaptive Local Preference Optimization](from_utterance_to_vividity_training_expressive_subtitle_translation_llm_via_adap.md)**
 
 :   This paper proposes ALPO (Adaptive Local Preference Optimization) for training expressive subtitle translation LLMs. Empirical findings show that subtitle translation favors free translation and that reasoning-based LLMs outperform chat-based LLMs in paraphrasing capability. After verifying that LLMs as translation evaluators are highly consistent with humans, the authors propose a fine-grained process-supervised preference alignment method (adaptive weighting + dynamic beta + prefix mixing). The 14B model exceeds SOTA models like GPT-4o and DeepSeek-R1 in translation vividness across multiple language directions.
+
+**[DiscoX: Benchmarking Discourse-Level Translation in Expert Domains](discox_benchmarking_discourse-level_translation_in_expert_domains.md)**
+
+:   DiscoX constructs the first benchmark for **discourse-level + expert-level** ZH-EN translation (200 articles, average 1712 tokens, 7 domains, 1330 person-hours of manual refinement) and proposes a multi-agent reference-free evaluation system Metric-S, revealing a significant gap where even the strongest LLM (GPT-5-high: 76.66) still lags behind human experts (80.16).
 
 **[Language Confusion Gate: Language-Aware Decoding Through Model Self-Distillation](language_confusion_gate_language-aware_decoding_through_model_self-distillation.md)**
 
@@ -63,11 +71,3 @@ item_total: 8
 **[LinguaMap: Which Layers of LLMs Speak Your Language and How to Tune Them?](linguamap_which_layers_of_llms_speak_your_language_and_how_to_tune_them.md)**
 
 :   By utilizing logit lens and hidden state similarity analysis, this work localizes the final few layers responsible for "language control" in mLLMs. Fine-tuning only these 3-5% of parameters increases language consistency across six languages from <20% to over 98%, achieving performance nearly equivalent to full fine-tuning.
-
-**[Multilingual Routing in Mixture-of-Experts](multilingual_routing_in_mixture-of-experts.md)**
-
-:   This paper systematically analyzes multilingual routing patterns in MoE large language models, discovering that middle layers contain cross-lingually shared experts and that linguistic performance is strongly correlated with alignment to English routing. Based on this, an inference-time routing intervention method is proposed to activate English task-specific experts in middle layers, consistently improving multilingual performance by 1-2% across 3 models, 2 tasks, and 15+ languages.
-
-**[SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs](sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod.md)**
-
-:   Utilizing Sparse Autoencoders (SAEs), it is discovered that unexpected code-switching in LLMs is correlated with abnormally high pre-activation values of target language features. This paper proposes SASFT, a method that constrains target language feature pre-activations during SFT training, reducing unexpected code-switching by more than 50%.

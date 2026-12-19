@@ -15,18 +15,18 @@ tags:
 item_list:
   - u: "addressing_representation_collapse_in_vector_quantized_models_with_one_linear_la/"
     t: "Addressing Representation Collapse in Vector Quantized Models with One Linear Layer"
-  - u: "class-wise_federated_averaging_for_efficient_personalization/"
-    t: "Class-Wise Federated Averaging for Efficient Personalization"
-  - u: "federated_continual_instruction_tuning/"
-    t: "Federated Continual Instruction Tuning"
-  - u: "federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/"
-    t: "Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data"
   - u: "learning_interpretable_queries_for_explainable_image_classification_with_informa/"
     t: "Learning Interpretable Queries for Explainable Image Classification with Information Pursuit"
   - u: "memory-efficient_4-bit_preconditioned_stochastic_optimization/"
     t: "Memory-Efficient 4-bit Preconditioned Stochastic Optimization"
   - u: "zeroth-order_fine-tuning_of_llms_in_random_subspaces/"
     t: "Zeroth-Order Fine-Tuning of LLMs in Random Subspaces"
+  - u: "class-wise_federated_averaging_for_efficient_personalization/"
+    t: "Class-Wise Federated Averaging for Efficient Personalization"
+  - u: "federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data/"
+    t: "Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data"
+  - u: "federated_continual_instruction_tuning/"
+    t: "Federated Continual Instruction Tuning"
 item_total: 7
 ---
 
@@ -43,18 +43,6 @@ item_total: 7
 
 :   This paper proposes SimVQ, a method that reparameterizes codebook vectors via a single learnable linear transformation layer ($\bm{C}\bm{W}$), converting the disjoint optimization of the codebook into a joint spatial optimization, thereby fundamentally resolving representation collapse in VQ models and achieving near-100% codebook utilization.
 
-**[Class-Wise Federated Averaging for Efficient Personalization](class-wise_federated_averaging_for_efficient_personalization.md)**
-
-:   cwFedAvg extends FedAvg from client-level aggregation to class-level aggregation, constructing a dedicated global model per class and combining them into a personalized local model weighted by each client's class distribution. Coupled with Weight Distribution Regularization (WDR) to strengthen the alignment between class distribution and weight norms, the method achieves substantial personalization gains under non-IID settings while maintaining the same communication overhead as FedAvg.
-
-**[Federated Continual Instruction Tuning](federated_continual_instruction_tuning.md)**
-
-:   This paper introduces the first Federated Continual Instruction Tuning (FCIT) benchmark, covering 2 scenarios, 4 settings, and 12 datasets, and proposes the DISCO framework, which addresses data heterogeneity and catastrophic forgetting via Dynamic Knowledge Organization (DKO) and Subspace Selective Activation (SSA).
-
-**[Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data](federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data.md)**
-
-:   This paper proposes FED-PRIME, a federated prompt-tuning framework for multimodal settings with missing modalities. It maintains two sets of learnable prompts — inter-client and intra-client — to capture cross-client alignable missing patterns and client-specific missing patterns, respectively, and employs a clustering-alignment mechanism for server-side aggregation. FED-PRIME substantially outperforms existing baselines across diverse missing-data configurations.
-
 **[Learning Interpretable Queries for Explainable Image Classification with Information Pursuit](learning_interpretable_queries_for_explainable_image_classification_with_informa.md)**
 
 :   This paper parameterizes the query dictionary of Information Pursuit (IP) as learnable vectors in the CLIP semantic embedding space, and learns a task-sufficient interpretable query dictionary via an alternating optimization algorithm, substantially closing the performance gap between interpretable classifiers and black-box classifiers.
@@ -66,3 +54,15 @@ item_total: 7
 **[Zeroth-Order Fine-Tuning of LLMs in Random Subspaces](zeroth-order_fine-tuning_of_llms_in_random_subspaces.md)**
 
 :   This paper proposes SubZero (random **Sub**space **Zero**th-order), which estimates gradients in random subspaces via per-layer low-rank perturbations, significantly reducing gradient variance and angular error in zeroth-order optimization, enabling memory-efficient LLM fine-tuning at a cost close to inference.
+
+**[Class-Wise Federated Averaging for Efficient Personalization](class-wise_federated_averaging_for_efficient_personalization.md)**
+
+:   cwFedAvg extends FedAvg from client-level aggregation to class-level aggregation, constructing a dedicated global model per class and combining them into a personalized local model weighted by each client's class distribution. Coupled with Weight Distribution Regularization (WDR) to strengthen the alignment between class distribution and weight norms, the method achieves substantial personalization gains under non-IID settings while maintaining the same communication overhead as FedAvg.
+
+**[Federated Prompt-Tuning with Heterogeneous and Incomplete Multimodal Client Data](federated_prompt-tuning_with_heterogeneous_and_incomplete_multimodal_client_data.md)**
+
+:   This paper proposes FED-PRIME, a federated prompt-tuning framework for multimodal settings with missing modalities. It maintains two sets of learnable prompts — inter-client and intra-client — to capture cross-client alignable missing patterns and client-specific missing patterns, respectively, and employs a clustering-alignment mechanism for server-side aggregation. FED-PRIME substantially outperforms existing baselines across diverse missing-data configurations.
+
+**[Federated Continual Instruction Tuning](federated_continual_instruction_tuning.md)**
+
+:   This paper introduces the first Federated Continual Instruction Tuning (FCIT) benchmark, covering 2 scenarios, 4 settings, and 12 datasets, and proposes the DISCO framework, which addresses data heterogeneity and catastrophic forgetting via Dynamic Knowledge Organization (DKO) and Subspace Selective Activation (SSA).

@@ -13,26 +13,26 @@ tags:
   - "Compression"
   - "LLM"
 item_list:
-  - u: "enhancing_visual_token_representations_for_video_large_language_models_via_train/"
-    t: "Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding"
   - u: "hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p/"
     t: "HiDrop: Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit"
-  - u: "illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/"
-    t: "iLLaVA: An Image Is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models"
+  - u: "mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/"
+    t: "Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models"
   - u: "ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr/"
     t: "IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning"
+  - u: "ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/"
+    t: "PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models"
+  - u: "enhancing_visual_token_representations_for_video_large_language_models_via_train/"
+    t: "Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding"
+  - u: "illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/"
+    t: "iLLaVA: An Image Is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models"
   - u: "learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models/"
     t: "LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models"
   - u: "lightweight_spatio-temporal_modeling_via_temporally_shifted_distillation_for_rea/"
     t: "Lightweight Spatio-Temporal Modeling via Temporally Shifted Distillation for Real-Time Accident Anticipation"
-  - u: "mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_/"
-    t: "Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models"
   - u: "nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning/"
     t: "Nüwa: Mending the Spatial Integrity Torn by VLM Token Pruning"
   - u: "photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod/"
     t: "Photon: Speedup Volume Understanding with Efficient Multimodal Large Language Models"
-  - u: "ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/"
-    t: "PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models"
   - u: "prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist/"
     t: "Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity"
   - u: "sp-vla_a_joint_model_scheduling_and_token_pruning_approach_for_vla_model_acceler/"
@@ -61,21 +61,29 @@ item_total: 18
 
 🔥 **Top topics:** Multimodal/VLM ×8 · Model Compression ×6 · Compression ×5 · LLM ×4
 
-**[Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding](enhancing_visual_token_representations_for_video_large_language_models_via_train.md)**
-
-:   Addressing the issue where Video Large Language Models (Video LLMs) lose spatio-temporal information when compressing thousands of visual tokens into a limited context, this paper proposes ST-GridPool, a training-free method. It utilizes "Pyramidal Temporal Gridding" to aggregate frame tokens across different time scales, injecting multi-granularity motion information, and "Norm-based Spatial Pooling" to weighted-preserve high-information regions based on L2 norms. It achieves consistent performance gains as a plug-and-play solution on LLaVA-Video / LLaVA-OneVision without retraining.
-
 **[HiDrop: Hierarchical Vision Token Reduction in MLLMs via Late Injection, Concave Pyramid Pruning, and Early Exit](hidrop_hierarchical_vision_token_reduction_in_mllms_via_late_injection_concave_p.md)**
 
 :   The authors propose the HiDrop framework, which performs deep functional analysis of MLLM layers (Shallow = Propagators, Middle = Fusion Centers, Deep = Language Reasoning). It designs a three-stage strategy: Late Injection (skipping shallow layers), Concave Pyramid Pruning (pruning in middle layers), and Early Exit (exiting in deep layers). This approach compresses approximately 90% of vision tokens with negligible performance loss and achieves a 1.72× training speedup.
 
-**[iLLaVA: An Image Is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models](illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models.md)**
+**[Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models](mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_.md)**
 
-:   iLLaVA breaks the inertia of "compressing tokens only in the LLM stage" by inserting token merging into both the **image encoder** and the **LLM**. Using an "information tokens + recovery tokens" merging strategy to retrieve useful information from discarded tokens, it achieves 2× throughput and 4× prefilling acceleration training-free while maintaining >95% performance.
+:   It is observed that KV Cache in LVLMs exhibits modal-specific and head-specific semantic redundancy. Since selection based solely on importance leads to a loss of semantic coverage, MixKV is proposed to adaptively mix importance and diversity scores per head for KV Cache compression, achieving an average improvement of 5.1% under extreme compression.
 
 **[IVC-Prune: Revealing the Implicit Visual Coordinates in LVLMs for Vision Token Pruning](ivc-prune_revealing_the_implicit_visual_coordinates_in_lvlms_for_vision_token_pr.md)**
 
 :   This work reveals the implicit visual coordinate system (IVC tokens) established by RoPE positional encoding in LVLMs and proposes a training-free, prompt-aware vision token pruning strategy. By preserving both IVC tokens and semantic foreground tokens, it reduces visual tokens by approximately 50% while maintaining $\ge 99\%$ of the original performance.
+
+**[PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models](ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_.md)**
+
+:   PPE (Positional Preservation Embedding) leverages the rotation independence of RoPE dimensions to encode multiple original position IDs into different dimension segments of a merged token, enabling a single compressed token to carry multiple spatial/temporal positional information. PPE is a zero-parameter, plug-and-play universal operator that yields only a 3.6% average performance drop on image tasks at 55% compression and maintains comparable performance at 90% compression through cascaded compression.
+
+**[Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding](enhancing_visual_token_representations_for_video_large_language_models_via_train.md)**
+
+:   Addressing the issue where Video Large Language Models (Video LLMs) lose spatio-temporal information when compressing thousands of visual tokens into a limited context, this paper proposes ST-GridPool, a training-free method. It utilizes "Pyramidal Temporal Gridding" to aggregate frame tokens across different time scales, injecting multi-granularity motion information, and "Norm-based Spatial Pooling" to weighted-preserve high-information regions based on L2 norms. It achieves consistent performance gains as a plug-and-play solution on LLaVA-Video / LLaVA-OneVision without retraining.
+
+**[iLLaVA: An Image Is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models](illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models.md)**
+
+:   iLLaVA breaks the inertia of "compressing tokens only in the LLM stage" by inserting token merging into both the **image encoder** and the **LLM**. Using an "information tokens + recovery tokens" merging strategy to retrieve useful information from discarded tokens, it achieves 2× throughput and 4× prefilling acceleration training-free while maintaining >95% performance.
 
 **[LearnPruner: Rethinking Attention-based Token Pruning in Vision Language Models](learnpruner_rethinking_attention-based_token_pruning_in_vision_language_models.md)**
 
@@ -85,10 +93,6 @@ item_total: 18
 
 :   Using a **frozen image-only CLIP teacher + temporally shifted distillation**, a lightweight RepMixer+RWKV student learns "predictive" temporal capabilities without large-scale video pre-training. It achieves SOTA on the DAD/CCD accident anticipation benchmarks while being 3–7× smaller than competitors and running at 80 FPS on Jetson Orin Nano.
 
-**[Mixing Importance with Diversity: Joint Optimization for KV Cache Compression in Large Vision-Language Models](mixing_importance_with_diversity_joint_optimization_for_kv_cache_compression_in_.md)**
-
-:   It is observed that KV Cache in LVLMs exhibits modal-specific and head-specific semantic redundancy. Since selection based solely on importance leads to a loss of semantic coverage, MixKV is proposed to adaptively mix importance and diversity scores per head for KV Cache compression, achieving an average improvement of 5.1% under extreme compression.
-
 **[Nüwa: Mending the Spatial Integrity Torn by VLM Token Pruning](nüwa_mending_the_spatial_integrity_torn_by_vlm_token_pruning.md)**
 
 :   This paper discovers that existing visual token pruning methods collapse on visual grounding (VG) tasks because they destroy the "global spatial reference system" constructed by positional encodings. Consequently, it proposes Nüwa—a two-stage pruning framework inspired by swarm intelligence (Boids) that employs a "Partition-Align-Aggregate" strategy on the vision encoder side to preserve spatial anchors, followed by text-guided refinement in the middle of the LLM. This approach improves performance retention on VG tasks from ~7% to 47% while maintaining VQA performance at 95%.
@@ -96,10 +100,6 @@ item_total: 18
 **[Photon: Speedup Volume Understanding with Efficient Multimodal Large Language Models](photon_speedup_volume_understanding_with_efficient_multimodal_large_language_mod.md)**
 
 :   Photon is a multimodal large model that directly processes full 3D medical volume data (CT/MRI). It utilizes "Instruction-conditioned Token Scheduling (ITS)" to adaptively determine the number of visual tokens to retain for each question, and "Surrogate Gradient Propagation (SGP)" to ensure discrete token dropping remains differentiable during training. This approach achieves SOTA accuracy on medical VQA while providing approximately 5x training speedup and two-thirds memory savings.
-
-**[PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models](ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_.md)**
-
-:   PPE (Positional Preservation Embedding) leverages the rotation independence of RoPE dimensions to encode multiple original position IDs into different dimension segments of a merged token, enabling a single compressed token to carry multiple spatial/temporal positional information. PPE is a zero-parameter, plug-and-play universal operator that yields only a 3.6% average performance drop on image tasks at 55% compression and maintains comparable performance at 90% compression through cascaded compression.
 
 **[Prune Redundancy, Preserve Essence: Vision Token Compression in VLMs via Synergistic Importance-Diversity](prune_redundancy_preserve_essence_vision_token_compression_in_vlms_via_synergist.md)**
 

@@ -14,46 +14,46 @@ tags:
   - "Multimodal/VLM"
   - "Continual Learning"
 item_list:
-  - u: "apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/"
-    t: "Apo2Mol: 3D Molecule Generation via Dynamic Pocket-Aware Diffusion Models"
-  - u: "beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/"
-    t: "BeeRNA: Tertiary Structure-Based RNA Inverse Folding Using Artificial Bee Colony"
   - u: "cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce/"
     t: "CellStream: Dynamical Optimal Transport Informed Embeddings for Reconstructing Cellular Trajectories from Snapshots Data"
-  - u: "constrained_best_arm_identification_with_tests_for_feasibility/"
-    t: "Constrained Best Arm Identification with Tests for Feasibility"
-  - u: "consurv_multimodal_continual_learning_for_survival_analysis/"
-    t: "ConSurv: Multimodal Continual Learning for Survival Analysis"
-  - u: "distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/"
-    t: "Distributional Priors Guided Diffusion for Generating 3D Molecules in Low Data Regimes"
+  - u: "mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/"
+    t: "MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging"
   - u: "dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv/"
     t: "Dual-Path Knowledge-Augmented Contrastive Alignment Network for Spatially Resolved Transcriptomics"
-  - u: "efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/"
-    t: "Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows"
-  - u: "epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/"
-    t: "EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization"
-  - u: "gene_incremental_learning_for_single-cell_transcriptomics/"
-    t: "Gene Incremental Learning for Single-Cell Transcriptomics"
+  - u: "distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r/"
+    t: "Distributional Priors Guided Diffusion for Generating 3D Molecules in Low Data Regimes"
+  - u: "spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/"
+    t: "SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection"
+  - u: "protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/"
+    t: "ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders"
+  - u: "trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/"
+    t: "TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling"
+  - u: "consurv_multimodal_continual_learning_for_survival_analysis/"
+    t: "ConSurv: Multimodal Continual Learning for Survival Analysis"
   - u: "gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_/"
     t: "GP-MoLFormer-Sim: Test Time Molecular Optimization through Contextual Similarity Guidance"
+  - u: "s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/"
+    t: "S2Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening"
+  - u: "epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti/"
+    t: "EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization"
   - u: "hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati/"
     t: "HiFusion: Hierarchical Intra-Spot Alignment and Regional Context Fusion for Spatial Gene Expression Prediction from Histopathology"
   - u: "investigating_data_pruning_for_pretraining_biological_foundation_models_at_scale/"
     t: "Investigating Data Pruning for Pretraining Biological Foundation Models at Scale"
-  - u: "mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m/"
-    t: "MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging"
   - u: "on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini/"
     t: "On the Information Processing of One-Dimensional Wasserstein Distances with Finite Samples"
-  - u: "protsae_disentangling_and_interpreting_protein_language_models_via_semantically-/"
-    t: "ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders"
+  - u: "apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff/"
+    t: "Apo2Mol: 3D Molecule Generation via Dynamic Pocket-Aware Diffusion Models"
+  - u: "beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/"
+    t: "BeeRNA: Tertiary Structure-Based RNA Inverse Folding Using Artificial Bee Colony"
+  - u: "constrained_best_arm_identification_with_tests_for_feasibility/"
+    t: "Constrained Best Arm Identification with Tests for Feasibility"
+  - u: "efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows/"
+    t: "Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows"
+  - u: "gene_incremental_learning_for_single-cell_transcriptomics/"
+    t: "Gene Incremental Learning for Single-Cell Transcriptomics"
   - u: "qgshap_quantum_acceleration_for_faithful_gnn_explanations/"
     t: "QGShap: Quantum Acceleration for Faithful GNN Explanations"
-  - u: "s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_/"
-    t: "S2Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening"
-  - u: "spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance/"
-    t: "SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection"
-  - u: "trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/"
-    t: "TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling"
 item_total: 20
 ---
 
@@ -66,49 +66,49 @@ item_total: 20
 
 🔥 **Top topics:** Biomolecules ×4 · Alignment/RLHF ×3 · Diffusion Models ×2 · Multimodal/VLM ×2 · Continual Learning ×2
 
-**[Apo2Mol: 3D Molecule Generation via Dynamic Pocket-Aware Diffusion Models](apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff.md)**
-
-:   This paper proposes Apo2Mol, a diffusion-based all-atom framework that simultaneously generates 3D ligand molecules and corresponding holo (bound-state) pocket conformations from protein apo (unbound) conformations. Trained on 24K experimentally resolved apo-holo structure pairs, it achieves state-of-the-art performance in binding affinity (Vina min −7.86) and drug-likeness.
-
-**[BeeRNA: Tertiary Structure-Based RNA Inverse Folding Using Artificial Bee Colony](beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony.md)**
-
-:   This paper proposes BeeRNA, which applies the Artificial Bee Colony (ABC) optimization algorithm to the RNA tertiary structure inverse folding problem. Through a two-stage fitness evaluation combining base-pair distance pre-screening and RMSD scoring, BeeRNA outperforms deep learning methods gRNAde and RiboDiffusion on short-to-medium-length RNAs (<100 nt).
-
 **[CellStream: Dynamical Optimal Transport Informed Embeddings for Reconstructing Cellular Trajectories from Snapshots Data](cellstream_dynamical_optimal_transport_informed_embeddings_for_reconstructing_ce.md)**
 
 :   This paper proposes CellStream, a deep learning framework that jointly learns an autoencoder and unbalanced dynamical optimal transport (OT) to simultaneously obtain low-dimensional embeddings and continuous cellular dynamics from discrete-time single-cell snapshot data, achieving significant improvements over existing methods in temporal consistency and velocity consistency.
 
-**[Constrained Best Arm Identification with Tests for Feasibility](constrained_best_arm_identification_with_tests_for_feasibility.md)**
+**[MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging](mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m.md)**
 
-:   This paper proposes a new framework for best arm identification (BAI) with feasibility constraints, allowing the decision-maker to test arm performance and feasibility constraints separately. An asymptotically optimal algorithm is designed that adaptively eliminates suboptimal arms via whichever criterion—performance or feasibility—is easier to satisfy.
-
-**[ConSurv: Multimodal Continual Learning for Survival Analysis](consurv_multimodal_continual_learning_for_survival_analysis.md)**
-
-:   This paper proposes ConSurv, the first multimodal continual learning framework for survival analysis. Through two core components — Multi-Stage Mixture-of-Experts (MS-MoE) and Feature-Constrained Replay (FCR) — ConSurv effectively mitigates catastrophic forgetting in settings that integrate whole slide pathology images and genomic data, comprehensively outperforming existing methods on the newly constructed MSAIL benchmark.
-
-**[Distributional Priors Guided Diffusion for Generating 3D Molecules in Low Data Regimes](distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r.md)**
-
-:   This paper proposes GODD (Geometric OOD Diffusion Model), which captures distributional structural priors via an equivariant asymmetric autoencoder to guide the generation process of a diffusion model, enabling models trained on data-rich molecular distributions to generalize to data-scarce distributions, achieving a 12.6% improvement in success rate on OOD structural shift benchmarks.
+:   MergeDNA is proposed to achieve context-aware dynamic DNA tokenization via differentiable Token Merging, combined with a hierarchical autoencoder and adaptive masked token modeling for pretraining. With 380M parameters, it surpasses GENERator at 1.3B.
 
 **[Dual-Path Knowledge-Augmented Contrastive Alignment Network for Spatially Resolved Transcriptomics](dual-path_knowledge-augmented_contrastive_alignment_network_for_spatially_resolv.md)**
 
 :   This paper proposes DKAN, a Dual-path Knowledge-Augmented contrastive Alignment Network that integrates semantic information from external gene databases as a cross-modal coordinator. Combined with a unified one-stage contrastive learning paradigm and an adaptive weighting mechanism, DKAN predicts spatially resolved gene expression from H&E-stained whole slide images (WSI), achieving state-of-the-art performance across three public ST datasets.
 
-**[Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows](efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows.md)**
+**[Distributional Priors Guided Diffusion for Generating 3D Molecules in Low Data Regimes](distributional_priors_guided_diffusion_for_generating_3d_molecules_in_low_data_r.md)**
 
-:   Three complementary chromosome-level genomic parallelization scheduling schemes are proposed — static scheduling (optimizing processing order), dynamic scheduling (knapsack-based batching with online RAM prediction), and a symbolic regression RAM predictor — achieving significant reductions in out-of-memory errors and execution time in both simulated and real precision medicine pipelines.
+:   This paper proposes GODD (Geometric OOD Diffusion Model), which captures distributional structural priors via an equivariant asymmetric autoencoder to guide the generation process of a diffusion model, enabling models trained on data-rich molecular distributions to generalize to data-scarce distributions, achieving a 12.6% improvement in success rate on OOD structural shift benchmarks.
 
-**[EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization](epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti.md)**
+**[SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection](spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance.md)**
 
-:   This paper proposes EPO (Energy Preference Optimization), which combines reverse SDE sampling with listwise energy-ranked preference optimization to align a pretrained protein generator with the target Boltzmann distribution using only energy signals. EPO achieves state-of-the-art performance across 9 metrics on three benchmarks (Tetrapeptides, ATLAS, and Fast-Folding), entirely eliminating the need for expensive molecular dynamics (MD) simulations.
+:   SpaCRD is proposed as a transfer learning-based multimodal deep fusion framework that integrates histology images and spatial transcriptomics (ST) data through a Variational Reconstruction-guided Bidirectional Cross-Attention (VRBCA) fusion network. It achieves state-of-the-art performance in cancer tissue region (CTR) detection across samples, platforms, and batches on 23 paired datasets.
 
-**[Gene Incremental Learning for Single-Cell Transcriptomics](gene_incremental_learning_for_single-cell_transcriptomics.md)**
+**[ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders](protsae_disentangling_and_interpreting_protein_language_models_via_semantically-.md)**
 
-:   This paper proposes a Gene Incremental Learning (GIL) framework that leverages the permutation-invariant nature of single-cell transcriptomics data to extend the class incremental learning (CIL) paradigm to the token (gene) dimension. Two baseline methods—gene replay and gene distillation—are designed, and a comprehensive benchmark is established with two evaluation protocols: gene-level regression and gene-level classification.
+:   This paper proposes ProtSAE, which incorporates semantic annotations and domain ontology knowledge as guidance signals during sparse autoencoder training to address the semantic entanglement problem of conventional SAEs. The method aligns latent features of protein language models with biological concepts (molecular function, biological process, ion binding sites, etc.) with high precision, while maintaining high reconstruction fidelity and supporting concept-level generation steering.
+
+**[TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling](trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod.md)**
+
+:   TrinityDNA is a bio-inspired DNA foundation model integrating three innovations: a Groove Fusion module for capturing major/minor groove structural features, a Gated Reverse Complement mechanism for handling double-strand complementary symmetry, and Sliding Multi-Window Attention for multi-scale long-range dependency modeling. Combined with an Evolutionary Training Strategy (ETS) progressing from prokaryotes to eukaryotes, TrinityDNA achieves an average MCC of 0.708 across 15 GUE benchmark tasks (surpassing NT with 2.5B parameters), leads on both prokaryotic and eukaryotic zero-shot tasks across 19 benchmarks, and introduces a new CDS annotation benchmark for long-sequence inference evaluation.
+
+**[ConSurv: Multimodal Continual Learning for Survival Analysis](consurv_multimodal_continual_learning_for_survival_analysis.md)**
+
+:   This paper proposes ConSurv, the first multimodal continual learning framework for survival analysis. Through two core components — Multi-Stage Mixture-of-Experts (MS-MoE) and Feature-Constrained Replay (FCR) — ConSurv effectively mitigates catastrophic forgetting in settings that integrate whole slide pathology images and genomic data, comprehensively outperforming existing methods on the newly constructed MSAIL benchmark.
 
 **[GP-MoLFormer-Sim: Test Time Molecular Optimization through Contextual Similarity Guidance](gp-molformer-sim_test_time_molecular_optimization_through_contextual_similarity_.md)**
 
 :   This paper proposes GP-MoLFormer-Sim, a training-free test-time molecular generation guidance method that leverages the contextual embeddings of a chemical language model (GP-MoLFormer) to estimate similarity to target molecules, dynamically adjusting logits during autoregressive decoding. Combined with a genetic algorithm (GP-MoLFormer-Sim+GA), the method achieves an average rank of 2nd across 23 tasks on the PMO benchmark and outperforms MOLLEO—which relies on GPT-4—under a strict black-box oracle setting.
+
+**[S2Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening](s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_.md)**
+
+:   This paper proposes S2Drug, a two-stage contrastive learning framework. Stage 1 performs large-scale protein sequence–ligand contrastive pre-training on ChemBL with a bilateral data sampling strategy to reduce noise and redundancy. Stage 2 fine-tunes on PDBBind by fusing sequence and 3D structural information via a residue-level gating module and incorporating a binding site prediction auxiliary task. S2Drug substantially outperforms existing methods on the DUD-E and LIT-PCBA virtual screening benchmarks.
+
+**[EPO: Diverse and Realistic Protein Ensemble Generation via Energy Preference Optimization](epo_diverse_and_realistic_protein_ensemble_generation_via_energy_preference_opti.md)**
+
+:   This paper proposes EPO (Energy Preference Optimization), which combines reverse SDE sampling with listwise energy-ranked preference optimization to align a pretrained protein generator with the target Boltzmann distribution using only energy signals. EPO achieves state-of-the-art performance across 9 metrics on three benchmarks (Tetrapeptides, ATLAS, and Fast-Folding), entirely eliminating the need for expensive molecular dynamics (MD) simulations.
 
 **[HiFusion: Hierarchical Intra-Spot Alignment and Regional Context Fusion for Spatial Gene Expression Prediction from Histopathology](hifusion_hierarchical_intra-spot_alignment_and_regional_context_fusion_for_spati.md)**
 
@@ -118,30 +118,30 @@ item_total: 20
 
 :   This paper proposes a post-hoc data pruning framework based on influence functions, leveraging Subset-Based Self-Influence estimation and two selection strategies (Top-k Influence and Coverage-Centric Influence). Under an extreme pruning rate exceeding 99%, an RNA-FM pretrained on only 0.2M sequences matches or surpasses the full model trained on 23M sequences across multiple downstream tasks, revealing substantial redundancy in biological sequence datasets.
 
-**[MergeDNA: Context-aware Genome Modeling with Dynamic Tokenization through Token Merging](mergedna_context-aware_genome_modeling_with_dynamic_tokenization_through_token_m.md)**
-
-:   MergeDNA is proposed to achieve context-aware dynamic DNA tokenization via differentiable Token Merging, combined with a hierarchical autoencoder and adaptive masked token modeling for pretraining. With 380M parameters, it surpasses GENERator at 1.3B.
-
 **[On the Information Processing of One-Dimensional Wasserstein Distances with Finite Samples](on_the_information_processing_of_one-dimensional_wasserstein_distances_with_fini.md)**
 
 :   This paper analytically characterizes, via a Poisson process framework, the ability of the one-dimensional Wasserstein distance under finite samples to simultaneously encode pointwise density differences (rate difference) and support differences between probability density functions, and validates its practical utility on neural spike data and amino acid contact frequency data.
 
-**[ProtSAE: Disentangling and Interpreting Protein Language Models via Semantically-Guided Sparse Autoencoders](protsae_disentangling_and_interpreting_protein_language_models_via_semantically-.md)**
+**[Apo2Mol: 3D Molecule Generation via Dynamic Pocket-Aware Diffusion Models](apo2mol_3d_molecule_generation_via_dynamic_pocket-aware_diff.md)**
 
-:   This paper proposes ProtSAE, which incorporates semantic annotations and domain ontology knowledge as guidance signals during sparse autoencoder training to address the semantic entanglement problem of conventional SAEs. The method aligns latent features of protein language models with biological concepts (molecular function, biological process, ion binding sites, etc.) with high precision, while maintaining high reconstruction fidelity and supporting concept-level generation steering.
+:   This paper proposes Apo2Mol, a diffusion-based all-atom framework that simultaneously generates 3D ligand molecules and corresponding holo (bound-state) pocket conformations from protein apo (unbound) conformations. Trained on 24K experimentally resolved apo-holo structure pairs, it achieves state-of-the-art performance in binding affinity (Vina min −7.86) and drug-likeness.
+
+**[BeeRNA: Tertiary Structure-Based RNA Inverse Folding Using Artificial Bee Colony](beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony.md)**
+
+:   This paper proposes BeeRNA, which applies the Artificial Bee Colony (ABC) optimization algorithm to the RNA tertiary structure inverse folding problem. Through a two-stage fitness evaluation combining base-pair distance pre-screening and RMSD scoring, BeeRNA outperforms deep learning methods gRNAde and RiboDiffusion on short-to-medium-length RNAs (<100 nt).
+
+**[Constrained Best Arm Identification with Tests for Feasibility](constrained_best_arm_identification_with_tests_for_feasibility.md)**
+
+:   This paper proposes a new framework for best arm identification (BAI) with feasibility constraints, allowing the decision-maker to test arm performance and feasibility constraints separately. An asymptotically optimal algorithm is designed that adaptively eliminates suboptimal arms via whichever criterion—performance or feasibility—is easier to satisfy.
+
+**[Efficient Chromosome Parallelization for Precision Medicine Genomic Workflows](efficient_chromosome_parallelization_for_precision_medicine_genomic_workflows.md)**
+
+:   Three complementary chromosome-level genomic parallelization scheduling schemes are proposed — static scheduling (optimizing processing order), dynamic scheduling (knapsack-based batching with online RAM prediction), and a symbolic regression RAM predictor — achieving significant reductions in out-of-memory errors and execution time in both simulated and real precision medicine pipelines.
+
+**[Gene Incremental Learning for Single-Cell Transcriptomics](gene_incremental_learning_for_single-cell_transcriptomics.md)**
+
+:   This paper proposes a Gene Incremental Learning (GIL) framework that leverages the permutation-invariant nature of single-cell transcriptomics data to extend the class incremental learning (CIL) paradigm to the token (gene) dimension. Two baseline methods—gene replay and gene distillation—are designed, and a comprehensive benchmark is established with two evaluation protocols: gene-level regression and gene-level classification.
 
 **[QGShap: Quantum Acceleration for Faithful GNN Explanations](qgshap_quantum_acceleration_for_faithful_gnn_explanations.md)**
 
 :   This paper proposes QGShap, a GNN explainability framework that leverages quantum amplitude amplification to accelerate exact Shapley value computation, achieving a quadratic speedup over classical Monte Carlo methods while maintaining exact (non-approximate) computation.
-
-**[S2Drug: Bridging Protein Sequence and 3D Structure in Contrastive Representation Learning for Virtual Screening](s2drug_bridging_protein_sequence_and_3d_structure_in_contrastive_representation_.md)**
-
-:   This paper proposes S2Drug, a two-stage contrastive learning framework. Stage 1 performs large-scale protein sequence–ligand contrastive pre-training on ChemBL with a bilateral data sampling strategy to reduce noise and redundancy. Stage 2 fine-tunes on PDBBind by fusing sequence and 3D structural information via a residue-level gating module and incorporating a binding site prediction auxiliary task. S2Drug substantially outperforms existing methods on the DUD-E and LIT-PCBA virtual screening benchmarks.
-
-**[SpaCRD: Multimodal Deep Fusion of Histology and Spatial Transcriptomics for Cancer Region Detection](spacrd_multimodal_deep_fusion_of_histology_and_spatial_transcriptomics_for_cance.md)**
-
-:   SpaCRD is proposed as a transfer learning-based multimodal deep fusion framework that integrates histology images and spatial transcriptomics (ST) data through a Variational Reconstruction-guided Bidirectional Cross-Attention (VRBCA) fusion network. It achieves state-of-the-art performance in cancer tissue region (CTR) detection across samples, platforms, and batches on 23 paired datasets.
-
-**[TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling](trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod.md)**
-
-:   TrinityDNA is a bio-inspired DNA foundation model integrating three innovations: a Groove Fusion module for capturing major/minor groove structural features, a Gated Reverse Complement mechanism for handling double-strand complementary symmetry, and Sliding Multi-Window Attention for multi-scale long-range dependency modeling. Combined with an Evolutionary Training Strategy (ETS) progressing from prokaryotes to eukaryotes, TrinityDNA achieves an average MCC of 0.708 across 15 GUE benchmark tasks (surpassing NT with 2.5B parameters), leads on both prokaryotic and eukaryotic zero-shot tasks across 19 benchmarks, and introduces a new CDS annotation benchmark for long-sequence inference evaluation.

@@ -15,10 +15,10 @@ tags:
   - "Few-/Zero-Shot Learning"
   - "Question Answering"
 item_list:
-  - u: "anre_analogical_replay_for_temporal_knowledge_graph_forecasting/"
-    t: "ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting"
   - u: "context_aware_sentiment_forecasting_agents/"
     t: "Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents"
+  - u: "anre_analogical_replay_for_temporal_knowledge_graph_forecasting/"
+    t: "ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting"
   - u: "ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h/"
     t: "CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis"
   - u: "g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/"
@@ -41,13 +41,13 @@ item_total: 7
 
 🔥 **Top topics:** Time-Series Forecasting ×6 · LLM ×2
 
-**[ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting](anre_analogical_replay_for_temporal_knowledge_graph_forecasting.md)**
-
-:   This paper proposes the ANRE (Analogical Replay) method, which retrieves structurally similar "analogical events" from historical knowledge graph snapshots as reasoning clues to assist future event forecasting in temporal knowledge graphs, achieving significant performance improvements across multiple benchmark datasets.
-
 **[Context-Aware Sentiment Forecasting via LLM-based Multi-Perspective Role-Playing Agents](context_aware_sentiment_forecasting_agents.md)**
 
 :   Proposed a multi-perspective role-playing framework (MPR) based on LLMs. By using subjective agents to simulate user posting and an objective agent (a fine-tuned "psychologist" LLM) to audit behavioral consistency, it forecasts social media users' future emotional responses to real-time events through iterative rectification, significantly outperforming traditional methods at both macro and micro levels.
+
+**[ANRE: Analogical Replay for Temporal Knowledge Graph Forecasting](anre_analogical_replay_for_temporal_knowledge_graph_forecasting.md)**
+
+:   This paper proposes the ANRE (Analogical Replay) method, which retrieves structurally similar "analogical events" from historical knowledge graph snapshots as reasoning clues to assist future event forecasting in temporal knowledge graphs, achieving significant performance improvements across multiple benchmark datasets.
 
 **[CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h.md)**
 

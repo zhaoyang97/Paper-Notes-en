@@ -10,12 +10,12 @@ tags:
   - "paper summaries"
   - "Multimodal/VLM"
 item_list:
-  - u: "adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/"
-    t: "AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale"
   - u: "octopus_embodied_vision-language_programmer_from_environmental_feedback/"
     t: "Octopus: Embodied Vision-Language Programmer from Environmental Feedback"
   - u: "visual_grounding_for_object-level_generalization_in_reinforcement_learning/"
     t: "Visual Grounding for Object-Level Generalization in Reinforcement Learning"
+  - u: "adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale/"
+    t: "AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale"
 item_total: 3
 ---
 
@@ -26,10 +26,6 @@ item_total: 3
 
 📌 **Same area in other venues:** [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md) · [🔬 ICLR2026 (400)](../../ICLR2026/reinforcement_learning/index.md) · [💬 ACL2026 (46)](../../ACL2026/reinforcement_learning/index.md) · [🧪 ICML2026 (110)](../../ICML2026/reinforcement_learning/index.md) · [🤖 AAAI2026 (58)](../../AAAI2026/reinforcement_learning/index.md) · [🧠 NeurIPS2025 (143)](../../NeurIPS2025/reinforcement_learning/index.md)
 
-**[AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale](adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale.md)**
-
-:   This paper proposes AdaGlimpse, which utilizes Soft Actor-Critic (SAC) reinforcement learning to select glimpses of arbitrary positions and scales from a continuous action space. Combined with a ViT encoder equipped with elastic positional encoding, it achieves multi-task active visual exploration (reconstruction, classification, and segmentation), outperforming state-of-the-art methods that use 18% of pixels, while requiring only 6% of pixels.
-
 **[Octopus: Embodied Vision-Language Programmer from Environmental Feedback](octopus_embodied_vision-language_programmer_from_environmental_feedback.md)**
 
 :   This paper proposes Octopus, an embodied vision-language programming model that bridges high-level planning and low-level manipulation by generating executable code. It introduces a Reinforcement Learning with Environmental Feedback (RLEF) training scheme to enhance decision-making quality.
@@ -37,3 +33,7 @@ item_total: 3
 **[Visual Grounding for Object-Level Generalization in Reinforcement Learning](visual_grounding_for_object-level_generalization_in_reinforcement_learning.md)**
 
 :   This paper leverages the visual grounding capability of a vision-language model (MineCLIP) to generate confidence maps of target objects. VLM knowledge is transferred to reinforcement learning through two pathways—reward design and task representation—enabling zero-shot generalization to unseen objects and instructions.
+
+**[AdaGlimpse: Active Visual Exploration with Arbitrary Glimpse Position and Scale](adaglimpse_active_visual_exploration_with_arbitrary_glimpse_position_and_scale.md)**
+
+:   This paper proposes AdaGlimpse, which utilizes Soft Actor-Critic (SAC) reinforcement learning to select glimpses of arbitrary positions and scales from a continuous action space. Combined with a ViT encoder equipped with elastic positional encoding, it achieves multi-task active visual exploration (reconstruction, classification, and segmentation), outperforming state-of-the-art methods that use 18% of pixels, while requiring only 6% of pixels.

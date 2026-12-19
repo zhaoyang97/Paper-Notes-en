@@ -16,36 +16,36 @@ tags:
 item_list:
   - u: "agile_deliberation_concept_deliberation_for_subjective_visual_classification/"
     t: "Agile Deliberation: Concept Deliberation for Subjective Visual Classification"
-  - u: "appo_attention-guided_perception_policy_optimization_for_video_reasoning/"
-    t: "APPO: Attention-guided Perception Policy Optimization for Video Reasoning"
-  - u: "dynamic_important_example_mining_for_reinforcement_finetuning/"
-    t: "Dynamic Important Example Mining for Reinforcement Finetuning"
-  - u: "e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/"
-    t: "E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought"
-  - u: "eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/"
-    t: "EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence"
-  - u: "firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/"
-    t: "FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle"
-  - u: "hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/"
-    t: "Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning"
-  - u: "human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/"
-    t: "Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop"
   - u: "latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving/"
     t: "Latent Chain-of-Thought World Modeling for End-to-End Autonomous Driving"
-  - u: "rationale-enhanced_decoding_for_multi-modal_chain-of-thought/"
-    t: "Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought"
-  - u: "reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/"
-    t: "Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs"
-  - u: "relax_reasoning_with_latent_exploration_for_large_reasoning_models/"
-    t: "ReLaX: Reasoning with Latent Exploration for Large Reasoning Models"
-  - u: "revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/"
-    t: "Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization"
   - u: "scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms/"
     t: "Scaling Agentic Reinforcement Learning for Tool-Integrated Reasoning in VLMs"
   - u: "think-as-you-see_streaming_chain-of-thought_reasoning_for_large_vision-language_/"
     t: "Think-as-You-See: Streaming Chain-of-Thought Reasoning for Large Vision-Language Models"
+  - u: "revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning/"
+    t: "Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization"
   - u: "visref_visual_refocusing_test_time_scaling/"
     t: "VisRef: Visual Refocusing while Thinking Improves Test-Time Scaling in Multi-Modal Large Reasoning Models"
+  - u: "eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/"
+    t: "EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence"
+  - u: "relax_reasoning_with_latent_exploration_for_large_reasoning_models/"
+    t: "ReLaX: Reasoning with Latent Exploration for Large Reasoning Models"
+  - u: "appo_attention-guided_perception_policy_optimization_for_video_reasoning/"
+    t: "APPO: Attention-guided Perception Policy Optimization for Video Reasoning"
+  - u: "e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_/"
+    t: "E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought"
+  - u: "firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle/"
+    t: "FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle"
+  - u: "rationale-enhanced_decoding_for_multi-modal_chain-of-thought/"
+    t: "Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought"
+  - u: "hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning/"
+    t: "Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning"
+  - u: "reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll/"
+    t: "Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs"
+  - u: "dynamic_important_example_mining_for_reinforcement_finetuning/"
+    t: "Dynamic Important Example Mining for Reinforcement Finetuning"
+  - u: "human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/"
+    t: "Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop"
 item_total: 16
 ---
 
@@ -62,53 +62,9 @@ item_total: 16
 
 :   For subjective concepts with fuzzy boundaries like "healthy food" or "clickbait," this work proposes Agile Deliberation, a human-in-the-loop framework. The system decomposes concepts into hierarchies of positive/negative sub-concepts, iteratively retrieves "semantic boundary samples" for user annotation and reflection, and automatically compiles feedback into VLM prompts. This allows the image classifier to align with users' evolving intentions. In 18 real-user experiments, it outperformed automatic decomposition baselines by 7.5% in F1 and manual deliberation by over 3%.
 
-**[APPO: Attention-guided Perception Policy Optimization for Video Reasoning](appo_attention-guided_perception_policy_optimization_for_video_reasoning.md)**
-
-:   APPO identifies that "the bottleneck of video reasoning lies in perception rather than reasoning." It leverages the model's own attention on video frames to convert sparse outcome rewards into token-level dense rewards. By applying differential weighted learning to "intra-group perception tokens" that focus on the same key frames across different responses based on reward disparities, it consistently outperforms GRPO and DAPO on Qwen2.5-VL-3/7B by 0.5%–4%.
-
-**[Dynamic Important Example Mining for Reinforcement Finetuning](dynamic_important_example_mining_for_reinforcement_finetuning.md)**
-
-:   In each training step of RFT (GRPO/PPO, etc.), DIEM uses the "inner product between single-sample gradients and the total batch gradient" to estimate the marginal contribution of each sample to current policy improvement in real-time. It then solves a constrained optimization problem to reweight samples while maintaining the gradient magnitude. With nearly zero extra overhead (+1.3% time), it improves multimodal reasoning benchmarks by 1–6 points on average.
-
-**[E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought](e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_.md)**
-
-:   Constructed the first multi-dimensional quality evaluation framework for Chinese e-commerce posters, E-comIQ-ZH, consisting of an 18K expert-annotated dataset (including CoT reasoning chains), a dedicated evaluation model E-comIQ-M (trained via SFT+GRPO), and a standardized benchmark E-comIQ-Bench.
-
-**[EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence](eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for.md)**
-
-:   The proposed EagleVision is a dual-stage framework. In the macro-perception stage, it utilizes Semantic-Perspective Fusion DPP (SPF-DPP) to jointly optimize semantic relevance and perspective diversity in $SE(3)$ space for keyframe selection. In the micro-verification stage, the model actively queries new perspective frames on a BEV plane to conduct iterative spatial CoT reasoning (hypothesis $\rightarrow$ view $\rightarrow$ verification loop). The query strategy is trained purely via RL without human annotation, achieving open-source SOTA on VSI-Bench and SQA3D.
-
-**[FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle](firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle.md)**
-
-:   A VLM (Oracle) fine-tuned with GRPO and Chain-of-Thought (CoT) reasoning first infers a scalar wildfire risk score from satellite imagery and climate data. Then, FiLM is used to feed this score into a lightweight vision Encoder-Decoder to generate a high-resolution continuous risk raster. In a "US training, Europe testing" cross-continent setting, explicit linguistic reasoning significantly improves out-of-distribution (OOD) generalization, and the reasoning traces are interpretable and recoverable by wildfire experts.
-
-**[Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning](hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning.md)**
-
-:   Hilbert-Geo is the first unified formal language framework (including a predicate library and a theorem library) for **solid geometry**. It utilizes a "Parse2Reason" approach: first, a Multimodal Large Language Model (MLLM) translates text and 3D diagrams into a formal Condition Description Language (CDL); then, a specialized symbolic reasoning engine performs rigorous theorem searching. This method improves MLLM accuracy in solid geometry from approximately 50% to 77.3%, approaching human performance.
-
-**[Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop](human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo.md)**
-
-:   This work decomposes the iterative human cognitive process of "understanding-solving-reunderstanding" into a cyclic interaction between an Understanding Module (UM) and a Solving Module (SM). Supplemented by representation isomorphism constraints and an adaptive halting mechanism, a small model with only 7M parameters achieves 47.2% accuracy on ARC-AGI-1, surpassing TRM and several general-purpose large language models.
-
 **[Latent Chain-of-Thought World Modeling for End-to-End Autonomous Driving](latent_chain-of-thought_world_modeling_for_end-to-end_autonomous_driving.md)**
 
 :   LCDrive proposes the Latent Chain-of-Thought (Latent CoT) framework, which replaces natural language CoT for reasoning with action proposal tokens and world model prediction tokens. Through cold-start and RL post-training, it achieves lower latency and superior trajectory quality for end-to-end autonomous driving.
-
-**[Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought](rationale-enhanced_decoding_for_multi-modal_chain-of-thought.md)**
-
-:   This paper discovers that existing LVLMs actually ignore the content of intermediate rationales during CoT reasoning. It proposes RED (Rationale-Enhanced Decoding), which multiplies next-token distributions conditioned on images and rationales at the logit level. Theoretically equivalent to the optimal solution for KL-constrained reward maximization, RED significantly improves multimodal reasoning accuracy without requiring training.
-
-**[Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs](reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll.md)**
-
-:   This paper utilizes a latent space learned via a VAE to inject a "reasoning palette" into (V)LMs. Each sampled latent variable is decoded into a learnable prefix prepended to the prompt, enabling the model to select a specific reasoning style before generating the first token. This approach upgrades "token-level random sampling" in RL to "strategy-level structured exploration," consistently outperforming standard GRPO/RLOO on multiple mathematical reasoning benchmarks.
-
-**[ReLaX: Reasoning with Latent Exploration for Large Reasoning Models](relax_reasoning_with_latent_exploration_for_large_reasoning_models.md)**
-
-:   ReLaX abandons the practice of forcibly increasing token-level entropy to counteract entropy collapse in RLVR. Instead, it utilizes the Koopman operator to linearize the latent state dynamics of large reasoning models and introduces "Dynamic Spectral Divergence (DSD)" to quantify internal computational flexibility. By integrating DSD into the GRPO objective, it achieves new SOTA performance on 7 multimodal and 6 text-based reasoning benchmarks.
-
-**[Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization](revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning.md)**
-
-:   The authors systematically compare three "think with image" supervision formats—Language CoT, Grounding CoT, and Visual CoT—using a controlled maze navigation task. They find that longer or more elaborate Visual CoTs only accelerate convergence without raising the final performance ceiling. Conversely, a **minimalist CoT preserving only essential grounding information (a single coordinate path) achieves the best generalization**. The paper proposes the "short is long" effect and provides a practical guide for constructing generalizable visual reasoning SFT data.
 
 **[Scaling Agentic Reinforcement Learning for Tool-Integrated Reasoning in VLMs](scaling_agentic_reinforcement_learning_for_tool-integrated_reasoning_in_vlms.md)**
 
@@ -118,6 +74,50 @@ item_total: 16
 
 :   TaYS transforms the video reasoning of Large Vision-Language Models (LVLMs) from a "batch" paradigm (look-at-all-then-think) to a "streaming" paradigm (think-while-looking). By utilizing a streaming attention mask, decoupled positional encoding, and a parallel dual KV cache, reasoning proceeds incrementally in synchronization with video frames. On VideoEspresso, the Time-to-First-Token (TTFT) is reduced from 10.6s to near zero, reasoning-event deviation is lowered by 55%, and reasoning accuracy is improved by 2.9%.
 
+**[Revisiting the Necessity of Lengthy Chain-of-Thought in Vision-centric Reasoning Generalization](revisiting_the_necessity_of_lengthy_chain-of-thought_in_vision-centric_reasoning.md)**
+
+:   The authors systematically compare three "think with image" supervision formats—Language CoT, Grounding CoT, and Visual CoT—using a controlled maze navigation task. They find that longer or more elaborate Visual CoTs only accelerate convergence without raising the final performance ceiling. Conversely, a **minimalist CoT preserving only essential grounding information (a single coordinate path) achieves the best generalization**. The paper proposes the "short is long" effect and provides a practical guide for constructing generalizable visual reasoning SFT data.
+
 **[VisRef: Visual Refocusing while Thinking Improves Test-Time Scaling in Multi-Modal Large Reasoning Models](visref_visual_refocusing_test_time_scaling.md)**
 
 :   Ours proposes VisRef, a training-free visual refocusing framework. During the inference of Multi-modal Large Reasoning Models (MLRMs), VisRef adaptively selects and re-injects a subset of visual tokens that are semantically relevant to the current reasoning state and visually diverse using Determinantal Point Processes (DPP). Combined with an entropy-based stopping criterion to prevent over-reasoning, VisRef improves visual reasoning accuracy by up to 6.4% under a fixed computational budget.
+
+**[EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence](eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for.md)**
+
+:   The proposed EagleVision is a dual-stage framework. In the macro-perception stage, it utilizes Semantic-Perspective Fusion DPP (SPF-DPP) to jointly optimize semantic relevance and perspective diversity in $SE(3)$ space for keyframe selection. In the micro-verification stage, the model actively queries new perspective frames on a BEV plane to conduct iterative spatial CoT reasoning (hypothesis $\rightarrow$ view $\rightarrow$ verification loop). The query strategy is trained purely via RL without human annotation, achieving open-source SOTA on VSI-Bench and SQA3D.
+
+**[ReLaX: Reasoning with Latent Exploration for Large Reasoning Models](relax_reasoning_with_latent_exploration_for_large_reasoning_models.md)**
+
+:   ReLaX abandons the practice of forcibly increasing token-level entropy to counteract entropy collapse in RLVR. Instead, it utilizes the Koopman operator to linearize the latent state dynamics of large reasoning models and introduces "Dynamic Spectral Divergence (DSD)" to quantify internal computational flexibility. By integrating DSD into the GRPO objective, it achieves new SOTA performance on 7 multimodal and 6 text-based reasoning benchmarks.
+
+**[APPO: Attention-guided Perception Policy Optimization for Video Reasoning](appo_attention-guided_perception_policy_optimization_for_video_reasoning.md)**
+
+:   APPO identifies that "the bottleneck of video reasoning lies in perception rather than reasoning." It leverages the model's own attention on video frames to convert sparse outcome rewards into token-level dense rewards. By applying differential weighted learning to "intra-group perception tokens" that focus on the same key frames across different responses based on reward disparities, it consistently outperforms GRPO and DAPO on Qwen2.5-VL-3/7B by 0.5%–4%.
+
+**[E-comIQ-ZH: A Human-Aligned Dataset and Benchmark for Fine-Grained Evaluation of E-commerce Posters with Chain-of-Thought](e-comiq-zh_a_human-aligned_dataset_and_benchmark_for_fine-grained_evaluation_of_.md)**
+
+:   Constructed the first multi-dimensional quality evaluation framework for Chinese e-commerce posters, E-comIQ-ZH, consisting of an 18K expert-annotated dataset (including CoT reasoning chains), a dedicated evaluation model E-comIQ-M (trained via SFT+GRPO), and a standardized benchmark E-comIQ-Bench.
+
+**[FireScope: Wildfire Risk Raster Prediction with a Chain-of-Thought Oracle](firescope_wildfire_risk_raster_prediction_with_a_chain-of-thought_oracle.md)**
+
+:   A VLM (Oracle) fine-tuned with GRPO and Chain-of-Thought (CoT) reasoning first infers a scalar wildfire risk score from satellite imagery and climate data. Then, FiLM is used to feed this score into a lightweight vision Encoder-Decoder to generate a high-resolution continuous risk raster. In a "US training, Europe testing" cross-continent setting, explicit linguistic reasoning significantly improves out-of-distribution (OOD) generalization, and the reasoning traces are interpretable and recoverable by wildfire experts.
+
+**[Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought](rationale-enhanced_decoding_for_multi-modal_chain-of-thought.md)**
+
+:   This paper discovers that existing LVLMs actually ignore the content of intermediate rationales during CoT reasoning. It proposes RED (Rationale-Enhanced Decoding), which multiplies next-token distributions conditioned on images and rationales at the logit level. Theoretically equivalent to the optimal solution for KL-constrained reward maximization, RED significantly improves multimodal reasoning accuracy without requiring training.
+
+**[Hilbert-Geo: Solving Solid Geometric Problems by Neural-Symbolic Reasoning](hilbert-geo_solving_solid_geometric_problems_by_neural-symbolic_reasoning.md)**
+
+:   Hilbert-Geo is the first unified formal language framework (including a predicate library and a theorem library) for **solid geometry**. It utilizes a "Parse2Reason" approach: first, a Multimodal Large Language Model (MLLM) translates text and 3D diagrams into a formal Condition Description Language (CDL); then, a specialized symbolic reasoning engine performs rigorous theorem searching. This method improves MLLM accuracy in solid geometry from approximately 50% to 77.3%, approaching human performance.
+
+**[Reasoning Palette: Modulating Reasoning via Latent Contextualization for Controllable Exploration for (V)LMs](reasoning_palette_modulating_reasoning_via_latent_contextualization_for_controll.md)**
+
+:   This paper utilizes a latent space learned via a VAE to inject a "reasoning palette" into (V)LMs. Each sampled latent variable is decoded into a learnable prefix prepended to the prompt, enabling the model to select a specific reasoning style before generating the first token. This approach upgrades "token-level random sampling" in RL to "strategy-level structured exploration," consistently outperforming standard GRPO/RLOO on multiple mathematical reasoning benchmarks.
+
+**[Dynamic Important Example Mining for Reinforcement Finetuning](dynamic_important_example_mining_for_reinforcement_finetuning.md)**
+
+:   In each training step of RFT (GRPO/PPO, etc.), DIEM uses the "inner product between single-sample gradients and the total batch gradient" to estimate the marginal contribution of each sample to current policy improvement in real-time. It then solves a constrained optimization problem to reweight samples while maintaining the gradient magnitude. With nearly zero extra overhead (+1.3% time), it improves multimodal reasoning benchmarks by 1–6 points on average.
+
+**[Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop](human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo.md)**
+
+:   This work decomposes the iterative human cognitive process of "understanding-solving-reunderstanding" into a cyclic interaction between an Understanding Module (UM) and a Solving Module (SM). Supplemented by representation isomorphism constraints and an adaptive halting mechanism, a small model with only 7M parameters achieves 47.2% accuracy on ARC-AGI-1, surpassing TRM and several general-purpose large language models.

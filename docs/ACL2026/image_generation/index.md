@@ -13,14 +13,14 @@ tags:
   - "Text-to-Image"
   - "Diffusion Models"
 item_list:
+  - u: "multimodal_large_language_models_for_multi-subject_in-context_image_generation/"
+    t: "Multimodal Large Language Models for Multi-Subject In-Context Image Generation"
   - u: "anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/"
     t: "ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis"
   - u: "from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/"
     t: "From AR to Diffusion: Efficiently Adapting Large Language Models with Strictly Causal and Elastic Horizons"
   - u: "mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat/"
     t: "MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control"
-  - u: "multimodal_large_language_models_for_multi-subject_in-context_image_generation/"
-    t: "Multimodal Large Language Models for Multi-Subject In-Context Image Generation"
   - u: "think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/"
     t: "Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding"
 item_total: 5
@@ -35,6 +35,10 @@ item_total: 5
 
 🔥 **Top topics:** LLM ×3 · Multimodal/VLM ×2
 
+**[Multimodal Large Language Models for Multi-Subject In-Context Image Generation](multimodal_large_language_models_for_multi-subject_in-context_image_generation.md)**
+
+:   This paper proposes MUSIC, which introduces the visual reasoning capabilities of Multimodal Large Language Models (MLLMs) into multi-subject in-context image generation. Through automated training data synthesis, visual CoT, and semantic-driven spatial layout planning, it significantly mitigates issues of subject omission, identity confusion, and semantic drift when generating multiple reference subjects simultaneously.
+
 **[ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis](anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis.md)**
 
 :   This paper proposes the ANCHOR dataset, featuring 70K+ abstract captions from 5 news outlets to expose T2I model failures in multi-subject, contextual reasoning, and fine-grained grounding. It introduces SAFE, which utilizes LLMs to extract key subjects and reinforces subject representations at the embedding layer to enhance image-text consistency.
@@ -46,10 +50,6 @@ item_total: 5
 **[MENTOR: Efficient Autoregressive Image Generation with Balanced Multimodal Control](mentor_efficient_multimodal-conditioned_tuning_for_autoregressive_vision_generat.md)**
 
 :   MENTOR utilizes a unified autoregressive decoder and two-stage multimodal training to align reference images and text instructions into the same generation prefix. With only 3M training data and a budget of approximately 1.5 days on 8 A100 GPUs, it achieves a superior balance between concept preservation and prompt following.
-
-**[Multimodal Large Language Models for Multi-Subject In-Context Image Generation](multimodal_large_language_models_for_multi-subject_in-context_image_generation.md)**
-
-:   This paper proposes MUSIC, which introduces the visual reasoning capabilities of Multimodal Large Language Models (MLLMs) into multi-subject in-context image generation. Through automated training data synthesis, visual CoT, and semantic-driven spatial layout planning, it significantly mitigates issues of subject omission, identity confusion, and semantic drift when generating multiple reference subjects simultaneously.
 
 **[Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding](think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_.md)**
 

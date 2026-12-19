@@ -60,7 +60,7 @@ item_total: 19
 
 **🔬 ICLR2027** · **19** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/video_generation/index.md) · [🧠 NeurIPS2026 (91)](../../NeurIPS2026/video_generation/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/video_generation/index.md) · [🎞️ ECCV2026 (176)](../../ECCV2026/video_generation/index.md) · [📷 CVPR2026 (188)](../../CVPR2026/video_generation/index.md) · [🔬 ICLR2026 (99)](../../ICLR2026/video_generation/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/video_generation/index.md) · [🧠 NeurIPS2026 (32)](../../NeurIPS2026/video_generation/index.md) · [📷 CVPR2026 (188)](../../CVPR2026/video_generation/index.md) · [🔬 ICLR2026 (99)](../../ICLR2026/video_generation/index.md) · [💬 ACL2026 (4)](../../ACL2026/video_generation/index.md) · [🧪 ICML2026 (32)](../../ICML2026/video_generation/index.md)
 
 🔥 **Top topics:** Video Generation ×7 · Diffusion Models ×2
 

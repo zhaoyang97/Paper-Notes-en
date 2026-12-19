@@ -12,20 +12,24 @@ tags:
   - "Alignment/RLHF"
   - "LLM"
 item_list:
+  - u: "elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/"
+    t: "ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces"
+  - u: "how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/"
+    t: "How to Set AdamW's Weight Decay as You Scale Model and Dataset Size"
+  - u: "new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/"
+    t: "New Interaction Paradigm for Complex EDA Software Leveraging GPT"
+  - u: "the_right_to_ai/"
+    t: "Position: The Right to AI"
   - u: "adaptive_elicitation_of_latent_information_using_natural_language/"
     t: "Adaptive Elicitation of Latent Information Using Natural Language"
   - u: "aligning_llms_by_predicting_preferences_from_user_writing_samples/"
     t: "Aligning LLMs by Predicting Preferences from User Writing Samples"
   - u: "deprecating_benchmarks_criteria_and_framework/"
     t: "Deprecating Benchmarks: Criteria and Framework"
-  - u: "elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s/"
-    t: "ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces"
-  - u: "how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size/"
-    t: "How to Set AdamW's Weight Decay as You Scale Model and Dataset Size"
   - u: "learning_cascade_ranking_as_one_network/"
     t: "LCRON: Learning Cascade Ranking as One Network"
-  - u: "new_interaction_paradigm_for_complex_eda_software_leveraging_gpt/"
-    t: "New Interaction Paradigm for Complex EDA Software Leveraging GPT"
+  - u: "toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/"
+    t: "MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition"
   - u: "not_all_explanations_for_deep_learning_phenomena_are_equally_valuable/"
     t: "Not All Explanations for Deep Learning Phenomena Are Equally Valuable"
   - u: "parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/"
@@ -42,10 +46,6 @@ item_list:
     t: "RLTHF: Targeted Human Feedback for LLM Alignment"
   - u: "simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod/"
     t: "SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning"
-  - u: "the_right_to_ai/"
-    t: "Position: The Right to AI"
-  - u: "toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent/"
-    t: "MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition"
 item_total: 17
 ---
 
@@ -57,6 +57,22 @@ item_total: 17
 📌 **Same area in other venues:** [🔬 ICLR2026 (24)](../../ICLR2026/recommender/index.md) · [💬 ACL2026 (22)](../../ACL2026/recommender/index.md) · [🧪 ICML2026 (11)](../../ICML2026/recommender/index.md) · [🤖 AAAI2026 (27)](../../AAAI2026/recommender/index.md) · [🧠 NeurIPS2025 (24)](../../NeurIPS2025/recommender/index.md) · [💬 ACL2025 (7)](../../ACL2025/recommender/index.md)
 
 🔥 **Top topics:** Recommendation ×3 · Alignment/RLHF ×2 · LLM ×2
+
+**[ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces](elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s.md)**
+
+:   The ELMO framework is proposed to reduce the training memory of XMC models with 3 million labels from 39.7 GiB to 6.6 GiB without losing classification accuracy, achieved via pure BFloat16/Float8 low-precision training combined with peak memory optimizations such as gradient fusion and chunking strategies.
+
+**[How to Set AdamW's Weight Decay as You Scale Model and Dataset Size](how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size.md)**
+
+:   By interpreting the weight updates of AdamW as an Exponential Moving Average (EMA), this work reveals that the EMA timescale $\tau = 1/(\eta\lambda)$ is a core hyperparameter. Its optimal value in terms of epochs remains stable across varying model and dataset scales, thereby providing clear scaling rules for weight decay.
+
+**[New Interaction Paradigm for Complex EDA Software Leveraging GPT](new_interaction_paradigm_for_complex_eda_software_leveraging_gpt.md)**
+
+:   This work proposes the SmartonAI system, which integrates Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) into the EDA tool KiCad. It achieves task decomposition, document retrieval, and intelligent plugin recommendation and execution through natural language interaction, significantly reducing the learning curve for complex engineering software.
+
+**[Position: The Right to AI](the_right_to_ai.md)**
+
+:   This position paper introduces the concept of the "Right to AI," advocating that individuals and communities affected by AI systems should have the right to participate in their development and governance. Drawing on the "right to the city" theory from urban planning, the paper constructs a four-tiered citizen participation model.
 
 **[Adaptive Elicitation of Latent Information Using Natural Language](adaptive_elicitation_of_latent_information_using_natural_language.md)**
 
@@ -70,21 +86,13 @@ item_total: 17
 
 :   Proposes a set of **7 criteria** to determine when an AI benchmark should be deprecated, alongside a three-phase **deprecation framework** (Assessment-Reporting-Notification), and provides an institutional implementation plan using the EU AI Office as a case study.
 
-**[ELMO: Efficiency via Low-precision and Peak Memory Optimization in Large Output Spaces](elmo_efficiency_via_low-precision_and_peak_memory_optimization_in_large_output_s.md)**
-
-:   The ELMO framework is proposed to reduce the training memory of XMC models with 3 million labels from 39.7 GiB to 6.6 GiB without losing classification accuracy, achieved via pure BFloat16/Float8 low-precision training combined with peak memory optimizations such as gradient fusion and chunking strategies.
-
-**[How to Set AdamW's Weight Decay as You Scale Model and Dataset Size](how_to_set_adamws_weight_decay_as_you_scale_model_and_dataset_size.md)**
-
-:   By interpreting the weight updates of AdamW as an Exponential Moving Average (EMA), this work reveals that the EMA timescale $\tau = 1/(\eta\lambda)$ is a core hyperparameter. Its optimal value in terms of epochs remains stable across varying model and dataset scales, thereby providing clear scaling rules for weight decay.
-
 **[LCRON: Learning Cascade Ranking as One Network](learning_cascade_ranking_as_one_network.md)**
 
 :   This work proposes LCRON, which trains multi-stage cascade ranking systems as a unified network in an end-to-end manner. Specifically, an end-to-end surrogate loss $L_{e2e}$ constructed via differentiable ranking techniques directly optimizes the lower bound of the survival probability of ground truth items through the entire cascade. This is assisted by auxiliary individual stage losses $L_{single}$ derived from the tightness of the lower bound to drive collaboration among stages. LCRON achieves significant improvements in both public benchmarks and online A/B tests of industrial advertising systems (Ad Revenue +4.10%, User Conversion +1.60%).
 
-**[New Interaction Paradigm for Complex EDA Software Leveraging GPT](new_interaction_paradigm_for_complex_eda_software_leveraging_gpt.md)**
+**[MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition](toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent.md)**
 
-:   This work proposes the SmartonAI system, which integrates Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) into the EDA tool KiCad. It achieves task decomposition, document retrieval, and intelligent plugin recommendation and execution through natural language interaction, significantly reducing the learning curve for complex engineering software.
+:   This paper proposes the MATCHA multi-agent framework, which decomposes game conversational recommendation into six specialized agents (intent parsing, tool-augmented candidate generation, multi-LLM ranking, reflection re-ranking, risk control, and explainable generation). On real-world Roblox user data, it improves Hit@5 by 20%, reduces popularity bias by 24%, and achieves an adversarial defense rate of 97.9%.
 
 **[Not All Explanations for Deep Learning Phenomena Are Equally Valuable](not_all_explanations_for_deep_learning_phenomena_are_equally_valuable.md)**
 
@@ -117,11 +125,3 @@ item_total: 17
 **[SIMPLEMIX: Frustratingly Simple Mixing of Off- and On-policy Data in Language Model Preference Learning](simplemix_frustratingly_simple_mixing_of_off-_and_on-policy_data_in_language_mod.md)**
 
 :   SIMPLEMIX finds that on-policy data excels at reasoning tasks while off-policy data excels at open-ended tasks. By simply mixing the two types of data sources, it achieves an average improvement of 6.03% on Alpaca Eval 2.0, outperforming complex methods such as HyPO by 3.05%.
-
-**[Position: The Right to AI](the_right_to_ai.md)**
-
-:   This position paper introduces the concept of the "Right to AI," advocating that individuals and communities affected by AI systems should have the right to participate in their development and governance. Drawing on the "right to the city" theory from urban planning, the paper constructs a four-tiered citizen participation model.
-
-**[MATCHA: Toward Safe and Human-Aligned Game Conversational Recommendation via Multi-Agent Decomposition](toward_safe_and_human-aligned_game_conversational_recommendation_via_multi-agent.md)**
-
-:   This paper proposes the MATCHA multi-agent framework, which decomposes game conversational recommendation into six specialized agents (intent parsing, tool-augmented candidate generation, multi-LLM ranking, reflection re-ranking, risk control, and explainable generation). On real-world Roblox user data, it improves Hit@5 by 20%, reduces popularity bias by 24%, and achieves an adversarial defense rate of 97.9%.

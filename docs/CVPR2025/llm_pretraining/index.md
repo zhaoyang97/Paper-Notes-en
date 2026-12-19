@@ -2,26 +2,32 @@
 title: >-
   CVPR2025 Pretraining Papers · 15 Notes
 description: >-
-  15 CVPR2025 papers in the Pretraining area, covering Medical Imaging, 3D Reconstruction, Face & Gaze, Watermarking, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  15 CVPR2025 papers in the Pretraining area, covering 3D Reconstruction, Face & Gaze, Medical Imaging, Watermarking, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2025"
   - "Pretraining"
   - "AI paper notes"
   - "paper summaries"
-  - "Medical Imaging"
   - "3D Reconstruction"
   - "Face & Gaze"
+  - "Medical Imaging"
   - "Watermarking"
   - "Adversarial Robustness"
 item_list:
+  - u: "planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/"
+    t: "PlanarSplatting: Accurate Planar Surface Reconstruction in 3 Minutes"
+  - u: "the_scene_language_representing_scenes_with_programs_words_and_embeddings/"
+    t: "The Scene Language: Representing Scenes with Programs, Words, and Embeddings"
+  - u: "mr_plip_multi_resolution_pathology/"
+    t: "MR-PLIP: Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation"
+  - u: "context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/"
+    t: "ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval"
   - u: "a_unified_framework_for_heterogeneous_semi-supervised_learning/"
     t: "A Unified Framework for Heterogeneous Semi-supervised Learning"
   - u: "amo_sampler_enhancing_text_rendering_with_overshooting/"
     t: "AMO Sampler: Enhancing Text Rendering with Overshooting"
   - u: "bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior/"
     t: "Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior"
-  - u: "context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/"
-    t: "ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval"
   - u: "dreamtext_high_fidelity_scene_text_synthesis/"
     t: "DreamText: High Fidelity Scene Text Synthesis"
   - u: "exploration-driven_generative_interactive_environments/"
@@ -30,10 +36,6 @@ item_list:
     t: "Improving Autoregressive Visual Generation with Cluster-Oriented Token Prediction"
   - u: "influence_malleability_in_linearized_attention_dual_implications_of_non-converge/"
     t: "Influence Malleability in Linearized Attention: Dual Implications of Non-Convergent NTK Dynamics"
-  - u: "mr_plip_multi_resolution_pathology/"
-    t: "MR-PLIP: Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation"
-  - u: "planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes/"
-    t: "PlanarSplatting: Accurate Planar Surface Reconstruction in 3 Minutes"
   - u: "precise_event_spotting_in_sports_videos_solving_long-range_dependency_and_class_/"
     t: "Precise Event Spotting in Sports Videos: Solving Long-Range Dependency and Class Imbalance"
   - u: "robust_message_embedding_via_attention_flow-based_steganography/"
@@ -42,8 +44,6 @@ item_list:
     t: "ScaMo: Exploring the Scaling Law in Autoregressive Motion Generation Model"
   - u: "seeing_what_matters_empowering_clip_with_patch_generation-to-selection/"
     t: "Seeing What Matters: Empowering CLIP with Patch Generation-to-Selection"
-  - u: "the_scene_language_representing_scenes_with_programs_words_and_embeddings/"
-    t: "The Scene Language: Representing Scenes with Programs, Words, and Embeddings"
 item_total: 15
 ---
 
@@ -53,6 +53,22 @@ item_total: 15
 **📷 CVPR2025** · **15** paper notes
 
 📌 **Same area in other venues:** [📷 CVPR2026 (5)](../../CVPR2026/llm_pretraining/index.md) · [🔬 ICLR2026 (79)](../../ICLR2026/llm_pretraining/index.md) · [💬 ACL2026 (12)](../../ACL2026/llm_pretraining/index.md) · [🧪 ICML2026 (27)](../../ICML2026/llm_pretraining/index.md) · [🤖 AAAI2026 (9)](../../AAAI2026/llm_pretraining/index.md) · [🧠 NeurIPS2025 (51)](../../NeurIPS2025/llm_pretraining/index.md)
+
+**[PlanarSplatting: Accurate Planar Surface Reconstruction in 3 Minutes](planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes.md)**
+
+:   This paper proposes PlanarSplatting, which directly optimizes learnable 3D rectangular plane primitives. By utilizing a newly designed rectangular splatting function, planes are differentiably rendered into depth and normal maps. This enables the reconstruction of accurate indoor planar scenes from multi-view images in just 3 minutes without requiring any plane annotations.
+
+**[The Scene Language: Representing Scenes with Programs, Words, and Embeddings](the_scene_language_representing_scenes_with_programs_words_and_embeddings.md)**
+
+:   Introduces Scene Language—a new paradigm representing visual scenes using a triplet $\Phi(s)=(W,P,Z)$ of programs ($P$, encoding hierarchical structure), words ($W$, semantic categories), and embeddings ($Z$, visual identity). It generates scene representations from text/image inputs via training-free inference using Claude 3.5 Sonnet, supports traditional/neural/hybrid rendering, and outperforms existing representations such as scene graphs in 3D/4D scene generation quality and controllable editing.
+
+**[MR-PLIP: Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation](mr_plip_multi_resolution_pathology.md)**
+
+:   Proposed MR-PLIP, the first multi-resolution pathology vision-language pre-training model. Pre-trained on 34 million multi-resolution image-text pairs from the TCGA dataset, it outperforms SOTA on 26 datasets through cross-resolution vision-text alignment and text-guided visual representation.
+
+**[ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval](context-cir_learning_from_concepts_in_text_for_composed_image_retrieval.md)**
+
+:   The ConText-CIR framework is proposed, which utilizes a Text Concept-Consistency loss to align noun phrases in text modifications with corresponding regions in the query image. Combined with a synthetic data generation pipeline, it achieves SOTA performance on multiple CIR benchmarks.
 
 **[A Unified Framework for Heterogeneous Semi-supervised Learning](a_unified_framework_for_heterogeneous_semi-supervised_learning.md)**
 
@@ -65,10 +81,6 @@ item_total: 15
 **[Bridging the Vision-Brain Gap with an Uncertainty-Aware Blur Prior](bridging_the_vision-brain_gap_with_an_uncertainty-aware_blur_prior.md)**
 
 :   This work introduces the concepts of "System GAP" and "Random GAP" for the first time to describe the information mismatch between brain signals and visual stimuli. By dynamically adjusting the image blur level through an Uncertainty-Aware Blur Prior (UBP) to alleviate overfitting during training, it achieves a 50.9% top-1 accuracy on the 200-way zero-shot brain-image retrieval task, outperforming the previous SOTA by 13.7 percentage points.
-
-**[ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval](context-cir_learning_from_concepts_in_text_for_composed_image_retrieval.md)**
-
-:   The ConText-CIR framework is proposed, which utilizes a Text Concept-Consistency loss to align noun phrases in text modifications with corresponding regions in the query image. Combined with a synthetic data generation pipeline, it achieves SOTA performance on multiple CIR benchmarks.
 
 **[DreamText: High Fidelity Scene Text Synthesis](dreamtext_high_fidelity_scene_text_synthesis.md)**
 
@@ -86,14 +98,6 @@ item_total: 15
 
 :   Reveals through the NTK framework that linearized attention mechanisms do not converge to the infinite-width NTK limit (the spectral amplification effect cubes the condition number of the Gram matrix, requiring a width of $m = \Omega(\kappa^6)$), and introduces the concept of "influence malleability" to quantify the dual consequences of this non-convergence: an attention network's malleability, which is 6-9 times higher than that of a ReLU network, both enhances task adaptability and exacerbates adversarial vulnerability.
 
-**[MR-PLIP: Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation](mr_plip_multi_resolution_pathology.md)**
-
-:   Proposed MR-PLIP, the first multi-resolution pathology vision-language pre-training model. Pre-trained on 34 million multi-resolution image-text pairs from the TCGA dataset, it outperforms SOTA on 26 datasets through cross-resolution vision-text alignment and text-guided visual representation.
-
-**[PlanarSplatting: Accurate Planar Surface Reconstruction in 3 Minutes](planarsplatting_accurate_planar_surface_reconstruction_in_3_minutes.md)**
-
-:   This paper proposes PlanarSplatting, which directly optimizes learnable 3D rectangular plane primitives. By utilizing a newly designed rectangular splatting function, planes are differentiably rendered into depth and normal maps. This enables the reconstruction of accurate indoor planar scenes from multi-view images in just 3 minutes without requiring any plane annotations.
-
 **[Precise Event Spotting in Sports Videos: Solving Long-Range Dependency and Class Imbalance](precise_event_spotting_in_sports_videos_solving_long-range_dependency_and_class_.md)**
 
 :   An end-to-end trainable precise event spotting framework is proposed, which enhances the spatiotemporal information of features through an Adaptive Spatiotemporal Refinement Module (ASTRM) and introduces a Soft Instance Contrastive (SoftIC) loss to address the class imbalance problem. It surpasses the state-of-the-art with 73.74 mAP under the SoccerNet V2 tight setting.
@@ -109,7 +113,3 @@ item_total: 15
 **[Seeing What Matters: Empowering CLIP with Patch Generation-to-Selection](seeing_what_matters_empowering_clip_with_patch_generation-to-selection.md)**
 
 :   This paper proposes CLIP-PGS (Patch Generation-to-Selection), a simple yet effective masking strategy. Through a progressive "generation-to-selection" process—pre-selecting candidate masked patches, preserving critical semantic regions with Sobel edge detection, and then refining the selection using optimal transport normalization—it improves CLIP training efficiency (reducing training time to $0.5\text{--}0.6\times$) while achieving state-of-the-art (SOTA) performance on zero-shot classification, retrieval, and other tasks.
-
-**[The Scene Language: Representing Scenes with Programs, Words, and Embeddings](the_scene_language_representing_scenes_with_programs_words_and_embeddings.md)**
-
-:   Introduces Scene Language—a new paradigm representing visual scenes using a triplet $\Phi(s)=(W,P,Z)$ of programs ($P$, encoding hierarchical structure), words ($W$, semantic categories), and embeddings ($Z$, visual identity). It generates scene representations from text/image inputs via training-free inference using Claude 3.5 Sonnet, supports traditional/neural/hybrid rendering, and outperforms existing representations such as scene graphs in 3D/4D scene generation quality and controllable editing.

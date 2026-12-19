@@ -2,19 +2,29 @@
 title: >-
   ICML2025 Time Series Papers · 21 Notes
 description: >-
-  21 ICML2025 papers in the Time Series area, covering Time-Series Forecasting, Personalized Generation, LLM, Sentiment Analysis, Medical Imaging, GNNs and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  21 ICML2025 papers in the Time Series area, covering Time-Series Forecasting, GNNs, Few-/Zero-Shot Learning, Personalized Generation, LLM, Sentiment Analysis and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Time Series"
   - "AI paper notes"
   - "paper summaries"
   - "Time-Series Forecasting"
+  - "GNNs"
+  - "Few-/Zero-Shot Learning"
   - "Personalized Generation"
   - "LLM"
   - "Sentiment Analysis"
-  - "Medical Imaging"
-  - "GNNs"
 item_list:
+  - u: "learning_soft_sparse_shapes_for_efficient_time-series_classification/"
+    t: "Learning Soft Sparse Shapes for Efficient Time-Series Classification"
+  - u: "hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/"
+    t: "HyperIMTS: Hypergraph Neural Network for Irregular Multivariate Time Series Forecasting"
+  - u: "visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/"
+    t: "VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters"
+  - u: "risk_and_cross_validation_in_ridge_regression_with_correlated_samples/"
+    t: "Risk and Cross Validation in Ridge Regression with Correlated Samples"
+  - u: "timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/"
+    t: "TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state"
   - u: "a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca/"
     t: "A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments"
   - u: "are_llms_prescient_a_continuous_evaluation_using_daily_news_as_the_oracle/"
@@ -29,30 +39,20 @@ item_list:
     t: "Event-Aware Sentiment Factors from LLM-Augmented Financial Tweets: A Transparent Framework for Interpretable Quant Trading"
   - u: "foundation_models_for_clinical_records_at_health_system_scale/"
     t: "Foundation Models for Clinical Records at Health System Scale"
-  - u: "hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec/"
-    t: "HyperIMTS: Hypergraph Neural Network for Irregular Multivariate Time Series Forecasting"
   - u: "imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula/"
     t: "IMTS is Worth Time × Channel Patches: Visual Masked Autoencoders for Irregular Multivariate Time Series Prediction"
-  - u: "learning_soft_sparse_shapes_for_efficient_time-series_classification/"
-    t: "Learning Soft Sparse Shapes for Efficient Time-Series Classification"
   - u: "lyapunov_learning_at_the_onset_of_chaos/"
     t: "Lyapunov Learning at the Onset of Chaos"
-  - u: "risk_and_cross_validation_in_ridge_regression_with_correlated_samples/"
-    t: "Risk and Cross Validation in Ridge Regression with Correlated Samples"
   - u: "tcp-diffusion_a_multi-modal_diffusion_model_for_global_tropical_cyclone_precipit/"
     t: "TCP-Diffusion: A Multi-modal Diffusion Model for Global Tropical Cyclone Precipitation Forecasting with Change Awareness"
-  - u: "temporal_query_network_for_efficient_multivariate_time_series_forecasting/"
-    t: "TQNet: Temporal Query Network for Efficient Multivariate Time Series Forecasting"
   - u: "timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des/"
     t: "TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning"
-  - u: "timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_/"
-    t: "TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state"
+  - u: "temporal_query_network_for_efficient_multivariate_time_series_forecasting/"
+    t: "TQNet: Temporal Query Network for Efficient Multivariate Time Series Forecasting"
   - u: "transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi/"
     t: "TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation"
   - u: "understanding_the_limits_of_deep_tabular_methods_with_temporal_shift/"
     t: "Understanding the Limits of Deep Tabular Methods with Temporal Shift"
-  - u: "visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas/"
-    t: "VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters"
   - u: "wave_weighted_autoregressive_varying_gate_for_time_series_forecasting/"
     t: "WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting"
   - u: "winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/"
@@ -68,6 +68,26 @@ item_total: 21
 📌 **Same area in other venues:** [📷 CVPR2026 (7)](../../CVPR2026/time_series/index.md) · [🔬 ICLR2026 (121)](../../ICLR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (45)](../../ICML2026/time_series/index.md) · [🤖 AAAI2026 (31)](../../AAAI2026/time_series/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/time_series/index.md)
 
 🔥 **Top topics:** Time-Series Forecasting ×14
+
+**[Learning Soft Sparse Shapes for Efficient Time-Series Classification](learning_soft_sparse_shapes_for_efficient_time-series_classification.md)**
+
+:   The SoftShape model is proposed to replace the traditional hard filtering of shapelets with soft sparsification based on contribution scores. Combining MoE-driven intra-shape and shared-expert-driven inter-shape dual-mode temporal pattern learning, it achieves SOTA classification accuracy on 128 UCR datasets.
+
+**[HyperIMTS: Hypergraph Neural Network for Irregular Multivariate Time Series Forecasting](hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec.md)**
+
+:   HyperIMTS is proposed to represent the observations and their dependencies in irregular multivariate time series (IMTS) using a hypergraph structure. By leveraging three message passing mechanisms (node-to-hyperedge, hyperedge-to-hyperedge, and hyperedge-to-node), it achieves irregularity-aware temporal and variable dependency learning. It achieves SOTA performance on 5 IMTS datasets with superior computational efficiency compared to padding methods.
+
+**[VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters](visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas.md)**
+
+:   By reconstructing time series as images, VisionTS leverages ImageNet-pretrained MAE (Masked Autoencoders) for time series forecasting in a **zero-shot** setting, matching or even outperforming specialized time series foundation models without any training on time series data.
+
+**[Risk and Cross Validation in Ridge Regression with Correlated Samples](risk_and_cross_validation_in_ridge_regression_with_correlated_samples.md)**
+
+:   Utilizing random matrix theory and free probability techniques, this work derives exact risk asymptotic formulas for high-dimensional ridge regression with training samples having arbitrary correlation, and proposes a corrected generalized cross-validation estimator, CorrGCV, which accurately predicts out-of-sample risk under sample-correlated conditions.
+
+**[TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state](timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_.md)**
+
+:   This paper proposes the Mamba-based TimePro model. By constructing variable- and time-aware hyper-states, it adaptively selects key time steps to modulate the hidden states of variable dimensions, achieving efficient multivariate long-term time series forecasting with linear complexity.
 
 **[A Generalizable Physics-Enhanced State Space Model for Long-Term Dynamics Forecasting in Complex Environments](a_generalizable_physics-enhanced_state_space_model_for_long-term_dynamics_foreca.md)**
 
@@ -97,41 +117,25 @@ item_total: 21
 
 :   Proposes GPT-EHR, a generative pre-training framework based on next-visit event prediction. By training a decoder-only Transformer on longitudinal EHR data of 1.29 million patients from NYU Langone, GPT-EHR predicts the onset of dementia and knee osteoarthritis in a zero-shot manner. Its performance is comparable to fully fine-tuned BERT baselines, while successfully uncovering and addressing a critical pitfall where repeated event tokens artificially inflate evaluation metrics.
 
-**[HyperIMTS: Hypergraph Neural Network for Irregular Multivariate Time Series Forecasting](hyperimts_hypergraph_neural_network_for_irregular_multivariate_time_series_forec.md)**
-
-:   HyperIMTS is proposed to represent the observations and their dependencies in irregular multivariate time series (IMTS) using a hypergraph structure. By leveraging three message passing mechanisms (node-to-hyperedge, hyperedge-to-hyperedge, and hyperedge-to-node), it achieves irregularity-aware temporal and variable dependency learning. It achieves SOTA performance on 5 IMTS datasets with superior computational efficiency compared to padding methods.
-
 **[IMTS is Worth Time × Channel Patches: Visual Masked Autoencoders for Irregular Multivariate Time Series Prediction](imts_is_worth_time_times_channel_patches_visual_masked_autoencoders_for_irregula.md)**
 
 :   The VIMTS framework is proposed, which converts irregular multivariate time series (IMTS) into an image-like time × channel patch structure. By leveraging the sparse multi-channel modeling capability of a visual MAE pre-trained on large-scale RGB images, combined with GCN-based cross-channel imputation and a coarse-to-fine prediction strategy, VIMTS achieves SOTA performance and strong few-shot capabilities on IMTS prediction tasks.
-
-**[Learning Soft Sparse Shapes for Efficient Time-Series Classification](learning_soft_sparse_shapes_for_efficient_time-series_classification.md)**
-
-:   The SoftShape model is proposed to replace the traditional hard filtering of shapelets with soft sparsification based on contribution scores. Combining MoE-driven intra-shape and shared-expert-driven inter-shape dual-mode temporal pattern learning, it achieves SOTA classification accuracy on 128 UCR datasets.
 
 **[Lyapunov Learning at the Onset of Chaos](lyapunov_learning_at_the_onset_of_chaos.md)**
 
 :   This work proposes the Lyapunov Learning algorithm. By viewing the neural network as a dynamical system and incorporating a Lyapunov exponent regularization term into the loss function, the network is pushed toward the edge of chaos. This enables rapid self-adaptation when regime shifts occur in non-stationary time series, reducing the post-shift MSE by approximately 96% in Lorenz system experiments.
 
-**[Risk and Cross Validation in Ridge Regression with Correlated Samples](risk_and_cross_validation_in_ridge_regression_with_correlated_samples.md)**
-
-:   Utilizing random matrix theory and free probability techniques, this work derives exact risk asymptotic formulas for high-dimensional ridge regression with training samples having arbitrary correlation, and proposes a corrected generalized cross-validation estimator, CorrGCV, which accurately predicts out-of-sample risk under sample-correlated conditions.
-
 **[TCP-Diffusion: A Multi-modal Diffusion Model for Global Tropical Cyclone Precipitation Forecasting with Change Awareness](tcp-diffusion_a_multi-modal_diffusion_model_for_global_tropical_cyclone_precipit.md)**
 
 :   This paper proposes TCP-Diffusion, a conditional diffusion model that integrates historical precipitation, multimodal meteorological variables, and NWP forecasts. By predicting precipitation changes rather than absolute values through an Adjacent Residual Prediction (ARP) mechanism, it outperforms authoritative NWP methods such as ECMWF in global tropical cyclone precipitation forecasting.
-
-**[TQNet: Temporal Query Network for Efficient Multivariate Time Series Forecasting](temporal_query_network_for_efficient_multivariate_time_series_forecasting.md)**
-
-:   This paper proposes the Temporal Query (TQ) technique, which utilizes periodically shifted learnable vectors as queries in the attention mechanism to capture global variable-to-variable correlation patterns, while keys/values are derived from the raw data to preserve sample-level local information. Built upon this, TQNet uses only a single-layer multi-head attention and a shallow MLP to achieve overall state-of-the-art (SOTA) performance across 12 real-world datasets, with computation efficiency approaching the linear model DLinear.
 
 **[TimePoint: Accelerated Time Series Alignment via Self-Supervised Keypoint and Descriptor Learning](timepoint_accelerated_time_series_alignment_via_self-supervised_keypoint_and_des.md)**
 
 :   Proposes TimePoint—a self-supervised method inspired by 2D keypoint detection but rewritten for 1D signals. It learns sparse representations of time series by detecting keypoints and extracting descriptors, applying DTW to sparse keypoints instead of the full signal. This significantly accelerates alignment while frequently improving alignment accuracy.
 
-**[TimePro: Efficient Multivariate Long-term Time Series Forecasting with Variable- and Time-Aware Hyper-state](timepro_efficient_multivariate_long-term_time_series_forecasting_with_variable-_.md)**
+**[TQNet: Temporal Query Network for Efficient Multivariate Time Series Forecasting](temporal_query_network_for_efficient_multivariate_time_series_forecasting.md)**
 
-:   This paper proposes the Mamba-based TimePro model. By constructing variable- and time-aware hyper-states, it adaptively selects key time steps to modulate the hidden states of variable dimensions, achieving efficient multivariate long-term time series forecasting with linear complexity.
+:   This paper proposes the Temporal Query (TQ) technique, which utilizes periodically shifted learnable vectors as queries in the attention mechanism to capture global variable-to-variable correlation patterns, while keys/values are derived from the raw data to preserve sample-level local information. Built upon this, TQNet uses only a single-layer multi-head attention and a shallow MLP to achieve overall state-of-the-art (SOTA) performance across 12 real-world datasets, with computation efficiency approaching the linear model DLinear.
 
 **[TransPL: VQ-Code Transition Matrices for Pseudo-Labeling of Time Series Unsupervised Domain Adaptation](transpl_vq-code_transition_matrices_for_pseudo-labeling_of_time_series_unsupervi.md)**
 
@@ -140,10 +144,6 @@ item_total: 21
 **[Understanding the Limits of Deep Tabular Methods with Temporal Shift](understanding_the_limits_of_deep_tabular_methods_with_temporal_shift.md)**
 
 :   This paper reveals the root causes of deep tabular models failing under temporal distribution shifts—namely, model selection failure caused by training lag and validation bias, and the loss of periodic/trend information in model representations. It proposes an improved temporal splitting strategy and a plug-and-play temporal embedding method based on Fourier series.
-
-**[VisionTS: Visual Masked Autoencoders Are Free-Lunch Zero-Shot Time Series Forecasters](visionts_visual_masked_autoencoders_are_free-lunch_zero-shot_time_series_forecas.md)**
-
-:   By reconstructing time series as images, VisionTS leverages ImageNet-pretrained MAE (Masked Autoencoders) for time series forecasting in a **zero-shot** setting, matching or even outperforming specialized time series foundation models without any training on time series data.
 
 **[WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting](wave_weighted_autoregressive_varying_gate_for_time_series_forecasting.md)**
 

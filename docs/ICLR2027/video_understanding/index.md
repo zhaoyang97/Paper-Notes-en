@@ -41,7 +41,7 @@ item_total: 10
 
 **🔬 ICLR2027** · **10** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (6)](../../AAAI2027/video_understanding/index.md) · [🧠 NeurIPS2026 (55)](../../NeurIPS2026/video_understanding/index.md) · [💬 EMNLP2026 (23)](../../EMNLP2026/video_understanding/index.md) · [🎞️ ECCV2026 (111)](../../ECCV2026/video_understanding/index.md) · [📷 CVPR2026 (190)](../../CVPR2026/video_understanding/index.md) · [🔬 ICLR2026 (48)](../../ICLR2026/video_understanding/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (6)](../../AAAI2027/video_understanding/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/video_understanding/index.md) · [💬 EMNLP2026 (5)](../../EMNLP2026/video_understanding/index.md) · [📷 CVPR2026 (190)](../../CVPR2026/video_understanding/index.md) · [🔬 ICLR2026 (48)](../../ICLR2026/video_understanding/index.md) · [🧪 ICML2026 (17)](../../ICML2026/video_understanding/index.md)
 
 **[CogniRoute: Learning to Route Social Evidence in Omni-Modal Models](cogniroute_learning_to_route_social_evidence_in_omni-modal_models.md)**
 

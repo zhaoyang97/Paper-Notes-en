@@ -14,10 +14,10 @@ tags:
 item_list:
   - u: "embodied_image_captioning_self-supervised_learning_agents_for_spatially_coherent/"
     t: "Embodied Image Captioning: Self-supervised Learning Agents for Spatially Coherent Image Descriptions"
-  - u: "gtr_guided_thought_reinforcement_prevents_thought_collapse_i/"
-    t: "GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training"
   - u: "less_is_more_empowering_gui_agent_with_context-aware_simplification/"
     t: "Less is More: Empowering GUI Agent with Context-Aware Simplification"
+  - u: "gtr_guided_thought_reinforcement_prevents_thought_collapse_i/"
+    t: "GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training"
   - u: "uipro_unleashing_superior_interaction_capability_for_gui_agents/"
     t: "UIPro: Unleashing Superior Interaction Capability for GUI Agents"
 item_total: 4
@@ -36,13 +36,13 @@ item_total: 4
 
 :   A three-stage self-supervised framework is proposed that significantly improves cross-view description consistency and accuracy for the same object in indoor environments, achieved through agent-driven multi-view observation collection, LLM consensus-based pseudo-label generation, and contrastive fine-tuning of the captioner.
 
-**[GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training](gtr_guided_thought_reinforcement_prevents_thought_collapse_i.md)**
-
-:   This paper identifies the "thought collapse" phenomenon in RL-based VLM Agent training — where CoT reasoning rapidly degenerates into state-agnostic, templated thoughts that lead to ineffective actions — and proposes the GTR framework, which combines a VLM corrector for automatic thought correction (SFT) with PPO-based action optimization in a dual-objective training scheme, achieving 3–5× success rate improvements on the 24-Point Game and ALFWorld.
-
 **[Less is More: Empowering GUI Agent with Context-Aware Simplification](less_is_more_empowering_gui_agent_with_context-aware_simplification.md)**
 
 :   This paper proposes SimpAgent — a context-aware simplification framework that achieves SOTA on multiple GUI navigation benchmarks while reducing FLOPs by 27%, via masking-based element pruning (randomly masking irrelevant element regions during training) and consistency-guided history compression (directly dropping historical visual tokens at intermediate LLM layers with a KL divergence consistency constraint).
+
+**[GTR: Guided Thought Reinforcement Prevents Thought Collapse in RL-based VLM Agent Training](gtr_guided_thought_reinforcement_prevents_thought_collapse_i.md)**
+
+:   This paper identifies the "thought collapse" phenomenon in RL-based VLM Agent training — where CoT reasoning rapidly degenerates into state-agnostic, templated thoughts that lead to ineffective actions — and proposes the GTR framework, which combines a VLM corrector for automatic thought correction (SFT) with PPO-based action optimization in a dual-objective training scheme, achieving 3–5× success rate improvements on the 24-Point Game and ALFWorld.
 
 **[UIPro: Unleashing Superior Interaction Capability for GUI Agents](uipro_unleashing_superior_interaction_capability_for_gui_agents.md)**
 

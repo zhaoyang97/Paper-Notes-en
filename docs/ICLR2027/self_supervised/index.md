@@ -32,7 +32,7 @@ item_total: 7
 
 **🔬 ICLR2027** · **7** paper notes
 
-📌 **Same area in other venues:** [🧠 NeurIPS2026 (65)](../../NeurIPS2026/self_supervised/index.md) · [💬 EMNLP2026 (3)](../../EMNLP2026/self_supervised/index.md) · [🎞️ ECCV2026 (25)](../../ECCV2026/self_supervised/index.md) · [📷 CVPR2026 (98)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (82)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md)
+📌 **Same area in other venues:** [🧠 NeurIPS2026 (9)](../../NeurIPS2026/self_supervised/index.md) · [📷 CVPR2026 (98)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (82)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/self_supervised/index.md)
 
 🔥 **Top topics:** Self-Supervised Learning ×2
 

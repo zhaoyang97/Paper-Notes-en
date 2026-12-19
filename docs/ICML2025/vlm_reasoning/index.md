@@ -2,7 +2,7 @@
 title: >-
   ICML2025 VLM Reasoning Papers · 5 Notes
 description: >-
-  5 ICML2025 papers in the VLM Reasoning area, covering Reasoning, Multimodal/VLM, Diffusion Models, Robotics, LLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  5 ICML2025 papers in the VLM Reasoning area, covering Reasoning, Multimodal/VLM, LLM, Diffusion Models, Robotics and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "VLM Reasoning"
@@ -10,18 +10,18 @@ tags:
   - "paper summaries"
   - "Reasoning"
   - "Multimodal/VLM"
+  - "LLM"
   - "Diffusion Models"
   - "Robotics"
-  - "LLM"
 item_list:
-  - u: "diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/"
-    t: "Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning"
   - u: "overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab/"
     t: "Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner"
   - u: "re-ranking_reasoning_context_with_tree_search_makes_large_vision-language_models/"
     t: "Re-ranking Reasoning Context with Tree Search Makes Large Vision-Language Models Stronger"
   - u: "reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/"
     t: "Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems"
+  - u: "diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge/"
+    t: "Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning"
   - u: "why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc/"
     t: "Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas"
 item_total: 5
@@ -36,10 +36,6 @@ item_total: 5
 
 🔥 **Top topics:** Reasoning ×5 · Multimodal/VLM ×3
 
-**[Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning](diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge.md)**
-
-:   DiVLA (Diffusion-VLA) is proposed to unify the reasoning capabilities of autoregressive VLMs and the action generation capabilities of diffusion models into an end-to-end framework. By directly embedding self-generated language reasoning into policy learning via a Reasoning Injection Module, DiVLA achieves generalization to unseen objects, interpretable action decision-making, and high-speed inference (82Hz for the 2B model).
-
 **[Overcoming Multi-step Complexity in Multimodal Theory-of-Mind Reasoning: A Scalable Bayesian Planner](overcoming_multi-step_complexity_in_multimodal_theory-of-mind_reasoning_a_scalab.md)**
 
 :   Proposes a scalable Bayesian Theory-of-Mind (ToM) planner that decomposes multi-step reasoning into step-by-step Bayesian updates. By leveraging a weak-to-strong control mechanism, it transfers specialized ToM capabilities from smaller models to large language models (up to 405B), outperforming the Prev. SOTA by 4.6% on multimodal ToM benchmarks.
@@ -51,6 +47,10 @@ item_total: 5
 **[Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems](reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar.md)**
 
 :   This paper systematically evaluates the abstract visual reasoning capabilities of 4 closed-source and 4 open-source MLLMs on three datasets: the classic synthetic Bongard Problems (BPs), Bongard HOI, and Bongard-OpenWorld. Seven problem-solving strategies and a new dataset, Bongard-RWR (which represents synthetic BP concepts using real-world images), are proposed, revealing that the extremely poor performance of MLLMs on synthetic BPs is not due to domain shift but rather an inherent limitation in abstract reasoning.
+
+**[Diffusion-VLA: Generalizable and Interpretable Robot Foundation Model via Self-Generated Reasoning](diffusion-vla_generalizable_and_interpretable_robot_foundation_model_via_self-ge.md)**
+
+:   DiVLA (Diffusion-VLA) is proposed to unify the reasoning capabilities of autoregressive VLMs and the action generation capabilities of diffusion models into an end-to-end framework. By directly embedding self-generated language reasoning into policy learning via a Reasoning Injection Module, DiVLA achieves generalization to unseen objects, interpretable action decision-making, and high-speed inference (82Hz for the 2B model).
 
 **[Why Is Spatial Reasoning Hard for VLMs? An Attention Mechanism Perspective on Focus Areas](why_is_spatial_reasoning_hard_for_vlms_an_attention_mechanism_perspective_on_foc.md)**
 

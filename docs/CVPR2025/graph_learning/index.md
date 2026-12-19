@@ -11,6 +11,8 @@ tags:
 item_list:
   - u: "coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model/"
     t: "Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models"
+  - u: "universal_scene_graph_generation/"
+    t: "Universal Scene Graph Generation"
   - u: "dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition/"
     t: "DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition"
   - u: "hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/"
@@ -21,8 +23,6 @@ item_list:
     t: "NN-Former: Rethinking Graph Structure in Neural Architecture Representation"
   - u: "unbiased_video_scene_graph_generation_via_visual_and_semantic_dual_debiasing/"
     t: "Unbiased Video Scene Graph Generation via Visual and Semantic Dual Debiasing"
-  - u: "universal_scene_graph_generation/"
-    t: "Universal Scene Graph Generation"
 item_total: 7
 ---
 
@@ -36,6 +36,10 @@ item_total: 7
 **[Coeff-Tuning: A Graph Filter Subspace View for Tuning Attention-Based Large Models](coeff-tuning_a_graph_filter_subspace_view_for_tuning_attention-based_large_model.md)**
 
 :   This paper reinterprets multi-head attention as a graph convolutional filter subspace, and linearly combines pre-trained attention maps by learning an extremely small set of subspace combination coefficients ($H \times H$ matrices). This breaks the convex hull constraint caused by the softmax function to expand the feature space, improving the performance of various PEFT methods in a plug-and-play manner at near-zero parameter cost.
+
+**[Universal Scene Graph Generation](universal_scene_graph_generation.md)**
+
+:   This paper proposes the Universal Scene Graph (USG) representation and its parser USG-Par, which generates a unified scene graph from arbitrary combinations of modalities (images, text, video, 3D) using a cross-modal object associator and text-centric scene contrastive learning, capturing both modality-invariant and modality-specific scene semantics.
 
 **[DVHGNN: Multi-Scale Dilated Vision HGNN for Efficient Vision Recognition](dvhgnn_multi-scale_dilated_vision_hgnn_for_efficient_vision_recognition.md)**
 
@@ -56,7 +60,3 @@ item_total: 7
 **[Unbiased Video Scene Graph Generation via Visual and Semantic Dual Debiasing](unbiased_video_scene_graph_generation_via_visual_and_semantic_dual_debiasing.md)**
 
 :   This paper proposes the VISA framework to debias video scene graph generation from both visual (Memory-Guided Sequence Modeling (MGSM) to reduce feature variance) and semantic (Iterative Relation Generator (IRG) to introduce hierarchical context and reduce dependence on biased priors) perspectives, significantly improving performance on tail categories on datasets like Action Genome.
-
-**[Universal Scene Graph Generation](universal_scene_graph_generation.md)**
-
-:   This paper proposes the Universal Scene Graph (USG) representation and its parser USG-Par, which generates a unified scene graph from arbitrary combinations of modalities (images, text, video, 3D) using a cross-modal object associator and text-centric scene contrastive learning, capturing both modality-invariant and modality-specific scene semantics.

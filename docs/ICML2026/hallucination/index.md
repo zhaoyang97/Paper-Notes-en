@@ -12,48 +12,48 @@ tags:
   - "LLM"
   - "Adversarial Robustness"
 item_list:
-  - u: "a_unified_definition_of_hallucination_its_the_world_model_stupid/"
-    t: "A Unified Definition of Hallucination: It's The World Model, Stupid!"
-  - u: "adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/"
-    t: "Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models"
-  - u: "automatic_layer_selection_for_hallucination_detection/"
-    t: "Automatic Layer Selection for Hallucination Detection"
-  - u: "building_reliable_long-form_generation_via_hallucination_rejection_sampling/"
-    t: "Building Reliable Long-Form Generation via Hallucination Rejection Sampling"
-  - u: "capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/"
-    t: "Capturing Gaze Shifts for Guidance: Cross-Modal Fusion Enhancement for VLM Hallucination Mitigation"
-  - u: "finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/"
-    t: "Finding the Correct Visual Evidence Without Forgetting: Mitigating Hallucination in LVLMs via Inter-Layer Visual Attention Discrepancy"
-  - u: "from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/"
-    t: "From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity"
-  - u: "from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/"
-    t: "From Out-of-Distribution Detection to Hallucination Detection: A Geometric View"
   - u: "hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for/"
     t: "Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing"
-  - u: "hallucinations_undermine_trust_metacognition_is_a_way_forward/"
-    t: "Hallucinations Undermine Trust; Metacognition is a Way Forward"
-  - u: "harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/"
-    t: "Harnessing Reasoning Trajectories for Hallucination Detection via Answer-agreement Representation Shaping"
-  - u: "honest_lying_understanding_memory_confabulation_in_reflexive_agents/"
-    t: "Honest Lying: Understanding Memory Confabulation in Reflexive Agents"
-  - u: "instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/"
-    t: "Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models"
-  - u: "learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/"
-    t: "Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization"
   - u: "mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin/"
     t: "Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating"
+  - u: "tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/"
+    t: "TAG: Tangential Amplifying Guidance for Hallucination-Resistant Sampling"
+  - u: "a_unified_definition_of_hallucination_its_the_world_model_stupid/"
+    t: "A Unified Definition of Hallucination: It's The World Model, Stupid!"
+  - u: "when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/"
+    t: "When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets (CAIA)"
+  - u: "capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc/"
+    t: "Capturing Gaze Shifts for Guidance: Cross-Modal Fusion Enhancement for VLM Hallucination Mitigation"
+  - u: "honest_lying_understanding_memory_confabulation_in_reflexive_agents/"
+    t: "Honest Lying: Understanding Memory Confabulation in Reflexive Agents"
+  - u: "zero-source_llm_hallucination_detection_with_human-like_criteria_probing/"
+    t: "Zero-source LLM Hallucination Detection with Human-like Criteria Probing"
+  - u: "automatic_layer_selection_for_hallucination_detection/"
+    t: "Automatic Layer Selection for Hallucination Detection"
+  - u: "hallucinations_undermine_trust_metacognition_is_a_way_forward/"
+    t: "Hallucinations Undermine Trust; Metacognition is a Way Forward"
+  - u: "learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat/"
+    t: "Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization"
+  - u: "finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_/"
+    t: "Finding the Correct Visual Evidence Without Forgetting: Mitigating Hallucination in LVLMs via Inter-Layer Visual Attention Discrepancy"
+  - u: "from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view/"
+    t: "From Out-of-Distribution Detection to Hallucination Detection: A Geometric View"
+  - u: "harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme/"
+    t: "Harnessing Reasoning Trajectories for Hallucination Detection via Answer-agreement Representation Shaping"
   - u: "mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu/"
     t: "MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue"
   - u: "realista_realistic_latent_adversarial_attacks_that_elicit_llm_hallucinations/"
     t: "REALISTA: Realistic Latent Adversarial Attacks that Elicit LLM Hallucinations"
   - u: "revis_sparse_latent_steering_to_mitigate_object_hallucination_in_large_vision-la/"
     t: "Revis: Sparse Latent Steering to Mitigate Object Hallucination in Large Vision-Language Models"
-  - u: "tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling/"
-    t: "TAG: Tangential Amplifying Guidance for Hallucination-Resistant Sampling"
-  - u: "when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/"
-    t: "When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets (CAIA)"
-  - u: "zero-source_llm_hallucination_detection_with_human-like_criteria_probing/"
-    t: "Zero-source LLM Hallucination Detection with Human-like Criteria Probing"
+  - u: "adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l/"
+    t: "Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models"
+  - u: "building_reliable_long-form_generation_via_hallucination_rejection_sampling/"
+    t: "Building Reliable Long-Form Generation via Hallucination Rejection Sampling"
+  - u: "instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/"
+    t: "Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models"
+  - u: "from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s/"
+    t: "From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity"
 item_total: 21
 ---
 
@@ -66,65 +66,61 @@ item_total: 21
 
 🔥 **Top topics:** Multimodal/VLM ×7 · LLM ×3 · Adversarial Robustness ×2
 
+**[Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing](hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for.md)**
+
+:   This paper formalizes "LLMs memorizing random facts" as a **membership testing** problem with continuous confidence scores. It proves that in the sparse limit of facts, the optimal memory cost exactly equals the minimum KL divergence between fact and non-fact output distributions—a "rate-distortion theorem." It further concludes that under the log-loss objective and given limited memory, the optimal strategy is **neither abstention nor forgetting**, but rather mapping a certain proportion of non-facts and facts to the same high-confidence point, identifying hallucination as the information-theoretically optimal error form.
+
+**[Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating](mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin.md)**
+
+:   CRG performs a precise linear decomposition of each attention head's output into visual and textual routes. It estimates the causal "do-effect" of both routes on the current token through one forward and one backward pass. It then systematically mitigates language prior hallucinations in LVLMs without training by suppressing only the textual routes of heads where visual and textual signs conflict and the VRI is low (i.e., prior-dominated).
+
+**[TAG: Tangential Amplifying Guidance for Hallucination-Resistant Sampling](tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling.md)**
+
+:   TAG decomposes each diffusion update step into "radial + tangential" components along the direction of the current latent variable. By applying an amplification factor $\eta \ge 1$ solely to the tangential component, it is proved via first-order Taylor expansion that this is equivalent to monotonically increasing the log-likelihood gain. This pulls samples toward high-density regions of the data manifold, mitigating semantic hallucinations in diffusion models with almost zero extra computational cost.
+
 **[A Unified Definition of Hallucination: It's The World Model, Stupid!](a_unified_definition_of_hallucination_its_the_world_model_stupid.md)**
 
 :   This is a position paper advocating that "hallucinations" across various tasks—translation, summarization, open-domain QA, RAG, multimodal, and agents—be unified as one phenomenon: **user-observable, inaccurate world modeling relative to a "reference world model."** Every scenario is simply a different configuration of the "$(W, V, P)$" triplet (Reference World $W$, View Function $V$, Conflict Policy $P$), converging fragmented definitions into a universal template for generating large-scale, comparable benchmarks.
 
-**[Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models](adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l.md)**
+**[When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets (CAIA)](when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar.md)**
 
-:   This paper proposes RUDDER, which extracts per-sample visual evidence directions from residual updates during the prefill stage of LVLMs and adaptively injects them via a Beta Gate during decoding, mitigating object hallucinations with overhead close to a single forward pass.
-
-**[Automatic Layer Selection for Hallucination Detection](automatic_layer_selection_for_hallucination_detection.md)**
-
-:   FEPoID (First Effective Peak of Intrinsic Dimension) is proposed as a training-free automatic layer selection criterion. Combined with the First Sentence Truncation (FST) strategy, it consistently selects near-optimal intermediate layers across various QA and summarization hallucination detection benchmarks, significantly outperformed existing baseline methods.
-
-**[Building Reliable Long-Form Generation via Hallucination Rejection Sampling](building_reliable_long-form_generation_via_hallucination_rejection_sampling.md)**
-
-:   This paper proposes the SHARS framework, which detects and rejects hallucinated content sentence-by-sentence during inference, retaining only verified factual segments to continue generation. Combined with an improved semantic entropy detector, HalluSE, it improves factual precision by approximately 20–26% on FactScore while maintaining or increasing the volume of factual information in the output.
+:   CAIA establishes the first "adversarial high-stakes" agent benchmark using 17 frontier LLMs across 178 temporally anchored real-world cryptocurrency tasks. Key findings: without tools, all models achieve only 12–28% accuracy (near random guess); with tools, the strongest GPT-5 reaches only 67.4% vs. 80% for junior human analysts. Critically, 55.5% of tool calls are biased toward "unreliable web searches" bypassing authoritative on-chain data, and the Pass@k metric systematically masks dangerous "trial-and-error" behaviors.
 
 **[Capturing Gaze Shifts for Guidance: Cross-Modal Fusion Enhancement for VLM Hallucination Mitigation](capturing_gaze_shifts_for_guidance_cross-modal_fusion_enhancement_for_vlm_halluc.md)**
 
 :   The GIFT method is proposed, which constructs a visual saliency map by tracking positive changes in visual attention ("gaze shifts") as the VLM interprets user queries. During the decoding stage, it simultaneously enhances attention for both visual and query tokens to maintain cross-modal fusion balance, achieving up to 20.7% improvement on CHAIR with only 1.13× latency overhead.
 
-**[Finding the Correct Visual Evidence Without Forgetting: Mitigating Hallucination in LVLMs via Inter-Layer Visual Attention Discrepancy](finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_.md)**
+**[Honest Lying: Understanding Memory Confabulation in Reflexive Agents](honest_lying_understanding_memory_confabulation_in_reflexive_agents.md)**
 
-:   This paper identifies that LVLM hallucinations originate from "insufficient attention + forgetting during generation" regarding correct visual evidence. Observing a significant Inter-Layer Visual Attention Discrepancy (ILVAD) for visual evidence, the authors propose a train-free/plug-and-play method: constructing a visual evidence saliency map via inter-layer differentiation, then continuously weighting visual evidence tokens and "evidence-grounded" text tokens during generation. This consistently reduces hallucinations across 5 LVLMs and 5 hallucination/comprehensive benchmarks.
+:   This paper uncovers a systematic failure mode in Reflexion-style agents termed "memory confabulation": agents write incorrect task understandings into reflective memory and reuse them across trials. The authors quantify this phenomenon using the Reflection Repetition Rate (RRR) and replace open-ended self-diagnosis with programmatic feedback extraction, which increases the correct object mention rate from 0% to 86% and reduces RRR from 0.64 to 0.10 on ALFWorld.
 
-**[From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity](from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s.md)**
+**[Zero-source LLM Hallucination Detection with Human-like Criteria Probing](zero-source_llm_hallucination_detection_with_human-like_criteria_probing.md)**
 
-:   Ours shifts LLM hallucination detection from "analyzing output probabilities" to "analyzing loss landscape curvature"—measuring perturbations in gradient direction and magnitude by adding Gaussian noise to embeddings. Serving as a cheap proxy for the Hessian spectral radius, this method outperforms baselines like Entropy, Semantic Entropy, and EigenScore in AUROC across 12 model-dataset combinations.
+:   HCPD treats "zero-source hallucination detection" (where only Q&A pairs are available, without access to internal model states or external knowledge bases) as a multi-criteria probe mimicking human evaluation. An LLM agent adaptively generates a set of interpretable evaluation criteria, assigns weights, scores per criterion, and computes a weighted trustworthiness score. Using weakly supervised semantic consistency and GRPO to train the agent, and multi-sampling aggregation during inference, the method significantly outperforms existing approaches in AUROC across four QA datasets and multiple target models.
 
-**[From Out-of-Distribution Detection to Hallucination Detection: A Geometric View](from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view.md)**
+**[Automatic Layer Selection for Hallucination Detection](automatic_layer_selection_for_hallucination_detection.md)**
 
-:   This paper treats LLM next-token prediction as a classification task on a massive vocabulary. By migrating two lightweight OOD detectors—NCI (proximity of features to weight vectors) and fDBD (distance from features to decision boundaries)—with two adaptations ("analytical proxy $\mu_G$ for training feature means" and "calculating boundary distance only on top-$k$ candidate tokens"), it derives a **training-free, single-sample** inference-time hallucination detector. It consistently outperforms baselines such as Perplexity, Semantic Entropy, and SelfCheckGPT on CSQA, GSM8K, and AQuA.
-
-**[Hallucination is a Consequence of Space-Optimality: A Rate-Distortion Theorem for Membership Testing](hallucination_is_a_consequence_of_space-optimality_a_rate-distortion_theorem_for.md)**
-
-:   This paper formalizes "LLMs memorizing random facts" as a **membership testing** problem with continuous confidence scores. It proves that in the sparse limit of facts, the optimal memory cost exactly equals the minimum KL divergence between fact and non-fact output distributions—a "rate-distortion theorem." It further concludes that under the log-loss objective and given limited memory, the optimal strategy is **neither abstention nor forgetting**, but rather mapping a certain proportion of non-facts and facts to the same high-confidence point, identifying hallucination as the information-theoretically optimal error form.
+:   FEPoID (First Effective Peak of Intrinsic Dimension) is proposed as a training-free automatic layer selection criterion. Combined with the First Sentence Truncation (FST) strategy, it consistently selects near-optimal intermediate layers across various QA and summarization hallucination detection benchmarks, significantly outperformed existing baseline methods.
 
 **[Hallucinations Undermine Trust; Metacognition is a Way Forward](hallucinations_undermine_trust_metacognition_is_a_way_forward.md)**
 
 :   This position paper argues that "totally eliminating LLM hallucinations" is theoretically impossible without incurring a "utility tax" (discrimination gap); the authors advocate shifting the goal from "eliminating hallucinations" to **faithful uncertainty** and treating this metacognition as an indispensable control layer for agentic LLMs when calling tools.
 
-**[Harnessing Reasoning Trajectories for Hallucination Detection via Answer-agreement Representation Shaping](harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme.md)**
-
-:   This paper proposes ARS for hallucination detection in Large Reasoning Models (LRMs). Instead of perturbing reasoning traces in the text space, ARS applies small perturbations directly to the latent representations at the end of the trace to decode counterfactual answers. Using "answer agreement" as a label, a lightweight contrastive head is trained to shape trace-conditioned answer embeddings, enabling embedding-based detectors to better distinguish hallucinations from truthful responses ($66.85 \to 86.64$ AUROC on TruthfulQA).
-
-**[Honest Lying: Understanding Memory Confabulation in Reflexive Agents](honest_lying_understanding_memory_confabulation_in_reflexive_agents.md)**
-
-:   This paper uncovers a systematic failure mode in Reflexion-style agents termed "memory confabulation": agents write incorrect task understandings into reflective memory and reuse them across trials. The authors quantify this phenomenon using the Reflection Repetition Rate (RRR) and replace open-ended self-diagnosis with programmatic feedback extraction, which increases the correct object mention rate from 0% to 86% and reduces RRR from 0.64 to 0.10 on ALFWorld.
-
-**[Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models](instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat.md)**
-
-:   The study identifies that middle-layer embeddings of instruction tokens in MLLMs naturally filter out misleading information from the visual side. Based on this, a training-free InsLen score (Calibrated Local Score + Context Consistency Score) is proposed, which improves the AUROC of object hallucination detection by up to 13.81% across 5 MLLMs and 4 benchmarks.
-
 **[Learning from Fine-Grained Visual Discrepancies: Mitigating Multimodal Hallucinations via In-Context Visual Contrastive Optimization](learning_from_fine-grained_visual_discrepancies_mitigating_multimodal_hallucinat.md)**
 
 :   By concatenating the original image and a contrastive negative image into a shared multi-image context and using anchor instructions to specify which image to observe, the partition functions of visual-preference DPO are automatically aligned to produce a theoretically consistent contrastive objective. Combined with surgically edited hard negative samples, this significantly reduces multimodal hallucinations in VLMs.
 
-**[Mitigating Hallucinations in Large Vision-Language Models via Causal Route Gating](mitigating_hallucinations_in_large_vision-language_models_via_causal_route_gatin.md)**
+**[Finding the Correct Visual Evidence Without Forgetting: Mitigating Hallucination in LVLMs via Inter-Layer Visual Attention Discrepancy](finding_the_correct_visual_evidence_without_forgetting_mitigating_hallucination_.md)**
 
-:   CRG performs a precise linear decomposition of each attention head's output into visual and textual routes. It estimates the causal "do-effect" of both routes on the current token through one forward and one backward pass. It then systematically mitigates language prior hallucinations in LVLMs without training by suppressing only the textual routes of heads where visual and textual signs conflict and the VRI is low (i.e., prior-dominated).
+:   This paper identifies that LVLM hallucinations originate from "insufficient attention + forgetting during generation" regarding correct visual evidence. Observing a significant Inter-Layer Visual Attention Discrepancy (ILVAD) for visual evidence, the authors propose a train-free/plug-and-play method: constructing a visual evidence saliency map via inter-layer differentiation, then continuously weighting visual evidence tokens and "evidence-grounded" text tokens during generation. This consistently reduces hallucinations across 5 LVLMs and 5 hallucination/comprehensive benchmarks.
+
+**[From Out-of-Distribution Detection to Hallucination Detection: A Geometric View](from_out-of-distribution_detection_to_hallucination_detection_a_geometric_view.md)**
+
+:   This paper treats LLM next-token prediction as a classification task on a massive vocabulary. By migrating two lightweight OOD detectors—NCI (proximity of features to weight vectors) and fDBD (distance from features to decision boundaries)—with two adaptations ("analytical proxy $\mu_G$ for training feature means" and "calculating boundary distance only on top-$k$ candidate tokens"), it derives a **training-free, single-sample** inference-time hallucination detector. It consistently outperforms baselines such as Perplexity, Semantic Entropy, and SelfCheckGPT on CSQA, GSM8K, and AQuA.
+
+**[Harnessing Reasoning Trajectories for Hallucination Detection via Answer-agreement Representation Shaping](harnessing_reasoning_trajectories_for_hallucination_detection_via_answer-agreeme.md)**
+
+:   This paper proposes ARS for hallucination detection in Large Reasoning Models (LRMs). Instead of perturbing reasoning traces in the text space, ARS applies small perturbations directly to the latent representations at the end of the trace to decode counterfactual answers. Using "answer agreement" as a label, a lightweight contrastive head is trained to shape trace-conditioned answer embeddings, enabling embedding-based detectors to better distinguish hallucinations from truthful responses ($66.85 \to 86.64$ AUROC on TruthfulQA).
 
 **[MM-Snowball: Evaluating and Mitigating Hallucination Snowballing in Multimodal Multi-Turn Dialogue](mm-snowball_evaluating_and_mitigating_hallucination_snowballing_in_multimodal_mu.md)**
 
@@ -138,14 +134,18 @@ item_total: 21
 
 :   This paper redefines LVLM hallucination as "missing visual information suppressed by language priors." It uses orthogonal projection to extract a "pure visual vector" by stripping language priors from the raw visual direction. Then, via a risk-gating mechanism, it performs sparse intervention on a single layer at the optimal depth. This training-free approach reduces the CHAIRS hallucination rate by ~19% while preserving the general reasoning capabilities of MM-Vet.
 
-**[TAG: Tangential Amplifying Guidance for Hallucination-Resistant Sampling](tag_tangential_amplifying_guidance_for_hallucination-resistant_sampling.md)**
+**[Adaptive Residual-Update Steering for Low-Overhead Hallucination Mitigation in Large Vision Language Models](adaptive_residual-update_steering_for_low-overhead_hallucination_mitigation_in_l.md)**
 
-:   TAG decomposes each diffusion update step into "radial + tangential" components along the direction of the current latent variable. By applying an amplification factor $\eta \ge 1$ solely to the tangential component, it is proved via first-order Taylor expansion that this is equivalent to monotonically increasing the log-likelihood gain. This pulls samples toward high-density regions of the data manifold, mitigating semantic hallucinations in diffusion models with almost zero extra computational cost.
+:   This paper proposes RUDDER, which extracts per-sample visual evidence directions from residual updates during the prefill stage of LVLMs and adaptively injects them via a Beta Gate during decoding, mitigating object hallucinations with overhead close to a single forward pass.
 
-**[When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets (CAIA)](when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar.md)**
+**[Building Reliable Long-Form Generation via Hallucination Rejection Sampling](building_reliable_long-form_generation_via_hallucination_rejection_sampling.md)**
 
-:   CAIA establishes the first "adversarial high-stakes" agent benchmark using 17 frontier LLMs across 178 temporally anchored real-world cryptocurrency tasks. Key findings: without tools, all models achieve only 12–28% accuracy (near random guess); with tools, the strongest GPT-5 reaches only 67.4% vs. 80% for junior human analysts. Critically, 55.5% of tool calls are biased toward "unreliable web searches" bypassing authoritative on-chain data, and the Pass@k metric systematically masks dangerous "trial-and-error" behaviors.
+:   This paper proposes the SHARS framework, which detects and rejects hallucinated content sentence-by-sentence during inference, retaining only verified factual segments to continue generation. Combined with an improved semantic entropy detector, HalluSE, it improves factual precision by approximately 20–26% on FactScore while maintaining or increasing the volume of factual information in the output.
 
-**[Zero-source LLM Hallucination Detection with Human-like Criteria Probing](zero-source_llm_hallucination_detection_with_human-like_criteria_probing.md)**
+**[Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models](instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat.md)**
 
-:   HCPD treats "zero-source hallucination detection" (where only Q&A pairs are available, without access to internal model states or external knowledge bases) as a multi-criteria probe mimicking human evaluation. An LLM agent adaptively generates a set of interpretable evaluation criteria, assigns weights, scores per criterion, and computes a weighted trustworthiness score. Using weakly supervised semantic consistency and GRPO to train the agent, and multi-sampling aggregation during inference, the method significantly outperforms existing approaches in AUROC across four QA datasets and multiple target models.
+:   The study identifies that middle-layer embeddings of instruction tokens in MLLMs naturally filter out misleading information from the visual side. Based on this, a training-free InsLen score (Calibrated Local Score + Context Consistency Score) is proposed, which improves the AUROC of object hallucination detection by up to 13.81% across 5 MLLMs and 4 benchmarks.
+
+**[From Flat Facts to Sharp Hallucinations: Detecting Stubborn Errors via Gradient Sensitivity](from_flat_facts_to_sharp_hallucinations_detecting_stubborn_errors_via_gradient_s.md)**
+
+:   Ours shifts LLM hallucination detection from "analyzing output probabilities" to "analyzing loss landscape curvature"—measuring perturbations in gradient direction and magnitude by adding Gaussian noise to embeddings. Serving as a cheap proxy for the Hessian spectral radius, this method outperforms baselines like Entropy, Semantic Entropy, and EigenScore in AUROC across 12 model-dataset combinations.

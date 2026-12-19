@@ -12,52 +12,52 @@ tags:
   - "Reasoning"
   - "Agents"
 item_list:
-  - u: "agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/"
-    t: "AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning"
+  - u: "from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/"
+    t: "From Nodes to Narratives: Explaining Graph Neural Networks with LLMs and Graph Context"
+  - u: "megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/"
+    t: "MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation"
   - u: "ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning/"
     t: "ARK: Answer-Centric Retriever Tuning via KG-augmented Curriculum Learning"
+  - u: "agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning/"
+    t: "AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning"
+  - u: "legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/"
+    t: "LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning"
   - u: "autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/"
     t: "Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval"
+  - u: "collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/"
+    t: "Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion"
+  - u: "compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/"
+    t: "ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection"
+  - u: "tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/"
+    t: "TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation"
   - u: "autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/"
     t: "AutoPKG: An Automated Framework for Dynamic E-commerce Product-Attribute Knowledge Graph Construction"
   - u: "cog_controllable_graph_reasoning_via_relational_blueprints_and_failure-aware_ref/"
     t: "CoG: Controllable Graph Reasoning via Relational Blueprints and Failure-Aware Refinement over Knowledge Graphs"
-  - u: "collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_/"
-    t: "Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion"
   - u: "comparing_human_and_large_language_model_interpretation_of_implicit_information/"
     t: "Comparing Human and Large Language Model Interpretation of Implicit Information"
-  - u: "compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d/"
-    t: "ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection"
+  - u: "graph-based_alternatives_to_llms_for_human_simulation/"
+    t: "Graph-Based Alternatives to LLMs for Human Simulation"
+  - u: "what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/"
+    t: "What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations"
   - u: "craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning/"
     t: "CRAFTQA: A Code-Driven Adaptive Framework for Complex Structured Data Reasoning"
   - u: "ea-agent_a_structured_multi-step_reasoning_agent_for_entity_alignment/"
     t: "EA-Agent: A Structured Multi-Step Reasoning Agent for Entity Alignment"
   - u: "evaluating_llms_on_large-scale_graph_property_estimation_via_random_walks/"
     t: "Evaluating LLMs on Large-Scale Graph Property Estimation via Random Walks"
-  - u: "from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co/"
-    t: "From Nodes to Narratives: Explaining Graph Neural Networks with LLMs and Graph Context"
-  - u: "graph-based_alternatives_to_llms_for_human_simulation/"
-    t: "Graph-Based Alternatives to LLMs for Human Simulation"
   - u: "gs-quant_granular_semantic_and_generative_structural_quantization_for_knowledge_/"
     t: "GS-Quant: Granular Semantic and Generative Structural Quantization for Knowledge Graph Completion"
   - u: "industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu/"
     t: "IndustryAssetEQA: A Neurosymbolic Operational Intelligence System for Embodied Question Answering in Industrial Asset Maintenance"
-  - u: "legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega/"
-    t: "LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning"
   - u: "llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp/"
     t: "LLMs Underperform Graph-Based Parsers on Supervised Relation Extraction for Complex Graphs"
   - u: "logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/"
     t: "LogosKG: Hardware-Optimized Scalable and Interpretable Knowledge Graph Retrieval"
-  - u: "megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation/"
-    t: "MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation"
   - u: "overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/"
     t: "Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs"
   - u: "stem_structure-tracing_evidence_mining_for_knowledge_graphs-driven_retrieval-aug/"
     t: "STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation"
-  - u: "tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation/"
-    t: "TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation"
-  - u: "what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know/"
-    t: "What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations"
   - u: "which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema/"
     t: "Which bird does not have wings: Negative-constrained KGQA with Schema-guided Semantic Matching and Self-directed Refinement"
 item_total: 24
@@ -72,17 +72,41 @@ item_total: 24
 
 🔥 **Top topics:** RAG ×5 · Reasoning ×4 · Agents ×2
 
-**[AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning](agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning.md)**
+**[From Nodes to Narratives: Explaining Graph Neural Networks with LLMs and Graph Context](from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co.md)**
 
-:   AgentGL is proposed as the first reinforcement learning-based Agentic Graph Learning (AGL) framework. It enables LLM agents to autonomously navigate Text-Attributed Graphs (TAGs) using graph-native search tools, achieving absolute accuracy improvements of up to 17.5% in node classification and 28.4% in link prediction.
+:   Ours proposes Gspell, a lightweight post-hoc explanation framework that projects GNN node embeddings into the LLM embedding space and constructs hybrid prompts (soft prompts + text). This enables LLMs to directly reason over GNN internal representations to generate natural language explanations and explanatory subgraphs, achieving a favorable balance between faithfulness and interpretability on Text-Attributed Graphs (TAGs).
+
+**[MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation](megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation.md)**
+
+:   MegaRAG utilizes MLLMs to perform parallel entity-relation extraction from each page of long documents, merging them into a Multimodal Knowledge Graph (MMKG). It uses a "subgraph-guided" refinement round to complete cross-modal and cross-page relations. Combined with dual-path retrieval and two-stage answer generation, it significantly outperforms GraphRAG/LightRAG/VisRAG, achieving 64.85% accuracy on SlideVQA(2k) (compared to the best baseline of 27.66%).
 
 **[ARK: Answer-Centric Retriever Tuning via KG-augmented Curriculum Learning](ark_answer-centric_retriever_tuning_via_kg-augmented_curriculum_learning.md)**
 
 :   The ARK framework is proposed, which filters positive samples through a three-dimensional answer sufficiency score (Forward + Backward + Retriever alignment) and utilizes LLM-constructed Knowledge Graphs (KG) to generate hard negative samples of progressive difficulty for curriculum contrastive learning. It achieves an average F1 improvement of 14.5% across 10 datasets.
 
+**[AgentGL: Towards Agentic Graph Learning with LLMs via Reinforcement Learning](agentgl_towards_agentic_graph_learning_with_llms_via_reinforcement_learning.md)**
+
+:   AgentGL is proposed as the first reinforcement learning-based Agentic Graph Learning (AGL) framework. It enables LLM agents to autonomously navigate Text-Attributed Graphs (TAGs) using graph-native search tools, achieving absolute accuracy improvements of up to 17.5% in node classification and 28.4% in link prediction.
+
+**[LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning](legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega.md)**
+
+:   LegalGraphRAG constructs a hierarchical legal graph using fact, ontology, and rule graphs, and utilizes a Researcher-Auditor-Adjudicator multi-agent workflow for retrieval, verification, and adjudication, improving accuracy and evidence traceability in legal judgment generation.
+
 **[Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval](autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval.md)**
 
 :   This paper proposes ARK: a training-free Knowledge Graph (KG) retrieval agent that exposes only two minimal tools—"global lexical search" and "single-hop neighbor expansion"—allowing the LLM to autonomously switch between breadth and depth without seed nodes or fixed hop counts. It pushes the average Hit@1 on three STaRK graphs to 59.1%, achieving up to a 31.4% improvement over training-free baselines, and enables label-free strategy distillation into Qwen3-8B.
+
+**[Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion](collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_.md)**
+
+:   M-Hyper encodes multi-modal knowledge graph entities into four orthogonal bases of a biquaternion, carrying three independent modalities (Structure/Visual/Textual) and one fused modality respectively. Through the Hamilton product, it simultaneously achieves "modal independence preservation" and "pairwise sufficient interaction," outperforming 18 baselines on DB15K, MKG-W, and MKG-Y datasets with minimal memory usage and training time.
+
+**[ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection](compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d.md)**
+
+:   ComplianceNLP is an end-to-end financial regulatory compliance system that constructs a knowledge graph from 12,847 SEC / MiFID II / Basel III regulations to enhance RAG retrieval. Combined with LEGAL-BERT-based multi-task obligation extraction and threshold-scored gap analysis, it outperforms GPT-4o+RAG by 3.5 points on RegObligation / GapBench with an 87.7 F1. It achieves $2.8\times$ inference acceleration via domain-specific knowledge distillation + Medusa speculative decoding. Over four months of parallel operation, it processed 9,847 updates, reaching a 96.0% recall rate and a 3.1× increase in analyst efficiency.
+
+**[TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation](tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation.md)**
+
+:   TagRAG replaces expensive entity community partitioning and global graph summarization in GraphRAG with "object tags + domain tag chains." While significantly reducing construction and retrieval costs, it maintains global knowledge integration capabilities and achieves higher win rates than NaiveRAG, GraphRAG, LightRAG, and MiniRAG on four UltraDomain datasets using the small model Qwen3-4B.
 
 **[AutoPKG: An Automated Framework for Dynamic E-commerce Product-Attribute Knowledge Graph Construction](autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg.md)**
 
@@ -92,17 +116,17 @@ item_total: 24
 
 :   CoG is a training-free KGQA framework that applies Kahneman's Dual-Process Theory to KG reasoning: System 1 distills SPARQL from the training set offline into a "Relational Blueprint" template library, which serves as a soft structural constraint online to guide the reranking and pruning of candidate relations; System 2 triggers evidence-conditioned reflection and targeted backtracking when search stalls, correcting early erroneous decisions. It achieves SOTA accuracy on three multi-hop KGQA benchmarks (GPT-4 backbone: CWQ 77.8, WebQSP 89.7, GrailQA 86.4) while maintaining lower costs (CWQ requires 13% fewer tokens and 12% fewer calls than PoG).
 
-**[Collaboration of Fusion and Independence: Hypercomplex-driven Robust Multi-Modal Knowledge Graph Completion](collaboration_of_fusion_and_independence_hypercomplex-driven_robust_multi-modal_.md)**
-
-:   M-Hyper encodes multi-modal knowledge graph entities into four orthogonal bases of a biquaternion, carrying three independent modalities (Structure/Visual/Textual) and one fused modality respectively. Through the Hamilton product, it simultaneously achieves "modal independence preservation" and "pairwise sufficient interaction," outperforming 18 baselines on DB15K, MKG-W, and MKG-Y datasets with minimal memory usage and training time.
-
 **[Comparing Human and Large Language Model Interpretation of Implicit Information](comparing_human_and_large_language_model_interpretation_of_implicit_information.md)**
 
 :   This paper proposes the Implicit Information Extraction (IIE) task and an LLM-based three-stage extraction pipeline (Information Extraction → Reasoning Verification → Temporal Analysis). It constructs structured knowledge graphs to represent the implicit meanings of text. Through comparisons with crowdsourced human judgments, it finds that LLMs are more conservative than humans in socially rich contexts, while humans are more conservative in short factual contexts.
 
-**[ComplianceNLP: Knowledge-Graph-Augmented RAG for Multi-Framework Regulatory Gap Detection](compliancenlp_knowledge-graph-augmented_rag_for_multi-framework_regulatory_gap_d.md)**
+**[Graph-Based Alternatives to LLMs for Human Simulation](graph-based_alternatives_to_llms_for_human_simulation.md)**
 
-:   ComplianceNLP is an end-to-end financial regulatory compliance system that constructs a knowledge graph from 12,847 SEC / MiFID II / Basel III regulations to enhance RAG retrieval. Combined with LEGAL-BERT-based multi-task obligation extraction and threshold-scored gap analysis, it outperforms GPT-4o+RAG by 3.5 points on RegObligation / GapBench with an 87.7 F1. It achieves $2.8\times$ inference acceleration via domain-specific knowledge distillation + Medusa speculative decoding. Over four months of parallel operation, it processed 9,847 updates, reaching a 96.0% recall rate and a 3.1× increase in analyst efficiency.
+:   This paper proposes GEMS (Graph-basEd Models for Human Simulation), which models closed-form human behavior simulation tasks as link prediction problems on heterogeneous graphs. It matches or exceeds strong LLM baselines across three datasets and three evaluation settings while reducing the number of parameters by three orders of magnitude.
+
+**[What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations](what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know.md)**
+
+:   This paper proposes Executable Knowledge Graphs (xKG), which organize technical concepts and runnable code snippets from papers into a three-layer Paper-Technique-Code graph structure. Serving as a plug-and-play knowledge base for research replication agents, it achieves a replication score improvement of up to 10.90 percentage points on the PaperBench Code-Dev task across various agents.
 
 **[CRAFTQA: A Code-Driven Adaptive Framework for Complex Structured Data Reasoning](craftqa_a_code-driven_adaptive_framework_for_complex_structured_data_reasoning.md)**
 
@@ -116,14 +140,6 @@ item_total: 24
 
 :   Existing LLM graph reasoning benchmarks are limited to small graphs (20–50 nodes) and assume full visibility. This paper compresses real-world graphs (up to 2.39M nodes) into prompts using "random walk statistics." It proposes EstGraph to evaluate LLMs on four estimation tasks: node/edge count, community count, graph structure, and influential nodes. Findings show that LLMs achieve $< 20\%$ relative error on medium-scale graphs and effectively identify graph structures.
 
-**[From Nodes to Narratives: Explaining Graph Neural Networks with LLMs and Graph Context](from_nodes_to_narratives_explaining_graph_neural_networks_with_llms_and_graph_co.md)**
-
-:   Ours proposes Gspell, a lightweight post-hoc explanation framework that projects GNN node embeddings into the LLM embedding space and constructs hybrid prompts (soft prompts + text). This enables LLMs to directly reason over GNN internal representations to generate natural language explanations and explanatory subgraphs, achieving a favorable balance between faithfulness and interpretability on Text-Attributed Graphs (TAGs).
-
-**[Graph-Based Alternatives to LLMs for Human Simulation](graph-based_alternatives_to_llms_for_human_simulation.md)**
-
-:   This paper proposes GEMS (Graph-basEd Models for Human Simulation), which models closed-form human behavior simulation tasks as link prediction problems on heterogeneous graphs. It matches or exceeds strong LLM baselines across three datasets and three evaluation settings while reducing the number of parameters by three orders of magnitude.
-
 **[GS-Quant: Granular Semantic and Generative Structural Quantization for Knowledge Graph Completion](gs-quant_granular_semantic_and_generative_structural_quantization_for_knowledge_.md)**
 
 :   GS-Quant quantizes Knowledge Graph (KG) entities into "coarse-to-fine" discrete code sequences. By constraining RQ-VAE with a hierarchical clustering tree, shallow codes encode global categories (e.g., "Person") while deep codes encode fine-grained attributes (e.g., "Artist"). A GPT-style decoder reconstructs both the entity and its ancestors to enforce causal dependencies among codes. These codes are subsequently added to the LLM vocabulary for LoRA fine-tuning, achieving a Hits@1 improvement of 2.2-2.4 points over the SOTA SSQR on WN18RR and FB15k-237.
@@ -131,10 +147,6 @@ item_total: 24
 **[IndustryAssetEQA: A Neurosymbolic Operational Intelligence System for Embodied Question Answering in Industrial Asset Maintenance](industryasseteqa_a_neurosymbolic_operational_intelligence_system_for_embodied_qu.md)**
 
 :   This paper remodels industrial asset maintenance QA as an "embodied decision-making" task. It proposes IndustryAssetEQA, a neurosymbolic system composed of episodic telemetry, FMEA knowledge graphs, parameterized counterfactual risk simulators, provenance verification, and safety gates. On four industrial datasets, it improves structural validity, counterfactual direction accuracy, and explanation entailment by up to 0.51 / 0.47 / 0.64 respectively, while reducing expert-judged severe over-assertions from 28% to 2%.
-
-**[LegalGraphRAG: Multi-Agent Graph Retrieval-Augmented Generation for Reliable Legal Reasoning](legalgraphrag_multi-agent_graph_retrieval-augmented_generation_for_reliable_lega.md)**
-
-:   LegalGraphRAG constructs a hierarchical legal graph using fact, ontology, and rule graphs, and utilizes a Researcher-Auditor-Adjudicator multi-agent workflow for retrieval, verification, and adjudication, improving accuracy and evidence traceability in legal judgment generation.
 
 **[LLMs Underperform Graph-Based Parsers on Supervised Relation Extraction for Complex Graphs](llms_underperform_graph-based_parsers_on_supervised_relation_extraction_for_comp.md)**
 
@@ -144,10 +156,6 @@ item_total: 24
 
 :   This paper proposes LogosKG, a hardware-aligned knowledge graph retrieval framework. By transforming graph traversal into multiplication operations of ternary sparse matrices (SUB/OBJ/REL), combined with degree-aware graph partitioning, cross-graph routing, and on-demand caching, it achieves scalable and interpretable high-hop retrieval on billion-edge scale KGs using a single device. Downstream KG-LLM interaction experiments reveal the impact of graph topology on LLM diagnostic reasoning.
 
-**[MegaRAG: Multimodal Knowledge Graph-Based Retrieval Augmented Generation](megarag_multimodal_knowledge_graph-based_retrieval_augmented_generation.md)**
-
-:   MegaRAG utilizes MLLMs to perform parallel entity-relation extraction from each page of long documents, merging them into a Multimodal Knowledge Graph (MMKG). It uses a "subgraph-guided" refinement round to complete cross-modal and cross-page relations. Combined with dual-path retrieval and two-stage answer generation, it significantly outperforms GraphRAG/LightRAG/VisRAG, achieving 64.85% accuracy on SlideVQA(2k) (compared to the best baseline of 27.66%).
-
 **[Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs](overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo.md)**
 
 :   This is a purely theoretical position paper: the authors formalize the phenomenon where foundation models (continuous probability spaces) and knowledge graphs (discrete deterministic structures) are difficult to truly integrate as **Impedance Mismatch**. Using metric embedding theory, they prove mathematical failure upper bounds for three mainstream categories of solutions—ranging from lexical injection to attention-level integration—and propose a theoretical roadmap for the full knowledge lifecycle: "Emergence—Injection—Editing."
@@ -155,14 +163,6 @@ item_total: 24
 **[STEM: Structure-Tracing Evidence Mining for Knowledge Graphs-Driven Retrieval-Augmented Generation](stem_structure-tracing_evidence_mining_for_knowledge_graphs-driven_retrieval-aug.md)**
 
 :   STEM reformulates multi-hop KGQA from step-by-step path searching to a two-stage process: "generating a query schema graph first, then tracing the evidence subgraph by structure." Through semantic-to-structure projection, Triple-GNN global guidance, and structure-matching retrieval, it significantly improves answer accuracy and evidence coverage on WebQSP and CWQ.
-
-**[TagRAG: Tag-guided Hierarchical Knowledge Graph Retrieval-Augmented Generation](tagrag_tag-guided_hierarchical_knowledge_graph_retrieval-augmented_generation.md)**
-
-:   TagRAG replaces expensive entity community partitioning and global graph summarization in GraphRAG with "object tags + domain tag chains." While significantly reducing construction and retrieval costs, it maintains global knowledge integration capabilities and achieves higher win rates than NaiveRAG, GraphRAG, LightRAG, and MiniRAG on four UltraDomain datasets using the small model Qwen3-4B.
-
-**[What Makes AI Research Replicable? Executable Knowledge Graphs as Scientific Knowledge Representations](what_makes_ai_research_replicable_executable_knowledge_graphs_as_scientific_know.md)**
-
-:   This paper proposes Executable Knowledge Graphs (xKG), which organize technical concepts and runnable code snippets from papers into a three-layer Paper-Technique-Code graph structure. Serving as a plug-and-play knowledge base for research replication agents, it achieves a replication score improvement of up to 10.90 percentage points on the PaperBench Code-Dev task across various agents.
 
 **[Which bird does not have wings: Negative-constrained KGQA with Schema-guided Semantic Matching and Self-directed Refinement](which_bird_does_not_have_wings_negative-constrained_kgqa_with_schema-guided_sema.md)**
 

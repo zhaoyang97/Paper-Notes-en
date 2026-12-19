@@ -2,51 +2,51 @@
 title: >-
   ICLR2026 Social Computing Papers · 17 Notes
 description: >-
-  17 ICLR2026 papers in the Social Computing area, covering LLM, Speech & Audio, Agents, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  17 ICLR2026 papers in the Social Computing area, covering LLM, Alignment/RLHF, Speech & Audio, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Social Computing"
   - "AI paper notes"
   - "paper summaries"
   - "LLM"
+  - "Alignment/RLHF"
   - "Speech & Audio"
   - "Agents"
-  - "Alignment/RLHF"
 item_list:
-  - u: "adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/"
-    t: "Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation"
+  - u: "steering_the_herd_a_framework_for_llm-based_control_of_social_learning/"
+    t: "Steering the Herd: A Framework for LLM-Based Control of Social Learning"
+  - u: "tracing_and_reversing_edits_in_llms/"
+    t: "Tracing and Reversing Edits in LLMs"
+  - u: "socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/"
+    t: "SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests"
+  - u: "sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/"
+    t: "SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition"
   - u: "biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses/"
     t: "BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model Responses"
-  - u: "from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/"
-    t: "From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profilers"
+  - u: "mitigating_mismatch_within_reference-based_preference_optimization/"
+    t: "Mitigating Mismatch within Reference-based Preference Optimization"
+  - u: "propaganda_ai_an_analysis_of_semantic_divergence_in_large_language_models/"
+    t: "Propaganda AI: An Analysis of Semantic Divergence in Large Language Models"
+  - u: "scalable_multi-task_low-rank_model_adaptation/"
+    t: "Scalable Multi-Task Low-Rank Model Adaptation"
+  - u: "adaptive_debiasing_tsallis_entropy_for_test-time_adaptation/"
+    t: "Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation"
   - u: "gradiend_feature_learning_within_neural_networks_exemplified_through_biases/"
     t: "GRADIEND: Feature Learning within Neural Networks Exemplified through Biases"
   - u: "human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction/"
     t: "Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction"
+  - u: "from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/"
+    t: "From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profilers"
   - u: "intima_a_benchmark_for_human-ai_companionship_behavior/"
     t: "INTIMA: A Benchmark for Human-AI Companionship Behavior"
   - u: "language_and_experience_a_computational_model_of_social_learning_in_complex_task/"
     t: "Language and Experience: A Computational Model of Social Learning in Complex Tasks"
   - u: "measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/"
     t: "Measuring and Mitigating Rapport Bias of Large Language Models under Multi-Agent Social Interactions"
-  - u: "mitigating_mismatch_within_reference-based_preference_optimization/"
-    t: "Mitigating Mismatch within Reference-based Preference Optimization"
-  - u: "propaganda_ai_an_analysis_of_semantic_divergence_in_large_language_models/"
-    t: "Propaganda AI: An Analysis of Semantic Divergence in Large Language Models"
-  - u: "sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/"
-    t: "SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition"
-  - u: "scalable_multi-task_low-rank_model_adaptation/"
-    t: "Scalable Multi-Task Low-Rank Model Adaptation"
-  - u: "socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests/"
-    t: "SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests"
   - u: "statistical_guarantees_in_the_search_for_less_discriminatory_algorithms/"
     t: "Statistical Guarantees in the Search for Less Discriminatory Algorithms"
-  - u: "steering_the_herd_a_framework_for_llm-based_control_of_social_learning/"
-    t: "Steering the Herd: A Framework for LLM-Based Control of Social Learning"
   - u: "the_value_of_information_in_human-ai_decision-making/"
     t: "The Value of Information in Human-AI Decision-Making"
-  - u: "tracing_and_reversing_edits_in_llms/"
-    t: "Tracing and Reversing Edits in LLMs"
 item_total: 17
 ---
 
@@ -59,17 +59,41 @@ item_total: 17
 
 🔥 **Top topics:** LLM ×6
 
-**[Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation](adaptive_debiasing_tsallis_entropy_for_test-time_adaptation.md)**
+**[Steering the Herd: A Framework for LLM-Based Control of Social Learning](steering_the_herd_a_framework_for_llm-based_control_of_social_learning.md)**
 
-:   This paper proposes introducing Tsallis entropy (a generalized form of Shannon entropy) into Test-Time Adaptation (TTA) for VLMs, further developing it into Adaptive Debiasing Tsallis Entropy (ADTE). By customizing the debiasing parameter $q^l$ for each category, ADTE selects more reliable high-confidence views than Shannon entropy without distribution-specific hyperparameters. It outperforms SOTA on ImageNet, its five variants, and ten cross-domain benchmarks.
+:   This paper formalizes "LLMs acting as information intermediaries" as a **controlled sequential social learning** model. In this framework, a planner can only regulate the precision of each individual's private signal (without falsification or selection bias), while individuals update public beliefs by observing both private signals and the actions of their predecessors. The authors prove the convexity of the altruistic planner's value function and characterize the optimal strategies for both altruistic and biased planners (where the latter may actively "blur" information). Simulations involving LLMs acting as both planners and agents demonstrate that emerging LLM planner strategies align closely with theoretical optima.
+
+**[Tracing and Reversing Edits in LLMs](tracing_and_reversing_edits_in_llms.md)**
+
+:   Addressing the dual-use risks of knowledge editing (KE), this paper proposes EditScope to infer edited target entities from weights (up to 99% accuracy) and a training-free edit reversal method based on SVD bottom-rank approximation (up to 94% reversal rate), relying solely on edited weights without requiring edit prompts or original weight information.
+
+**[SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests](socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests.md)**
+
+:   This work proposes SocialHarmBench, the first safety evaluation benchmark specifically targeting socio-political harms. It consists of 585 prompts covering 7 domains and 34 countries, revealing systematic safety vulnerabilities of current LLMs in politically sensitive scenarios such as historical revisionism and propaganda manipulation.
+
+**[SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition](sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn.md)**
+
+:   Ours proposes SAGE, a unified VPR training framework: it introduces a lightweight Soft Probing module to enhance local feature discriminativity, reconstructs an online affinity graph merging geographical distance and visual similarity every epoch, and focuses on the hardest samples through greedy weighted clique expansion. By freezing the DINOv2 backbone and training only 1.96M parameters, it achieves comprehensive SOTA across 8 benchmarks.
 
 **[BiasFreeBench: a Benchmark for Mitigating Bias in Large Language Model Responses](biasfreebench_a_benchmark_for_mitigating_bias_in_large_language_model_responses.md)**
 
 :   This paper constructs the BiasFreeBench benchmark, which systematically compares eight mainstream debiasing methods (four prompting + four training) within a unified framework for the first time. Focusing on bias evaluation at the LLM response level, it proposes the Bias-Free Score metric and finds that prompting methods (especially CoT) generally outperform training methods, while DPO shows outstanding generalization across bias types.
 
-**[From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profilers](from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_.md)**
+**[Mitigating Mismatch within Reference-based Preference Optimization](mitigating_mismatch_within_reference-based_preference_optimization.md)**
 
-:   Provided with only 20 Big Five personality item responses of an individual, LLMs are tasked to role-play and predict that individual's responses to 9 other psychological scales. The results show that the "inter-scale correlation structure" reconstructed by LLMs aligns highly with real human data ($R^2>0.88$). Analysis of reasoning chains reveals a two-stage abstraction process where LLMs compress raw scores into natural language personality summaries before reasoning—indicating genuine psychological reasoning rather than mere semantic pattern matching.
+:   Reveals the "premature satisfaction" issue in DPO—where the gradient is unnecessarily decayed by pessimistic signals from the reference policy when it assigns a lower probability to the chosen response than the rejected one (~45% of pairs), even if the policy remains incorrect ($\Delta_\theta < 0$). Proposes HyPO (a one-line change: $\max(0, \Delta_{ref})$ to clip the reference margin), achieving a 41.2% relative improvement over DPO on AlpacaEval 2.0.
+
+**[Propaganda AI: An Analysis of Semantic Divergence in Large Language Models](propaganda_ai_an_analysis_of_semantic_divergence_in_large_language_models.md)**
+
+:   Ours proposes the RAVEN audit framework to detect concept-conditioned semantic divergence in LLMs—a propaganda-like behavior pattern where high-level conceptual cues (ideologies, public figures) trigger abnormally consistent stance responses—by combining intra-model semantic entropy and cross-model divergence.
+
+**[Scalable Multi-Task Low-Rank Model Adaptation](scalable_multi-task_low-rank_model_adaptation.md)**
+
+:   Ours systematically analyzes the root causes of multi-task LoRA collapse as the number of tasks increases (uniform regularization destroying shared knowledge + component-level LoRA amplifying gradient conflicts) and proposes mtLoRA. By combining spectral-aware regularization, block-level adaptation, and fine-grained routing, mtLoRA outperforms SOTA by an average of 2.3% across 15-25 tasks while reducing parameters by 47% and training time by 24%.
+
+**[Adaptive Debiasing Tsallis Entropy for Test-Time Adaptation](adaptive_debiasing_tsallis_entropy_for_test-time_adaptation.md)**
+
+:   This paper proposes introducing Tsallis entropy (a generalized form of Shannon entropy) into Test-Time Adaptation (TTA) for VLMs, further developing it into Adaptive Debiasing Tsallis Entropy (ADTE). By customizing the debiasing parameter $q^l$ for each category, ADTE selects more reliable high-confidence views than Shannon entropy without distribution-specific hyperparameters. It outperforms SOTA on ImageNet, its five variants, and ten cross-domain benchmarks.
 
 **[GRADIEND: Feature Learning within Neural Networks Exemplified through Biases](gradiend_feature_learning_within_neural_networks_exemplified_through_biases.md)**
 
@@ -78,6 +102,10 @@ item_total: 17
 **[Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction](human_or_machine_a_preliminary_turing_test_for_speech-to-speech_interaction.md)**
 
 :   The authors conduct the first Speech Turing Test on nine SOTA speech-to-speech (S2S) systems (2,968 human judgments). The study finds that all systems fail the test (success rates 7%–31%), identifying that the bottleneck lies not in semantic understanding but in paralinguistic features, emotional expression, and dialogue persona. The research also establishes an 18-dimensional fine-grained evaluation framework and an explainable AI judge model.
+
+**[From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profilers](from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_.md)**
+
+:   Provided with only 20 Big Five personality item responses of an individual, LLMs are tasked to role-play and predict that individual's responses to 9 other psychological scales. The results show that the "inter-scale correlation structure" reconstructed by LLMs aligns highly with real human data ($R^2>0.88$). Analysis of reasoning chains reveals a two-stage abstraction process where LLMs compress raw scores into natural language personality summaries before reasoning—indicating genuine psychological reasoning rather than mere semantic pattern matching.
 
 **[INTIMA: A Benchmark for Human-AI Companionship Behavior](intima_a_benchmark_for_human-ai_companionship_behavior.md)**
 
@@ -91,38 +119,10 @@ item_total: 17
 
 :   This paper introduces the KAIROS benchmark, which precisely controls the three axes of "historical rapport × current peer behavior × model confidence" within a quiz-based multi-agent collaboration scenario. It systematically characterizes the decision-making shifts of LLMs under social pressure and finds that only GRPO incorporating multi-agent context and outcome-based rewards can improve accuracy while maintaining social robustness.
 
-**[Mitigating Mismatch within Reference-based Preference Optimization](mitigating_mismatch_within_reference-based_preference_optimization.md)**
-
-:   Reveals the "premature satisfaction" issue in DPO—where the gradient is unnecessarily decayed by pessimistic signals from the reference policy when it assigns a lower probability to the chosen response than the rejected one (~45% of pairs), even if the policy remains incorrect ($\Delta_\theta < 0$). Proposes HyPO (a one-line change: $\max(0, \Delta_{ref})$ to clip the reference margin), achieving a 41.2% relative improvement over DPO on AlpacaEval 2.0.
-
-**[Propaganda AI: An Analysis of Semantic Divergence in Large Language Models](propaganda_ai_an_analysis_of_semantic_divergence_in_large_language_models.md)**
-
-:   Ours proposes the RAVEN audit framework to detect concept-conditioned semantic divergence in LLMs—a propaganda-like behavior pattern where high-level conceptual cues (ideologies, public figures) trigger abnormally consistent stance responses—by combining intra-model semantic entropy and cross-model divergence.
-
-**[SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition](sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn.md)**
-
-:   Ours proposes SAGE, a unified VPR training framework: it introduces a lightweight Soft Probing module to enhance local feature discriminativity, reconstructs an online affinity graph merging geographical distance and visual similarity every epoch, and focuses on the hardest samples through greedy weighted clique expansion. By freezing the DINOv2 backbone and training only 1.96M parameters, it achieves comprehensive SOTA across 8 benchmarks.
-
-**[Scalable Multi-Task Low-Rank Model Adaptation](scalable_multi-task_low-rank_model_adaptation.md)**
-
-:   Ours systematically analyzes the root causes of multi-task LoRA collapse as the number of tasks increases (uniform regularization destroying shared knowledge + component-level LoRA amplifying gradient conflicts) and proposes mtLoRA. By combining spectral-aware regularization, block-level adaptation, and fine-grained routing, mtLoRA outperforms SOTA by an average of 2.3% across 15-25 tasks while reducing parameters by 47% and training time by 24%.
-
-**[SocialHarmBench: Revealing LLM Vulnerabilities to Socially Harmful Requests](socialharmbench_revealing_llm_vulnerabilities_to_socially_harmful_requests.md)**
-
-:   This work proposes SocialHarmBench, the first safety evaluation benchmark specifically targeting socio-political harms. It consists of 585 prompts covering 7 domains and 34 countries, revealing systematic safety vulnerabilities of current LLMs in politically sensitive scenarios such as historical revisionism and propaganda manipulation.
-
 **[Statistical Guarantees in the Search for Less Discriminatory Algorithms](statistical_guarantees_in_the_search_for_less_discriminatory_algorithms.md)**
 
 :   This paper formalizes the corporate process of searching for a "Less Discriminatory Alternative" (LDA) to comply with anti-discrimination laws as an **optimal stopping problem**. It provides an adaptive stopping algorithm that, under realistic conditions of unknown model distributions and finite evaluation data, provides a high-confidence upper bound on the marginal reduction in disparate impact from further retraining. This allows companies to stop when gains no longer justify the costs and issue a **statistical certificate of "sufficient search"** to regulators or legal teams.
 
-**[Steering the Herd: A Framework for LLM-Based Control of Social Learning](steering_the_herd_a_framework_for_llm-based_control_of_social_learning.md)**
-
-:   This paper formalizes "LLMs acting as information intermediaries" as a **controlled sequential social learning** model. In this framework, a planner can only regulate the precision of each individual's private signal (without falsification or selection bias), while individuals update public beliefs by observing both private signals and the actions of their predecessors. The authors prove the convexity of the altruistic planner's value function and characterize the optimal strategies for both altruistic and biased planners (where the latter may actively "blur" information). Simulations involving LLMs acting as both planners and agents demonstrate that emerging LLM planner strategies align closely with theoretical optima.
-
 **[The Value of Information in Human-AI Decision-Making](the_value_of_information_in_human-ai_decision-making.md)**
 
 :   This paper proposes a framework based on Bayesian decision theory that uses "Value of Information" to quantify the maximum expected utility gain brought by each signal (AI predictions, human judgments, instance features) relative to existing decisions. Based on this, it designs a new explanation method, ILIV-SHAP, which highlights "human-complementary information." Experiments in house price prediction demonstrate that it improves human-AI team decision accuracy more effectively than standard SHAP.
-
-**[Tracing and Reversing Edits in LLMs](tracing_and_reversing_edits_in_llms.md)**
-
-:   Addressing the dual-use risks of knowledge editing (KE), this paper proposes EditScope to infer edited target entities from weights (up to 99% accuracy) and a training-free edit reversal method based on SVD bottom-rank approximation (up to 94% reversal rate), relying solely on edited weights without requiring edit prompts or original weight information.

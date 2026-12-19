@@ -30,7 +30,7 @@ item_total: 5
 
 **🔬 ICLR2027** · **5** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (8)](../../AAAI2027/vlm_efficiency/index.md) · [🧠 NeurIPS2026 (11)](../../NeurIPS2026/vlm_efficiency/index.md) · [💬 EMNLP2026 (4)](../../EMNLP2026/vlm_efficiency/index.md) · [🎞️ ECCV2026 (57)](../../ECCV2026/vlm_efficiency/index.md) · [📷 CVPR2026 (63)](../../CVPR2026/vlm_efficiency/index.md) · [🔬 ICLR2026 (18)](../../ICLR2026/vlm_efficiency/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (8)](../../AAAI2027/vlm_efficiency/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/vlm_efficiency/index.md) · [📷 CVPR2026 (63)](../../CVPR2026/vlm_efficiency/index.md) · [🔬 ICLR2026 (18)](../../ICLR2026/vlm_efficiency/index.md) · [💬 ACL2026 (6)](../../ACL2026/vlm_efficiency/index.md) · [🧪 ICML2026 (4)](../../ICML2026/vlm_efficiency/index.md)
 
 🔥 **Top topics:** Multimodal/VLM ×2
 

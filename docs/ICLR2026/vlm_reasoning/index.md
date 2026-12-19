@@ -15,66 +15,66 @@ tags:
   - "Layout & Composition"
   - "Agents"
 item_list:
-  - u: "adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/"
-    t: "AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning"
-  - u: "agent-x_evaluating_deep_multimodal_reasoning_in_vision-centric_agentic_tasks/"
-    t: "Agent-X: Evaluating Deep Multimodal Reasoning in Vision-Centric Agentic Tasks"
-  - u: "agentic_jigsaw_interaction_learning_for_enhancing_visual_perception_and_reasonin/"
-    t: "Agentic Jigsaw Interaction Learning for Enhancing Visual Perception and Reasoning in Vision-Language Models"
-  - u: "ares_multimodal_adaptive_reasoning_via_difficulty-aware_token-level_entropy_shap/"
-    t: "ARES: Multimodal Adaptive Reasoning via Difficulty-Aware Token-Level Entropy Shaping"
-  - u: "autogps_automated_geometry_problem_solving_via_multimodal_formalization_and_dedu/"
-    t: "AutoGPS: Automated Geometry Problem Solving via Multimodal Formalization and Deductive Reasoning"
-  - u: "beyond_classification_accuracy_neural-medbench_and_the_need_for_deeper_reasoning/"
-    t: "Beyond Classification Accuracy: Neural-MedBench and the Need for Deeper Reasoning Benchmarks"
-  - u: "childrens_intelligence_tests_pose_challenges_for_mllms_kidgym_a_2d_grid-based_re/"
-    t: "Children's Intelligence Tests Pose Challenges for MLLMs? KidGym: A 2D Grid-Based Reasoning Benchmark for MLLMs"
-  - u: "circuitsense_a_hierarchical_mllm_benchmark_bridging_visual_comprehension_and_sym/"
-    t: "CircuitSense: A Hierarchical MLLM Benchmark Bridging Visual Comprehension and Symbolic Reasoning in Engineering Design Process"
-  - u: "compodistill_attention_distillation_for_compositional_reasoning_in_multimodal_ll/"
-    t: "CompoDistill: Attention Distillation for Compositional Reasoning in Multimodal LLMs"
-  - u: "compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/"
-    t: "Compose and Fuse: Revisiting the Foundational Bottlenecks in Multimodal Reasoning"
-  - u: "composition-grounded_data_synthesis_for_visual_reasoning/"
-    t: "Composition-Grounded Data Synthesis for Visual Reasoning"
-  - u: "coprs_learning_positional_prior_from_chain-of-thought_for_reasoning_segmentation/"
-    t: "CoPRS: Learning Positional Prior from Chain-of-Thought for Reasoning Segmentation"
-  - u: "deepeyes_incentivizing_thinking_with_images_via_reinforcement_learning/"
-    t: "DeepEyes: Incentivizing \"Thinking with Images\" via Reinforcement Learning"
-  - u: "diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/"
-    t: "DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage"
-  - u: "efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/"
-    t: "Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing"
-  - u: "empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/"
-    t: "Empowering Small VLMs to Think with Dynamic Memorization and Exploration"
-  - u: "evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/"
-    t: "Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory"
-  - u: "expvid_a_benchmark_for_experiment_video_understanding_reasoning/"
-    t: "ExpVid: A Benchmark for Experiment Video Understanding & Reasoning"
-  - u: "flowgen_synthesizing_diverse_flowcharts_to_enhance_and_benchmark_mllm_reasoning/"
-    t: "FlowGen: Synthesizing Diverse Flowcharts to Enhance and Benchmark MLLM Reasoning"
-  - u: "fostering_video_reasoning_via_next-event_prediction/"
-    t: "Fostering Video Reasoning via Next-Event Prediction"
-  - u: "framethinker_learning_to_think_with_long_videos_via_multi-turn_frame_spotlightin/"
-    t: "FrameThinker: Learning to Think with Long Videos via Multi-Turn Frame Spotlighting"
-  - u: "frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/"
-    t: "FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models"
-  - u: "game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/"
-    t: "Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning"
+  - u: "through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms/"
+    t: "Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs"
   - u: "generative_universal_verifier_as_multimodal_meta-reasoner/"
     t: "Generative Universal Verifier as Multimodal Meta-Reasoner"
-  - u: "gir-bench_versatile_benchmark_for_generating_images_with_reasoning/"
-    t: "GIR-Bench: Versatile Benchmark for Generating Images with Reasoning"
+  - u: "vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn/"
+    t: "Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy"
+  - u: "omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag/"
+    t: "OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models"
+  - u: "vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda/"
+    t: "VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use"
+  - u: "sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward/"
+    t: "SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward"
+  - u: "seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_/"
+    t: "Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes"
+  - u: "game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso/"
+    t: "Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning"
+  - u: "mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos/"
+    t: "MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos"
+  - u: "vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and/"
+    t: "VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL"
+  - u: "frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/"
+    t: "FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models"
+  - u: "reasoning-driven_multimodal_llm_for_domain_generalization/"
+    t: "Reasoning-Driven Multimodal LLM for Domain Generalization"
+  - u: "ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks/"
+    t: "Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks"
+  - u: "spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild/"
+    t: "SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?"
+  - u: "lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve/"
+    t: "Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification"
+  - u: "empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/"
+    t: "Empowering Small VLMs to Think with Dynamic Memorization and Exploration"
+  - u: "lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models/"
+    t: "LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models"
+  - u: "mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning/"
+    t: "MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning"
+  - u: "spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/"
+    t: "SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs"
+  - u: "evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim/"
+    t: "Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory"
+  - u: "small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/"
+    t: "Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation"
+  - u: "spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/"
+    t: "Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models"
+  - u: "thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin/"
+    t: "ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding"
+  - u: "vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/"
+    t: "VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?"
+  - u: "diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv/"
+    t: "DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage"
+  - u: "spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/"
+    t: "Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation"
   - u: "gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod/"
     t: "GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models"
-  - u: "internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/"
-    t: "InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models"
-  - u: "iv-bench_a_benchmark_for_image-grounded_video_perception_and_reasoning_in_multim/"
-    t: "IV-Bench: A Benchmark for Image-Grounded Video Perception and Reasoning in Multimodal LLMs"
-  - u: "jointavbench_a_benchmark_for_joint_audio-visual_reasoning_evaluation/"
-    t: "JointAVBench: A Benchmark for Joint Audio-Visual Reasoning Evaluation"
-  - u: "judo_a_juxtaposed_domain-oriented_multimodal_reasoner_for_industrial_anomaly_qa/"
-    t: "JUDO: A Juxtaposed Domain-Oriented Multimodal Reasoner for Industrial Anomaly QA"
+  - u: "not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning/"
+    t: "Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning"
+  - u: "what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin/"
+    t: "What \"Not\" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging"
+  - u: "adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/"
+    t: "AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning"
 item_total: 112
 ---
 
@@ -86,6 +86,122 @@ item_total: 112
 📌 **Same area in other venues:** [📷 CVPR2026 (150)](../../CVPR2026/vlm_reasoning/index.md) · [💬 ACL2026 (32)](../../ACL2026/vlm_reasoning/index.md) · [🧪 ICML2026 (31)](../../ICML2026/vlm_reasoning/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/vlm_reasoning/index.md) · [🧠 NeurIPS2025 (30)](../../NeurIPS2025/vlm_reasoning/index.md) · [📹 ICCV2025 (15)](../../ICCV2025/vlm_reasoning/index.md)
 
 🔥 **Top topics:** Reasoning ×93 · Multimodal/VLM ×54 · Reinforcement Learning ×7 · LLM ×6 · Layout & Composition ×5
+
+**[Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs](through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms.md)**
+
+:   The authors propose VC-STaR (Visual Contrastive Self-Taught Reasoner). Based on the observation that "VLMs see more accurately when contrasting two similar images," they design a contrastive self-improving framework: by constructing contrastive VQA pairs, the model generates more faithful visual analysis during comparison. An LLM then integrates this contrastive analysis into the reasoning path to produce the high-quality visual reasoning dataset VisCoR-55K. After fine-tuning, performance improves by 5.7% on MMVP and 3.2% on Hallusion.
+
+**[Generative Universal Verifier as Multimodal Meta-Reasoner](generative_universal_verifier_as_multimodal_meta-reasoner.md)**
+
+:   This paper elevates the task of "checking whether visual outcomes satisfy task requirements" to a fundamental capability of multimodal reasoning systems. The authors construct ViVerBench to evaluate existing VLM shortcomings in visual verification, train OmniVerifier-7B as a generative universal verifier, and employ OmniVerifier-TTS to convert verification feedback into multi-turn image editing during test-time, thereby improving the quality of complex text-to-image and reasoning-based generation.
+
+**[Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy](vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn.md)**
+
+:   Vid-LLM utilizes only monocular video as input. Through a Cross-Task Adapter that mutually enhances "reconstruction" and "reasoning," it injects geometric priors directly reconstructed from the video into the LLM. It achieves performance levels close to models using explicit 3D point clouds across 3D Question Answering (QA), dense captioning, and visual grounding, without requiring any external point cloud, depth, or pose inputs.
+
+**[OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models](omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag.md)**
+
+:   OmniSpatial is the first comprehensive spatial reasoning benchmark built on cognitive psychology. It systematically covers 4 dimensions and 50 subcategories (Dynamic Reasoning, Complex Spatial Logic, Spatial Interaction, and Perspective Transformation) with 8.4K human-annotated QA pairs. Results show that the o3 model achieves only 56.33% compared to a human score of 92.63%→ revealing that complex spatial reasoning remains a core bottleneck for VLMs.
+
+**[VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use](vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda.md)**
+
+:   The study proposes VTool-R1, the first framework that trains VLMs via Reinforcement Learning Fine-tuning (RFT) to generate interleaved textual and visual intermediate reasoning steps, enabling models to "think with images."
+
+**[SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward](sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward.md)**
+
+:   SophiaVL-R1 is proposed to introduce a holistic-level thinking process reward when training MLLM reasoning with rule-based RL. Specifically, a Thinking Reward Model is trained to evaluate reasoning quality across five dimensions (e.g., logical consistency and redundancy). Trust-GRPO is then introduced to calculate a confidence weight $\gamma$ based on the comparison of thinking rewards between correct and incorrect answer groups to mitigate reward hacking. Additionally, an annealing strategy $e^{-\text{steps}/T}$ gradually reduces the thinking reward to ensure greater reliance on accurate rule-based rewards in later stages. The 7B model comprehensively outperforms LLaVA-OneVision-72B across multiple benchmarks, including MathVista (71.3%) and MMMU (61.3%).
+
+**[Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes](seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_.md)**
+
+:   The authors introduce MV-RoboBench, the first benchmark integrating multi-view spatial reasoning with robotic manipulation execution. It contains 1.7K human-annotated QA pairs and reveals a massive gap between the strongest current VLMs (GPT-5 at only 56.4%) and humans (91.0%).
+
+**[Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning](game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso.md)**
+
+:   The game code is "distilled" into verifiable VQA data with step-by-step analysis (GameQA: 30 games / 158 tasks / 140,000 questions). By performing GRPO reinforcement learning solely on game data, multiple VLMs achieve consistent performance improvements across seven completely out-of-domain (OOD) general vision reasoning benchmarks.
+
+**[MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos](mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos.md)**
+
+:   MMR-V is an evaluation benchmark for "deep video reasoning" that emphasizes long-range multi-frame evidence mining and implicit reasoning of "what's left unsaid." It reveals that even the strongest Gemini-2.5-pro achieves only 64.3% accuracy, while CoT and test-time scaling are largely ineffective in this domain.
+
+**[VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and.md)**
+
+:   VidGuard-R1 is the first video authenticity detector to utilize Group Relative Policy Optimization (GRPO) reinforcement learning for fine-tuning MLLMs. By constructing a shortcut-free dataset of 140,000 real/fake video pairs and designing two specialized reward mechanisms—temporal artifact rewards and diffusion step quality rewards—it achieves 86.17% accuracy on its internal dataset and reaches 95%+ SOTA zero-shot detection performance on the GenVidBench and GenVideo benchmarks, while generating explainable Chain-of-Thought reasoning.
+
+**[FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models](frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models.md)**
+
+:   The FRIEDA benchmark is proposed to systematically evaluate the multi-step, cross-map cartographic reasoning capabilities of large vision-language models. Results show the strongest model, Gemini-2.5-Pro, achieves only 38.20% accuracy, significantly lower than the human performance of 84.87%.
+
+**[Reasoning-Driven Multimodal LLM for Domain Generalization](reasoning-driven_multimodal_llm_for_domain_generalization.md)**
+
+:   Ours proposes RD-MLDG: the first framework to introduce Multimodal Large Language Model (MLLM) reasoning chains into Domain Generalization (DG). By constructing the DomainBed-Reasoning dataset, the study systematically analyzes two major challenges in reasoning supervision (optimization difficulty and reasoning mode mismatch). These are addressed through the synergy of Multi-Task Cross Training (MTCT) and Self-Aligned Reasoning Regularization (SARR). On four standard DG benchmarks, it achieves an average accuracy of 86.89%, significantly outperforming GPT-4o (83.46%) and all CLIP/ViT-based methods.
+
+**[Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks](ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks.md)**
+
+:   The authors propose the Ref-Adv benchmark, constructed through a pipeline of **Hard Distractor Pairing + LLM-assisted Minimally Sufficient Expression Generation + Three-annotator Consistency Verification**. This benchmark eliminates "grounding shortcuts" in modern REC. On Ref-Adv, the accuracy of 13 contemporary MLLMs (including GPT-4o, Gemini 2.5, Qwen2.5-VL-72B, etc.) drops significantly from 90%+ on RefCOCO(+/g) to 50-68%, systematically exposing severe deficiencies in complex visual reasoning and authentic grounding capabilities.
+
+**[SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?](spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild.md)**
+
+:   SpatiaLab is introduced as a real-world spatial reasoning benchmark containing 1,400 vision-QA pairs across 6 major categories and 30 subcategories. Supporting both MCQ and open-ended evaluations, it reveals a significant spatial reasoning gap between the strongest current VLM (InternVL3.5-72B at 54.93% MCQ) and humans (87.57%), with the disparity widening in open-ended settings.
+
+**[Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification](lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve.md)**
+
+:   This paper identifies a severe "agreement bias" in Multimodal Large Language Models (MLLMs) when serving as agent behavior verifiers—a systematic over-approval of agent actions. It proposes Self-Grounded Verification (SGV), a two-step generation method (extracting behavioral priors before conditional verification) to mitigate this bias. SGV improves failure detection rates by up to 25pp and accuracy by up to 14pp across web navigation, desktop operations, and robotic manipulation tasks.
+
+**[Empowering Small VLMs to Think with Dynamic Memorization and Exploration](empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration.md)**
+
+:   The paper proposes DyME (Dynamic Memorize-Explore), which enables small-scale vision-language models (<1B parameters) to achieve reasoning capabilities on specific tasks for the first time by dynamically switching between SFT memorization and GRPO exploration modes.
+
+**[LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models](lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models.md)**
+
+:   Lens constructs a unified distribution benchmark consisting of three levels and eight tasks ("Perception-Understanding-Reasoning") using the same set of 3.4K contemporary social media images paired with 60K+ human-annotated questions. It specifically quantifies the synergistic effect of low-level perception on high-level reasoning and proposes SMEC, a self-driven multi-expert collaboration framework without external tools, to improve complex reasoning performance.
+
+**[MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning](mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning.md)**
+
+:   This paper proposes the MMR-Life benchmark (2,646 5-way multiple-choice questions based on 19,108 real images, covering 7 reasoning types and 21 tasks) to systematically evaluate the multi-image reasoning capabilities of MLLMs in real-life scenarios. The study finds that the strongest model, GPT-5, achieves only 58.69% accuracy—14% behind human performance—and reveals key insights such as the failure of reasoning enhancement methods on large models and the observation that RL generalization is weaker than BoN (Best-of-N).
+
+**[SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs](spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms.md)**
+
+:   SpinBench is proposed as a diagnostic benchmark grounded in cognitive science. It systematically evaluates the spatial understanding of 37 VLMs through 7 progressive task categories (ranging from object recognition to perspective taking), revealing systematic flaws such as egocentric bias and weak rotation comprehension.
+
+**[Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory](evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim.md)**
+
+:   Classic Item Response Theory (IRT) is extended into "modality-decomposed" versions (M2IRT / M3IRT), where model ability and item difficulty are decomposed into "image-only / text-only / cross-modal integration" components. This enables the identification of tasks requiring genuine cross-modal reasoning, the elimination of shortcut items solvable via single modalities, and the restoration of model rankings using only 1%–10% of the original benchmark size.
+
+**[Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation](small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation.md)**
+
+:   Inspired by the "draft-then-verify" paradigm of Speculative Decoding, this paper proposes Speculative Verdict (SV). It utilizes multiple lightweight VLMs to generate diverse reasoning paths as drafts, while a large model serves as the verdict to synthesize, verify, and correct errors. SV outperforms GPT-4o by 11.9% on information-intensive VQA without training and can rectify 47-53% of minority-correct cases.
+
+**[Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models](spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang.md)**
+
+:   This paper proposes Spatial-DISE, a unified spatial reasoning benchmark based on a 2×2 cognitive science taxonomy (Intrinsic/Extrinsic × Static/Dynamic). It includes 559 evaluation VQA pairs and 12K+ training data. Evaluations across 32 SOTA VLMs reveal a significant gap between models and humans in dynamic spatial reasoning, particularly in mental rotation and folding.
+
+**[ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding](thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin.md)**
+
+:   The ThinkOmni training-free framework is proposed, which utilizes Large Reasoning Models (LRM) to guide Omni-modal LLMs (OLLM) during decoding. By employing Stepwise Contrastive Scaling to adaptively balance perception and reasoning signals, it achieves 70.2% on MathVista and 75.5% on MMAU, matching or surpassing reinforcement fine-tuning (RFT) methods.
+
+**[VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?](vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning.md)**
+
+:   Proposes VLM-SubtleBench, a benchmark evaluating the subtle comparative reasoning capabilities of Visual Language Models, covering 10 difference types and 6 image domains (Natural, Gaming, Industrial, Aerial, Medical, Synthetic), revealing a performance gap of over 30% between VLMs and humans in spatial, temporal, and viewpoint reasoning.
+
+**[DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage](diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv.md)**
+
+:   Ours proposes DIVA-GRPO, which addresses reward sparsity and advantage vanishing in GRPO training by dynamically evaluating question difficulty, adaptively generating semantically consistent variants of different difficulty levels, and combining difficulty-weighted local-global advantage estimation. It achieves SOTA multimodal reasoning performance on 7B-scale models.
+
+**[Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation](spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di.md)**
+
+:   Spatial CAPTCHA is proposed, a novel human-verification framework based on 3D spatial reasoning. It leverages fundamental capability differences between humans and multimodal large language models (MLLMs) in tasks such as geometric reasoning, perspective transformation, occlusion handling, and mental rotation. The best-performing MLLM achieved only a 31.0% Pass@1 accuracy, significantly lower than human performance.
+
+**[GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models](gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod.md)**
+
+:   Ours proposes GTR-Bench, a new benchmark for geo-temporal reasoning of moving targets in large-scale camera networks. Evaluation reveals that the strongest model, Gemini-2.5-Pro (34.9%), lags significantly behind human performance (78.61%), uncovering three major flaws in current VLMs: imbalanced spatio-temporal context utilization, weak temporal prediction ability, and insufficient map-video alignment.
+
+**[Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning](not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning.md)**
+
+:   ScholScan proposes a new "scan-oriented" paradigm for academic paper reasoning—moving away from pre-defined retrieval targets and instead tasking models to read an entire paper like a reviewer to actively discover internal scientific inconsistencies. Based on 715 real-world papers, 9 error categories, and 1,800 tasks, this multimodal benchmark evaluated 15 models under 24 input configurations. The findings reveal that even the strongest MLLMs score below 60 across all error categories, and RAG provides almost no assistance, exposing systematic shortcomings in the existing "search-oriented" paradigm.
+
+**[What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging](what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin.md)**
+
+:   Addressing the "affirmative bias" in Vision-Language Models (VLMs) for Described Object Detection—where models fail to distinguish "person with a hat" from "person without a hat"—this paper constructs a negation-dense COVAND dataset via a CoT+VQA pipeline. It introduces NegToMe, a module that merges "not + attribute" into a single semantic unit and amplifies negation signals at the tokenization level, combined with deep cross-attention LoRA. Modifying <0.1% of parameters, the method achieves up to a +10.8 mAP improvement in NMS-AP on OVDEval.
 
 **[AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning](adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning.md)**
 
@@ -139,21 +255,9 @@ item_total: 112
 
 :   DeepEyes enables Visual Language Models (VLM) to internalize "zooming into images" as an inherent action within the reasoning chain. Without relying on SFT cold-start or external tools, end-to-end reinforcement learning allows the model to learn to actively crop and zoom into key regions during reasoning. This elevates a 7B model from 71.2% to 90.1% on the V* high-resolution benchmark.
 
-**[DIVA-GRPO: Enhancing Multimodal Reasoning through Difficulty-Adaptive Variant Advantage](diva-grpo_enhancing_multimodal_reasoning_through_difficulty-adaptive_variant_adv.md)**
-
-:   Ours proposes DIVA-GRPO, which addresses reward sparsity and advantage vanishing in GRPO training by dynamically evaluating question difficulty, adaptively generating semantically consistent variants of different difficulty levels, and combining difficulty-weighted local-global advantage estimation. It achieves SOTA multimodal reasoning performance on 7B-scale models.
-
 **[Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing](efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing.md)**
 
 :   This paper proposes DARE, which utilizes "differentiable dynamic routing across layers and hops" for asymmetric preservation of vision and text tokens. On multimodal spatial reasoning tasks, it reduces FLOPs by an average of 40.37% and KV-cache by 46.07%, while accuracy in most tasks actually improves.
-
-**[Empowering Small VLMs to Think with Dynamic Memorization and Exploration](empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration.md)**
-
-:   The paper proposes DyME (Dynamic Memorize-Explore), which enables small-scale vision-language models (<1B parameters) to achieve reasoning capabilities on specific tasks for the first time by dynamically switching between SFT memorization and GRPO exploration modes.
-
-**[Evaluating Cross-Modal Reasoning Ability and Problem Characteristics with Multimodal Item Response Theory](evaluating_cross-modal_reasoning_ability_and_problem_characteristics_with_multim.md)**
-
-:   Classic Item Response Theory (IRT) is extended into "modality-decomposed" versions (M2IRT / M3IRT), where model ability and item difficulty are decomposed into "image-only / text-only / cross-modal integration" components. This enables the identification of tasks requiring genuine cross-modal reasoning, the elimination of shortcut items solvable via single modalities, and the restoration of model rankings using only 1%–10% of the original benchmark size.
 
 **[ExpVid: A Benchmark for Experiment Video Understanding & Reasoning](expvid_a_benchmark_for_experiment_video_understanding_reasoning.md)**
 
@@ -171,25 +275,9 @@ item_total: 112
 
 :   FrameThinker enables visual language models to "think while watching long videos" like a detective—initially performing a sparse scan, then "zooming in" to key segments for multi-turn frame selection based on reasoning needs. Using SFT for action syntax and RL for decision strategy, it achieves a new SOTA of 76.1% on LongVideo-Reason with an average of 20.6 frames (compared to 512 frames used by competitors).
 
-**[FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models](frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models.md)**
-
-:   The FRIEDA benchmark is proposed to systematically evaluate the multi-step, cross-map cartographic reasoning capabilities of large vision-language models. Results show the strongest model, Gemini-2.5-Pro, achieves only 38.20% accuracy, significantly lower than the human performance of 84.87%.
-
-**[Game-RL: Synthesizing Multimodal Verifiable Game Data to Boost VLMs' General Reasoning](game-rl_synthesizing_multimodal_verifiable_game_data_to_boost_vlms_general_reaso.md)**
-
-:   The game code is "distilled" into verifiable VQA data with step-by-step analysis (GameQA: 30 games / 158 tasks / 140,000 questions). By performing GRPO reinforcement learning solely on game data, multiple VLMs achieve consistent performance improvements across seven completely out-of-domain (OOD) general vision reasoning benchmarks.
-
-**[Generative Universal Verifier as Multimodal Meta-Reasoner](generative_universal_verifier_as_multimodal_meta-reasoner.md)**
-
-:   This paper elevates the task of "checking whether visual outcomes satisfy task requirements" to a fundamental capability of multimodal reasoning systems. The authors construct ViVerBench to evaluate existing VLM shortcomings in visual verification, train OmniVerifier-7B as a generative universal verifier, and employ OmniVerifier-TTS to convert verification feedback into multi-turn image editing during test-time, thereby improving the quality of complex text-to-image and reasoning-based generation.
-
 **[GIR-Bench: Versatile Benchmark for Generating Images with Reasoning](gir-bench_versatile_benchmark_for_generating_images_with_reasoning.md)**
 
 :   GIR-Bench systematically quantifies the understanding-generation gap in unified multimodal models—where models "can reason but cannot draw"—using three complementary subsets (UGC, T2I, Edit) and a **task-specific, programmable verification pipeline**, effectively bypassing the biases of MLLM-as-a-Judge.
-
-**[GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models](gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod.md)**
-
-:   Ours proposes GTR-Bench, a new benchmark for geo-temporal reasoning of moving targets in large-scale camera networks. Evaluation reveals that the strongest model, Gemini-2.5-Pro (34.9%), lags significantly behind human performance (78.61%), uncovering three major flaws in current VLMs: imbalanced spatio-temporal context utilization, weak temporal prediction ability, and insufficient map-video alignment.
 
 **[InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models](internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m.md)**
 
@@ -210,14 +298,6 @@ item_total: 112
 **[Latent Visual Reasoning](latent_visual_reasoning.md)**
 
 :   LVR enables Multimodal Large Language Models (MLLMs) to move beyond "thinking" solely in text space. Instead, it uses the LLM's last hidden states to autoregressively reconstruct question-related visual semantics directly in the visual embedding space ("think before speaking"). Combined with a modified GRPO reinforcement learning, this approach significantly outperforms the "Think about/with Images" paradigms on perception-intensive VQA tasks.
-
-**[LENS: Multi-level Evaluation of Multimodal Reasoning with Large Language Models](lens_multi-level_evaluation_of_multimodal_reasoning_with_large_language_models.md)**
-
-:   Lens constructs a unified distribution benchmark consisting of three levels and eight tasks ("Perception-Understanding-Reasoning") using the same set of 3.4K contemporary social media images paired with 60K+ human-annotated questions. It specifically quantifies the synergistic effect of low-level perception on high-level reasoning and proposes SMEC, a self-driven multi-expert collaboration framework without external tools, to improve complex reasoning performance.
-
-**[Let's Think in Two Steps: Mitigating Agreement Bias in MLLMs with Self-Grounded Verification](lets_think_in_two_steps_mitigating_agreement_bias_in_mllms_with_self-grounded_ve.md)**
-
-:   This paper identifies a severe "agreement bias" in Multimodal Large Language Models (MLLMs) when serving as agent behavior verifiers—a systematic over-approval of agent actions. It proposes Self-Grounded Verification (SGV), a two-step generation method (extracting behavioral priors before conditional verification) to mitigate this bias. SGV improves failure detection rates by up to 25pp and accuracy by up to 14pp across web navigation, desktop operations, and robotic manipulation tasks.
 
 **[LLMs as Rules Oracles: Exploring Real-World Multimodal Reasoning in Tabletop Strategy Game Environments](llms_as_rules_oracles_exploring_real-world_multimodal_reasoning_in_tabletop_stra.md)**
 
@@ -263,14 +343,6 @@ item_total: 112
 
 :   This paper introduces MM-HELIX, an integrated "Evaluation-Data-Training" platform. It features a benchmark of 42 multimodal puzzles requiring iterative trial-and-error generated programmatically, a SERG pipeline that synthesizes 100k high-quality reflective CoT samples, and a single-stage AHPO algorithm that dynamically fuses offline expert supervision with online RL exploration. This approach boosts Qwen2.5-VL-7B by +18.6% on MM-HELIX and +5.7% on general math/logic tasks.
 
-**[MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning](mmr-life_piecing_together_real-life_scenes_for_multimodal_multi-image_reasoning.md)**
-
-:   This paper proposes the MMR-Life benchmark (2,646 5-way multiple-choice questions based on 19,108 real images, covering 7 reasoning types and 21 tasks) to systematically evaluate the multi-image reasoning capabilities of MLLMs in real-life scenarios. The study finds that the strongest model, GPT-5, achieves only 58.69% accuracy—14% behind human performance—and reveals key insights such as the failure of reasoning enhancement methods on large models and the observation that RL generalization is weaker than BoN (Best-of-N).
-
-**[MMR-V: What's Left Unsaid? A Benchmark for Multimodal Deep Reasoning in Videos](mmr-v_whats_left_unsaid_a_benchmark_for_multimodal_deep_reasoning_in_videos.md)**
-
-:   MMR-V is an evaluation benchmark for "deep video reasoning" that emphasizes long-range multi-frame evidence mining and implicit reasoning of "what's left unsaid." It reveals that even the strongest Gemini-2.5-pro achieves only 64.3% accuracy, while CoT and test-time scaling are largely ineffective in this domain.
-
 **[MMReD: A Cross-Modal Benchmark for Dense Context Reasoning](mmred_a_cross-modal_benchmark_for_dense_context_reasoning.md)**
 
 :   MMReD constructs a "room-character" randomly-evolving visual sequence environment, upgrading long-context reasoning from "needle-in-a-haystack retrieval" to "dense reasoning that requires uniform attention to the entire context." It reveals that nearly 30 LLMs/LVLMs, ranging from GPT-4o to reasoning-specialized models, systematically collapse as the sequence length grows, a limitation that SFT/GRPO fine-tuning fails to mitigate.
@@ -287,17 +359,9 @@ item_total: 112
 
 :   VALOR is proposed: a **completely annotation-free** training framework for visual reasoning. It scales programmatic reasoning via RL with LLM verifiers and enhances visual grounding via hard-negative mining with VLM verifiers. A small Qwen3-8B combined with visual expert tools outperforms both open-source and closed-source large models in spatial reasoning.
 
-**[Not Search, But Scan: Benchmarking MLLMs on Scan-Oriented Academic Paper Reasoning](not_search_but_scan_benchmarking_mllms_on_scan-oriented_academic_paper_reasoning.md)**
-
-:   ScholScan proposes a new "scan-oriented" paradigm for academic paper reasoning—moving away from pre-defined retrieval targets and instead tasking models to read an entire paper like a reviewer to actively discover internal scientific inconsistencies. Based on 715 real-world papers, 9 error categories, and 1,800 tasks, this multimodal benchmark evaluated 15 models under 24 input configurations. The findings reveal that even the strongest MLLMs score below 60 across all error categories, and RAG provides almost no assistance, exposing systematic shortcomings in the existing "search-oriented" paradigm.
-
 **[OCR-Reasoning Benchmark: Unveiling the True Capabilities of MLLMs in Complex Text-Rich Image Reasoning](ocr-reasoning_benchmark_unveiling_the_true_capabilities_of_mllms_in_complex_text.md)**
 
 :   The authors constructed OCR-Reasoning—the first benchmark to systematically evaluate the "text-rich image reasoning" capabilities of multimodal large language models (MLLMs). It includes 1,069 human-annotated samples covering 6 core reasoning capabilities across 18 practical tasks, providing both final answers and step-by-step reasoning processes. Results show that even the strongest MLLMs do not exceed 50% accuracy, revealing that this direction remains far from resolved.
-
-**[OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models](omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag.md)**
-
-:   OmniSpatial is the first comprehensive spatial reasoning benchmark built on cognitive psychology. It systematically covers 4 dimensions and 50 subcategories (Dynamic Reasoning, Complex Spatial Logic, Spatial Interaction, and Perspective Transformation) with 8.4K human-annotated QA pairs. Results show that the o3 model achieves only 56.33% compared to a human score of 92.63%→ revealing that complex spatial reasoning remains a core bottleneck for VLMs.
 
 **[Perception-Aware Policy Optimization for Multimodal Reasoning](perception-aware_policy_optimization_for_multimodal_reasoning.md)**
 
@@ -327,21 +391,13 @@ item_total: 112
 
 :   This paper introduces the R3-Bench benchmark and the R3-FDT large-scale training set to systematically evaluate the video social reasoning capabilities of LVLMs through a "Mental-Physical Causal Chain" structure. The study reveals a significant gap between current state-of-the-art models and human performance and demonstrates that fine-tuning on R3-FDT significantly improves social reasoning across multiple benchmarks.
 
-**[Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning](reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning.md)**
-
-:   RAPID repositions the role of Multi-modal Large Language Models (MLLMs) as "perceptors"—responsible only for translating images into text (query-related captions + tentative solutions), which is then handed over to any external text-only LLM for reasoning. A reinforcement learning algorithm named VPO is used to optimize these text outputs based on the "final correctness of the external LLM," allowing a single trained MLLM to be used plug-and-play with increasingly powerful LLMs to achieve continuous performance gains without expensive vision-language re-alignment.
-
-**[Reasoning-Driven Multimodal LLM for Domain Generalization](reasoning-driven_multimodal_llm_for_domain_generalization.md)**
-
-:   Ours proposes RD-MLDG: the first framework to introduce Multimodal Large Language Model (MLLM) reasoning chains into Domain Generalization (DG). By constructing the DomainBed-Reasoning dataset, the study systematically analyzes two major challenges in reasoning supervision (optimization difficulty and reasoning mode mismatch). These are addressed through the synergy of Multi-Task Cross Training (MTCT) and Self-Aligned Reasoning Regularization (SARR). On four standard DG benchmarks, it achieves an average accuracy of 86.89%, significantly outperforming GPT-4o (83.46%) and all CLIP/ViT-based methods.
-
 **[Reasoning in Space via Grounding in the World](reasoning_in_space_via_grounding_in_the_world.md)**
 
 :   This paper proposes GS-Reasoner, which utilizes a "dual-path pooling" mechanism to align geometric features with image patch-level semantic and positional features, constructing a unified semantic-geometric hybrid 3D representation. This allows a 3D LLM to perform autoregressive 3D visual grounding **without relying on any external detectors or decoders** for the first time. By using grounding results as intermediate Chain-of-Thought (CoT) steps to enhance spatial reasoning, the model achieves SOTA performance on benchmarks like VSI-Bench.
 
-**[Ref-Adv: Exploring MLLM Visual Reasoning in Referring Expression Tasks](ref-adv_exploring_mllm_visual_reasoning_in_referring_expression_tasks.md)**
+**[Reasoning-Aligned Perception Decoupling for Scalable Multi-modal Reasoning](reasoning-aligned_perception_decoupling_for_scalable_multi-modal_reasoning.md)**
 
-:   The authors propose the Ref-Adv benchmark, constructed through a pipeline of **Hard Distractor Pairing + LLM-assisted Minimally Sufficient Expression Generation + Three-annotator Consistency Verification**. This benchmark eliminates "grounding shortcuts" in modern REC. On Ref-Adv, the accuracy of 13 contemporary MLLMs (including GPT-4o, Gemini 2.5, Qwen2.5-VL-72B, etc.) drops significantly from 90%+ on RefCOCO(+/g) to 50-68%, systematically exposing severe deficiencies in complex visual reasoning and authentic grounding capabilities.
+:   RAPID repositions the role of Multi-modal Large Language Models (MLLMs) as "perceptors"—responsible only for translating images into text (query-related captions + tentative solutions), which is then handed over to any external text-only LLM for reasoning. A reinforcement learning algorithm named VPO is used to optimize these text outputs based on the "final correctness of the external LLM," allowing a single trained MLLM to be used plug-and-play with increasingly powerful LLMs to achieve continuous performance gains without expensive vision-language re-alignment.
 
 **[ReVisual-R1: Advancing Multimodal Reasoning from Optimized Cold Start to Staged Reinforcement Learning](revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r.md)**
 
@@ -367,49 +423,21 @@ item_total: 112
 
 :   SCoT constructs a 1.1 million-scale 3D scene Chain-of-Thought dataset, categorizing tasks into three levels: perception, analysis, and planning. By constraining the reasoning chain with scene evidence markers (`<SI>`), it makes 3D-LLMs more interpretable and faithful in complex spatial analysis and planning, while also cautioning that CoT should not be overused for simple perception tasks.
 
-**[Seeing Across Views: Benchmarking Spatial Reasoning of Vision-Language Models in Robotic Scenes](seeing_across_views_benchmarking_spatial_reasoning_of_vision-language_models_in_.md)**
-
-:   The authors introduce MV-RoboBench, the first benchmark integrating multi-view spatial reasoning with robotic manipulation execution. It contains 1.7K human-annotated QA pairs and reveals a massive gap between the strongest current VLMs (GPT-5 at only 56.4%) and humans (91.0%).
-
 **[SketchThinker-R1: Towards Efficient Sketch-Style Reasoning in Large Multimodal Models](sketchthinker-r1_towards_efficient_sketch-style_reasoning_in_large_multimodal_mo.md)**
 
 :   SketchThinker-R1 introduces a three-stage pipeline—compressing long reasoning into sketches, training a SketchJudge reward model, and applying GRPO reinforcement learning—enabling Large Multimodal Models (LMMs) to significantly reduce intermediate reasoning tokens in visual question answering and logic/math/physics tasks while maintaining or improving accuracy.
-
-**[Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation](small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation.md)**
-
-:   Inspired by the "draft-then-verify" paradigm of Speculative Decoding, this paper proposes Speculative Verdict (SV). It utilizes multiple lightweight VLMs to generate diverse reasoning paths as drafts, while a large model serves as the verdict to synthesize, verify, and correct errors. SV outperforms GPT-4o by 11.9% on information-intensive VQA without training and can rectify 47-53% of minority-correct cases.
-
-**[SophiaVL-R1: Reinforcing MLLMs Reasoning with Thinking Reward](sophiavl-r1_reinforcing_mllms_reasoning_with_thinking_reward.md)**
-
-:   SophiaVL-R1 is proposed to introduce a holistic-level thinking process reward when training MLLM reasoning with rule-based RL. Specifically, a Thinking Reward Model is trained to evaluate reasoning quality across five dimensions (e.g., logical consistency and redundancy). Trust-GRPO is then introduced to calculate a confidence weight $\gamma$ based on the comparison of thinking rewards between correct and incorrect answer groups to mitigate reward hacking. Additionally, an annealing strategy $e^{-\text{steps}/T}$ gradually reduces the thinking reward to ensure greater reliance on accurate rule-based rewards in later stages. The 7B model comprehensively outperforms LLaVA-OneVision-72B across multiple benchmarks, including MathVista (71.3%) and MMMU (61.3%).
 
 **[SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning](space-eval_a_benchmark_for_real-world_multi-modal_reasoning.md)**
 
 :   SpaCE-Eval constructs a real-world physical spatial multimodal reasoning VQA benchmark consisting of newly hand-drawn human diagrams. It systematically examines MLLMs using three task categories: spatial reasoning, commonsense knowledge, and environmental interaction. The results demonstrate that current state-of-the-art models remain far below human performance in both overall accuracy and spatial reasoning.
 
-**[Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models](spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang.md)**
-
-:   This paper proposes Spatial-DISE, a unified spatial reasoning benchmark based on a 2×2 cognitive science taxonomy (Intrinsic/Extrinsic × Static/Dynamic). It includes 559 evaluation VQA pairs and 12K+ training data. Evaluations across 32 SOTA VLMs reveal a significant gap between models and humans in dynamic spatial reasoning, particularly in mental rotation and folding.
-
-**[Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation](spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di.md)**
-
-:   Spatial CAPTCHA is proposed, a novel human-verification framework based on 3D spatial reasoning. It leverages fundamental capability differences between humans and multimodal large language models (MLLMs) in tasks such as geometric reasoning, perspective transformation, occlusion handling, and mental rotation. The best-performing MLLM achieved only a 31.0% Pass@1 accuracy, significantly lower than human performance.
-
 **[Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes](spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes.md)**
 
 :   Addressing ego-centric multi-view scenarios (e.g., autonomous driving/robotics) where cameras simultaneously cover front, rear, left, and right views, this paper establishes the first outdoor 3D spatial reasoning benchmark, Ego3D-Bench (8.6K QA). It proposes **Ego3D-VLM**, a **training-free, plug-and-play** framework that localizes queried objects in 3D global coordinates to generate a compact "textual cognitive map." Feeding this map into any VLM improves MCQA accuracy by an average of 12% and reduces absolute distance RMSE by an average of 56%.
 
-**[SpatiaLab: Can Vision-Language Models Perform Spatial Reasoning in the Wild?](spatialab_can_vision-language_models_perform_spatial_reasoning_in_the_wild.md)**
-
-:   SpatiaLab is introduced as a real-world spatial reasoning benchmark containing 1,400 vision-QA pairs across 6 major categories and 30 subcategories. Supporting both MCQ and open-ended evaluations, it reveals a significant spatial reasoning gap between the strongest current VLM (InternVL3.5-72B at 54.93% MCQ) and humans (87.57%), with the disparity widening in open-ended settings.
-
 **[SpatialLadder: Building Spatial Reasoning Capabilities for Vision-Language Models via Progressive Training](spatialladder_progressive_training_for_spatial_reasoning_in_vision-language_mode.md)**
 
 :   This paper proposes SpatialLadder, which first constructs a 26k spatial dataset covering localization, single-image, multi-view, and video using ScanNet reconstruction. It then employs a three-stage progressive training strategy: "Perception-Localization → Spatial Understanding → Reinforced Reasoning." This approach trains a 3B Qwen2.5-VL to reach spatial reasoning SOTA, achieving a 23.4% overall improvement over the base model and surpassing GPT-4o by 20.8%.
-
-**[SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs](spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms.md)**
-
-:   SpinBench is proposed as a diagnostic benchmark grounded in cognitive science. It systematically evaluates the spatial understanding of 37 VLMs through 7 progressive task categories (ranging from object recognition to perspective taking), revealing systematic flaws such as egocentric bias and weak rotation comprehension.
 
 **[SportR: A Benchmark for Multimodal Large Language Model Reasoning in Sports](sportr_a_benchmark_for_multimodal_large_language_model_reasoning_in_sports.md)**
 
@@ -430,14 +458,6 @@ item_total: 112
 **[ThinkMorph: Emergent Properties in Multimodal Interleaved Chain-of-Thought Reasoning](thinkmorph_emergent_properties_in_multimodal_interleaved_chain-of-thought_reason.md)**
 
 :   ThinkMorph proposes the principle that "text and images should be complementary rather than isomorphic reasoning modalities." By fine-tuning a unified multimodal model (Bagel-7B) on approximately 24K carefully constructed interleaved reasoning trajectories, the model learns an interleaved reasoning process of "Textual Hypothesis → Visual Manipulation → Textual Verification." It achieves an average performance gain of 34.7% over the base model on vision-intensive tasks and exhibits high-order intelligence such as emergent visual manipulations unseen during training, autonomous switching of reasoning modes, and superior test-time scaling.
-
-**[ThinkOmni: Lifting Textual Reasoning to Omni-modal Scenarios via Guidance Decoding](thinkomni_lifting_textual_reasoning_to_omni-modal_scenarios_via_guidance_decodin.md)**
-
-:   The ThinkOmni training-free framework is proposed, which utilizes Large Reasoning Models (LRM) to guide Omni-modal LLMs (OLLM) during decoding. By employing Stepwise Contrastive Scaling to adaptively balance perception and reasoning signals, it achieves 70.2% on MathVista and 75.5% on MMAU, matching or surpassing reinforcement fine-tuning (RFT) methods.
-
-**[Through the Lens of Contrast: Self-Improving Visual Reasoning in VLMs](through_the_lens_of_contrast_self-improving_visual_reasoning_in_vlms.md)**
-
-:   The authors propose VC-STaR (Visual Contrastive Self-Taught Reasoner). Based on the observation that "VLMs see more accurately when contrasting two similar images," they design a contrastive self-improving framework: by constructing contrastive VQA pairs, the model generates more faithful visual analysis during comparison. An LLM then integrates this contrastive analysis into the reasoning path to produce the high-quality visual reasoning dataset VisCoR-55K. After fine-tuning, performance improves by 5.7% on MMVP and 3.2% on Hallusion.
 
 **[Thyme: Think Beyond Images](thyme_think_beyond_images.md)**
 
@@ -467,10 +487,6 @@ item_total: 112
 
 :   VGR enables Multimodal Large Language Models (MLLMs) to "replay visual memory" during the thinking process—autonomously framing key regions during reasoning and retrieving high-resolution visual tokens to continue thinking. Coupled with a set of VGR-SFT data containing grounding signals, it significantly outperforms baselines on fine-grained image understanding tasks such as ChartQA, AI2D, and MMStar, while using only 30% of LLaVA-NeXT's visual tokens.
 
-**[Vid-LLM: A Compact Video-based 3D Multimodal LLM with Reconstruction–Reasoning Synergy](vid-llm_a_compact_video-based_3d_multimodal_llm_with_reconstructionreasoning_syn.md)**
-
-:   Vid-LLM utilizes only monocular video as input. Through a Cross-Task Adapter that mutually enhances "reconstruction" and "reasoning," it injects geometric priors directly reconstructed from the video into the LLM. It achieves performance levels close to models using explicit 3D point clouds across 3D Question Answering (QA), dense captioning, and visual grounding, without requiring any external point cloud, depth, or pose inputs.
-
 **[VideoAnchor: Reinforcing Subspace-Structured Visual Cues for Coherent Visual-Spatial Reasoning](videoanchor_reinforcing_subspace-structured_visual_cues_for_coherent_visual-spat.md)**
 
 :   VideoAnchor is a training-free test-time plugin that identifies "visual anchors" stable across frames from video or multi-view image tokens using Sparse Subspace Clustering (SSC). These anchors are converted into Q/K/V attention scaling factors to mitigate the over-reliance of VLMs on textual priors, providing consistent improvements for multiple MLLMs on spatial tasks like VSI-Bench, All-Angles-Bench, SPAR-Bench, and Video-MME.
@@ -486,10 +502,6 @@ item_total: 112
 **[VideoZoomer: Reinforcement-Learned Temporal Focusing for Long Video Reasoning](videozoomer_reinforcement-learned_temporal_focusing_for_long_video_reasoning.md)**
 
 :   VideoZoomer reformulates long video reasoning as a multi-turn tool-calling task of "glance then zoom." A 7B MLLM autonomously decides **when and where** to invoke the `<video_zoom>` tool to capture high-frame-rate clips. Using a two-stage training process of "cold-start SFT + GRPO reinforcement learning," it outperforms open-source models on multiple long video benchmarks with a smaller frame budget and even matches closed-source systems on specific tasks.
-
-**[VidGuard-R1: AI-Generated Video Detection and Explanation via Reasoning MLLMs and RL](vidguard-r1_ai-generated_video_detection_and_explanation_via_reasoning_mllms_and.md)**
-
-:   VidGuard-R1 is the first video authenticity detector to utilize Group Relative Policy Optimization (GRPO) reinforcement learning for fine-tuning MLLMs. By constructing a shortcut-free dataset of 140,000 real/fake video pairs and designing two specialized reward mechanisms—temporal artifact rewards and diffusion step quality rewards—it achieves 86.17% accuracy on its internal dataset and reaches 95%+ SOTA zero-shot detection performance on the GenVidBench and GenVideo benchmarks, while generating explainable Chain-of-Thought reasoning.
 
 **[Vision-SR1: Self-Rewarding Vision-Language Model via Reasoning Decomposition and Multi-Reward Policy Optimization](vision-sr1_self-rewarding_vision-language_model_via_reasoning_decomposition_and_.md)**
 
@@ -511,21 +523,9 @@ item_total: 112
 
 :   Using a real-world riddle benchmark (VisuRiddles) and a synthesizer with structured perceptual descriptions, this paper systematically proves that the root cause of Multimodal Large Language Models (MLLMs) failing in Abstract Visual Reasoning (AVR) is **lack of fine-grained perception** rather than weak reasoning ability. Based on this, it proposes the "SFT for perception, then GRPO for reasoning" two-stage training paradigm (PAVR), enabling a 7B model to outperform commercial models like GPT-5 and Gemini-2.5-Pro in AVR tasks.
 
-**[VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?](vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning.md)**
-
-:   Proposes VLM-SubtleBench, a benchmark evaluating the subtle comparative reasoning capabilities of Visual Language Models, covering 10 difference types and 6 image domains (Natural, Gaming, Industrial, Aerial, Medical, Synthetic), revealing a performance gap of over 30% between VLMs and humans in spatial, temporal, and viewpoint reasoning.
-
-**[VTool-R1: VLMs Learn to Think with Images via Reinforcement Learning on Multimodal Tool Use](vtool-r1_vlms_learn_to_think_with_images_via_reinforcement_learning_on_multimoda.md)**
-
-:   The study proposes VTool-R1, the first framework that trains VLMs via Reinforcement Learning Fine-tuning (RFT) to generate interleaved textual and visual intermediate reasoning steps, enabling models to "think with images."
-
 **[We-Math 2.0: A Versatile MathBook System for Incentivizing Visual Mathematical Reasoning](we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea.md)**
 
 :   We-Math 2.0 integrates a five-level "Mathematical Knowledge System" (491 knowledge points, 1,819 principles) with a model-centric three-dimensional difficulty data space (MathBook-Standard/Pro) and a two-stage reinforcement learning framework (cold-start SFT + progressive alignment RL). Using only ~9.8K training samples, it improves Qwen2.5-VL-7B by an average of 6.1 points across four major visual math benchmarks.
-
-**[What "Not" to Detect: Negation-Aware VLMs via Structured Reasoning and Token Merging](what_not_to_detect_negation-aware_vlms_via_structured_reasoning_and_token_mergin.md)**
-
-:   Addressing the "affirmative bias" in Vision-Language Models (VLMs) for Described Object Detection—where models fail to distinguish "person with a hat" from "person without a hat"—this paper constructs a negation-dense COVAND dataset via a CoT+VQA pipeline. It introduces NegToMe, a module that merges "not + attribute" into a single semantic unit and amplifies negation signals at the tokenization level, combined with deep cross-attention LoRA. Modifying <0.1% of parameters, the method achieves up to a +10.8 mAP improvement in NMS-AP on OVDEval.
 
 **[Wiki-R1: Incentivizing Multimodal Reasoning for Knowledge-based VQA via Data and Sampling Curriculum](wiki-r1_incentivizing_multimodal_reasoning_for_knowledge-based_vqa_via_data_and_.md)**
 

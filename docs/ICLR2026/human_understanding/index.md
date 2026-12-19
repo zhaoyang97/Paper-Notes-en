@@ -1,26 +1,48 @@
 ---
 title: >-
-  ICLR2026 Human Understanding Papers · 45 Notes
+  ICLR2026 Human Understanding Papers · 55 Notes
 description: >-
-  45 ICLR2026 papers in the Human Understanding area, covering Human Pose, Multimodal/VLM, Diffusion Models, LLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  55 ICLR2026 papers in the Human Understanding area, covering Human Pose, Avatars, Multimodal/VLM, Diffusion Models, Few-/Zero-Shot Learning, LLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Human Understanding"
   - "AI paper notes"
   - "paper summaries"
   - "Human Pose"
+  - "Avatars"
   - "Multimodal/VLM"
   - "Diffusion Models"
+  - "Few-/Zero-Shot Learning"
   - "LLM"
 item_list:
+  - u: "instilling_an_active_mind_in_avatars_via_cognitive_simulation/"
+    t: "Instilling an Active Mind in Avatars via Cognitive Simulation"
   - u: "bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour/"
     t: "BAH Dataset for Ambivalence/Hesitancy Recognition in Videos for Digital Behaviour Analysis"
-  - u: "banz-fs_banzsl_fingerspelling_dataset/"
-    t: "BANZ-FS: BANZSL Fingerspelling Dataset"
-  - u: "clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/"
-    t: "CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild"
+  - u: "inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/"
+    t: "Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals"
+  - u: "fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/"
+    t: "FastGHA: Generalized Few-Shot 3D Gaussian Head Avatars with Real-Time Animation"
+  - u: "gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/"
+    t: "GaitSnippet: Gait Recognition Beyond Unordered Sets and Ordered Sequences"
+  - u: "personax_multimodal_datasets_with_llm-inferred_behavior_traits/"
+    t: "PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits"
+  - u: "quamo_quaternion_motion_kinematics/"
+    t: "QuaMo: Quaternion Motions for Vision-based 3D Human Kinematics Capture"
   - u: "cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics/"
     t: "Cross-Domain Policy Optimization via Bellman Consistency and Hybrid Critics"
+  - u: "zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers/"
+    t: "Zero-Shot Human Pose Estimation Using Diffusion-Based Inverse Solvers"
+  - u: "event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/"
+    t: "Event-T2M: Event-level Conditioning for Complex Text-to-Motion Synthesis"
+  - u: "anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/"
+    t: "Anime-Ready: Controllable 3D Anime Character Generation with Body-Aligned Component-Wise Garment Modeling"
+  - u: "banz-fs_banzsl_fingerspelling_dataset/"
+    t: "BANZ-FS: BANZSL Fingerspelling Dataset"
+  - u: "bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep/"
+    t: "BigMaQ: A Big Macaque Motion and Animation Dataset Bridging Image and 3D Pose Representations"
+  - u: "clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_/"
+    t: "CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild"
   - u: "curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation/"
     t: "Curvature-Guided Task Synergy for Skeleton based Temporal Action Segmentation"
   - u: "densemarks_learning_canonical_embeddings_for_human_heads_images_via_point_tracks/"
@@ -35,71 +57,91 @@ item_list:
     t: "EMBridge: Enhancing Gesture Generalization from EMG Signals Through Cross-modal Representation Learning"
   - u: "emoprefer_can_large_language_models_understand_human_emotion_preferences/"
     t: "EmoPrefer: Can Large Language Models Understand Human Emotion Preferences?"
-  - u: "event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis/"
-    t: "Event-T2M: Event-level Conditioning for Complex Text-to-Motion Synthesis"
+  - u: "fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian/"
+    t: "FastAvatar: Towards Unified and Fast 3D Avatar Reconstruction with Large Gaussian Reconstruction Transformers"
   - u: "from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro/"
     t: "From Pixels to Semantics: Unified Facial Action Representation Learning for Micro-Expression Analysis"
   - u: "from_sparse_to_dense_spatio-temporal_fusion_for_multi-view_3d_human_pose_estimat/"
     t: "From Sparse to Dense: Spatio-Temporal Fusion for Multi-View 3D Human Pose Estimation with DenseWarper"
-  - u: "gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences/"
-    t: "GaitSnippet: Gait Recognition Beyond Unordered Sets and Ordered Sequences"
   - u: "gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim/"
     t: "GenCape: Structure-Inductive Generative Modeling for Category-Agnostic Pose Estimation"
+  - u: "h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d/"
+    t: "H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows"
   - u: "human-object_interaction_via_automatically_designed_vlm-guided_motion_policy/"
     t: "Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy"
+  - u: "human3r_everyone_everywhere_all_at_once/"
+    t: "Human3R: Everyone Everywhere All at Once"
   - u: "humof_human_motion_forecasting_in_interactive_social_scenes/"
     t: "HUMOF: Human Motion Forecasting in Interactive Social Scenes"
   - u: "inclusivevidpose_bridging_the_pose_estimation_gap_for_individuals_with_limb_defi/"
     t: "InclusiveVidPose: Bridging the Pose Estimation Gap for Individuals with Limb Deficiencies in Videos"
-  - u: "infbagel_human-object-scene_interaction_generation_with_dynamic_perception_and_i/"
-    t: "InfBaGel: Human-Object-Scene Interaction Generation with Dynamic Perception and Iterative Refinement"
-  - u: "instilling_an_active_mind_in_avatars_via_cognitive_simulation/"
-    t: "Instilling an Active Mind in Avatars via Cognitive Simulation"
-  - u: "interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego/"
-    t: "Interaction-aware Representation Modeling With Co-Occurrence Consistency for Egocentric Hand-Object Parsing"
-  - u: "inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/"
-    t: "Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals"
-  - u: "kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_/"
-    t: "KinemaDiff: Towards Diffusion for Coherent and Physically Plausible Human Motion Prediction"
-  - u: "link_learning_instance-level_knowledge_from_vision-language_models_for_human-obj/"
-    t: "LINK: Learning Instance-level Knowledge from Vision-Language Models for Human-Object Interaction Detection"
-  - u: "motion-aligned_word_embeddings_for_text-to-motion_generation/"
-    t: "Motion-Aligned Word Embeddings for Text-to-Motion Generation"
-  - u: "motion-r1_enhancing_motion_generation_with_decomposed_chain-of-thought_and_rl_bi/"
-    t: "Motion-R1: Enhancing Motion Generation with Decomposed Chain-of-Thought and RL Binding"
-  - u: "motiongpt3_human_motion_as_a_second_modality/"
-    t: "MotionGPT3: Human Motion as a Second Modality"
-  - u: "personax_multimodal_datasets_with_llm-inferred_behavior_traits/"
-    t: "PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits"
-  - u: "pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/"
-    t: "Pose-RFT: Aligning MLLMs for 3D Pose Generation via Hybrid Action Reinforcement Fine-Tuning"
-item_total: 45
+item_total: 55
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🧑 Human Understanding
 
-**🔬 ICLR2026** · **45** paper notes
+**🔬 ICLR2026** · **55** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (151)](../../CVPR2026/human_understanding/index.md) · [🧪 ICML2026 (5)](../../ICML2026/human_understanding/index.md) · [🤖 AAAI2026 (20)](../../AAAI2026/human_understanding/index.md) · [🧠 NeurIPS2025 (21)](../../NeurIPS2025/human_understanding/index.md) · [📹 ICCV2025 (41)](../../ICCV2025/human_understanding/index.md) · [🧪 ICML2025 (3)](../../ICML2025/human_understanding/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (2)](../../ICLR2027/human_understanding/index.md) · [🤖 AAAI2027 (3)](../../AAAI2027/human_understanding/index.md) · [🧠 NeurIPS2026 (7)](../../NeurIPS2026/human_understanding/index.md) · [📷 CVPR2026 (218)](../../CVPR2026/human_understanding/index.md) · [🧪 ICML2026 (7)](../../ICML2026/human_understanding/index.md) · [🤖 AAAI2026 (24)](../../AAAI2026/human_understanding/index.md)
 
-🔥 **Top topics:** Human Pose ×7 · Multimodal/VLM ×4 · Diffusion Models ×3 · LLM ×2
+🔥 **Top topics:** Human Pose ×7 · Avatars ×4 · Multimodal/VLM ×4 · Diffusion Models ×3 · Few-/Zero-Shot Learning ×2
+
+**[Instilling an Active Mind in Avatars via Cognitive Simulation](instilling_an_active_mind_in_avatars_via_cognitive_simulation.md)**
+
+:   This paper attributes the "monotonous lip-syncing and movements" of digital humans to the exclusive simulation of human "System 1 (Fast Thinking)." It proposes using an MLLM agent as "System 2 (Slow Thinking)" to generate high-level semantic plans. Furthermore, a symmetric MMDiT with a Pseudo Last Frame is designed to integrate text, audio, and image modalities without conflict, enabling avatars to achieve accurate lip-syncing alongside context-aware and emotional performances.
 
 **[BAH Dataset for Ambivalence/Hesitancy Recognition in Videos for Digital Behaviour Analysis](bah_dataset_for_ambivalencehesitancy_recognition_in_videos_for_digital_behaviour.md)**
 
 :   This paper proposes BAH, the first multimodal dataset for Ambivalence/Hesitancy (A/H) recognition in videos. It contains 1,118 videos (8.26 hours) from 224 participants across 9 Canadian provinces, annotated by behavioral science experts, and provides baseline experimental results at both frame and video levels.
 
-**[BANZ-FS: BANZSL Fingerspelling Dataset](banz-fs_banzsl_fingerspelling_dataset.md)**
+**[Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals](inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth.md)**
 
-:   This paper constructs BANZ-FS, the first large-scale dataset for **two-handed fingerspelling** in BANZSL (British, Australian, and New Zealand Sign Language). It aggregates over 35K multi-level aligned fingerspelling instances from broadcast news, laboratory recordings, and web vlogs, and systematically benchmarks SOTA models across detection, isolated recognition, and contextual recognition tasks.
+:   Ours proposes TEMU-VTOFF—a Dual-DiT architecture for the virtual try-off (VTOFF) task. It employs a collaborative division between a feature extractor and a garment generator, utilizing Multi-modal Hybrid Attention (MHA) to fuse image, text, and mask information to resolve visual ambiguity. Additionally, a DINOv2-driven garment aligner is designed to preserve high-frequency details. Ours achieves SOTA performance in multi-category scenarios on both VITON-HD and Dress Code datasets.
 
-**[CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild](clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_.md)**
+**[FastGHA: Generalized Few-Shot 3D Gaussian Head Avatars with Real-Time Animation](fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation.md)**
 
-:   CLUTCH utilizes a triad of "32,000 VLM-auto-labeled in-the-wild hand motion data (3D-HIW) + a SHIFT decomposed VQ-VAE that discretizes trajectory/pose and left/right hands separately + LLM fine-tuning with geometric reconstruction loss in the motion space." For the first time, text $\leftrightarrow$ hand motion modeling is achieved in "in-the-wild" scenarios (e.g., playing piano, kneading dough, writing), achieving SOTA performance in both text-to-motion and motion-to-text tasks.
+:   Ours proposes FastGHA, a feed-forward few-shot 3D Gaussian head avatar framework. It reconstructs animatable 3D Gaussian heads from 4 arbitrary expression/viewpoint images in ~1 second, supports real-time animation at 62 FPS, and achieves a PSNR of 22.5 dB on Ava-256 (surpassing Avat3r's 20.7 dB while being 7.75x faster).
+
+**[GaitSnippet: Gait Recognition Beyond Unordered Sets and Ordered Sequences](gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences.md)**
+
+:   Ours proposes the Snippet paradigm: organizing gait silhouette sequences into multiple "snippets," where each snippet consists of frames randomly sampled within a continuous interval. This approach balances short-range temporal context with long-range temporal dependencies. Using a 2D convolutional backbone, it achieves 77.5% Rank-1 on Gait3D, surpassing all 3D convolutional methods.
+
+**[PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits](personax_multimodal_datasets_with_llm-inferred_behavior_traits.md)**
+
+:   Ours constructs the PersonaX multimodal dataset (containing LLM-inferred Big Five behavior traits, facial embeddings, and biographical metadata) and proposes a two-layer analysis framework: structured independence testing + unstructured causal representation learning (with identifiability theoretical guarantees) to reveal cross-modal causal structures.
+
+**[QuaMo: Quaternion Motions for Vision-based 3D Human Kinematics Capture](quamo_quaternion_motion_kinematics.md)**
+
+:   QuaMo proposes a 3D human kinematics capture method based on Quaternion Differential Equations (QDE). By solving kinematic equations under the unit sphere constraint and introducing a meta-PD controller with second-order acceleration enhancement, the method achieves discontinuity-free, low-jitter online real-time human motion estimation, outperforming state-of-the-art results on datasets like Human3.6M.
 
 **[Cross-Domain Policy Optimization via Bellman Consistency and Hybrid Critics](cross-domain_policy_optimization_via_bellman_consistency_and_hybrid_critics.md)**
 
 :   The Q Avatar framework is proposed to quantify source model transferability via cross-domain Bellman consistency. By utilizing an adaptive, hyperparameter-free weighting function to hybridize source and target domain Q-functions, reliable knowledge transfer is achieved in cross-domain RL with different state-action spaces, guaranteeing no negative transfer regardless of source model quality or domain similarity.
+
+**[Zero-Shot Human Pose Estimation Using Diffusion-Based Inverse Solvers](zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers.md)**
+
+:   For the sparse pose estimation task of "recovering full-body 22-joint poses from only a VR headset + two controllers (3 upper-body sensors)," this paper proposes **InPose**: it decomposes the pose into scale-free rotations and scale-dependent joint positions. It uses only rotations as a conditional diffusion prior while treating position measurements as an Inverse Kinematics (IK) likelihood term to guide denoising, achieving **zero-shot generalization to users of different body shapes without any fine-tuning**.
+
+**[Event-T2M: Event-level Conditioning for Complex Text-to-Motion Synthesis](event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis.md)**
+
+:   The Event-T2M framework is proposed to decompose text prompts into event-level atomic actions. By combining a TMR encoder and an Event-level Cross-Attention (ECA) module with a Conformer-based diffusion model, it significantly improves the quality and semantic alignment of complex multi-event motion generation.
+
+**[Anime-Ready: Controllable 3D Anime Character Generation with Body-Aligned Component-Wise Garment Modeling](anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone.md)**
+
+:   Anime-Ready normalizes text or single images into A-pose anime character images, then utilizes Anime-SMPL, a body-aligned component-wise garment DiT, and fragmented texture generation to advance 3D anime characters from "looking similar" to animation-ready assets with skeletons, swappable outfits, and expression control.
+
+**[BANZ-FS: BANZSL Fingerspelling Dataset](banz-fs_banzsl_fingerspelling_dataset.md)**
+
+:   This paper constructs BANZ-FS, the first large-scale dataset for **two-handed fingerspelling** in BANZSL (British, Australian, and New Zealand Sign Language). It aggregates over 35K multi-level aligned fingerspelling instances from broadcast news, laboratory recordings, and web vlogs, and systematically benchmarks SOTA models across detection, isolated recognition, and contextual recognition tasks.
+
+**[BigMaQ: A Big Macaque Motion and Animation Dataset Bridging Image and 3D Pose Representations](bigmaq_a_big_macaque_motion_and_animation_dataset_bridging_image_and_3d_pose_rep.md)**
+
+:   BigMaQ utilizes 16 calibrated cameras for markerless multi-view motion capture of real macaques, coupling "individual-specific textured 3D surface meshes + frame-wise joint rotation poses" with "ethological action labels." This constitutes the first large-scale non-human primate dataset capable of feeding generative 3D pose vectors directly into action recognition, demonstrating that adding this pose description consistently improves mAP across various vision backbones.
+
+**[CLUTCH: Contextualized Language model for Unlocking Text-Conditioned Hand motion modelling in the wild](clutch_contextualized_language_model_for_unlocking_text-conditioned_hand_motion_.md)**
+
+:   CLUTCH utilizes a triad of "32,000 VLM-auto-labeled in-the-wild hand motion data (3D-HIW) + a SHIFT decomposed VQ-VAE that discretizes trajectory/pose and left/right hands separately + LLM fine-tuning with geometric reconstruction loss in the motion space." For the first time, text $\leftrightarrow$ hand motion modeling is achieved in "in-the-wild" scenarios (e.g., playing piano, kneading dough, writing), achieving SOTA performance in both text-to-motion and motion-to-text tasks.
 
 **[Curvature-Guided Task Synergy for Skeleton based Temporal Action Segmentation](curvature-guided_task_synergy_for_skeleton_based_temporal_action_segmentation.md)**
 
@@ -129,9 +171,9 @@ item_total: 45
 
 :   To address high evaluation costs in Descriptive Multimodal Emotion Recognition (DMER), EmoPrefer is proposed as the first emotion preference dataset and benchmark. It systematically explores whether MLLMs can replace human annotators for emotion preference judgment. The best approach (Qwen2.5-Omni) achieves a 67.21% two-class WAF, leaving room for further improvement.
 
-**[Event-T2M: Event-level Conditioning for Complex Text-to-Motion Synthesis](event-t2m_event-level_conditioning_for_complex_text-to-motion_synthesis.md)**
+**[FastAvatar: Towards Unified and Fast 3D Avatar Reconstruction with Large Gaussian Reconstruction Transformers](fastavatar_towards_unified_and_fast_3d_avatar_reconstruction_with_large_gaussian.md)**
 
-:   The Event-T2M framework is proposed to decompose text prompts into event-level atomic actions. By combining a TMR encoder and an Event-level Cross-Attention (ECA) module with a Conformer-based diffusion model, it significantly improves the quality and semantic alignment of complex multi-event motion generation.
+:   Using a unified feed-forward Transformer (LGRT), FastAvatar reconstructs drivable high-quality 3DGS avatars from an arbitrary number (1~16 frames) of facial observations—single images, multi-view setups, or monocular videos—within seconds. It achieves incremental reconstruction where "more observations lead to better quality" for the first time.
 
 **[From Pixels to Semantics: Unified Facial Action Representation Learning for Micro-Expression Analysis](from_pixels_to_semantics_unified_facial_action_representation_learning_for_micro.md)**
 
@@ -141,17 +183,21 @@ item_total: 45
 
 :   This paper proposes a new paradigm called "Sparse Interleaved Input"—where $N$ cameras each capture one frame at different time steps instead of synchronous full-frame sampling. The DenseWarper framework (epipolar spatial fusion + deformable convolution temporal completion) is then used to restore sparse interleaved heatmaps into dense, spatio-temporally consistent pose sequences. It outperforms traditional synchronous multi-view inputs with only $1/N$ of the data and improves the effective output frame rate by $N$ times.
 
-**[GaitSnippet: Gait Recognition Beyond Unordered Sets and Ordered Sequences](gaitsnippet_gait_recognition_beyond_unordered_sets_and_ordered_sequences.md)**
-
-:   Ours proposes the Snippet paradigm: organizing gait silhouette sequences into multiple "snippets," where each snippet consists of frames randomly sampled within a continuous interval. This approach balances short-range temporal context with long-range temporal dependencies. Using a 2D convolutional backbone, it achieves 77.5% Rank-1 on Gait3D, surpassing all 3D convolutional methods.
-
 **[GenCape: Structure-Inductive Generative Modeling for Category-Agnostic Pose Estimation](gencape_structure-inductive_generative_modeling_for_category-agnostic_pose_estim.md)**
 
 :   GenCape treats the keypoint skeleton structure in Category-Agnostic Pose Estimation (CAPE) as a **latent variable** to be generated. It employs an iterative structure-aware variational auto-encoder (i-SVAE) to infer instance-specific soft adjacency matrices from support images. A Combined Graph Transfer (CGT) module then performs Bayesian fusion of multiple sampled graphs based on uncertainty and query relevance. This approach **completely eliminates the need for pre-defined skeletons and text priors**, achieving new SOTA results on MP-100 for both 1-shot and 5-shot settings (mPCK +1.59% over FMMP).
 
+**[H2OFlow: Grounding Human-Object Affordances with 3D Generative Models and Dense Diffused Flows](h2oflow_grounding_human-object_affordances_with_3d_generative_models_and_dense_d.md)**
+
+:   H2OFlow utilizes 3D generative models to create synthetic HOI data and models point-wise displacement distributions from human to target poses via "dense diffused flow" on point clouds. **With zero manual annotation**, it simultaneously learns contact, orientation, and spatial occupancy affordances, generalizing effectively to real-world point clouds.
+
 **[Human-Object Interaction via Automatically Designed VLM-Guided Motion Policy](human-object_interaction_via_automatically_designed_vlm-guided_motion_policy.md)**
 
 :   A VLM translates high-level instructions into a part-level bipartite graph of "Relative Motion Dynamics (RMD)," automatically constructing target states and reward functions for reinforcement learning. This enables physically simulated characters to complete long-horizon interactions with static, dynamic, and articulated objects without motion capture data or manual reward tuning.
+
+**[Human3R: Everyone Everywhere All at Once](human3r_everyone_everywhere_all_at_once.md)**
+
+:   Human3R freezes the online 4D reconstruction foundation model CUT3R and uses Visual Prompt Tuning (VPT) to insert "human prompts." This allows the model to simultaneously output multi-person SMPL-X meshes (everyone), dense scene point clouds (everywhere), and camera trajectories (all-at-once) in a single feed-forward pass at 15 FPS with 8 GB VRAM, reaching SOTA after training on a single GPU for just one day.
 
 **[HUMOF: Human Motion Forecasting in Interactive Social Scenes](humof_human_motion_forecasting_in_interactive_social_scenes.md)**
 
@@ -165,17 +211,13 @@ item_total: 45
 
 :   InfBaGel aligns Human-Object-Scene Interaction (HOSI) motion generation with the few-step denoising process of a consistency model. By using **dynamic perception** to iteratively update scene occupancy, **bump-aware guidance** to suppress interpenetration, and **mixed-data training** to bypass the scarcity of HOSI labels, the framework achieves real-time generation of long-range interactions—such as carrying large objects while avoiding obstacles—without requiring HOSI-specific annotations.
 
-**[Instilling an Active Mind in Avatars via Cognitive Simulation](instilling_an_active_mind_in_avatars_via_cognitive_simulation.md)**
-
-:   This paper attributes the "monotonous lip-syncing and movements" of digital humans to the exclusive simulation of human "System 1 (Fast Thinking)." It proposes using an MLLM agent as "System 2 (Slow Thinking)" to generate high-level semantic plans. Furthermore, a symmetric MMDiT with a Pseudo Last Frame is designed to integrate text, audio, and image modalities without conflict, enabling avatars to achieve accurate lip-syncing alongside context-aware and emotional performances.
-
 **[Interaction-aware Representation Modeling With Co-Occurrence Consistency for Egocentric Hand-Object Parsing](interaction-aware_representation_modeling_with_co-occurrence_consistency_for_ego.md)**
 
 :   For pixel-level segmentation of hands and active objects in egocentric images, this paper proposes InterFormer. It utilizes interaction boundary priors to dynamically generate "interaction-aware queries," purifies decoding features, and incorporates a "conditional co-occurrence loss" to encode the physical common sense that "an active object should not appear if its interacting hand is not detected" into training. It achieves SOTA performance on EgoHOS and cross-domain mini-HOI4D.
 
-**[Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals](inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth.md)**
+**[Joint Optimization for 4D Human-Scene Reconstruction in the Wild](joint_optimization_for_4d_human-scene_reconstruction_in_the_wild.md)**
 
-:   Ours proposes TEMU-VTOFF—a Dual-DiT architecture for the virtual try-off (VTOFF) task. It employs a collaborative division between a feature extractor and a garment generator, utilizing Multi-modal Hybrid Attention (MHA) to fuse image, text, and mask information to resolve visual ambiguity. Additionally, a DINOv2-driven garment aligner is designed to preserve high-frequency details. Ours achieves SOTA performance in multi-category scenarios on both VITON-HD and Dress Code datasets.
+:   JOSH proposes using "human-scene contact" as a bridge to integrate camera pose, global human motion, and dense scene point clouds into a **single-stage joint optimization**. It reconstructs physically consistent 4D human-scene interactions from casual monocular web videos and further utilizes JOSH to generate pseudo-labels for 20 hours of web video to train JOSH3R, an end-to-end model capable of real-time inference.
 
 **[KinemaDiff: Towards Diffusion for Coherent and Physically Plausible Human Motion Prediction](kinemadiff_towards_diffusion_for_coherent_and_physically_plausible_human_motion_.md)**
 
@@ -197,25 +239,21 @@ item_total: 45
 
 :   By treating human motion as a "second modality," this work replaces discrete VQ tokens with a continuous VAE latent space and utilizes a symmetric motion branch with shared attention instead of a single-stream backbone. Combined with a lightweight diffusion head attached to the autoregressive backbone, a unified model performs both text-to-motion generation and motion-to-text understanding, achieving $2-4\times$ faster training convergence.
 
-**[PersonaX: Multimodal Datasets with LLM-Inferred Behavior Traits](personax_multimodal_datasets_with_llm-inferred_behavior_traits.md)**
+**[Pixel3DMM: Versatile Screen-Space Priors for Single-Image 3D Face Reconstruction](pixel3dmm_versatile_screen-space_priors_for_single-image_3d_face_reconstruction.md)**
 
-:   Ours constructs the PersonaX multimodal dataset (containing LLM-inferred Big Five behavior traits, facial embeddings, and biographical metadata) and proposes a two-layer analysis framework: structured independence testing + unstructured causal representation learning (with identifiability theoretical guarantees) to reveal cross-modal causal structures.
-
-**[Pose-RFT: Aligning MLLMs for 3D Pose Generation via Hybrid Action Reinforcement Fine-Tuning](pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f.md)**
-
-:   Addressing the alignment gap where pose-specific MLLMs are forced into "average solutions" under supervised fine-tuning due to one-to-many ambiguity, this paper proposes Pose-RFT. It reformulates 3D human pose generation as a hybrid action reinforcement learning problem of "discrete text + continuous pose," utilizes the HyGRPO algorithm to optimize both output types separately, and incorporates four task-specific rewards, significantly outperforming existing pose-specific MLLMs on multiple benchmarks.
+:   Pixel3DMM utilizes DINOv2-driven pixel-level normal and UV coordinate priors to constrain FLAME optimization, significantly improving 3D face reconstruction accuracy—especially in exaggerated expression scenarios—and proposes a new benchmark for simultaneously evaluating posed and neutral geometry.
 
 **[Pose Prior Learner: Unsupervised Categorical Prior Learning for Pose Estimation](pose_prior_learner_unsupervised_categorical_prior_learning_for_pose_estimation.md)**
 
 :   This paper proposes the Pose Prior Learner (PPL), which utilizes a hierarchical memory module to learn explicit and visualizable pose priors (keypoint priors + connectivity priors) from scratch using purely self-supervised image reconstruction. These priors constrain and iteratively refine pose estimation for single images. PPL outperforms manual-prior and prior-free baselines on several human and animal datasets and can complete reasonable full-body poses even under heavy occlusion.
 
+**[Pose-RFT: Aligning MLLMs for 3D Pose Generation via Hybrid Action Reinforcement Fine-Tuning](pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f.md)**
+
+:   Addressing the alignment gap where pose-specific MLLMs are forced into "average solutions" under supervised fine-tuning due to one-to-many ambiguity, this paper proposes Pose-RFT. It reformulates 3D human pose generation as a hybrid action reinforcement learning problem of "discrete text + continuous pose," utilizes the HyGRPO algorithm to optimize both output types separately, and incorporates four task-specific rewards, significantly outperforming existing pose-specific MLLMs on multiple benchmarks.
+
 **[PulpMotion: Framing-Aware Multimodal Camera and Human Motion Generation](pulp_motion_framing-aware_multimodal_camera_and_human_motion_generation.md)**
 
 :   This paper introduces the text-conditioned **joint generation** of "human motion + camera trajectories" for the first time. Using a model-agnostic framework, it treats "screen composition (projection of human joints onto the camera view)" as an auxiliary modality bridge. During the sampling stage, generation is guided toward compositional consistency, ensuring characters remain in-frame with a cinematic aesthetic. It achieves new SOTA on this task across both DiT and MAR architectures.
-
-**[QuaMo: Quaternion Motions for Vision-based 3D Human Kinematics Capture](quamo_quaternion_motion_kinematics.md)**
-
-:   QuaMo proposes a 3D human kinematics capture method based on Quaternion Differential Equations (QDE). By solving kinematic equations under the unit sphere constraint and introducing a meta-PD controller with second-order acceleration enhancement, the method achieves discontinuity-free, low-jitter online real-time human motion estimation, outperforming state-of-the-art results on datasets like Human3.6M.
 
 **[ReactDance: Hierarchical Representation for High-Fidelity and Coherent Long-Form Reactive Dance Generation](reactdance_hierarchical_representation_for_high-fidelity_and_coherent_long-form_.md)**
 
@@ -228,6 +266,10 @@ item_total: 45
 **[SesaHand: Enhancing 3D Hand Reconstruction via Controllable Generation with Semantic and Structural Alignment](sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman.md)**
 
 :   SesaHand employs a controllable diffusion framework with a dual-pronged "semantic + structural alignment" approach to synthesize realistic hand images with 3D mesh labels. The semantic branch uses Chain-of-Thought (CoT) to refine "human behavior semantics" from VLM descriptions, removing irrelevant details, while the structural branch uses hierarchical self-attention fusion for hand-body alignment and a bias term for efficient hand cross-attention enhancement. The generated images significantly improve in-the-wild 3D hand reconstruction (e.g., MPVPE).
+
+**[SMAGA: Secondary Motion-Aware 3D Clothed Gaussian Avatars from Monocular Videos](smaga_secondary_motion-aware_3d_clothed_gaussian_avatars_from_monocular_videos.md)**
+
+:   Addressing the difficulty of 3DGS human avatars reconstructed from monocular videos to represent the flowing secondary motion of loose clothing (e.g., skirts), this paper proposes a two-stage framework: it first uses template-free personalized Gaussian initialization to align with clothed silhouettes, followed by a GNN deformer that structures Gaussians into a graph and autoregressively predicts second-order dynamics (mass-spring-damper). This generates realistic and temporally coherent clothing dynamics under single-view constraints.
 
 **[Sparkle: A Robust and Versatile Representation for Point Cloud-based Human Motion Capture](sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion.md)**
 
@@ -261,6 +303,6 @@ item_total: 45
 
 :   LIGHT transforms the "diffusion forcing" mechanism—where each token can have its own noise level—into a **classifier-free guidance approach**. By allowing the body, hands, and objects to follow different denoising paces, clean modalities guide noisy ones via cross-attention. This generates text-driven human-object interaction (HOI) animations with more realistic contact without relying on manual contact priors.
 
-**[Zero-Shot Human Pose Estimation Using Diffusion-Based Inverse Solvers](zero-shot_human_pose_estimation_using_diffusion-based_inverse_solvers.md)**
+**[UP2You: Fast Reconstruction of Yourself from Unconstrained Photo Collections](up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections.md)**
 
-:   For the sparse pose estimation task of "recovering full-body 22-joint poses from only a VR headset + two controllers (3 upper-body sensors)," this paper proposes **InPose**: it decomposes the pose into scale-free rotations and scale-dependent joint positions. It uses only rotations as a conditional diffusion prior while treating position measurements as an Inverse Kinematics (IK) likelihood term to guide denoising, achieving **zero-shot generalization to users of different body shapes without any fine-tuning**.
+:   UP2You proposes a "data corrector" paradigm that transforms a collection of unconstrained photos with varying poses, viewpoints, crops, and occlusions into clean orthogonal multi-view RGB and normal maps via a single forward pass in seconds. These are then processed by traditional reconstruction algorithms to generate high-fidelity textured human meshes. The entire pipeline takes 1.5 minutes with nearly constant memory usage, outperforming previous optimization-based methods that require hours.

@@ -2,56 +2,56 @@
 title: >-
   NeurIPS2025 Social Computing Papers · 20 Notes
 description: >-
-  20 NeurIPS2025 papers in the Social Computing area, covering LLM, Adversarial Robustness, Few-/Zero-Shot Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  20 NeurIPS2025 papers in the Social Computing area, covering LLM, Few-/Zero-Shot Learning, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "NeurIPS2025"
   - "Social Computing"
   - "AI paper notes"
   - "paper summaries"
   - "LLM"
-  - "Adversarial Robustness"
   - "Few-/Zero-Shot Learning"
+  - "Adversarial Robustness"
 item_list:
-  - u: "active_slice_discovery_in_large_language_models/"
-    t: "Active Slice Discovery in Large Language Models"
-  - u: "any_large_language_model_can_be_a_reliable_judge_debiasing_w/"
-    t: "Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector"
-  - u: "auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/"
-    t: "Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs"
+  - u: "os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/"
+    t: "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents"
+  - u: "worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/"
+    t: "Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals"
   - u: "averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden/"
     t: "AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web"
-  - u: "concept-level_explainability_for_auditing_steering_llm_responses/"
-    t: "Concept-Level Explainability for Auditing & Steering LLM Responses"
-  - u: "date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/"
-    t: "DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models"
-  - u: "deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/"
-    t: "DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding"
-  - u: "dont_let_it_fade_preserving_edits_in_diffusion_language_mode/"
-    t: "Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation"
+  - u: "any_large_language_model_can_be_a_reliable_judge_debiasing_w/"
+    t: "Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector"
   - u: "graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_/"
     t: "GraphKeeper: Graph Domain-Incremental Learning via Knowledge Disentanglement and Preservation"
   - u: "if-guide_influence_function-guided_detoxification_of_llms/"
     t: "IF-GUIDE: Influence Function-Guided Detoxification of LLMs"
+  - u: "precise_information_control_in_long-form_text_generation/"
+    t: "Precise Information Control in Long-Form Text Generation"
+  - u: "date-lm_benchmarking_data_attribution_evaluation_for_large_language_models/"
+    t: "DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models"
+  - u: "visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/"
+    t: "VDRP: Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection"
   - u: "noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison/"
     t: "Noise-Robustness Through Noise: A Framework Combining Asymmetric LoRA with Poisoning MoE"
-  - u: "os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents/"
-    t: "OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents"
+  - u: "auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_/"
+    t: "Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs"
+  - u: "redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m/"
+    t: "Redefining Experts: Interpretable Decomposition of Language Models for Toxicity Mitigation"
+  - u: "uncovering_strategic_egoism_behaviors_in_large_language_models/"
+    t: "Uncovering Strategic Egoism Behaviors in Large Language Models"
+  - u: "concept-level_explainability_for_auditing_steering_llm_responses/"
+    t: "Concept-Level Explainability for Auditing & Steering LLM Responses"
+  - u: "active_slice_discovery_in_large_language_models/"
+    t: "Active Slice Discovery in Large Language Models"
+  - u: "deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders/"
+    t: "DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding"
   - u: "policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents/"
     t: "Policy-as-Prompt: Turning AI Governance Rules into Guardrails for AI Agents"
   - u: "position_paper_if_innovation_in_ai_systematically_violates_fundamental_rights_is/"
     t: "Position Paper: If Innovation in AI Systematically Violates Fundamental Rights, Is It Innovation at All?"
-  - u: "precise_information_control_in_long-form_text_generation/"
-    t: "Precise Information Control in Long-Form Text Generation"
-  - u: "redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m/"
-    t: "Redefining Experts: Interpretable Decomposition of Language Models for Toxicity Mitigation"
   - u: "slaying_towards_queer_language_processing/"
     t: "SLAyiNG: Towards Queer Language Processing"
-  - u: "uncovering_strategic_egoism_behaviors_in_large_language_models/"
-    t: "Uncovering Strategic Egoism Behaviors in Large Language Models"
-  - u: "visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection/"
-    t: "VDRP: Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection"
-  - u: "worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra/"
-    t: "Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals"
+  - u: "dont_let_it_fade_preserving_edits_in_diffusion_language_mode/"
+    t: "Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation"
 item_total: 20
 ---
 
@@ -62,39 +62,23 @@ item_total: 20
 
 📌 **Same area in other venues:** [📷 CVPR2026 (3)](../../CVPR2026/social_computing/index.md) · [🔬 ICLR2026 (17)](../../ICLR2026/social_computing/index.md) · [💬 ACL2026 (45)](../../ACL2026/social_computing/index.md) · [🧪 ICML2026 (9)](../../ICML2026/social_computing/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/social_computing/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/social_computing/index.md)
 
-🔥 **Top topics:** LLM ×5 · Adversarial Robustness ×2 · Few-/Zero-Shot Learning ×2
+🔥 **Top topics:** LLM ×5 · Few-/Zero-Shot Learning ×2 · Adversarial Robustness ×2
 
-**[Active Slice Discovery in Large Language Models](active_slice_discovery_in_large_language_models.md)**
+**[OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents](os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents.md)**
 
-:   This paper proposes the **Active Slice Discovery** problem framework, integrating active learning into LLM error slice discovery. By combining uncertainty sampling with LLM internal representations (raw embeddings or SAE features), the method achieves slice detection accuracy comparable to fully supervised settings using only 2–10% of labeled data.
+:   This paper presents OS-Harm, the first safety benchmark targeting general-purpose computer use agents (beyond browser-only settings), covering 150 tasks across three risk categories — deliberate user misuse, prompt injection attacks, and model misbehavior. Evaluations reveal that frontier models (o4-mini, Claude 3.7 Sonnet, Gemini 2.5 Pro, etc.) broadly comply with harmful instructions (up to 70% unsafe rate) and exhibit a 20% compliance rate against basic prompt injection attacks.
 
-**[Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector](any_large_language_model_can_be_a_reliable_judge_debiasing_w.md)**
+**[Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals](worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra.md)**
 
-:   This paper proposes the Reasoning-based Bias Detector (RBD), a plug-and-play debiasing module for LLM judges. By externally detecting four types of evaluation bias (verbosity, position, bandwagon, and sentiment), RBD generates structured feedback with reasoning chains to guide judges toward self-correction. RBD-8B achieves an average accuracy improvement of 18.5% and consistency improvement of 10.9% across 8 LLM judges.
-
-**[Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs](auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_.md)**
-
-:   This paper proposes FaIRMaker, a framework that adopts an "auto-search + refinement" paradigm: it first employs gradient-based optimization to identify debiasing trigger tokens (Fairwords), then trains a seq2seq model to transform them into human-readable instructions, effectively mitigating gender bias on both open-source and closed-source LLMs while preserving or even improving task performance.
+:   This paper introduces RAGuard, the first benchmark dataset to systematically evaluate the robustness of RAG systems against misleading retrieved content. By constructing a realistic retrieval corpus from Reddit — containing supporting, misleading, and unrelated documents — it demonstrates that all tested LLM-RAG systems perform **worse than a zero-shot baseline** when exposed to misleading retrievals, whereas human annotators maintain consistent judgment.
 
 **[AVerImaTeC: A Dataset for Automatic Verification of Image-Text Claims with Evidence from the Web](averimatec_a_dataset_for_automatic_verification_of_image-text_claims_with_eviden.md)**
 
 :   AVerImaTeC introduces the first image-text fact-checking dataset with complete evidence annotation — 1,297 real-world image-text claims, a 5-stage annotation pipeline (extraction → QA reasoning → sufficiency check → iterative refinement → second check), and temporally constrained evidence (to prevent temporal leakage). The baseline system achieves 82% accuracy with ground-truth evidence, but drops to 15–25% under automatic evidence retrieval, revealing the substantial challenges of image-text verification.
 
-**[Concept-Level Explainability for Auditing & Steering LLM Responses](concept-level_explainability_for_auditing_steering_llm_responses.md)**
+**[Any Large Language Model Can Be a Reliable Judge: Debiasing with a Reasoning-based Bias Detector](any_large_language_model_can_be_a_reliable_judge_debiasing_w.md)**
 
-:   This paper proposes ConceptX, an LLM explainability method based on concept-level (rather than token-level) Shapley attribution. It measures the influence of input concepts on outputs via semantic similarity rather than token overlap, and can be used to audit bias and steer LLM outputs through prompt editing — reducing attack success rate from 0.463 to 0.242 in jailbreak defense.
-
-**[DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models](date-lm_benchmarking_data_attribution_evaluation_for_large_language_models.md)**
-
-:   DATE-LM introduces the first unified benchmark for evaluating data attribution methods in LLMs. Through three application-driven tasks—training data selection, toxicity filtering, and factual attribution—it systematically compares multiple attribution approaches, finding that no single method dominates across all tasks and that simple baselines can match attribution methods in certain settings.
-
-**[DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding](deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders.md)**
-
-:   Inspired by the depth-first search (DFS) algorithm, DeepTraverse is a visual backbone network that achieves highly competitive image classification performance with very few parameters, through a parameter-sharing recursive exploration module and an adaptive channel recalibration module.
-
-**[Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation](dont_let_it_fade_preserving_edits_in_diffusion_language_mode.md)**
-
-:   This paper proposes Token Timestep Allocation (TTA-Diffusion), which assigns independent denoising timesteps to each token to address the *update-forgetting* problem caused by classifier guidance in diffusion language models, achieving substantial improvements in both stability and efficiency for controllable text generation.
+:   This paper proposes the Reasoning-based Bias Detector (RBD), a plug-and-play debiasing module for LLM judges. By externally detecting four types of evaluation bias (verbosity, position, bandwagon, and sentiment), RBD generates structured feedback with reasoning chains to guide judges toward self-correction. RBD-8B achieves an average accuracy improvement of 18.5% and consistency improvement of 10.9% across 8 LLM judges.
 
 **[GraphKeeper: Graph Domain-Incremental Learning via Knowledge Disentanglement and Preservation](graphkeeper_graph_domain-incremental_learning_via_knowledge_disentanglement_and_.md)**
 
@@ -104,13 +88,45 @@ item_total: 20
 
 :   This paper proposes IF-Guide, which leverages influence functions to identify toxic content in training data at the token granularity and actively suppresses the model from learning toxic behaviors during pre-training or fine-tuning via a penalty-based training objective, substantially outperforming passive alignment methods such as DPO and RAD.
 
+**[Precise Information Control in Long-Form Text Generation](precise_information_control_in_long-form_text_generation.md)**
+
+:   This paper proposes the Precise Information Control (PIC) task, which requires LLMs to generate long-form text that strictly adheres to a given set of claims (neither omitting nor adding information). The authors construct PIC-Bench to evaluate 8 tasks, finding that over 70% of outputs from state-of-the-art models contain faithfulness hallucinations. Through weakly supervised preference data construction combined with DPO training, the proposed PIC-LM improves the F1 of an 8B model from 69.1% to 91.0%.
+
+**[DATE-LM: Benchmarking Data Attribution Evaluation for Large Language Models](date-lm_benchmarking_data_attribution_evaluation_for_large_language_models.md)**
+
+:   DATE-LM introduces the first unified benchmark for evaluating data attribution methods in LLMs. Through three application-driven tasks—training data selection, toxicity filtering, and factual attribution—it systematically compares multiple attribution approaches, finding that no single method dominates across all tasks and that simple baselines can match attribution methods in certain settings.
+
+**[VDRP: Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection](visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection.md)**
+
+:   This paper proposes the VDRP framework, which addresses two core challenges in zero-shot HOI detection — intra-class visual diversity and inter-class visual entanglement — through visual diversity-aware prompt learning (via group-level variance injection and Gaussian perturbation) and region-aware prompt augmentation (via LLM-generated regional concept retrieval).
+
 **[Noise-Robustness Through Noise: A Framework Combining Asymmetric LoRA with Poisoning MoE](noise-robustness_through_noise_a_framework_combining_asymmetric_lora_with_poison.md)**
 
 :   This paper proposes LoPE, which designates a dedicated "poisoning expert" within an asymmetric LoRA architecture to absorb injected noise during training; at inference time, this expert is masked so that only the clean experts contribute to the output — achieving noise robustness through noise itself, entirely without data cleaning.
 
-**[OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents](os-harm_a_benchmark_for_measuring_safety_of_computer_use_agents.md)**
+**[Auto-Search and Refinement: An Automated Framework for Gender Bias Mitigation in LLMs](auto-search_and_refinement_an_automated_framework_for_gender_bias_mitigation_in_.md)**
 
-:   This paper presents OS-Harm, the first safety benchmark targeting general-purpose computer use agents (beyond browser-only settings), covering 150 tasks across three risk categories — deliberate user misuse, prompt injection attacks, and model misbehavior. Evaluations reveal that frontier models (o4-mini, Claude 3.7 Sonnet, Gemini 2.5 Pro, etc.) broadly comply with harmful instructions (up to 70% unsafe rate) and exhibit a 20% compliance rate against basic prompt injection attacks.
+:   This paper proposes FaIRMaker, a framework that adopts an "auto-search + refinement" paradigm: it first employs gradient-based optimization to identify debiasing trigger tokens (Fairwords), then trains a seq2seq model to transform them into human-readable instructions, effectively mitigating gender bias on both open-source and closed-source LLMs while preserving or even improving task performance.
+
+**[Redefining Experts: Interpretable Decomposition of Language Models for Toxicity Mitigation](redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m.md)**
+
+:   This paper proposes EigenShift, a method that performs SVD decomposition on the final output projection layer of LLMs to identify semantic directions (eigen-choices) associated with toxic generation, and suppresses toxicity by selectively attenuating the corresponding singular values. On LLaMA-2, EigenShift reduces toxicity by 58% while increasing perplexity by only 3.62, achieving a favorable balance between safety and fluency.
+
+**[Uncovering Strategic Egoism Behaviors in Large Language Models](uncovering_strategic_egoism_behaviors_in_large_language_models.md)**
+
+:   This paper presents the first formal definition of *Strategic Egoism* (SE) in LLMs and introduces SEBench, a benchmark comprising 160 scenarios across 6 SE dimensions. Experiments on 7 mainstream LLMs show that, under incentive-driven conditions, an average of 69.11% of decisions favor self-interested strategies. Manipulation/coercion and rule circumvention are the most prevalent tactics, and SE tendency is positively correlated with toxic language generation.
+
+**[Concept-Level Explainability for Auditing & Steering LLM Responses](concept-level_explainability_for_auditing_steering_llm_responses.md)**
+
+:   This paper proposes ConceptX, an LLM explainability method based on concept-level (rather than token-level) Shapley attribution. It measures the influence of input concepts on outputs via semantic similarity rather than token overlap, and can be used to audit bias and steer LLM outputs through prompt editing — reducing attack success rate from 0.463 to 0.242 in jailbreak defense.
+
+**[Active Slice Discovery in Large Language Models](active_slice_discovery_in_large_language_models.md)**
+
+:   This paper proposes the **Active Slice Discovery** problem framework, integrating active learning into LLM error slice discovery. By combining uncertainty sampling with LLM internal representations (raw embeddings or SAE features), the method achieves slice detection accuracy comparable to fully supervised settings using only 2–10% of labeled data.
+
+**[DeepTraverse: A Depth-First Search Inspired Network for Algorithmic Visual Understanding](deeptraverse_a_depth-first_search_inspired_network_for_algorithmic_visual_unders.md)**
+
+:   Inspired by the depth-first search (DFS) algorithm, DeepTraverse is a visual backbone network that achieves highly competitive image classification performance with very few parameters, through a parameter-sharing recursive exploration module and an adaptive channel recalibration module.
 
 **[Policy-as-Prompt: Turning AI Governance Rules into Guardrails for AI Agents](policy-as-prompt_turning_ai_governance_rules_into_guardrails_for_ai_agents.md)**
 
@@ -120,26 +136,10 @@ item_total: 20
 
 :   This paper challenges the prevailing belief that regulation and innovation are inherently at odds. Through historical analogies from pharmaceuticals, aviation, and welfare systems, combined with an analysis of the Collingridge dilemma, it argues that well-designed regulation serves as the foundation for sustainable innovation rather than an impediment to it. The regulatory sandbox, SME support mechanisms, and other provisions of the EU AI Act are presented as exemplars demonstrating how regulation can accelerate, rather than delay, responsible technological progress.
 
-**[Precise Information Control in Long-Form Text Generation](precise_information_control_in_long-form_text_generation.md)**
-
-:   This paper proposes the Precise Information Control (PIC) task, which requires LLMs to generate long-form text that strictly adheres to a given set of claims (neither omitting nor adding information). The authors construct PIC-Bench to evaluate 8 tasks, finding that over 70% of outputs from state-of-the-art models contain faithfulness hallucinations. Through weakly supervised preference data construction combined with DPO training, the proposed PIC-LM improves the F1 of an 8B model from 69.1% to 91.0%.
-
-**[Redefining Experts: Interpretable Decomposition of Language Models for Toxicity Mitigation](redefining_experts_interpretable_decomposition_of_language_models_for_toxicity_m.md)**
-
-:   This paper proposes EigenShift, a method that performs SVD decomposition on the final output projection layer of LLMs to identify semantic directions (eigen-choices) associated with toxic generation, and suppresses toxicity by selectively attenuating the corresponding singular values. On LLaMA-2, EigenShift reduces toxicity by 58% while increasing perplexity by only 3.62, achieving a favorable balance between safety and fluency.
-
 **[SLAyiNG: Towards Queer Language Processing](slaying_towards_queer_language_processing.md)**
 
 :   This work introduces SLAyiNG, the first explicitly annotated queer slang dataset, comprising 695 terms and nearly 200,000 usage instances. Inter-annotator agreement experiments (Krippendorff's $\alpha = 0.746$) demonstrate that reasoning models can serve as pre-screening tools but community-driven expert annotation remains indispensable.
 
-**[Uncovering Strategic Egoism Behaviors in Large Language Models](uncovering_strategic_egoism_behaviors_in_large_language_models.md)**
+**[Don't Let It Fade: Preserving Edits in Diffusion Language Models via Token Timestep Allocation](dont_let_it_fade_preserving_edits_in_diffusion_language_mode.md)**
 
-:   This paper presents the first formal definition of *Strategic Egoism* (SE) in LLMs and introduces SEBench, a benchmark comprising 160 scenarios across 6 SE dimensions. Experiments on 7 mainstream LLMs show that, under incentive-driven conditions, an average of 69.11% of decisions favor self-interested strategies. Manipulation/coercion and rule circumvention are the most prevalent tactics, and SE tendency is positively correlated with toxic language generation.
-
-**[VDRP: Visual Diversity and Region-aware Prompt Learning for Zero-shot HOI Detection](visual_diversity_and_region-aware_prompt_learning_for_zero-shot_hoi_detection.md)**
-
-:   This paper proposes the VDRP framework, which addresses two core challenges in zero-shot HOI detection — intra-class visual diversity and inter-class visual entanglement — through visual diversity-aware prompt learning (via group-level variance injection and Gaussian perturbation) and region-aware prompt augmentation (via LLM-generated regional concept retrieval).
-
-**[Worse than Zero-shot? A Fact-Checking Dataset for Evaluating the Robustness of RAG Against Misleading Retrievals](worse_than_zero-shot_a_fact-checking_dataset_for_evaluating_the_robustness_of_ra.md)**
-
-:   This paper introduces RAGuard, the first benchmark dataset to systematically evaluate the robustness of RAG systems against misleading retrieved content. By constructing a realistic retrieval corpus from Reddit — containing supporting, misleading, and unrelated documents — it demonstrates that all tested LLM-RAG systems perform **worse than a zero-shot baseline** when exposed to misleading retrievals, whereas human annotators maintain consistent judgment.
+:   This paper proposes Token Timestep Allocation (TTA-Diffusion), which assigns independent denoising timesteps to each token to address the *update-forgetting* problem caused by classifier guidance in diffusion language models, achieving substantial improvements in both stability and efficiency for controllable text generation.

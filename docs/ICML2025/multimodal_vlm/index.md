@@ -13,6 +13,24 @@ tags:
   - "LLM"
   - "Adversarial Robustness"
 item_list:
+  - u: "sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu/"
+    t: "SK-VQA: Synthetic Knowledge Generation at Scale for Training Context-Augmented Multimodal LLMs"
+  - u: "what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben/"
+    t: "What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities"
+  - u: "moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/"
+    t: "MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding"
+  - u: "efficient_quantification_of_multimodal_interaction_at_sample_level/"
+    t: "Efficient Quantification of Multimodal Interaction at Sample Level"
+  - u: "do_vision-language_models_really_understand_visual_language/"
+    t: "Do Vision-Language Models Really Understand Visual Language?"
+  - u: "enhancing_target-unspecific_tasks_through_a_features_matrix/"
+    t: "Enhancing Target-unspecific Tasks through a Features Matrix"
+  - u: "mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/"
+    t: "MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization"
+  - u: "parrot_multilingual_visual_instruction_tuning/"
+    t: "Parrot: Multilingual Visual Instruction Tuning"
+  - u: "universal_retrieval_for_multimodal_trajectory_modeling/"
+    t: "Universal Retrieval for Multimodal Trajectory Modeling"
   - u: "cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization/"
     t: "CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization"
   - u: "comemo_lvlms_need_image_context_with_image_memory/"
@@ -23,18 +41,12 @@ item_list:
     t: "Core Knowledge Deficits in Multi-Modal Language Models"
   - u: "diffuse_everything_multimodal_diffusion_models_on_arbitrary_state_spaces/"
     t: "Diffuse Everything: Multimodal Diffusion Models on Arbitrary State Spaces"
-  - u: "do_vision-language_models_really_understand_visual_language/"
-    t: "Do Vision-Language Models Really Understand Visual Language?"
   - u: "dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/"
     t: "Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning"
-  - u: "efficient_quantification_of_multimodal_interaction_at_sample_level/"
-    t: "Efficient Quantification of Multimodal Interaction at Sample Level"
   - u: "elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo/"
     t: "ELEMENTAL: Interactive Learning from Demonstrations and Vision-Language Models for Reward Design in Robotics"
   - u: "enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f/"
     t: "ERL-VLM: Enhancing Rating-Based RL to Leverage Feedback from Large VLMs"
-  - u: "enhancing_target-unspecific_tasks_through_a_features_matrix/"
-    t: "Enhancing Target-unspecific Tasks through a Features Matrix"
   - u: "from_black_boxes_to_transparent_minds_evaluating_and_enhancing_the_theory_of_min/"
     t: "From Black Boxes to Transparent Minds: Evaluating and Enhancing the Theory of Mind in Multimodal Large Language Models"
   - u: "graph4mm_weaving_multimodal_learning_with_structural_information/"
@@ -59,20 +71,8 @@ item_list:
     t: "LlavaGuard: An Open VLM-based Framework for Safeguarding Vision Datasets and Models"
   - u: "m3-jepa_multimodal_alignment_via_multi-gate_moe_based_on_the_joint-embedding_pre/"
     t: "M3-JEPA: Multimodal Alignment via Multi-gate MoE based on JEPA"
-  - u: "mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr/"
-    t: "MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization"
-  - u: "moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un/"
-    t: "MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding"
   - u: "omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse/"
     t: "OmniBal: Towards Fast Instruction-Tuning for Vision-Language Models via Omniverse Computation Balance"
-  - u: "parrot_multilingual_visual_instruction_tuning/"
-    t: "Parrot: Multilingual Visual Instruction Tuning"
-  - u: "ranked_from_within_ranking_large_multimodal_models_without_labels/"
-    t: "Ranked from Within: Ranking Large Multimodal Models Without Labels"
-  - u: "robust_multimodal_large_language_models_against_modality_conflict/"
-    t: "Robust Multimodal Large Language Models Against Modality Conflict"
-  - u: "rollingq_reviving_the_cooperation_dynamics_in_multimodal_transformer/"
-    t: "RollingQ: Reviving the Cooperation Dynamics in Multimodal Transformer"
 item_total: 42
 ---
 
@@ -84,6 +84,42 @@ item_total: 42
 📌 **Same area in other venues:** [📷 CVPR2026 (420)](../../CVPR2026/multimodal_vlm/index.md) · [🔬 ICLR2026 (211)](../../ICLR2026/multimodal_vlm/index.md) · [💬 ACL2026 (83)](../../ACL2026/multimodal_vlm/index.md) · [🧪 ICML2026 (89)](../../ICML2026/multimodal_vlm/index.md) · [🤖 AAAI2026 (75)](../../AAAI2026/multimodal_vlm/index.md) · [🧠 NeurIPS2025 (107)](../../NeurIPS2025/multimodal_vlm/index.md)
 
 🔥 **Top topics:** Multimodal/VLM ×28 · Alignment/RLHF ×5 · LLM ×2 · Adversarial Robustness ×2
+
+**[SK-VQA: Synthetic Knowledge Generation at Scale for Training Context-Augmented Multimodal LLMs](sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu.md)**
+
+:   Fully automated generation of SK-VQA, a large-scale synthetic KB-VQA dataset containing over 2 million QA pairs, using GPT-4 to train MLLMs for context-augmented generation, significantly outperforming existing datasets in cross-domain generalization.
+
+**[What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities](what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben.md)**
+
+:   This paper proposes OmniBench, a graph-based, scalable virtual agent benchmark. By synthesizing tasks of controllable complexity through an automated pipeline, combined with the OmniEval multi-dimensional evaluation framework, it generates 36K tasks across 20 application scenarios, systematically revealing the weaknesses of virtual agents across different capability dimensions.
+
+**[MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding](moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un.md)**
+
+:   To address the "Attention Deficit Disorder" issue characterized by cross-modal attention inconsistency and layer-wise decay in Multimodal Large Language Models (MLLMs), this paper proposes a modular duplex attention mechanism named MODA. By decoupling attention into intra-modal self-refinement and inter-modal interaction pathways, and utilizing a Duplex Aligner combined with adaptive masked attention to implement a "Correct-after-Align" strategy, its effectiveness is validated across 21 perception, cognition, and emotion benchmarks.
+
+**[Efficient Quantification of Multimodal Interaction at Sample Level](efficient_quantification_of_multimodal_interaction_at_sample_level.md)**
+
+:   Proposes the LSMI (Lightweight Sample-wise Multimodal Interaction) estimator, achieving precise and efficient **sample-wise** quantification of multimodal interactions (redundancy, uniqueness, and synergy) on real-world continuous distribution data for the first time, and demonstrates its practical value in data partitioning, knowledge distillation, and model ensemble.
+
+**[Do Vision-Language Models Really Understand Visual Language?](do_vision-language_models_really_understand_visual_language.md)**
+
+:   This work systematically evaluates the diagram understanding capabilities of large vision-language models (LVLMs) by constructing a comprehensive test suite (including synthetic and real-world diagrams). It reveals that while models can identify entities, their understanding of relationships is extremely limited; their seemingly excellent performance in diagram reasoning actually stems from utilizing background knowledge as a shortcut.
+
+**[Enhancing Target-unspecific Tasks through a Features Matrix](enhancing_target-unspecific_tasks_through_a_features_matrix.md)**
+
+:   Proposes the Features Matrix (FM) method, which leverages multiple hand-crafted prompt templates to extract general knowledge from frozen CLIP to construct a features matrix. By aligning unexpected features with fine-tuned visual features, it enhances the model's performance on target-unspecific tasks (e.g., base-to-novel generalization, cross-dataset generalization, domain generalization).
+
+**[MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization](mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr.md)**
+
+:   This paper proposes MMedPO, a clinical-aware multimodal medical preference optimization method. By constructing multimodal preference data through believable hallucination injection and localized lesion noise addition, and leveraging collaboration among multiple medical LLMs to evaluate clinical relevance as a weighting signal integrated into DPO training, it achieves average improvements of 14.2% and 51.7% on Med-VQA and report generation tasks, respectively.
+
+**[Parrot: Multilingual Visual Instruction Tuning](parrot_multilingual_visual_instruction_tuning.md)**
+
+:   Proposes Parrot, which utilizes a text-guided cross-attention mechanism and an MoE module to transform English-biased visual features into language-specific representations, significantly enhancing the multilingual capabilities of MLLMs with an extremely small amount of multilingual data (~10K samples per language).
+
+**[Universal Retrieval for Multimodal Trajectory Modeling](universal_retrieval_for_multimodal_trajectory_modeling.md)**
+
+:   This work systematically defines the multimodal trajectory retrieval task for the first time. It constructs the Unified Agent Trajectory Dataset (UATD) containing 7,747 demonstrations and 82,793 states, alongside the GAE-Bench benchmark containing 714,628 positive sample pairs. Additionally, the VLM2Vec-based GAE-Retriever framework is proposed, achieving an average improvement of 10.22 percentage points over the strongest baseline, VLM2Vec-V2.2, across 5 GUI environments.
 
 **[CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization](cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization.md)**
 
@@ -105,17 +141,9 @@ item_total: 42
 
 :   This work proposes a unified framework for constructing multimodal diffusion models on arbitrary state spaces. By introducing independent decoupled noise schedules for each modality, it simultaneously achieves both unconditional and modality-conditional generation within a single model without requiring external tokenizers or VAE preprocessing.
 
-**[Do Vision-Language Models Really Understand Visual Language?](do_vision-language_models_really_understand_visual_language.md)**
-
-:   This work systematically evaluates the diagram understanding capabilities of large vision-language models (LVLMs) by constructing a comprehensive test suite (including synthetic and real-world diagrams). It reveals that while models can identify entities, their understanding of relationships is extremely limited; their seemingly excellent performance in diagram reasoning actually stems from utilizing background knowledge as a shortcut.
-
 **[Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning](dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_.md)**
 
 :   This paper proposes the D-MoLE method, which automatically evolves the MLLM architecture under parameter budget constraints to continuously adapt to new tasks, achieving an average improvement of 15% over the best baseline through a dynamic layer-wise LoRA expert allocator and a gradient-based inter-modal continual curriculum strategy.
-
-**[Efficient Quantification of Multimodal Interaction at Sample Level](efficient_quantification_of_multimodal_interaction_at_sample_level.md)**
-
-:   Proposes the LSMI (Lightweight Sample-wise Multimodal Interaction) estimator, achieving precise and efficient **sample-wise** quantification of multimodal interactions (redundancy, uniqueness, and synergy) on real-world continuous distribution data for the first time, and demonstrates its practical value in data partitioning, knowledge distillation, and model ensemble.
 
 **[ELEMENTAL: Interactive Learning from Demonstrations and Vision-Language Models for Reward Design in Robotics](elemental_interactive_learning_from_demonstrations_and_vision-language_models_fo.md)**
 
@@ -124,10 +152,6 @@ item_total: 42
 **[ERL-VLM: Enhancing Rating-Based RL to Leverage Feedback from Large VLMs](enhancing_rating-based_reinforcement_learning_to_effectively_leverage_feedback_f.md)**
 
 :   ERL-VLM is proposed to leverage Large Vision-Language Models (VLMs) to provide absolute ratings for single trajectories instead of pairwise preferences. By combining stratified sampling and MAE loss to address data imbalance and noisy labels, it significantly improves VLM feedback-driven reward learning.
-
-**[Enhancing Target-unspecific Tasks through a Features Matrix](enhancing_target-unspecific_tasks_through_a_features_matrix.md)**
-
-:   Proposes the Features Matrix (FM) method, which leverages multiple hand-crafted prompt templates to extract general knowledge from frozen CLIP to construct a features matrix. By aligning unexpected features with fine-tuned visual features, it enhances the model's performance on target-unspecific tasks (e.g., base-to-novel generalization, cross-dataset generalization, domain generalization).
 
 **[From Black Boxes to Transparent Minds: Evaluating and Enhancing the Theory of Mind in Multimodal Large Language Models](from_black_boxes_to_transparent_minds_evaluating_and_enhancing_the_theory_of_min.md)**
 
@@ -177,21 +201,9 @@ item_total: 42
 
 :   Generalizes JEPA (Joint-Embedding Predictive Architecture) to multimodal alignment of arbitrary modality combinations. It utilizes a Multi-gate MoE as a cross-modal predictor to perform alignment in the latent space (rather than the token space), where the gating function decouples modality-specific and shared information. Alternating gradient descent is employed to avoid gradient conflict between multi-directional tasks. With only 140M trainable parameters, it outperforms state-of-the-art models like BLIP-2 (1.2B) on multiple retrieval and classification tasks.
 
-**[MMedPO: Aligning Medical Vision-Language Models with Clinical-Aware Multimodal Preference Optimization](mmedpo_aligning_medical_vision-language_models_with_clinical-aware_multimodal_pr.md)**
-
-:   This paper proposes MMedPO, a clinical-aware multimodal medical preference optimization method. By constructing multimodal preference data through believable hallucination injection and localized lesion noise addition, and leveraging collaboration among multiple medical LLMs to evaluate clinical relevance as a weighting signal integrated into DPO training, it achieves average improvements of 14.2% and 51.7% on Med-VQA and report generation tasks, respectively.
-
-**[MODA: MOdular Duplex Attention for Multimodal Perception, Cognition, and Emotion Understanding](moda_modular_duplex_attention_for_multimodal_perception_cognition_and_emotion_un.md)**
-
-:   To address the "Attention Deficit Disorder" issue characterized by cross-modal attention inconsistency and layer-wise decay in Multimodal Large Language Models (MLLMs), this paper proposes a modular duplex attention mechanism named MODA. By decoupling attention into intra-modal self-refinement and inter-modal interaction pathways, and utilizing a Duplex Aligner combined with adaptive masked attention to implement a "Correct-after-Align" strategy, its effectiveness is validated across 21 perception, cognition, and emotion benchmarks.
-
 **[OmniBal: Towards Fast Instruction-Tuning for Vision-Language Models via Omniverse Computation Balance](omnibal_towards_fast_instruction-tuning_for_vision-language_models_via_omniverse.md)**
 
 :   To address the computation imbalance caused by data and model heterogeneity in large-scale vision-language model instruction-tuning, the OmniBal framework is proposed to systematically balance computational workloads across devices from three perspectives: data, model, and memory, achieving approximately $1.8\times$ training speedup on InternVL-Chat.
-
-**[Parrot: Multilingual Visual Instruction Tuning](parrot_multilingual_visual_instruction_tuning.md)**
-
-:   Proposes Parrot, which utilizes a text-guided cross-attention mechanism and an MoE module to transform English-biased visual features into language-specific representations, significantly enhancing the multilingual capabilities of MLLMs with an extremely small amount of multilingual data (~10K samples per language).
 
 **[Ranked from Within: Ranking Large Multimodal Models Without Labels](ranked_from_within_ranking_large_multimodal_models_without_labels.md)**
 
@@ -204,10 +216,6 @@ item_total: 42
 **[RollingQ: Reviving the Cooperation Dynamics in Multimodal Transformer](rollingq_reviving_the_cooperation_dynamics_in_multimodal_transformer.md)**
 
 :   This work reveals that the self-attention mechanism in multimodal Transformers loses its dynamic adaptability (favoring a single modality) due to a "self-reinforcing loop." It proposes the RollingQ algorithm to break this loop by rotating query vectors, thereby reviving cross-modal cooperation dynamics.
-
-**[SK-VQA: Synthetic Knowledge Generation at Scale for Training Context-Augmented Multimodal LLMs](sk-vqa_synthetic_knowledge_generation_at_scale_for_training_context-augmented_mu.md)**
-
-:   Fully automated generation of SK-VQA, a large-scale synthetic KB-VQA dataset containing over 2 million QA pairs, using GPT-4 to train MLLMs for context-augmented generation, significantly outperforming existing datasets in cross-domain generalization.
 
 **[Streamline Without Sacrifice — Squeeze out Computation Redundancy in LMM](streamline_without_sacrifice_--_squeeze_out_computation_redundancy_in_lmm.md)**
 
@@ -233,9 +241,9 @@ item_total: 42
 
 :   By analyzing the root cause of VLM calibration failure during prompt tuning (text feature shift), this paper proposes a Dynamic Outlier Regularization (DOR) method. It utilizes high semantic similarity nouns from WordNet as text outliers to constrain feature drift during fine-tuning, significantly reducing calibration error.
 
-**[Universal Retrieval for Multimodal Trajectory Modeling](universal_retrieval_for_multimodal_trajectory_modeling.md)**
+**[Vision Graph Prompting via Semantic Low-Rank Decomposition](vision_graph_prompting_via_semantic_low-rank_decomposition.md)**
 
-:   This work systematically defines the multimodal trajectory retrieval task for the first time. It constructs the Unified Agent Trajectory Dataset (UATD) containing 7,747 demonstrations and 82,793 states, alongside the GAE-Bench benchmark containing 714,628 positive sample pairs. Additionally, the VLM2Vec-based GAE-Retriever framework is proposed, achieving an average improvement of 10.22 percentage points over the strongest baseline, VLM2Vec-V2.2, across 5 GUI environments.
+:   This work proposes Vision Graph Prompting (VGP), the first visual prompt learning framework tailored for Vision GNN (ViG). By leveraging the low-rank characteristics of semantic connected components in graphs, VGP designs semantic low-rank prompts at three granularities: graph, edge, and node levels (SeLo-Graph/Edge/Node Prompt). This approach achieves downstream transfer performance close to full fine-tuning while maintaining parameter efficiency.
 
 **[Vision-Language Model Selection and Reuse for Downstream Adaptation](vision-language_model_selection_and_reuse_for_downstream_adaptation.md)**
 
@@ -244,11 +252,3 @@ item_total: 42
 **[Vision-Language Models Create Cross-Modal Task Representations](vision-language_models_create_cross-modal_task_representations.md)**
 
 :   This paper discovers that autoregressive vision-language models (VLMs) compress conceptually equivalent inputs (whether text/image examples, instructions, or few-shot prompts) into a shared "task vector". It validates the existence and utility of such representational alignment through cross-modal patching experiments.
-
-**[Vision Graph Prompting via Semantic Low-Rank Decomposition](vision_graph_prompting_via_semantic_low-rank_decomposition.md)**
-
-:   This work proposes Vision Graph Prompting (VGP), the first visual prompt learning framework tailored for Vision GNN (ViG). By leveraging the low-rank characteristics of semantic connected components in graphs, VGP designs semantic low-rank prompts at three granularities: graph, edge, and node levels (SeLo-Graph/Edge/Node Prompt). This approach achieves downstream transfer performance close to full fine-tuning while maintaining parameter efficiency.
-
-**[What Limits Virtual Agent Application? OmniBench: A Scalable Multi-Dimensional Benchmark for Essential Virtual Agent Capabilities](what_limits_virtual_agent_application_omnibench_a_scalable_multi-dimensional_ben.md)**
-
-:   This paper proposes OmniBench, a graph-based, scalable virtual agent benchmark. By synthesizing tasks of controllable complexity through an automated pipeline, combined with the OmniEval multi-dimensional evaluation framework, it generates 36K tasks across 20 application scenarios, systematically revealing the weaknesses of virtual agents across different capability dimensions.

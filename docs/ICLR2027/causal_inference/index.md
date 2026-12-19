@@ -29,7 +29,7 @@ item_total: 6
 
 **🔬 ICLR2027** · **6** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (1)](../../AAAI2027/causal_inference/index.md) · [🧠 NeurIPS2026 (48)](../../NeurIPS2026/causal_inference/index.md) · [💬 EMNLP2026 (3)](../../EMNLP2026/causal_inference/index.md) · [🎞️ ECCV2026 (3)](../../ECCV2026/causal_inference/index.md) · [📷 CVPR2026 (4)](../../CVPR2026/causal_inference/index.md) · [🔬 ICLR2026 (64)](../../ICLR2026/causal_inference/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (1)](../../AAAI2027/causal_inference/index.md) · [🧠 NeurIPS2026 (3)](../../NeurIPS2026/causal_inference/index.md) · [📷 CVPR2026 (4)](../../CVPR2026/causal_inference/index.md) · [🔬 ICLR2026 (64)](../../ICLR2026/causal_inference/index.md) · [💬 ACL2026 (7)](../../ACL2026/causal_inference/index.md) · [🧪 ICML2026 (19)](../../ICML2026/causal_inference/index.md)
 
 **[CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists](causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien.md)**
 

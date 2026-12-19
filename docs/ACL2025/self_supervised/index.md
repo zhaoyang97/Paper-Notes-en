@@ -12,18 +12,18 @@ tags:
   - "LLM"
   - "Question Answering"
 item_list:
+  - u: "shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/"
+    t: "SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction"
   - u: "analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-/"
     t: "AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting"
-  - u: "improving_low-resource_morphological_inflection_via_self-supervised_objectives/"
-    t: "Improving Low-Resource Morphological Inflection via Self-Supervised Objectives"
   - u: "llm_back_gen_treebank/"
     t: "Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing"
+  - u: "improving_low-resource_morphological_inflection_via_self-supervised_objectives/"
+    t: "Improving Low-Resource Morphological Inflection via Self-Supervised Objectives"
   - u: "magnet_augmenting_generative_decoders_with_representation_learning_and_infilling/"
     t: "Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities"
   - u: "qaencoder_aligned_representation/"
     t: "QAEncoder: Towards Aligned Representation Learning in Question Answering Systems"
-  - u: "shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c/"
-    t: "SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction"
   - u: "whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con/"
     t: "WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning"
 item_total: 7
@@ -38,17 +38,21 @@ item_total: 7
 
 🔥 **Top topics:** Self-Supervised Learning ×4
 
+**[SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction](shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c.md)**
+
+:   Proposes SHuBERT (Sign Hidden-Unit BERT), migrating the masked cluster prediction paradigm of the speech self-supervised learning model HuBERT to sign language video. By clustering hand, face, and body pose streams separately and simultaneously predicting the cluster labels of masked frames, the model is pre-trained on approximately 984 hours of ASL video, achieving state-of-the-art (SOTA) on public benchmarks across translation, isolated recognition, and fingerspelling detection tasks.
+
 **[AnalyticKWS: Towards Exemplar-Free Analytic Class Incremental Learning for Small-footprint Keyword Spotting](analytickws_towards_exemplar-free_analytic_class_incremental_learning_for_small-.md)**
 
 :   AnalyticKWS is proposed, an exemplar-free incremental learning method for keyword spotting. By freezing the feature extractor and analytically updating the classifier via recursive least squares, it outperforms all rehearsal-based methods on the GSC and SC-100 datasets with extremely low training time and memory overhead.
 
-**[Improving Low-Resource Morphological Inflection via Self-Supervised Objectives](improving_low-resource_morphological_inflection_via_self-supervised_objectives.md)**
-
-:   This paper systematically explores the effectiveness of 13 self-supervised auxiliary objectives (Autoencoding, CMLM, T5-style, etc.) in extremely low-resource morphological inflection tasks. It finds that autoencoding is optimal when unlabeled data is extremely scarce, whereas character-level MLM is better when data increases. Mask sampling based on morpheme boundaries represents the most promising direction.
-
 **[Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing](llm_back_gen_treebank.md)**
 
 :   This paper proposes an LLM Back Generation method that takes incomplete cross-domain constituency trees as input, prompting the LLM to complete the missing words to generate a treebank. It also designs a span-level contrastive learning pre-training strategy to achieve state-of-the-art performance in cross-domain constituency parsing.
+
+**[Improving Low-Resource Morphological Inflection via Self-Supervised Objectives](improving_low-resource_morphological_inflection_via_self-supervised_objectives.md)**
+
+:   This paper systematically explores the effectiveness of 13 self-supervised auxiliary objectives (Autoencoding, CMLM, T5-style, etc.) in extremely low-resource morphological inflection tasks. It finds that autoencoding is optimal when unlabeled data is extremely scarce, whereas character-level MLM is better when data increases. Mask sampling based on morpheme boundaries represents the most promising direction.
 
 **[Magnet: Augmenting Generative Decoders with Representation Learning and Infilling Capabilities](magnet_augmenting_generative_decoders_with_representation_learning_and_infilling.md)**
 
@@ -57,10 +61,6 @@ item_total: 7
 **[QAEncoder: Towards Aligned Representation Learning in Question Answering Systems](qaencoder_aligned_representation.md)**
 
 :   Proposes QAEncoder, a training-free method that estimates the expected embedding of queries corresponding to a document as a proxy for the document representation, combined with a document fingerprint to maintain discriminability. This improves bge-large from 58.5 to 61.8 NDCG@10 on BEIR with zero additional storage or latency overhead.
-
-**[SHuBERT: Self-Supervised Sign Language Representation Learning via Multi-Stream Cluster Prediction](shubert_self-supervised_sign_language_representation_learning_via_multi-stream_c.md)**
-
-:   Proposes SHuBERT (Sign Hidden-Unit BERT), migrating the masked cluster prediction paradigm of the speech self-supervised learning model HuBERT to sign language video. By clustering hand, face, and body pose streams separately and simultaneously predicting the cluster labels of masked frames, the model is pre-trained on approximately 984 hours of ASL video, achieving state-of-the-art (SOTA) on public benchmarks across translation, isolated recognition, and fingerspelling detection tasks.
 
 **[WhiSPA: Semantically and Psychologically Aligned Whisper with Self-Supervised Contrastive and Student-Teacher Learning](whispa_semantically_and_psychologically_aligned_whisper_with_self-supervised_con.md)**
 

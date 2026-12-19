@@ -13,10 +13,10 @@ tags:
 item_list:
   - u: "corematching_a_co-adaptive_sparse_inference_framework_with_token_and_neuron_prun/"
     t: "CoreMatching: A Co-adaptive Sparse Inference Framework with Token and Neuron Pruning for Comprehensive Acceleration of Vision-Language Models"
-  - u: "mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/"
-    t: "MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention"
   - u: "sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere/"
     t: "SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference"
+  - u: "mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/"
+    t: "MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention"
 item_total: 3
 ---
 
@@ -33,10 +33,10 @@ item_total: 3
 
 :   This work is the first to reveal the intrinsic correlation between token sparsity and neuron sparsity in VLMs—core neurons and core tokens mutually determine and reinforce each other. Based on this correlation, the authors propose the CoreMatching co-adaptive sparse inference framework, achieving simultaneous acceleration in both pre-filling and decoding stages, which leads to a 5× FLOPs reduction and 10× overall speedup.
 
-**[MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention](mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe.md)**
-
-:   This paper proposes MMInference, which accelerates the prefill stage of long-context VLMs by up to $8.3\times$ in a $1\text{M}$ token scenario without modifying model weights or fine-tuning, while maintaining task accuracy. This is achieved via "modality-aware permutation sparse attention + head-level offline pattern search + online dynamic indexing + customized GPU kernels."
-
 **[SparseVLM: Visual Token Sparsification for Efficient Vision-Language Model Inference](sparsevlm_visual_token_sparsification_for_efficient_vision-language_model_infere.md)**
 
 :   SparseVLM proposes the first training-free, text-guided visual token sparsification framework. By selecting vision-related text tokens as "raters" to evaluate the importance of visual tokens, combined with an adaptive pruning ratio and a token recycling mechanism, it preserves 99.1% of the original performance on LLaVA while retaining only 192 tokens (a 66.7% reduction).
+
+**[MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention](mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe.md)**
+
+:   This paper proposes MMInference, which accelerates the prefill stage of long-context VLMs by up to $8.3\times$ in a $1\text{M}$ token scenario without modifying model weights or fine-tuning, while maintaining task accuracy. This is achieved via "modality-aware permutation sparse attention + head-level offline pattern search + online dynamic indexing + customized GPU kernels."

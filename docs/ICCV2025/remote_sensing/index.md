@@ -2,38 +2,38 @@
 title: >-
   ICCV2025 Remote Sensing Papers · 11 Notes
 description: >-
-  11 ICCV2025 papers in the Remote Sensing area, covering Remote Sensing, Adversarial Robustness, Navigation, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  11 ICCV2025 papers in the Remote Sensing area, covering Remote Sensing, Alignment/RLHF, Adversarial Robustness, Navigation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "Remote Sensing"
   - "AI paper notes"
   - "paper summaries"
+  - "Alignment/RLHF"
   - "Adversarial Robustness"
   - "Navigation"
-  - "Alignment/RLHF"
 item_list:
-  - u: "astroloc_robust_space_to_ground_image_localizer/"
-    t: "AstroLoc: Robust Space to Ground Image Localizer"
-  - u: "citynav_a_large-scale_dataset_for_real-world_aerial_navigation/"
-    t: "CityNav: A Large-Scale Dataset for Real-World Aerial Navigation"
-  - u: "geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/"
-    t: "GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization"
-  - u: "geoexplorer_active_geo-localization_with_curiosity-driven_exploration/"
-    t: "GeoExplorer: Active Geo-Localization with Curiosity-Driven Exploration"
-  - u: "information-bottleneck_driven_binary_neural_network_for_change_detection/"
-    t: "Information-Bottleneck Driven Binary Neural Network for Change Detection"
-  - u: "pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/"
-    t: "Pan-Crafter: Learning Modality-Consistent Alignment for Pan-Sharpening"
+  - u: "towards_a_unified_copernicus_foundation_model_for_earth_vision/"
+    t: "Towards a Unified Copernicus Foundation Model for Earth Vision"
   - u: "rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/"
     t: "RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model"
   - u: "skysense_v2_a_unified_foundation_model_for_multi-modal_remote_sensing/"
     t: "SkySense V2: A Unified Foundation Model for Multi-Modal Remote Sensing"
   - u: "smarties_spectrum-aware_multi-sensor_auto-encoder_for_remote_sensing_images/"
     t: "SMARTIES: Spectrum-Aware Multi-Sensor Auto-Encoder for Remote Sensing Images"
-  - u: "towards_a_unified_copernicus_foundation_model_for_earth_vision/"
-    t: "Towards a Unified Copernicus Foundation Model for Earth Vision"
   - u: "wildsat_learning_satellite_image_representations_from_wildlife_observations/"
     t: "WildSAT: Learning Satellite Image Representations from Wildlife Observations"
+  - u: "geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo/"
+    t: "GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization"
+  - u: "pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening/"
+    t: "Pan-Crafter: Learning Modality-Consistent Alignment for Pan-Sharpening"
+  - u: "information-bottleneck_driven_binary_neural_network_for_change_detection/"
+    t: "Information-Bottleneck Driven Binary Neural Network for Change Detection"
+  - u: "geoexplorer_active_geo-localization_with_curiosity-driven_exploration/"
+    t: "GeoExplorer: Active Geo-Localization with Curiosity-Driven Exploration"
+  - u: "astroloc_robust_space_to_ground_image_localizer/"
+    t: "AstroLoc: Robust Space to Ground Image Localizer"
+  - u: "citynav_a_large-scale_dataset_for_real-world_aerial_navigation/"
+    t: "CityNav: A Large-Scale Dataset for Real-World Aerial Navigation"
 item_total: 11
 ---
 
@@ -46,29 +46,9 @@ item_total: 11
 
 🔥 **Top topics:** Remote Sensing ×5
 
-**[AstroLoc: Robust Space to Ground Image Localizer](astroloc_robust_space_to_ground_image_localizer.md)**
+**[Towards a Unified Copernicus Foundation Model for Earth Vision](towards_a_unified_copernicus_foundation_model_for_earth_vision.md)**
 
-:   This paper proposes AstroLoc, the first space-to-ground localization model trained on 300K manually annotated astronaut photographs. Through a query-satellite pairwise loss and unsupervised mining technique, the model learns robust representations of Earth's surface, achieving an average improvement of 35% in Recall@1, consistently exceeding 99% in Recall@100, and has already localized over 500K photographs in real-world deployment.
-
-**[CityNav: A Large-Scale Dataset for Real-World Aerial Navigation](citynav_a_large-scale_dataset_for_real-world_aerial_navigation.md)**
-
-:   This paper introduces CityNav, the first large-scale aerial vision-and-language navigation dataset for real-world urban environments, comprising 32,637 human demonstration trajectories covering 4.65 km². A Geo-Semantic Map (GSM) auxiliary representation is proposed and shown to significantly improve baseline navigation performance.
-
-**[GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization](geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo.md)**
-
-:   This paper proposes GeoDistill, a framework that enhances locally discriminative feature learning via a Field-of-View (FoV) occlusion-based teacher-student self-distillation paradigm. Under weakly supervised conditions (requiring only coarse GPS annotations), it achieves robust cross-view localization with performance improvements exceeding 10%, and can be applied as a plug-and-play component to different localization frameworks.
-
-**[GeoExplorer: Active Geo-Localization with Curiosity-Driven Exploration](geoexplorer_active_geo-localization_with_curiosity-driven_exploration.md)**
-
-:   This paper proposes GeoExplorer, an active geo-localization (AGL) agent that integrates goal-directed extrinsic rewards with curiosity-driven intrinsic rewards. By jointly modeling action-state dynamics and curiosity-based exploration within a reinforcement learning framework, GeoExplorer achieves more robust UAV search strategies and demonstrates superior generalization to unseen targets and environments.
-
-**[Information-Bottleneck Driven Binary Neural Network for Change Detection](information-bottleneck_driven_binary_neural_network_for_change_detection.md)**
-
-:   This paper proposes BiCD, the first binary neural network specifically designed for change detection. By introducing an auxiliary objective module guided by the Information Bottleneck (IB) principle, BiCD enhances the feature representation capability and separability of BNNs, achieving state-of-the-art performance among BNN-based methods on both street-view and remote sensing change detection benchmarks, while achieving 30× memory compression and 2.5× inference acceleration.
-
-**[Pan-Crafter: Learning Modality-Consistent Alignment for Pan-Sharpening](pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening.md)**
-
-:   PAN-Crafter proposes a modality-consistent alignment framework that explicitly addresses cross-modal misregistration between PAN and MS images via Modality-Adaptive Reconstruction (MARs) and Cross-Modal Misalignment-aware Multi-scale Attention (CM3A), achieving state-of-the-art performance on multiple remote sensing benchmarks while running **1110×** faster than diffusion-based methods.
+:   This work presents a unified Earth observation foundation model system covering all major Copernicus Sentinel tasks, comprising the Copernicus-Pretrain dataset with 18.7 million aligned images, the Copernicus-FM model supporting arbitrary spectral and non-spectral sensors, and the Copernicus-Bench evaluation benchmark spanning 15 hierarchical downstream tasks.
 
 **[RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model](rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model.md)**
 
@@ -82,10 +62,30 @@ item_total: 11
 
 :   This paper proposes SMARTIES, a unified sensor-agnostic foundation model for remote sensing that maps heterogeneous sensor data into a shared space via spectrum-aware projection. Combined with cross-sensor token mixing and masked reconstruction for self-supervised pre-training, SMARTIES surpasses sensor-specific models on both unimodal and multimodal tasks and generalizes to sensors unseen during pre-training.
 
-**[Towards a Unified Copernicus Foundation Model for Earth Vision](towards_a_unified_copernicus_foundation_model_for_earth_vision.md)**
-
-:   This work presents a unified Earth observation foundation model system covering all major Copernicus Sentinel tasks, comprising the Copernicus-Pretrain dataset with 18.7 million aligned images, the Copernicus-FM model supporting arbitrary spectral and non-spectral sensors, and the Copernicus-Bench evaluation benchmark spanning 15 hierarchical downstream tasks.
-
 **[WildSAT: Learning Satellite Image Representations from Wildlife Observations](wildsat_learning_satellite_image_representations_from_wildlife_observations.md)**
 
 :   This paper proposes WildSAT, which leverages millions of geotagged wildlife observations from citizen science platforms to align satellite images, species locations, and textual descriptions via contrastive learning, substantially improving remote sensing representation quality and enabling zero-shot text-based retrieval.
+
+**[GeoDistill: Geometry-Guided Self-Distillation for Weakly Supervised Cross-View Localization](geodistill_geometry-guided_self-distillation_for_weakly_supervised_cross-view_lo.md)**
+
+:   This paper proposes GeoDistill, a framework that enhances locally discriminative feature learning via a Field-of-View (FoV) occlusion-based teacher-student self-distillation paradigm. Under weakly supervised conditions (requiring only coarse GPS annotations), it achieves robust cross-view localization with performance improvements exceeding 10%, and can be applied as a plug-and-play component to different localization frameworks.
+
+**[Pan-Crafter: Learning Modality-Consistent Alignment for Pan-Sharpening](pan-crafter_learning_modality-consistent_alignment_for_pan-sharpening.md)**
+
+:   PAN-Crafter proposes a modality-consistent alignment framework that explicitly addresses cross-modal misregistration between PAN and MS images via Modality-Adaptive Reconstruction (MARs) and Cross-Modal Misalignment-aware Multi-scale Attention (CM3A), achieving state-of-the-art performance on multiple remote sensing benchmarks while running **1110×** faster than diffusion-based methods.
+
+**[Information-Bottleneck Driven Binary Neural Network for Change Detection](information-bottleneck_driven_binary_neural_network_for_change_detection.md)**
+
+:   This paper proposes BiCD, the first binary neural network specifically designed for change detection. By introducing an auxiliary objective module guided by the Information Bottleneck (IB) principle, BiCD enhances the feature representation capability and separability of BNNs, achieving state-of-the-art performance among BNN-based methods on both street-view and remote sensing change detection benchmarks, while achieving 30× memory compression and 2.5× inference acceleration.
+
+**[GeoExplorer: Active Geo-Localization with Curiosity-Driven Exploration](geoexplorer_active_geo-localization_with_curiosity-driven_exploration.md)**
+
+:   This paper proposes GeoExplorer, an active geo-localization (AGL) agent that integrates goal-directed extrinsic rewards with curiosity-driven intrinsic rewards. By jointly modeling action-state dynamics and curiosity-based exploration within a reinforcement learning framework, GeoExplorer achieves more robust UAV search strategies and demonstrates superior generalization to unseen targets and environments.
+
+**[AstroLoc: Robust Space to Ground Image Localizer](astroloc_robust_space_to_ground_image_localizer.md)**
+
+:   This paper proposes AstroLoc, the first space-to-ground localization model trained on 300K manually annotated astronaut photographs. Through a query-satellite pairwise loss and unsupervised mining technique, the model learns robust representations of Earth's surface, achieving an average improvement of 35% in Recall@1, consistently exceeding 99% in Recall@100, and has already localized over 500K photographs in real-world deployment.
+
+**[CityNav: A Large-Scale Dataset for Real-World Aerial Navigation](citynav_a_large-scale_dataset_for_real-world_aerial_navigation.md)**
+
+:   This paper introduces CityNav, the first large-scale aerial vision-and-language navigation dataset for real-world urban environments, comprising 32,637 human demonstration trajectories covering 4.65 km². A Geo-Semantic Map (GSM) auxiliary representation is proposed and shown to significantly improve baseline navigation performance.

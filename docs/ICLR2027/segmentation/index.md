@@ -20,7 +20,7 @@ item_total: 1
 
 **🔬 ICLR2027** · **1** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (4)](../../AAAI2027/segmentation/index.md) · [🧠 NeurIPS2026 (31)](../../NeurIPS2026/segmentation/index.md) · [🎞️ ECCV2026 (96)](../../ECCV2026/segmentation/index.md) · [📷 CVPR2026 (125)](../../CVPR2026/segmentation/index.md) · [🔬 ICLR2026 (31)](../../ICLR2026/segmentation/index.md) · [🧪 ICML2026 (14)](../../ICML2026/segmentation/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (4)](../../AAAI2027/segmentation/index.md) · [🧠 NeurIPS2026 (1)](../../NeurIPS2026/segmentation/index.md) · [📷 CVPR2026 (125)](../../CVPR2026/segmentation/index.md) · [🔬 ICLR2026 (31)](../../ICLR2026/segmentation/index.md) · [🧪 ICML2026 (14)](../../ICML2026/segmentation/index.md) · [🤖 AAAI2026 (29)](../../AAAI2026/segmentation/index.md)
 
 **[Diffuse2Seg: Diffusion Models Can Segment Anything Without Supervision](diffuse2seg_diffusion_models_can_segment_anything_without_supervision.md)**
 

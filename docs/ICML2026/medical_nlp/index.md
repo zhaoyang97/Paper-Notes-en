@@ -14,14 +14,14 @@ tags:
   - "Domain Adaptation"
   - "Reasoning"
 item_list:
-  - u: "a_machine-learned_comorbidity_index/"
-    t: "A Machine-Learned Comorbidity Index"
   - u: "clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc/"
     t: "ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education"
   - u: "exploring_accurate_and_transparent_domain_adaptation_in_predictive_healthcare_vi/"
     t: "Exploring Accurate and Transparent Domain Adaptation in Predictive Healthcare via Concept-Grounded Orthogonal Inference"
   - u: "medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_/"
     t: "MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings"
+  - u: "a_machine-learned_comorbidity_index/"
+    t: "A Machine-Learned Comorbidity Index"
 item_total: 4
 ---
 
@@ -34,10 +34,6 @@ item_total: 4
 
 🔥 **Top topics:** Medical Imaging ×2
 
-**[A Machine-Learned Comorbidity Index](a_machine-learned_comorbidity_index.md)**
-
-:   Traditional comorbidity scores (Charlson, Elixhauser) are linear rules with weights manually calibrated for mortality, performing poorly on other clinical outcomes. This paper utilizes neural networks to compress ICD codes from an admission into a scalar score, trained by **maximizing the normalized HSIC (kernel dependence) between this score and multiple clinical outcomes**. This ensures the single score provides consistent severity ranking across mortality, readmission, length of stay, and ICU admission. The dependence metrics on MIMIC-III/IV significantly exceed those of traditional indices and various machine learning baselines.
-
 **[ClinTutor-R1: Advancing Scalable and Robust One-to-Many Alignment in Clinical Socratic Education](clintutor-r1_advancing_scalable_and_robust_one-to-many_alignment_in_clinical_soc.md)**
 
 :   This paper proposes ClinTutor-R1, the first vision-language agent for one-to-many alignment in clinical Socratic education. By constructing the 48k ClinTeach dialogue dataset via the ClinEdu multi-agent simulator, and utilizing explicit Theory of Mind (ToM) reasoning alongside three-axis rubric reinforcement learning, the model maintains stable teaching quality even when scaled to 10 students, outperforming baselines by 20% and reaching GPT-4o performance levels.
@@ -49,3 +45,7 @@ item_total: 4
 **[MedCase-Structured: A Text-to-FHIR Dataset for Benchmarking Diagnostic Reasoning in Clinically Realistic EHR Settings](medcase-structured_a_text-to-fhir_dataset_for_benchmarking_diagnostic_reasoning_.md)**
 
 :   The authors propose a "multi-stage LLM + terminology grounding + repair loop" pipeline to convert free-text medical cases into HL7 FHIR R4 standard bundles. Using this, they construct the MedCase-Structured dataset (1,408 cases, 82.5% success rate) from MedCaseReasoning. Experiments demonstrate that diagnostic accuracy for GPT-5.4, Gemini-3.1-Pro, and Claude-Opus-4.6 consistently drops by 4–23% when using structured FHIR inputs compared to raw text.
+
+**[A Machine-Learned Comorbidity Index](a_machine-learned_comorbidity_index.md)**
+
+:   Traditional comorbidity scores (Charlson, Elixhauser) are linear rules with weights manually calibrated for mortality, performing poorly on other clinical outcomes. This paper utilizes neural networks to compress ICD codes from an admission into a scalar score, trained by **maximizing the normalized HSIC (kernel dependence) between this score and multiple clinical outcomes**. This ensures the single score provides consistent severity ranking across mortality, readmission, length of stay, and ICU admission. The dependence metrics on MIMIC-III/IV significantly exceed those of traditional indices and various machine learning baselines.

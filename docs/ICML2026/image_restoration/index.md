@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICML2026 Image Restoration Papers · 21 Notes
+  ICML2026 Image Restoration Papers · 22 Notes
 description: >-
-  21 ICML2026 papers in the Image Restoration area, covering Diffusion Models, Super-Resolution, Image Restoration and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  22 ICML2026 papers in the Image Restoration area, covering Diffusion Models, Super-Resolution, Image Restoration and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2026"
   - "Image Restoration"
@@ -11,103 +11,89 @@ tags:
   - "Diffusion Models"
   - "Super-Resolution"
 item_list:
-  - u: "anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/"
-    t: "AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference"
+  - u: "plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/"
+    t: "Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models"
   - u: "coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_/"
     t: "Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner"
-  - u: "coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/"
-    t: "Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution"
-  - u: "consistent_diffusion_language_models/"
-    t: "Consistent Diffusion Language Models"
   - u: "dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms/"
     t: "DAPD: Dependency-Aware Parallel Decoding via Attention for Diffusion LLMs"
-  - u: "degradation-aware_metric_prompting_for_hyperspectral_image_restoration/"
-    t: "Degradation-Aware Metric Prompting for Hyperspectral Image Restoration"
-  - u: "dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/"
-    t: "DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention"
+  - u: "consistent_diffusion_language_models/"
+    t: "Consistent Diffusion Language Models"
   - u: "early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto/"
     t: "Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models"
+  - u: "dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/"
+    t: "DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention"
   - u: "from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image/"
     t: "From 2D Grids to 1D Tokens: Reforming Shared Representations for Multimodal Image Fusion"
-  - u: "learning_normalized_energy_models_for_linear_inverse_problems/"
-    t: "Learning Normalized Energy Models for Linear Inverse Problems"
-  - u: "measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/"
-    t: "Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers"
   - u: "one-shot_conditional_sampling_mmd_meets_nearest_neighbors/"
     t: "One-shot Conditional Sampling: MMD meets Nearest Neighbors"
   - u: "one-step_residual_shifting_diffusion_for_image_super-resolution_via_distillation/"
     t: "One-Step Residual Shifting Diffusion for Image Super-Resolution via Distillation"
-  - u: "phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/"
-    t: "Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging"
-  - u: "plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models/"
-    t: "Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models"
+  - u: "degradation-aware_metric_prompting_for_hyperspectral_image_restoration/"
+    t: "Degradation-Aware Metric Prompting for Hyperspectral Image Restoration"
   - u: "podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_/"
     t: "PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution"
-  - u: "semi-supervised_neural_super-resolution_for_mesh-based_simulations/"
-    t: "Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations"
+  - u: "triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/"
+    t: "Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules"
+  - u: "anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/"
+    t: "AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference"
+  - u: "coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/"
+    t: "Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution"
+  - u: "learning_normalized_energy_models_for_linear_inverse_problems/"
+    t: "Learning Normalized Energy Models for Linear Inverse Problems"
+  - u: "measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver/"
+    t: "Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers"
+  - u: "phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso/"
+    t: "Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging"
   - u: "solving_inverse_problems_with_flow-based_models_via_model_predictive_control/"
     t: "Solving Inverse Problems with Flow-based Models via Model Predictive Control"
   - u: "structured_diffusion_bridges_inductive_bias_for_denoising_diffusion_bridges/"
     t: "Structured Diffusion Bridges: Inductive Bias for Denoising Diffusion Bridges"
-  - u: "triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/"
-    t: "Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules"
+  - u: "semi-supervised_neural_super-resolution_for_mesh-based_simulations/"
+    t: "Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations"
+  - u: "joint_model_and_data_sparsification_via_the_marginal_likelihood/"
+    t: "Joint Model and Data Sparsification via the Marginal Likelihood"
   - u: "uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems/"
     t: "UOTIP: Unbalanced Optimal Transport Mapping for Unpaired Inversion Problems"
-item_total: 21
+item_total: 22
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🖼️ Image Restoration
 
-**🧪 ICML2026** · **21** paper notes
+**🧪 ICML2026** · **22** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (135)](../../CVPR2026/image_restoration/index.md) · [🔬 ICLR2026 (61)](../../ICLR2026/image_restoration/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/image_restoration/index.md) · [🧠 NeurIPS2025 (26)](../../NeurIPS2025/image_restoration/index.md) · [📹 ICCV2025 (31)](../../ICCV2025/image_restoration/index.md) · [🧪 ICML2025 (5)](../../ICML2025/image_restoration/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (11)](../../ICLR2027/image_restoration/index.md) · [🤖 AAAI2027 (5)](../../AAAI2027/image_restoration/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/image_restoration/index.md) · [📷 CVPR2026 (140)](../../CVPR2026/image_restoration/index.md) · [🔬 ICLR2026 (65)](../../ICLR2026/image_restoration/index.md) · [🤖 AAAI2026 (13)](../../AAAI2026/image_restoration/index.md)
 
 🔥 **Top topics:** Diffusion Models ×11 · Super-Resolution ×5 · Image Restoration ×2
 
-**[AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference](anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference.md)**
+**[Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models](plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models.md)**
 
-:   Addressing the issue where "multi-modal low-light video enhancement collapses when event streams or infrared auxiliary modalities are unavailable during inference," AMNet utilizes a Spatial-Spectral Dual-Gated (S2DG) Translator to generate implicit representations of auxiliary modalities from degraded low-light RGB inputs. Combined with large-scale synthetic multi-modal pre-training, this allows stable enhancement regardless of modality availability during testing—achieving SOTA with RGB-only inference, with further gains when auxiliary modalities are provided.
+:   This paper proposes the Dilated Unmasking Scheduler (DUS): it uses predefined "equidistant gaps" to determine the unmasking order independent of model confidence. This reduces the number of denoiser calls per block of $B$ tokens from $\mathcal O(B)$ to $\mathcal O(\log B)$, achieving a 5.8× wall-clock speedup on LLaDA / Dream / DiffuCoder while outperforming confidence-based parallel planners in quality.
 
 **[Coevolutionary Continuous Discrete Diffusion: Make Your Diffusion Language Model a Latent Reasoner](coevolutionary_continuous_discrete_diffusion_make_your_diffusion_language_model_.md)**
 
 :   This paper systematically compares continuous diffusion, discrete masked diffusion, and looped transformers across the dimensions of expressivity and trainability. It proves that "continuous diffusion" is strictly more expressive than discrete diffusion and can simulate looped transformers, but its practical performance is limited by decoding and representation space. Consequently, the paper proposes **CCDD (Coevolutionary Continuous Discrete Diffusion)**—diffusion performed simultaneously on the discrete token space and the contextual embedding space of a pre-trained LLM, with a single model for joint denoising. CCDD reduces perplexity by 25-35% compared to MDLM on LM1B/OWT and outperforms MDLM with 256 steps using only 8 sampling steps.
 
-**[Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution](coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu.md)**
+**[DAPD: Dependency-Aware Parallel Decoding via Attention for Diffusion LLMs](dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms.md)**
 
-:   ASASR achieves the optimal balance between perceptual quality and structural fidelity in super-resolution by replacing the Flow Matching noise prior from isotropic Gaussian to Sobolev spectral coloring noise, combined with adversarial manifold guidance to generate hard negative samples, constructing the AS-DPO framework.
+:   DAPD transforms the single-step parallel unmasking problem of dLLMs into a dynamic graph coloring problem of "selecting independent sets on self-attention-induced MRFs." Without any training, it simultaneously unmasks weakly dependent positions, reducing decoding steps to 1/3.87 of the original on LLaDA / Dream for multi-question mixed prompts with almost no loss in accuracy.
 
 **[Consistent Diffusion Language Models](consistent_diffusion_language_models.md)**
 
 :   This paper points out that discrete diffusion lacks a counterpart to the continuous-domain probability-flow ODE, making it impossible to directly construct consistency models. The authors propose using the **exact closed-form posterior bridge** as a "stochastic PF-ODE surrogate" in the discrete domain to construct the Multi-Path Discrete Consistency (MPDC) training objective. This requires the denoiser's predictions across multiple stochastic bridge paths to be consistent in expectation. This enables the single-stage, teacher-free training of Consistent Diffusion Language Models (CDLM) capable of generating high-quality text in 2-3 steps, achieving SOTA in unconditional/conditional text generation and up to $32\times$ speedup over AR models.
 
-**[DAPD: Dependency-Aware Parallel Decoding via Attention for Diffusion LLMs](dapd_dependency-aware_parallel_decoding_via_attention_for_diffusion_llms.md)**
+**[Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models](early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto.md)**
 
-:   DAPD transforms the single-step parallel unmasking problem of dLLMs into a dynamic graph coloring problem of "selecting independent sets on self-attention-induced MRFs." Without any training, it simultaneously unmasks weakly dependent positions, reducing decoding steps to 1/3.87 of the original on LLaDA / Dream for multi-question mixed prompts with almost no loss in accuracy.
-
-**[Degradation-Aware Metric Prompting for Hyperspectral Image Restoration](degradation-aware_metric_prompting_for_hyperspectral_image_restoration.md)**
-
-:   DAMP utilizes 6 interpretable spatial-spectral physical metrics (high-frequency energy ratio, texture uniformity, spectral curvature, etc.) as "Degradation Prompts" (DP) to replace black-box embeddings and explicit degradation labels. These DPs act as gating signals driving a Spatial-Spectral Adaptive MoE to select different "spatial/spectral experts," achieving SOTA performance across 5 HSI restoration tasks and 2 unseen degradations (motion blur, Poisson noise) simultaneously.
+:   This paper systematically characterizes the failure mechanism of masked diffusion language models (dLLM) under **fully non-autoregressive (NAR) decoding**. It identifies that proximity bias causes confidence-based sampling to degenerate into reverse autoregrssion, which is prematurely saturated by EOS tokens. By using a 5M-parameter lightweight planner and EOS temperature annealing to intervene in unmasking positions **only at the first step**, the authors improve LLaDA 8B NAR decoding by 2.8–4.3 points on reasoning tasks like GSM8K with almost no additional overhead.
 
 **[DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention](dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p.md)**
 
 :   DyLLM is a training-free inference acceleration framework for diffusion LLMs. It identifies "salient tokens" by measuring the cosine similarity of attention contexts between adjacent denoising steps. By recalculating FFN and attention only for these tokens using salient-aware approximate attention, it increases throughput to 7.6× / 9.6× on LLaDA / Dream with negligible performance loss.
 
-**[Early Decisions Matter: Proximity Bias and Initial Trajectory Shaping in Non-Autoregressive Diffusion Language Models](early_decisions_matter_proximity_bias_and_initial_trajectory_shaping_in_non-auto.md)**
-
-:   This paper systematically characterizes the failure mechanism of masked diffusion language models (dLLM) under **fully non-autoregressive (NAR) decoding**. It identifies that proximity bias causes confidence-based sampling to degenerate into reverse autoregrssion, which is prematurely saturated by EOS tokens. By using a 5M-parameter lightweight planner and EOS temperature annealing to intervene in unmasking positions **only at the first step**, the authors improve LLaDA 8B NAR decoding by 2.8–4.3 points on reasoning tasks like GSM8K with almost no additional overhead.
-
 **[From 2D Grids to 1D Tokens: Reforming Shared Representations for Multimodal Image Fusion](from_2d_grids_to_1d_tokens_reforming_shared_representations_for_multimodal_image.md)**
 
 :   Multimodal image fusion has long relied on shared representations in 2D feature grids, leading to the entanglement of global appearance (brightness/contrast/tone) and local details, making them difficult to regulate independently. This paper moves "global appearance" into the compact token space of a frozen 1D tokenizer (TiTok-32). By employing "Selective Token Editing (STE)" to modify only a few token-channel entries, the method regulates global consistency while preserving a 2D pathway for detail recovery, achieving comprehensive SOTA results across four benchmarks.
-
-**[Learning Normalized Energy Models for Linear Inverse Problems](learning_normalized_energy_models_for_linear_inverse_problems.md)**
-
-:   The authors reformulate "linear inverse problems" as "anisotropic denoising" and propose Anisotropic Covariance Score Matching (A-CSM) to train a **normalized** energy model $U_\theta(\mathbf{y},\boldsymbol{\Sigma})\approx -\log p(\mathbf{y}|\boldsymbol{\Sigma})$. A single model can handle inpainting, deblurring, and super-resolution while unlocking three new capabilities: energy-guided adaptive scheduling, MALA unbiased correction, and blind inverse estimation.
-
-**[Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers](measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver.md)**
-
-:   This paper reinterprets the instability of Latent Diffusion Model (LDM) inverse problem solvers as "solver dynamics deviating from the time-marginal distributions learned by the diffusion model." It proposes the MCLC module—a plug-and-play component that inserts a Langevin correction step, constrained to the orthogonal complement of the measurement gradient, after the measurement consistency step. This pulls the latent variables back to stable reverse diffusion trajectories without compromising measurement fidelity. MCLC consistently improves baselines such as LDPS, PSLD, and ReSample across various linear and non-linear degradation tasks on FFHQ and ImageNet.
 
 **[One-shot Conditional Sampling: MMD meets Nearest Neighbors](one-shot_conditional_sampling_mmd_meets_nearest_neighbors.md)**
 
@@ -117,21 +103,37 @@ item_total: 21
 
 :   To address the slow inference of diffusion SR models, this paper proposes RSD (Residual Shifting Distillation): distilling a 15-step ResShift teacher into a **one-step** student generator. The core mechanism involves "training the student so that a 'fake ResShift' trained on its output exactly matches the true teacher"—which is equivalent to matching the **joint distribution** (rather than just marginals as in VSD) of the teacher and student across all timesteps. Consequently, RSD outperforms the teacher and the comparable distillation method SinSR on LPIPS / CLIPIQA / MUSIQ. With only 174M parameters, 0.5GB VRAM, and 5 GPU-hours of training, it approaches the perceptual quality of massive T2I-based SR models.
 
-**[Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging](phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso.md)**
+**[Degradation-Aware Metric Prompting for Hyperspectral Image Restoration](degradation-aware_metric_prompting_for_hyperspectral_image_restoration.md)**
 
-:   Ours designs a train-render two-stage, wavelength-arbitrary queryable deep unfolding framework for Coded Aperture Snapshot Compressive Imaging (CASSI). By embedding a Continuous Spectral Field (CoSF) prior module—comprising a Fourier-Mamba-driven triple-branch cross-domain feature mixer, random frequency encoding, and a spectral synthesis head—within each unfolding stage, the model can be trained on discrete wavelengths and synthesize hyperspectral images at any continuous wavelength during inference, achieving continuous spectral reconstruction and zero-shot spectral super-resolution.
-
-**[Plan for Speed: Dilated Scheduling for Masked Diffusion Language Models](plan_for_speed_dilated_scheduling_for_masked_diffusion_language_models.md)**
-
-:   This paper proposes the Dilated Unmasking Scheduler (DUS): it uses predefined "equidistant gaps" to determine the unmasking order independent of model confidence. This reduces the number of denoiser calls per block of $B$ tokens from $\mathcal O(B)$ to $\mathcal O(\log B)$, achieving a 5.8× wall-clock speedup on LLaDA / Dream / DiffuCoder while outperforming confidence-based parallel planners in quality.
+:   DAMP utilizes 6 interpretable spatial-spectral physical metrics (high-frequency energy ratio, texture uniformity, spectral curvature, etc.) as "Degradation Prompts" (DP) to replace black-box embeddings and explicit degradation labels. These DPs act as gating signals driving a Spatial-Spectral Adaptive MoE to select different "spatial/spectral experts," achieving SOTA performance across 5 HSI restoration tasks and 2 unseen degradations (motion blur, Poisson noise) simultaneously.
 
 **[PODiff: Latent Diffusion in Proper Orthogonal Decomposition Space for Scientific Super-Resolution](podiff_latent_diffusion_in_proper_orthogonal_decomposition_space_for_scientific_.md)**
 
 :   PODiff moves the diffusion process from pixel space to a fixed, variance-sorted POD coefficient space. By utilizing a minimal MLP, it achieves accuracy comparable to pixel-level diffusion on $640\times 480$ SST downscaling tasks. Since reconstruction is linear, ensemble variance can be analytically back-propagated to physical space via $\Sigma_u=\Phi\Sigma_a\Phi^\top$, yielding spatially interpretable and well-calibrated uncertainty.
 
-**[Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations](semi-supervised_neural_super-resolution_for_mesh-based_simulations.md)**
+**[Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules](triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz.md)**
 
-:   SuperMeshNet employs two complementary MPNNs—a primary model predicting LR→HR and an auxiliary model predicting HR-HR differences corresponding to LR-LR pairs—to mutually generate pseudo-labels for unpaired samples. Combined with two lightweight inductive biases (node-level and message-level centering), this approach allows PDE mesh super-resolution to outperform a 100% HR fully supervised baseline using only 10% HR data, consistently reducing RMSE across six MPNN architectures.
+:   This paper systematically treats the three forces long considered constants in diffusion posterior sampling—Data Consistency (DC) guidance, Classifier-Free Guidance (CFG), and stochasticity—as a **coupled time-varying triadic system** for the first time. It provides theoretical and empirical proof that early-stage CFG conflicts with DC directions, while stochasticity pulls trajectories back toward high-probability manifolds. Based on this, it proposes a monotonic triadic scheduling trend of "DC↓, CFG↑, η↓" and utilizes "Template Search + GRPO Reinforcement Learning" to find optimal curves, simultaneously refreshing distortion and perceptual metrics in super-resolution and deblurring on FFHQ and DIV2K.
+
+**[AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference](anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference.md)**
+
+:   Addressing the issue where "multi-modal low-light video enhancement collapses when event streams or infrared auxiliary modalities are unavailable during inference," AMNet utilizes a Spatial-Spectral Dual-Gated (S2DG) Translator to generate implicit representations of auxiliary modalities from degraded low-light RGB inputs. Combined with large-scale synthetic multi-modal pre-training, this allows stable enhancement regardless of modality availability during testing—achieving SOTA with RGB-only inference, with further gains when auxiliary modalities are provided.
+
+**[Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution](coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu.md)**
+
+:   ASASR achieves the optimal balance between perceptual quality and structural fidelity in super-resolution by replacing the Flow Matching noise prior from isotropic Gaussian to Sobolev spectral coloring noise, combined with adversarial manifold guidance to generate hard negative samples, constructing the AS-DPO framework.
+
+**[Learning Normalized Energy Models for Linear Inverse Problems](learning_normalized_energy_models_for_linear_inverse_problems.md)**
+
+:   The authors reformulate "linear inverse problems" as "anisotropic denoising" and propose Anisotropic Covariance Score Matching (A-CSM) to train a **normalized** energy model $U_\theta(\mathbf{y},\boldsymbol{\Sigma})\approx -\log p(\mathbf{y}|\boldsymbol{\Sigma})$. A single model can handle inpainting, deblurring, and super-resolution while unlocking three new capabilities: energy-guided adaptive scheduling, MALA unbiased correction, and blind inverse estimation.
+
+**[Measurement-Consistent Langevin Corrector for Stabilizing Latent Diffusion Inverse Problem Solvers](measurement-consistent_langevin_corrector_for_stabilizing_latent_diffusion_inver.md)**
+
+:   This paper reinterprets the instability of Latent Diffusion Model (LDM) inverse problem solvers as "solver dynamics deviating from the time-marginal distributions learned by the diffusion model." It proposes the MCLC module—a plug-and-play component that inserts a Langevin correction step, constrained to the orthogonal complement of the measurement gradient, after the measurement consistency step. This pulls the latent variables back to stable reverse diffusion trajectories without compromising measurement fidelity. MCLC consistently improves baselines such as LDPS, PSLD, and ReSample across various linear and non-linear degradation tasks on FFHQ and ImageNet.
+
+**[Phy-CoSF: Physics-Guided Continuous Spectral Fields Reconstruction and Super-Resolution for Snapshot Compressive Imaging](phy-cosf_physics-guided_continuous_spectral_fields_reconstruction_and_super-reso.md)**
+
+:   Ours designs a train-render two-stage, wavelength-arbitrary queryable deep unfolding framework for Coded Aperture Snapshot Compressive Imaging (CASSI). By embedding a Continuous Spectral Field (CoSF) prior module—comprising a Fourier-Mamba-driven triple-branch cross-domain feature mixer, random frequency encoding, and a spectral synthesis head—within each unfolding stage, the model can be trained on discrete wavelengths and synthesize hyperspectral images at any continuous wavelength during inference, achieving continuous spectral reconstruction and zero-shot spectral super-resolution.
 
 **[Solving Inverse Problems with Flow-based Models via Model Predictive Control](solving_inverse_problems_with_flow-based_models_via_model_predictive_control.md)**
 
@@ -141,9 +143,13 @@ item_total: 21
 
 :   SDB reframes modality translation as "selecting a coupling from the set $\mathcal{P}$ of all couplings satisfying marginal constraints." Built upon LDDBM, it incorporates marginal matching (WTA + capacity constraints) and dual-layer cycle consistency (endpoint and trajectory levels). Paired supervision is treated as an optional heuristic, enabling the model to function under zero, semi, and fully paired budgets. Even under full supervision, it outperforms paired-only baselines (e.g., FFHQ→CelebA-HQ PSNR increases from 25.6 to 25.9).
 
-**[Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules](triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz.md)**
+**[Semi-Supervised Neural Super-Resolution for Mesh-Based Simulations](semi-supervised_neural_super-resolution_for_mesh-based_simulations.md)**
 
-:   This paper systematically treats the three forces long considered constants in diffusion posterior sampling—Data Consistency (DC) guidance, Classifier-Free Guidance (CFG), and stochasticity—as a **coupled time-varying triadic system** for the first time. It provides theoretical and empirical proof that early-stage CFG conflicts with DC directions, while stochasticity pulls trajectories back toward high-probability manifolds. Based on this, it proposes a monotonic triadic scheduling trend of "DC↓, CFG↑, η↓" and utilizes "Template Search + GRPO Reinforcement Learning" to find optimal curves, simultaneously refreshing distortion and perceptual metrics in super-resolution and deblurring on FFHQ and DIV2K.
+:   SuperMeshNet employs two complementary MPNNs—a primary model predicting LR→HR and an auxiliary model predicting HR-HR differences corresponding to LR-LR pairs—to mutually generate pseudo-labels for unpaired samples. Combined with two lightweight inductive biases (node-level and message-level centering), this approach allows PDE mesh super-resolution to outperform a 100% HR fully supervised baseline using only 10% HR data, consistently reducing RMSE across six MPNN architectures.
+
+**[Joint Model and Data Sparsification via the Marginal Likelihood](joint_model_and_data_sparsification_via_the_marginal_likelihood.md)**
+
+:   JMDS achieves simultaneous model and data sparsification through a unified objective of **maximizing marginal likelihood**. By avoiding the sub-optimality of multi-stage pipes, it maintains performance superior to independent sparsification across CIFAR, ImageNet, and WikiText at 5-10× joint compression ratios.
 
 **[UOTIP: Unbalanced Optimal Transport Mapping for Unpaired Inversion Problems](uotip_unbalanced_optimal_transport_map_for_unpaired_inverse_problems.md)**
 

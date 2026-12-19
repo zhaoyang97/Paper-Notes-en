@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 Code Intelligence Papers · 59 Notes
+  ICLR2026 Code Intelligence Papers · 60 Notes
 description: >-
-  59 ICLR2026 papers in the Code Intelligence area, covering LLM, Code Intelligence, Reinforcement Learning, Agents, Reasoning, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  60 ICLR2026 papers in the Code Intelligence area, covering LLM, Code Intelligence, Reinforcement Learning, Reasoning, Agents, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Code Intelligence"
@@ -10,18 +10,52 @@ tags:
   - "paper summaries"
   - "LLM"
   - "Reinforcement Learning"
-  - "Agents"
   - "Reasoning"
+  - "Agents"
   - "Adversarial Robustness"
 item_list:
+  - u: "edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/"
+    t: "EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits"
+  - u: "refinestat_efficient_exploration_for_probabilistic_program_synthesis/"
+    t: "RefineStat: Efficient Exploration for Probabilistic Program Synthesis"
+  - u: "learning_to_reason_without_external_rewards/"
+    t: "Learning to Reason without External Rewards"
+  - u: "reasoningbank_scaling_agent_self-evolving_with_reasoning_memory/"
+    t: "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory"
+  - u: "paper2code_automating_code_generation_from_scientific_papers_in_machine_learning/"
+    t: "Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning"
+  - u: "ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/"
+    t: "Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering"
+  - u: "improving_code_localization_with_repository_memory/"
+    t: "Improving Code Localization with Repository Memory"
+  - u: "sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin/"
+    t: "SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin"
+  - u: "kv_cache_transform_coding_for_compact_storage_in_llm_inference/"
+    t: "KV Cache Transform Coding for Compact Storage in LLM Inference"
+  - u: "shieldedcode_learning_robust_representations_for_virtual_machine_protected_code/"
+    t: "ShieldedCode: Learning Robust Representations for Virtual Machine Protected Code"
+  - u: "tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning/"
+    t: "TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning"
+  - u: "innogym_benchmarking_the_innovation_potential_of_ai_agents/"
+    t: "InnoGym: Benchmarking the Innovation Potential of AI Agents"
   - u: "a_problem-oriented_perspective_and_anchor_verification_for_code_optimization/"
     t: "A Problem-Oriented Perspective and Anchor Verification for Code Optimization"
+  - u: "sharing_state_between_prompts_and_programs/"
+    t: "Sharing State Between Prompts and Programs"
+  - u: "training_large_language_models_to_reason_in_parallel_with_global_forking_tokens/"
+    t: "Training Large Language Models To Reason In Parallel With Global Forking Tokens"
+  - u: "card_towards_conditional_design_of_multi-agent_topological_structures/"
+    t: "CARD: Towards Conditional Design of Multi-agent Topological Structures"
+  - u: "diablo_diagonal_blocks_are_sufficient_for_finetuning/"
+    t: "DiaBlo: Diagonal Blocks Are Sufficient For Finetuning"
+  - u: "imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/"
+    t: "IMSE: Intrinsic Mixture of Spectral Experts Fine-tuning for Test-Time Adaptation"
+  - u: "multi-lcb_extending_livecodebench_to_multiple_programming_languages/"
+    t: "Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages"
   - u: "aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/"
     t: "AetherCode: Evaluating LLMs' Ability to Win In Premier Programming Competitions"
   - u: "agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers/"
     t: "Agnostics: Learning to Synthesize Code in Any Programming Language with a Universal Reinforcement Learning Environment"
-  - u: "ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin/"
-    t: "Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering"
   - u: "an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/"
     t: "An Agentic Framework with LLMs for Solving Complex Vehicle Routing Problems"
   - u: "atgen_adversarial_reinforcement_learning_for_test_case_generation/"
@@ -30,65 +64,103 @@ item_list:
     t: "Behavioral Embeddings of Programs: A Quasi-Dynamic Approach for Optimization Prediction"
   - u: "boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio/"
     t: "BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization"
-  - u: "card_towards_conditional_design_of_multi-agent_topological_structures/"
-    t: "CARD: Towards Conditional Design of Multi-agent Topological Structures"
-  - u: "code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/"
-    t: "Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction"
   - u: "code_aesthetics_with_agentic_reward_feedback/"
     t: "Code Aesthetics with Agentic Reward Feedback"
   - u: "code_world_models_for_general_game_playing/"
     t: "Code World Models for General Game Playing"
+  - u: "code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction/"
+    t: "Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction"
   - u: "codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning/"
     t: "CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning"
   - u: "critique-coder_enhancing_coder_models_by_critique_reinforcement_learning/"
     t: "Critique-Coder: Enhancing Coder Models by Critique Reinforcement Learning"
-  - u: "crosspl_systematic_evaluation_of_large_language_models_for_cross_programming_lan/"
-    t: "CrossPL: Systematic Evaluation of Large Language Models for Cross Programming Language Interoperating Code Generation"
-  - u: "devops-gym_benchmarking_ai_agents_in_software_devops_cycle/"
-    t: "DevOps-Gym: Benchmarking AI Agents in Software DevOps Cycle"
-  - u: "diablo_diagonal_blocks_are_sufficient_for_finetuning/"
-    t: "DiaBlo: Diagonal Blocks Are Sufficient For Finetuning"
-  - u: "diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati/"
-    t: "DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Generation"
-  - u: "edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits/"
-    t: "EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits"
-  - u: "evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo/"
-    t: "Evolving Graph Structured Programs for Circuit Generation with Large Language Models"
-  - u: "fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/"
-    t: "FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption"
-  - u: "from_assistant_to_independent_developer_are_gpts_ready_for_software_development/"
-    t: "From Assistant to Independent Developer — Are GPTs Ready for Software Development?"
-  - u: "from_large_to_small_transferring_cuda_optimization_expertise_via_reasoning_graph/"
-    t: "From Large to Small: Transferring CUDA Optimization Expertise via Reasoning Graph"
-  - u: "gistify_codebase-level_understanding_via_runtime_execution/"
-    t: "Gistify: Codebase-Level Understanding via Runtime Execution"
-  - u: "gradient-based_program_synthesis_with_neurally_interpreted_languages/"
-    t: "Gradient-Based Program Synthesis with Neurally Interpreted Languages"
-  - u: "hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/"
-    t: "HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithmic Coding"
-  - u: "improving_code_localization_with_repository_memory/"
-    t: "Improving Code Localization with Repository Memory"
-  - u: "imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation/"
-    t: "IMSE: Intrinsic Mixture of Spectral Experts Fine-tuning for Test-Time Adaptation"
-  - u: "innogym_benchmarking_the_innovation_potential_of_ai_agents/"
-    t: "InnoGym: Benchmarking the Innovation Potential of AI Agents"
-  - u: "januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/"
-    t: "JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence"
-item_total: 59
+item_total: 60
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 💻 Code Intelligence
 
-**🔬 ICLR2026** · **59** paper notes
+**🔬 ICLR2026** · **60** paper notes
 
-📌 **Same area in other venues:** [💬 ACL2026 (50)](../../ACL2026/code_intelligence/index.md) · [🧪 ICML2026 (22)](../../ICML2026/code_intelligence/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/code_intelligence/index.md) · [🧠 NeurIPS2025 (19)](../../NeurIPS2025/code_intelligence/index.md) · [📹 ICCV2025 (1)](../../ICCV2025/code_intelligence/index.md) · [🧪 ICML2025 (9)](../../ICML2025/code_intelligence/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (10)](../../ICLR2027/code_intelligence/index.md) · [🤖 AAAI2027 (4)](../../AAAI2027/code_intelligence/index.md) · [🧠 NeurIPS2026 (20)](../../NeurIPS2026/code_intelligence/index.md) · [💬 EMNLP2026 (5)](../../EMNLP2026/code_intelligence/index.md) · [💬 ACL2026 (49)](../../ACL2026/code_intelligence/index.md) · [🧪 ICML2026 (22)](../../ICML2026/code_intelligence/index.md)
 
-🔥 **Top topics:** LLM ×10 · Code Intelligence ×8 · Reinforcement Learning ×5 · Agents ×4 · Reasoning ×4
+🔥 **Top topics:** LLM ×11 · Code Intelligence ×8 · Reinforcement Learning ×5 · Reasoning ×4 · Agents ×4
+
+**[EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits](edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits.md)**
+
+:   EDIT-Bench transforms in-the-wild instructed code editing requests from nearly 500 real developers—captured via an in-house VSCode plugin—into 540 challenging problems with test harnesses. Evaluating 40 LLMs reveals that this is a difficult benchmark, with only one SOTA model exceeding a 60% success rate.
+
+**[RefineStat: Efficient Exploration for Probabilistic Program Synthesis](refinestat_efficient_exploration_for_probabilistic_program_synthesis.md)**
+
+:   RefineStat enables Small Language Models (SLMs) of 7~8B to reliably synthesize probabilistic programs (PyMC/NumPyro). During the generation phase, it utilizes semantic constrained decoding to prune illegal distributions/parameters segment-by-segment. In the refinement phase, it backtracks and resamples priors or likelihoods based on Bayesian diagnostic metrics. This allows a single open-source SLM to produce programs whose statistical reliability matches or even exceeds that of closed-source Large Language Models (LLMs) such as GPT-4 or OpenAI o3.
+
+**[Learning to Reason without External Rewards](learning_to_reason_without_external_rewards.md)**
+
+:   Proposes Intuitor, an RLIF method that replaces external verifiable rewards with the model's own self-certainty (KL divergence between the output distribution and a uniform distribution). It matches GRPO performance in mathematical reasoning while demonstrating better generalization in out-of-distribution tasks such as code generation.
+
+**[ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](reasoningbank_scaling_agent_self-evolving_with_reasoning_memory.md)**
+
+:   The paper proposes ReasoningBank, a memory framework that distills generalizable reasoning strategies from success and failure experiences judged by the agent itself. It also introduces memory-aware test-time scaling (MaTTS) to establish a synergy between memory and test-time expansion, consistently outperforming baselines on WebArena, Mind2Web, and SWE-Bench (up to 34.2% relative gain) while reducing interaction steps by 16%.
+
+**[Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning](paper2code_automating_code_generation_from_scientific_papers_in_machine_learning.md)**
+
+:   PaperCoder is proposed—a multi-agent LLM framework that automatically transforms machine learning papers into runnable code repositories via a three-stage pipeline of Planning, Analysis, and Coding. 88% of the generated repositories were rated as best by the original authors, significantly outperforming baselines on the PaperBench benchmark.
+
+**[Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering](ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin.md)**
+
+:   The authors construct Ambig-SWE (an underspecified variant based on SWE-Bench Verified) to systematically evaluate the interaction capabilities of LLM programming agents across three dimensions: detecting underspecification, asking clarifying questions, and utilizing interactive information. They find that interaction can improve resolution rates in underspecified scenarios by up to 74%, yet models default to non-interactive behavior and struggle to distinguish between sufficient and underspecified instructions.
+
+**[Improving Code Localization with Repository Memory](improving_code_localization_with_repository_memory.md)**
+
+:   Enhances the code localization capabilities of language agents by utilizing the repository's commit history to construct episodic memory (past commits) and semantic memory (summaries of active code functions), achieving significant improvements on SWE-bench.
+
+**[SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin](sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin.md)**
+
+:   SK2Decompile decomposes binary decompilation into a two-phase LLM pipeline: "first recovering a compilable program skeleton, then restoring semantic identifiers." It utilizes reinforcement learning with compiler feedback and semantic similarity rewards, respectively, to simultaneously enhance the executability and readability of decompiled code.
+
+**[KV Cache Transform Coding for Compact Storage in LLM Inference](kv_cache_transform_coding_for_compact_storage_in_llm_inference.md)**
+
+:   Ours proposes KVTC, a KV cache compression method inspired by classical media compression techniques (PCA feature decorrelation + adaptive quantization + entropy coding). It achieves up to 20× compression (40×+ in specific scenarios) on models like Llama 3, Mistral NeMo, and R1-Qwen 2.5, outforming baseline methods such as token eviction, quantization, and SVD.
+
+**[ShieldedCode: Learning Robust Representations for Virtual Machine Protected Code](shieldedcode_learning_robust_representations_for_virtual_machine_protected_code.md)**
+
+:   ShieldedCode is proposed as the first protection-aware code representation learning framework. By utilizing hierarchical dependency modeling (intra-instruction, preceding, and inter-instruction layers) and joint functional-aware plus protection-aware contrastive learning, it enables LLMs to generate, compare, and reason about virtual machine protected code. It outperforms existing methods in VM code generation (Pass@1 26.95% vs. GPT-4o 22.58%) and binary similarity detection.
+
+**[TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning](tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning.md)**
+
+:   TikZilla surpasses GPT-4o in Text-to-TikZ scientific graphics generation and exceeds GPT-5 on automatic metrics by constructing the million-scale high-quality TikZ dataset DaTikZ-V4 and further training small Qwen models using GRPO with an inverse graphics image encoder-based reward after SFT. This significantly improves compilation rates and graphical semantic alignment.
+
+**[InnoGym: Benchmarking the Innovation Potential of AI Agents](innogym_benchmarking_the_innovation_potential_of_ai_agents.md)**
+
+:   Proposes InnoGym, the first benchmark and framework to systematically evaluate the innovation capability of AI agents. It introduces two complementary metrics, Performance Gain and Novelty, and discovers through 18 improvable tasks that while current agents possess some innovativeness, they lack the robustness to transform innovation into reliable performance improvements.
 
 **[A Problem-Oriented Perspective and Anchor Verification for Code Optimization](a_problem-oriented_perspective_and_anchor_verification_for_code_optimization.md)**
 
 :   The paper proposes a problem-oriented (rather than user-oriented) approach to construct optimization pairs to integrate strategic diversity from multiple programmers. It also designs an anchor verification framework that utilizes "slow but correct code" to generate test cases, mitigating the "optimization tax" (correctness loss), thereby increasing the optimization ratio from 31.24% to 71.06% and the speedup from 2.95x to 6.08x.
+
+**[Sharing State Between Prompts and Programs](sharing_state_between_prompts_and_programs.md)**
+
+:   The authors propose the abstraction of shared program state, allowing prompts to directly read/write program variables, manipulate heap objects, and control program flow. This is implemented as the Nightjar system (Python + prompt mixed programming), which reduces code volume by 39.6% while maintaining or improving accuracy (+4-19%).
+
+**[Training Large Language Models To Reason In Parallel With Global Forking Tokens](training_large_language_models_to_reason_in_parallel_with_global_forking_tokens.md)**
+
+:   This paper proposes Set Supervised Fine-Tuning (SSFT), which aligns global forking tokens with diverse reasoning trajectories through bipartite matching. This enables LLMs to globally steer different reasoning patterns from a single control token, significantly outperforming standard SFT and GRPO on mathematical reasoning and code generation tasks.
+
+**[CARD: Towards Conditional Design of Multi-agent Topological Structures](card_towards_conditional_design_of_multi-agent_topological_structures.md)**
+
+:   CARD proposes a conditional graph generation framework (Conditional Agentic Graph Designer) that utilizes a conditional variational graph encoder and environment-aware optimization to adaptively design multi-agent communication topologies based on dynamic environmental signals—such as model capabilities, tool availability, and knowledge source changes—consistently outperforming static and prompt-based baselines on HumanEval, MATH, and MMLU.
+
+**[DiaBlo: Diagonal Blocks Are Sufficient For Finetuning](diablo_diagonal_blocks_are_sufficient_for_finetuning.md)**
+
+:   DiaBlo is proposed—a parameter-efficient fine-tuning method that replaces low-rank decomposition with diagonal block updates. By partitioning the weight matrix into $N \times N$ blocks and training only the diagonal blocks $\mathbf{D}_1, \ldots, \mathbf{D}_N$, it completely bypasses the non-convex optimization, initialization sensitivity, and gradient instability issues caused by the $\mathbf{AB}$ product in LoRA. It converges with zero initialization and is efficiently implemented using a single `torch.einsum` batched matmul in PyTorch. Theoretically, its expressivity is strictly superior to LoRA under the same parameter budget. It achieves state-of-the-art performance across four major tasks—commonsense reasoning, arithmetic reasoning, code generation, and security alignment—and in 4-bit/2-bit quantization scenarios.
+
+**[IMSE: Intrinsic Mixture of Spectral Experts Fine-tuning for Test-Time Adaptation](imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation.md)**
+
+:   Ours proposes IMSE, which reinterprets pre-trained ViT linear layers as "spectral experts" via SVD. By fine-tuning only the singular values, it achieves extreme parameter efficiency for Test-Time Adaptation. Combining a diversity maximization loss and a domain-aware spectral code retrieval mechanism, it reaches SOTA performance across TTA, CTTA, and progressive CTTA scenarios.
+
+**[Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages](multi-lcb_extending_livecodebench_to_multiple_programming_languages.md)**
+
+:   Multi-LCB extends the Python-only LiveCodeBench to 12 programming languages via a transformation pipeline that converts functional LeetCode tasks into a unified STDIN/STDOUT format. It enables cross-language comparisons on identical problems without compromising contamination control, revealing prevalent "Python overfitting" and language-specific data contamination in current LLMs.
 
 **[AetherCode: Evaluating LLMs' Ability to Win In Premier Programming Competitions](aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions.md)**
 
@@ -97,10 +169,6 @@ item_total: 59
 **[Agnostics: Learning to Synthesize Code in Any Programming Language with a Universal Reinforcement Learning Environment](agnostics_learning_to_synthesize_code_in_any_programming_language_with_a_univers.md)**
 
 :   By using "standard program input/output behavior" as the unified scoring criterion, a language-agnostic code execution sandbox and GRPO training framework are developed. This enables RL post-training for any low-resource programming language with only 4-5 lines of YAML configuration, elevating the performance of Qwen-3 4B on Lua, Julia, R, OCaml, and Fortran to levels comparable with 16B–70B models.
-
-**[Ambig-SWE: Interactive Agents to Overcome Underspecificity in Software Engineering](ambig-swe_interactive_agents_to_overcome_underspecificity_in_software_engineerin.md)**
-
-:   The authors construct Ambig-SWE (an underspecified variant based on SWE-Bench Verified) to systematically evaluate the interaction capabilities of LLM programming agents across three dimensions: detecting underspecification, asking clarifying questions, and utilizing interactive information. They find that interaction can improve resolution rates in underspecified scenarios by up to 74%, yet models default to non-interactive behavior and struggle to distinguish between sufficient and underspecified instructions.
 
 **[An Agentic Framework with LLMs for Solving Complex Vehicle Routing Problems](an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems.md)**
 
@@ -118,14 +186,6 @@ item_total: 59
 
 :   BOAD reformulates the design of a hierarchical multi-agent system for software engineering as a multi-armed bandit (MAB) problem. Each candidate sub-agent is treated as an arm, and the reward is its "helpfulness" within team collaboration. It employs UCB for exploration-exploitation, uses the Chinese Restaurant Process (CRP) to dynamically expand the agent archive, and applies hindsight credit assignment to avoid the "free-rider" problem. This approach automatically discovers a structure consisting of "one orchestrator + two specialized sub-agents" under a limited evaluation budget. On SWE-bench-Verified, a 36B model achieved 53.2%; on the more out-of-distribution SWE-bench-Live, it reached 20.0%, ranking second on the leaderboard and outperforming larger models like GPT-4o and Claude 3.7.
 
-**[CARD: Towards Conditional Design of Multi-agent Topological Structures](card_towards_conditional_design_of_multi-agent_topological_structures.md)**
-
-:   CARD proposes a conditional graph generation framework (Conditional Agentic Graph Designer) that utilizes a conditional variational graph encoder and environment-aware optimization to adaptively design multi-agent communication topologies based on dynamic environmental signals—such as model capabilities, tool availability, and knowledge source changes—consistently outperforming static and prompt-based baselines on HumanEval, MATH, and MMLU.
-
-**[Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction](code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction.md)**
-
-:   To address the persistent issues of "static sources prone to contamination" and "superficial testing" in code generation evaluation, this paper proposes the **Dual Scaling** philosophy. It dynamically extracts problems from real-world repositories based on model knowledge cutoff dates (Scaling the Source) and automatically generates high-rigor test suites using Property-Based Testing (PBT) coupled with a 100% branch-coverage "Great Filter" (Scaling the Rigor). The instantiated end-to-end framework, Code2Bench, produces a benchmark (Code2Bench-2509) featuring native Python and Java instances, providing fine-grained diagnostics for 10 mainstream LLMs.
-
 **[Code Aesthetics with Agentic Reward Feedback](code_aesthetics_with_agentic_reward_feedback.md)**
 
 :   This paper defines programming tasks where visual outcomes are critical, such as web design and chart generation, as "code aesthetics" problems. It constructs the AesCode-358K dataset, the OpenDesign evaluation set, and an agentic reward framework consisting of execution, static aesthetic, and interactive aesthetic agents. By training small-scale AesCoder models using GRPO-AR, a 4B model outperforms GPT-4o, GPT-4.1, and various large-scale open-source code models on OpenDesign.
@@ -133,6 +193,10 @@ item_total: 59
 **[Code World Models for General Game Playing](code_world_models_for_general_game_playing.md)**
 
 :   Instead of using the LLM as a direct "player," it is tasked with **translating game rules and a few match trajectories into executable Python Code World Model (CWM)** (including state transitions, legal actions, terminal state detection, plus value functions and hidden state inference functions). This code is then processed by classical planners like MCTS/ISMCTS for deep search. Across 10 games (including 4 entirely new OOD games), the approach tied with or outperformed Gemini 2.5 Pro in 9 games.
+
+**[Code2Bench: Scaling Source and Rigor for Dynamic Benchmark Construction](code2bench_scaling_source_and_rigor_for_dynamic_benchmark_construction.md)**
+
+:   To address the persistent issues of "static sources prone to contamination" and "superficial testing" in code generation evaluation, this paper proposes the **Dual Scaling** philosophy. It dynamically extracts problems from real-world repositories based on model knowledge cutoff dates (Scaling the Source) and automatically generates high-rigor test suites using Property-Based Testing (PBT) coupled with a 100% branch-coverage "Great Filter" (Scaling the Rigor). The instantiated end-to-end framework, Code2Bench, produces a benchmark (Code2Bench-2509) featuring native Python and Java instances, providing fine-grained diagnostics for 10 mainstream LLMs.
 
 **[CodeSense: a Real-World Benchmark and Dataset for Code Semantic Reasoning](codesense_a_real-world_benchmark_and_dataset_for_code_semantic_reasoning.md)**
 
@@ -150,17 +214,9 @@ item_total: 59
 
 :   DevOps-Gym is the first end-to-end agent evaluation benchmark covering the full software DevOps lifecycle (build configuration, runtime monitoring, issue resolution, test generation). It semi-automatically collects 700+ tasks from 30+ real Java/Go projects and provides a dynamic execution environment with tool-calling interfaces. The evaluation reveals that even the strongest Claude Code + Claude-4-Sonnet only achieves 20%~50% success rates on operations tasks like monitoring and build configuration, while the success rate for end-to-end pipeline tasks is 0% across all evaluated agents.
 
-**[DiaBlo: Diagonal Blocks Are Sufficient For Finetuning](diablo_diagonal_blocks_are_sufficient_for_finetuning.md)**
-
-:   DiaBlo is proposed—a parameter-efficient fine-tuning method that replaces low-rank decomposition with diagonal block updates. By partitioning the weight matrix into $N \times N$ blocks and training only the diagonal blocks $\mathbf{D}_1, \ldots, \mathbf{D}_N$, it completely bypasses the non-convex optimization, initialization sensitivity, and gradient instability issues caused by the $\mathbf{AB}$ product in LoRA. It converges with zero initialization and is efficiently implemented using a single `torch.einsum` batched matmul in PyTorch. Theoretically, its expressivity is strictly superior to LoRA under the same parameter budget. It achieves state-of-the-art performance across four major tasks—commonsense reasoning, arithmetic reasoning, code generation, and security alignment—and in 4-bit/2-bit quantization scenarios.
-
 **[DiffuCoder: Understanding and Improving Masked Diffusion Models for Code Generation](diffucoder_understanding_and_improving_masked_diffusion_models_for_code_generati.md)**
 
 :   This paper trains a 7B masked diffusion code model, DiffuCoder, proposes a local/global AR-ness metric system to characterize the "non-autoregressive" decoding behavior of diffusion LLMs (dLLMs), and designs coupled-GRPO (a diffusion-native RL method using complementary mask coupled sampling), achieving a 4.4% improvement on EvalPlus.
-
-**[EDIT-Bench: Evaluating LLM Abilities to Perform Real-World Instructed Code Edits](edit-bench_evaluating_llm_abilities_to_perform_real-world_instructed_code_edits.md)**
-
-:   EDIT-Bench transforms in-the-wild instructed code editing requests from nearly 500 real developers—captured via an in-house VSCode plugin—into 540 challenging problems with test harnesses. Evaluating 40 LLMs reveals that this is a difficult benchmark, with only one SOTA model exceeding a 60% success rate.
 
 **[Evolving Graph Structured Programs for Circuit Generation with Large Language Models](evolving_graph_structured_programs_for_circuit_generation_with_large_language_mo.md)**
 
@@ -190,18 +246,6 @@ item_total: 59
 
 :   Addressing algorithmic coding, the HARDTESTGEN pipeline is proposed—synthesizing "generator programs" via LLMs instead of direct test generation. Combined with multi-oracle consensus filtering, it creates HARDTESTS (26.6k problems), a high-quality dataset with 11% higher precision, proving that verifier quality directly determines the effectiveness of rejection sampling and RL post-training.
 
-**[Improving Code Localization with Repository Memory](improving_code_localization_with_repository_memory.md)**
-
-:   Enhances the code localization capabilities of language agents by utilizing the repository's commit history to construct episodic memory (past commits) and semantic memory (summaries of active code functions), achieving significant improvements on SWE-bench.
-
-**[IMSE: Intrinsic Mixture of Spectral Experts Fine-tuning for Test-Time Adaptation](imse_intrinsic_mixture_of_spectral_experts_fine-tuning_for_test-time_adaptation.md)**
-
-:   Ours proposes IMSE, which reinterprets pre-trained ViT linear layers as "spectral experts" via SVD. By fine-tuning only the singular values, it achieves extreme parameter efficiency for Test-Time Adaptation. Combining a diversity maximization loss and a domain-aware spectral code retrieval mechanism, it reaches SOTA performance across TTA, CTTA, and progressive CTTA scenarios.
-
-**[InnoGym: Benchmarking the Innovation Potential of AI Agents](innogym_benchmarking_the_innovation_potential_of_ai_agents.md)**
-
-:   Proposes InnoGym, the first benchmark and framework to systematically evaluate the innovation capability of AI agents. It introduces two complementary metrics, Performance Gain and Novelty, and discovers through 18 improvable tasks that while current agents possess some innovativeness, they lack the robustness to transform innovation into reliable performance improvements.
-
 **[JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence](januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli.md)**
 
 :   Addressing the bottleneck of scarce "code + vision" multimodal corpora, this work introduces a data synthesis toolbox to construct JanusCode-800K, the largest multimodal code corpus to date. Unified models JanusCoder / JanusCoderV are trained to simultaneously cover text-side and vision-side tasks such as chart generation, web UI, animation, and scientific demonstrations, approaching or even surpassing GPT-4o at scales of 7B–14B.
@@ -210,17 +254,13 @@ item_total: 59
 
 :   This paper proposes treating Agentless (workflow-style) training as a "skill prior" for SWE-Agents (multi-turn interactive). By utilizing a recipe of mid-training + cold-start + RL + test-time self-play, the open-source model Kimi-Dev achieves 60.4% on SWE-bench Verified (a SoTA for workflow solutions). It is further upgraded into an agent with 48.6% pass@1, comparable to Claude 3.5 Sonnet, using a lightweight SFT of 5k trajectories.
 
-**[KV Cache Transform Coding for Compact Storage in LLM Inference](kv_cache_transform_coding_for_compact_storage_in_llm_inference.md)**
-
-:   Ours proposes KVTC, a KV cache compression method inspired by classical media compression techniques (PCA feature decorrelation + adaptive quantization + entropy coding). It achieves up to 20× compression (40×+ in specific scenarios) on models like Llama 3, Mistral NeMo, and R1-Qwen 2.5, outforming baseline methods such as token eviction, quantization, and SVD.
-
 **[LearNAT: Learning NL2SQL with AST-guided Task Decomposition for Large Language Models](learnat_learning_nl2sql_with_ast-guided_task_decomposition_for_large_language_mo.md)**
 
 :   LearNAT utilizes AST-guided MCTS search to automatically synthesize "verifiable" NL2SQL task decomposition data, followed by fine-grained multi-step preference optimization using margin-aware DPO, enabling a 7B small model to achieve performance comparable to GPT-4 in NL2SQL.
 
-**[Learning to Reason without External Rewards](learning_to_reason_without_external_rewards.md)**
+**[LLM as an Algorithmist: Enhancing Anomaly Detectors via Programmatic Synthesis](llm_as_an_algorithmist_enhancing_anomaly_detectors_via_programmatic_synthesis.md)**
 
-:   Proposes Intuitor, an RLIF method that replaces external verifiable rewards with the model's own self-certainty (KL divergence between the output distribution and a uniform distribution). It matches GRPO performance in mathematical reasoning while demonstrating better generalization in out-of-distribution tasks such as code generation.
+:   This work repositions the LLM from a "data processor" to an "algorithmic strategist"—it analyzes the algorithmic description of a detector without touching real data, reasons about its logical blind spots, and generates a reusable Python synthesis code. This code creates "hard anomalies" specifically designed to deceive that detector, upgrading the original one-class problem into a more separable two-class problem. It consistently enhances five mainstream detectors across 36 tabular anomaly detection benchmarks.
 
 **[LLM-Guided Evolutionary Program Synthesis for Quasi-Monte Carlo Design](llm-guided_evolutionary_program_synthesis_for_quasi-monte_carlo_design.md)**
 
@@ -230,14 +270,6 @@ item_total: 59
 
 :   This paper introduces **DAFNYCOMP**, the first benchmark for compositional formal specification generation across multi-function programs. It reveals that while leading LLMs achieve over 58% pass rates on single-function Dafny verification, their end-to-end success rates drop nearly to zero (strongest model Pass@8 is only 2%) when 2–5 functions are composed into a call chain, proving that "local success does not compose."
 
-**[Multi-LCB: Extending LiveCodeBench to Multiple Programming Languages](multi-lcb_extending_livecodebench_to_multiple_programming_languages.md)**
-
-:   Multi-LCB extends the Python-only LiveCodeBench to 12 programming languages via a transformation pipeline that converts functional LeetCode tasks into a unified STDIN/STDOUT format. It enables cross-language comparisons on identical problems without compromising contamination control, revealing prevalent "Python overfitting" and language-specific data contamination in current LLMs.
-
-**[Paper2Code: Automating Code Generation from Scientific Papers in Machine Learning](paper2code_automating_code_generation_from_scientific_papers_in_machine_learning.md)**
-
-:   PaperCoder is proposed—a multi-agent LLM framework that automatically transforms machine learning papers into runnable code repositories via a three-stage pipeline of Planning, Analysis, and Coding. 88% of the generated repositories were rated as best by the original authors, significantly outperforming baselines on the PaperBench benchmark.
-
 **[Process-Level Trajectory Evaluation for Environment Configuration in Software Engineering Agents](process-level_trajectory_evaluation_for_environment_configuration_in_software_en.md)**
 
 :   Addressing the most fundamental yet failure-prone stage of "environment setup" for SWE agents, this paper proposes EnConda-Bench. By injecting six types of real-world errors into originally correct README files to automatically generate tasks, it decomposes the traditional black-box evaluation—which only checks "final build/test success"—into a process-level diagnosis of **Planning, Perception, Feedback, and Execution**. The study reveals that the inability to translate correct error detection into valid fixes is the current performance bottleneck.
@@ -246,17 +278,9 @@ item_total: 59
 
 :   QLCoder embeds an LLM-Agent into an iterative loop of "candidate query generation $\to$ CodeQL execution scoring $\to$ feedback-based patching." It constrains reasoning using a custom MCP toolkit (CodeQL Language Server for syntax consistency + RAG vector database for semantic grounding) to automatically synthesize CodeQL queries from CVE metadata that "alert on vulnerable versions and stay silent on fixed versions." It achieved a 53.4% success rate and an F1 score of 0.70 across 176 real-world Java CVEs, significantly outperforming vanilla Claude Code (10%) and existing IRIS/CodeQL query suites (F1 0.048 / 0.073).
 
-**[ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory](reasoningbank_scaling_agent_self-evolving_with_reasoning_memory.md)**
-
-:   The paper proposes ReasoningBank, a memory framework that distills generalizable reasoning strategies from success and failure experiences judged by the agent itself. It also introduces memory-aware test-time scaling (MaTTS) to establish a synergy between memory and test-time expansion, consistently outperforming baselines on WebArena, Mind2Web, and SWE-Bench (up to 34.2% relative gain) while reducing interaction steps by 16%.
-
 **[RECODE-H: A Benchmark for Research Code Development with Interactive Human Feedback](recode-h_a_benchmark_for_research_code_development_with_interactive_human_feedba.md)**
 
 :   RECODE-H transforms "research code generation" from a one-shot task into multi-turn human-computer collaboration: it features 102 repository-level tasks from real top-tier conference papers and official repositories, equipped with unit tests and a five-level feedback hierarchy. Using ReCodeAgent (multi-turn ReAct + memory compression) as a strong baseline, the study systematically quantifies how "finer feedback leads to more accurate LLM corrections"—the Recall of GPT-5 increases from 29.4% without feedback to 71.6% with the strongest feedback.
-
-**[RefineStat: Efficient Exploration for Probabilistic Program Synthesis](refinestat_efficient_exploration_for_probabilistic_program_synthesis.md)**
-
-:   RefineStat enables Small Language Models (SLMs) of 7~8B to reliably synthesize probabilistic programs (PyMC/NumPyro). During the generation phase, it utilizes semantic constrained decoding to prune illegal distributions/parameters segment-by-segment. In the refinement phase, it backtracks and resamples priors or likelihoods based on Bayesian diagnostic metrics. This allows a single open-source SLM to produce programs whose statistical reliability matches or even exceeds that of closed-source Large Language Models (LLMs) such as GPT-4 or OpenAI o3.
 
 **[RESCUE: Retrieval Augmented Secure Code Generation](rescue_retrieval_augmented_secure_code_generation.md)**
 
@@ -265,18 +289,6 @@ item_total: 59
 **[RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation](rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation.md)**
 
 :   This paper proposes the Repository Planning Graph (RPG), which encodes both "what features to build (proposal)" and "how to implement them (implementation)" into an explicit graph (nodes represent capabilities/files/functions, edges represent data flow and hierarchy). Based on this, the ZeroRepo framework is built, utilizing a three-stage process: "proposal-level mapping → implementation-level mapping → graph-guided code generation" to generate entire codebases from scratch. On the self-constructed RepoCraft benchmark, it achieves 81.5% coverage, a 69.7% pass rate, and an average of 36K lines of code, exceeding the strongest baseline (Claude Code) by 3.9× in scale.
-
-**[Sharing State Between Prompts and Programs](sharing_state_between_prompts_and_programs.md)**
-
-:   The authors propose the abstraction of shared program state, allowing prompts to directly read/write program variables, manipulate heap objects, and control program flow. This is implemented as the Nightjar system (Python + prompt mixed programming), which reduces code volume by 39.6% while maintaining or improving accuracy (+4-19%).
-
-**[ShieldedCode: Learning Robust Representations for Virtual Machine Protected Code](shieldedcode_learning_robust_representations_for_virtual_machine_protected_code.md)**
-
-:   ShieldedCode is proposed as the first protection-aware code representation learning framework. By utilizing hierarchical dependency modeling (intra-instruction, preceding, and inter-instruction layers) and joint functional-aware plus protection-aware contrastive learning, it enables LLMs to generate, compare, and reason about virtual machine protected code. It outperforms existing methods in VM code generation (Pass@1 26.95% vs. GPT-4o 22.58%) and binary similarity detection.
-
-**[SK2Decompile: LLM-based Two-Phase Binary Decompilation from Skeleton to Skin](sk2decompile_llm-based_two-phase_binary_decompilation_from_skeleton_to_skin.md)**
-
-:   SK2Decompile decomposes binary decompilation into a two-phase LLM pipeline: "first recovering a compilable program skeleton, then restoring semantic identifiers." It utilizes reinforcement learning with compiler feedback and semantic similarity rewards, respectively, to simultaneously enhance the executability and readability of decompiled code.
 
 **[SpotIt: Evaluating Text-to-SQL Evaluation with Formal Verification](spotit_evaluating_text-to-sql_evaluation_with_formal_verification.md)**
 
@@ -297,14 +309,6 @@ item_total: 59
 **[The Natural Geometry of Code: Hyperbolic Representation Learning for Program Reasoning](the_natural_geometry_of_code_hyperbolic_representation_learning_for_program_reas.md)**
 
 :   This paper argues that the "natural geometry" of code is hyperbolic space. It proposes HypeCodeNet, a graph neural network operating natively on the numerically stable Lorentz model. Using hyperbolic embedding layers, tangent-space message passing, and geodesic attention, it learns low-distortion hierarchical representations for ASTs. HypeCodeNet outperforms Euclidean models across clone detection, code completion, and link prediction tasks, achieving parity with a 768-dimensional SOTA using only 32 dimensions.
-
-**[TikZilla: Scaling Text-to-TikZ with High-Quality Data and Reinforcement Learning](tikzilla_scaling_text-to-tikz_with_high-quality_data_and_reinforcement_learning.md)**
-
-:   TikZilla surpasses GPT-4o in Text-to-TikZ scientific graphics generation and exceeds GPT-5 on automatic metrics by constructing the million-scale high-quality TikZ dataset DaTikZ-V4 and further training small Qwen models using GRPO with an inverse graphics image encoder-based reward after SFT. This significantly improves compilation rates and graphical semantic alignment.
-
-**[Training Large Language Models To Reason In Parallel With Global Forking Tokens](training_large_language_models_to_reason_in_parallel_with_global_forking_tokens.md)**
-
-:   This paper proposes Set Supervised Fine-Tuning (SSFT), which aligns global forking tokens with diverse reasoning trajectories through bipartite matching. This enables LLMs to globally steer different reasoning patterns from a single control token, significantly outperforming standard SFT and GRPO on mathematical reasoning and code generation tasks.
 
 **[VeriEquivBench: An Equivalence Score for Ground-Truth-Free Evaluation of Formally Verifiable Code](veriequivbench_an_equivalence_score_for_ground-truth-free_evaluation_of_formally.md)**
 

@@ -11,14 +11,26 @@ tags:
   - "LLM"
   - "Agents"
 item_list:
-  - u: "benchmarking_long-context_language_models_on_long_code_understanding/"
-    t: "LongCodeU: Benchmarking Long-Context Language Models on Long Code Understanding"
+  - u: "dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/"
+    t: "DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal"
+  - u: "texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/"
+    t: "TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs"
+  - u: "exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/"
+    t: "ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration"
   - u: "beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code/"
     t: "Beyond Sequences: Two-dimensional Representation and Dependency Encoding for Code Generation"
-  - u: "coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/"
-    t: "CoCo-Bench: A Comprehensive Code Benchmark for Multi-task Large Language Model Evaluation"
   - u: "codedpo_code_alignment/"
     t: "CodeDPO: Aligning Code Models with Self Generated and Verified Source Code"
+  - u: "feabench_repo_code_gen/"
+    t: "FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation"
+  - u: "benchmarking_long-context_language_models_on_long_code_understanding/"
+    t: "LongCodeU: Benchmarking Long-Context Language Models on Long Code Understanding"
+  - u: "scenegenagent_precise_industrial_scene_generation_with_coding_agent/"
+    t: "SceneGenAgent: Precise Industrial Scene Generation with Coding Agent"
+  - u: "star-sql_self-taught_reasoner_for_text-to-sql/"
+    t: "STaR-SQL: Self-Taught Reasoner for Text-to-SQL"
+  - u: "coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/"
+    t: "CoCo-Bench: A Comprehensive Code Benchmark for Multi-task Large Language Model Evaluation"
   - u: "codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod/"
     t: "CodeIF: Benchmarking the Instruction-Following Capabilities of Large Language Models for Code Generation"
   - u: "codereviewqa_the_code_review_comprehension_assessment_for_large_language_models/"
@@ -27,14 +39,8 @@ item_list:
     t: "CompileAgent: Automated Real-World Repo-Level Compilation with Tool-Integrated LLM-based Agent System"
   - u: "coret_improved_retriever_for_code_editing/"
     t: "CoRet: Improved Retriever for Code Editing"
-  - u: "dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/"
-    t: "DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal"
   - u: "dynacode_a_dynamic_complexity-aware_code_benchmark_for_evaluating_large_language/"
     t: "DynaCode: A Dynamic Complexity-Aware Code Benchmark for Evaluating Large Language Models in Code Generation"
-  - u: "exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and/"
-    t: "ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration"
-  - u: "feabench_repo_code_gen/"
-    t: "FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation"
   - u: "galla_graph_aligned_large_language_models/"
     t: "GALLa: Graph Aligned Large Language Models for Improved Source Code Understanding"
   - u: "gift_gibbs_fine_tuning_code_gen/"
@@ -51,22 +57,16 @@ item_list:
     t: "ReflectionCoder: Learning from Reflection Sequence for Enhanced One-off Code Generation"
   - u: "rethinking_repetition_problems_of_llms_in_code_generation/"
     t: "Rethinking Repetition Problems of LLMs in Code Generation"
-  - u: "revisit_self-debugging_with_self-generated_tests_for_code_generation/"
-    t: "Revisit Self-Debugging with Self-Generated Tests for Code Generation"
-  - u: "scenegenagent_precise_industrial_scene_generation_with_coding_agent/"
-    t: "SceneGenAgent: Precise Industrial Scene Generation with Coding Agent"
   - u: "share_text_to_sql_correction/"
     t: "SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL"
-  - u: "star-sql_self-taught_reasoner_for_text-to-sql/"
-    t: "STaR-SQL: Self-Taught Reasoner for Text-to-SQL"
-  - u: "texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms/"
-    t: "TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs"
   - u: "tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/"
     t: "Tree-of-Code: A Tree-Structured Exploring Framework for End-to-End Code Generation"
   - u: "tree_of_evolution_code_gen/"
     t: "Tree-of-Evolution: Tree-Structured Instruction Evolution for Code Generation in Large Language Models"
   - u: "utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/"
     t: "UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench"
+  - u: "revisit_self-debugging_with_self-generated_tests_for_code_generation/"
+    t: "Revisit Self-Debugging with Self-Generated Tests for Code Generation"
 item_total: 28
 ---
 
@@ -79,21 +79,45 @@ item_total: 28
 
 🔥 **Top topics:** Code Intelligence ×13 · LLM ×8 · Agents ×4
 
-**[LongCodeU: Benchmarking Long-Context Language Models on Long Code Understanding](benchmarking_long-context_language_models_on_long_code_understanding.md)**
+**[DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal](dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_.md)**
 
-:   The authors propose the LongCodeU benchmark, which designs 8 tasks across four dimensions—code unit perception, intra-code unit understanding, inter-code unit relation understanding, and long documentation understanding—to evaluate the comprehension capabilities of 9 long-context language models (LCLMs) on real-world, repository-level long code, revealing that 32K tokens is the practical upper limit for current LCLM long code understanding.
+:   This paper proposes DARS (Dynamic Action Re-Sampling), an inference-time compute scaling method for coding agents. It dynamically branches and attempts alternative actions at key decision points where the agent makes suboptimal choices. Using Claude 3.5 Sonnet V2, DARS achieves a 55% pass@k and 47% pass@1 on SWE-Bench Lite, outperforming the open-source SOTA frameworks of the time.
+
+**[TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs](texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms.md)**
+
+:   Proposes TeXpert, the first multi-difficulty level benchmark for systematically evaluating LLMs' capability to generate LaTeX code for scientific documents from natural language instructions. It contains 440 high-quality samples across three levels (Simple/Average/Hard). Evaluation of 9 open-source and closed-source LLMs reveals that LaTeX generation remains a significant weakness (accuracy on the Hard task is generally below 17.5%), with logical and formatting errors being the primary bottlenecks.
+
+**[ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration](exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and.md)**
+
+:   This work proposes the training-free ExploraCoder framework. It decomposes complex multi-API programming problems into subtasks through task planning, and progressively conducts experiments to accumulate experiences on correct API usages via Chained API Exploration (CoAE). It achieves up to 17.28% absolute improvement in pass@10 on multi-API unseen library benchmarks.
 
 **[Beyond Sequences: Two-dimensional Representation and Dependency Encoding for Code Generation](beyond_sequences_two-dimensional_representation_and_dependency_encoding_for_code.md)**
 
 :   This paper proposes a two-dimensional code representation that moves beyond traditional one-dimensional sequence representations. By explicitly encoding the structural dependency relationships of code (such as syntax tree structures and variable dependencies), it significantly improves the accuracy and structural correctness of code generation.
 
-**[CoCo-Bench: A Comprehensive Code Benchmark for Multi-task Large Language Model Evaluation](coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev.md)**
-
-:   This paper introduces CoCo-Bench (Comprehensive Code Benchmark), a comprehensive code benchmark covering four dimensions: code understanding, code generation, code modification, and code review. It supports multiple programming languages and difficulty levels, ensures data quality through rigorous manual review, and reveals the unbalanced performance of existing LLMs in coding capabilities.
-
 **[CodeDPO: Aligning Code Models with Self Generated and Verified Source Code](codedpo_code_alignment.md)**
 
 :   Proposes CodeDPO, which constructs high-quality preference pairs (93K correctness + 21K efficiency) from self-generated code via a PageRank-inspired self-validation scoring mechanism. After DPO training, it achieves an average improvement of over 10 points on HumanEval across 8 code models, while accelerating code execution efficiency by 1.25-1.45×.
+
+**[FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation](feabench_repo_code_gen.md)**
+
+:   FEA-Bench is proposed as the first benchmark evaluating LLM capabilities in feature implementation within repository-level codebases. It contains 1,401 task instances from 83 GitHub repositories, with each instance equipped with unit tests. The strongest model, DeepSeek-R1, solves only about 10% of the tasks, revealing the significant challenges repository-level incremental development poses to current LLMs.
+
+**[LongCodeU: Benchmarking Long-Context Language Models on Long Code Understanding](benchmarking_long-context_language_models_on_long_code_understanding.md)**
+
+:   The authors propose the LongCodeU benchmark, which designs 8 tasks across four dimensions—code unit perception, intra-code unit understanding, inter-code unit relation understanding, and long documentation understanding—to evaluate the comprehension capabilities of 9 long-context language models (LCLMs) on real-world, repository-level long code, revealing that 32K tokens is the practical upper limit for current LCLM long code understanding.
+
+**[SceneGenAgent: Precise Industrial Scene Generation with Coding Agent](scenegenagent_precise_industrial_scene_generation_with_coding_agent.md)**
+
+:   This work proposes SceneGenAgent, an LLM-based code-generation agent. Through structured layout planning, layout verification, and iterative refinement, it utilizes C# code to generate industrial scenes with high precision. It achieves an 81% success rate on real industrial tasks and constructs the SceneInstruct dataset, enabling open-source LLMs to perform closely to GPT-4o.
+
+**[STaR-SQL: Self-Taught Reasoner for Text-to-SQL](star-sql_self-taught_reasoner_for_text-to-sql.md)**
+
+:   This paper reformulates the Text-to-SQL task as a reasoning-driven process. By employing the STaR (Self-Taught Reasoner) bootstrapping approach, it enables LLMs to learn how to generate step-by-step rationales to assist in SQL generation. Integrated with an Outcome-supervised Reward Model (ORM) validator for best-of-N sampling, the framework achieves an 86.6% execution accuracy on the Spider benchmark.
+
+**[CoCo-Bench: A Comprehensive Code Benchmark for Multi-task Large Language Model Evaluation](coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev.md)**
+
+:   This paper introduces CoCo-Bench (Comprehensive Code Benchmark), a comprehensive code benchmark covering four dimensions: code understanding, code generation, code modification, and code review. It supports multiple programming languages and difficulty levels, ensures data quality through rigorous manual review, and reveals the unbalanced performance of existing LLMs in coding capabilities.
 
 **[CodeIF: Benchmarking the Instruction-Following Capabilities of Large Language Models for Code Generation](codeif_benchmarking_the_instruction-following_capabilities_of_large_language_mod.md)**
 
@@ -111,21 +135,9 @@ item_total: 28
 
 :   Proposed CoRet, a dense retrieval model tailored for code editing tasks. By integrating code semantics, repository-level file hierarchy, and call graph dependencies, and employing a log-likelihood loss function designed for repository-level retrieval, CoRet improves Recall by at least 15 percentage points over existing models on SWE-bench and Long Code Arena.
 
-**[DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal](dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_.md)**
-
-:   This paper proposes DARS (Dynamic Action Re-Sampling), an inference-time compute scaling method for coding agents. It dynamically branches and attempts alternative actions at key decision points where the agent makes suboptimal choices. Using Claude 3.5 Sonnet V2, DARS achieves a 55% pass@k and 47% pass@1 on SWE-Bench Lite, outperforming the open-source SOTA frameworks of the time.
-
 **[DynaCode: A Dynamic Complexity-Aware Code Benchmark for Evaluating Large Language Models in Code Generation](dynacode_a_dynamic_complexity-aware_code_benchmark_for_evaluating_large_language.md)**
 
 :   This paper proposes DynaCode, a dynamic, complexity-aware code generation benchmark. By classifying code problems based on cyclomatic complexity and nesting them using Call Graphs, DynaCode dynamically generates approximately 189 million unique problems. This design effectively mitigates data contamination and systematically evaluates the code generation capabilities of LLMs across different complexity levels.
-
-**[ExploraCoder: Advancing Code Generation for Multiple Unseen APIs via Planning and Chained Exploration](exploracoder_advancing_code_generation_for_multiple_unseen_apis_via_planning_and.md)**
-
-:   This work proposes the training-free ExploraCoder framework. It decomposes complex multi-API programming problems into subtasks through task planning, and progressively conducts experiments to accumulate experiences on correct API usages via Chained API Exploration (CoAE). It achieves up to 17.28% absolute improvement in pass@10 on multi-API unseen library benchmarks.
-
-**[FEA-Bench: A Benchmark for Evaluating Repository-Level Code Generation for Feature Implementation](feabench_repo_code_gen.md)**
-
-:   FEA-Bench is proposed as the first benchmark evaluating LLM capabilities in feature implementation within repository-level codebases. It contains 1,401 task instances from 83 GitHub repositories, with each instance equipped with unit tests. The strongest model, DeepSeek-R1, solves only about 10% of the tasks, revealing the significant challenges repository-level incremental development poses to current LLMs.
 
 **[GALLa: Graph Aligned Large Language Models for Improved Source Code Understanding](galla_graph_aligned_large_language_models.md)**
 
@@ -159,25 +171,9 @@ item_total: 28
 
 :   This paper redefines the repetition problem in code generation by distinguishing "structural repetition," which is more prevalent and more challenging than content repetition. It proposes RPG (Repetition Penalization based on Grammar), a decoding method with grammar-rule-based repetition penalty, which significantly mitigates repetition issues on both the newly constructed CodeRepetEval and standard benchmarks.
 
-**[Revisit Self-Debugging with Self-Generated Tests for Code Generation](revisit_self-debugging_with_self-generated_tests_for_code_generation.md)**
-
-:   This paper systematically investigates the effectiveness of self-debugging with self-generated tests using LLMs. It finds that post-execution-based self-debugging degrades performance on basic programming problems due to self-generated test bias. Conversely, in-execution self-debugging successfully avoids this bias, achieving consistent improvements on both basic and competitive programming tasks.
-
-**[SceneGenAgent: Precise Industrial Scene Generation with Coding Agent](scenegenagent_precise_industrial_scene_generation_with_coding_agent.md)**
-
-:   This work proposes SceneGenAgent, an LLM-based code-generation agent. Through structured layout planning, layout verification, and iterative refinement, it utilizes C# code to generate industrial scenes with high precision. It achieves an 81% success rate on real industrial tasks and constructs the SceneInstruct dataset, enabling open-source LLMs to perform closely to GPT-4o.
-
 **[SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL](share_text_to_sql_correction.md)**
 
 :   Proposed the SHARE framework, which uses three dedicated Small Language Models (SLMs) with <8B parameters to form a sequential pipeline. It translates declarative SQL into step-by-step action trajectories that expose the reasoning path, and then corrects schema linking errors and logical reasoning errors in stages, achieving self-correction for LLM Text-to-SQL at an extremely low cost.
-
-**[STaR-SQL: Self-Taught Reasoner for Text-to-SQL](star-sql_self-taught_reasoner_for_text-to-sql.md)**
-
-:   This paper reformulates the Text-to-SQL task as a reasoning-driven process. By employing the STaR (Self-Taught Reasoner) bootstrapping approach, it enables LLMs to learn how to generate step-by-step rationales to assist in SQL generation. Integrated with an Outcome-supervised Reward Model (ORM) validator for best-of-N sampling, the framework achieves an 86.6% execution accuracy on the Spider benchmark.
-
-**[TeXpert: A Multi-Level Benchmark for Evaluating LaTeX Code Generation by LLMs](texpert_a_multi-level_benchmark_for_evaluating_latex_code_generation_by_llms.md)**
-
-:   Proposes TeXpert, the first multi-difficulty level benchmark for systematically evaluating LLMs' capability to generate LaTeX code for scientific documents from natural language instructions. It contains 440 high-quality samples across three levels (Simple/Average/Hard). Evaluation of 9 open-source and closed-source LLMs reveals that LaTeX generation remains a significant weakness (accuracy on the Hard task is generally below 17.5%), with logical and formatting errors being the primary bottlenecks.
 
 **[Tree-of-Code: A Tree-Structured Exploring Framework for End-to-End Code Generation](tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio.md)**
 
@@ -190,3 +186,7 @@ item_total: 28
 **[UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench](utboost_rigorous_evaluation_of_coding_agents_on_swe-bench.md)**
 
 :   This paper proposes the UTBoost framework, which enhances test case coverage of SWE-Bench through an LLM-based test case generator (UTGenerator) and an improved parser. It identifies 36 inadequately tested instances and 345 patches falsely flagged as passed, leading to ranking changes of 40.9% on SWE-Bench Lite and 24.4% on SWE-Bench Verified.
+
+**[Revisit Self-Debugging with Self-Generated Tests for Code Generation](revisit_self-debugging_with_self-generated_tests_for_code_generation.md)**
+
+:   This paper systematically investigates the effectiveness of self-debugging with self-generated tests using LLMs. It finds that post-execution-based self-debugging degrades performance on basic programming problems due to self-generated test bias. Conversely, in-execution self-debugging successfully avoids this bias, achieving consistent improvements on both basic and competitive programming tasks.

@@ -29,7 +29,7 @@ item_total: 4
 
 **🔬 ICLR2027** · **4** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/medical_imaging/index.md) · [🧠 NeurIPS2026 (96)](../../NeurIPS2026/medical_imaging/index.md) · [💬 EMNLP2026 (5)](../../EMNLP2026/medical_imaging/index.md) · [🎞️ ECCV2026 (112)](../../ECCV2026/medical_imaging/index.md) · [📷 CVPR2026 (182)](../../CVPR2026/medical_imaging/index.md) · [🔬 ICLR2026 (87)](../../ICLR2026/medical_imaging/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/medical_imaging/index.md) · [🧠 NeurIPS2026 (7)](../../NeurIPS2026/medical_imaging/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/medical_imaging/index.md) · [📷 CVPR2026 (181)](../../CVPR2026/medical_imaging/index.md) · [🔬 ICLR2026 (88)](../../ICLR2026/medical_imaging/index.md) · [🧪 ICML2026 (28)](../../ICML2026/medical_imaging/index.md)
 
 🔥 **Top topics:** Segmentation ×2
 

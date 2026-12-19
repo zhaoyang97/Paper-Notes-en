@@ -11,22 +11,22 @@ tags:
   - "Reinforcement Learning"
   - "Navigation"
 item_list:
+  - u: "tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/"
+    t: "TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models"
+  - u: "deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/"
+    t: "DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving"
+  - u: "roca_robust_cross-domain_end-to-end_autonomous_driving/"
+    t: "RoCA: Robust Cross-Domain End-to-End Autonomous Driving"
   - u: "coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo/"
     t: "CoIRL-AD: Collaborative-Competitive Imitation-Reinforcement Learning in Latent World Models for Autonomous Driving"
   - u: "constrained_multi-objective_reinforcement_learning_with_max-min_criterion/"
     t: "Constrained Multi-Objective Reinforcement Learning with Max-Min Criterion"
-  - u: "deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en/"
-    t: "DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving"
   - u: "mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm/"
     t: "Mitigating Error Accumulation in Continuous Navigation via Memory-Augmented Kalman Filtering"
   - u: "plug-and-play_label_map_diffusion_for_universal_goal-oriented_navigation/"
     t: "Plug-and-Play Label Map Diffusion for Universal Goal-Oriented Navigation"
-  - u: "roca_robust_cross-domain_end-to-end_autonomous_driving/"
-    t: "RoCA: Robust Cross-Domain End-to-End Autonomous Driving"
   - u: "threshold-based_exclusive_batching_for_llm_inference/"
     t: "Threshold-Based Exclusive Batching for LLM Inference"
-  - u: "tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_/"
-    t: "TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models"
 item_total: 8
 ---
 
@@ -39,6 +39,18 @@ item_total: 8
 
 🔥 **Top topics:** Autonomous Driving ×3 · Reinforcement Learning ×2 · Navigation ×2
 
+**[TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models](tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_.md)**
+
+:   TSRBench constructs a time series reasoning benchmark covering 14 domains, 4 major dimensions (Perception/Reasoning/Prediction/Decision-making), 15 tasks, and 4,125 questions. It supports four input modalities (Text, Visual, Text+Image, Embedding) and systematically evaluates 30+ mainstream LLMs, VLMs, and TSLLMs. It reveals that "scaling holds in perception/reasoning but fails in prediction" and that "text and visual modalities are highly complementary, yet current models struggle to fuse them."
+
+**[DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving](deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en.md)**
+
+:   DeepSight shifts "future world prediction" from explicit pixel reconstruction (single-frame codebook) to **parallel implicit multi-frame prediction** of DINOv3 semantic features in BEV space. Combined with an on-demand Adaptive Chain-of-Thought, it achieves a Driving Score of 86.23 (+7.39) and a Success Rate of 71.36% (+13.63) on the Bench2Drive closed-loop benchmark while adding only ~4% inference latency.
+
+**[RoCA: Robust Cross-Domain End-to-End Autonomous Driving](roca_robust_cross-domain_end-to-end_autonomous_driving.md)**
+
+:   RoCA attaches a plug-and-play module based on Gaussian Processes (GP) to end-to-end autonomous driving models. By learning a set of basis tokens and corresponding trajectories that cover diverse scenarios, it probabilistically infers future trajectories based on similarity for new scenarios. This approach uses GP uncertainty for regularization to enhance generalization during source domain training and enables efficient adaptation via pseudo-labels and active learning in new domains, without requiring LLMs or increasing inference overhead.
+
 **[CoIRL-AD: Collaborative-Competitive Imitation-Reinforcement Learning in Latent World Models for Autonomous Driving](coirl-ad_collaborative-competitive_imitation-reinforcement_learning_in_latent_wo.md)**
 
 :   CoIRL-AD utilizes two independent actors to handle Imitation Learning (IL) and Reinforcement Learning (RL) respectively, relying on a latent world model to "imagine" future trajectories for calculating long-range rewards for RL. A "leader-follower" competitive mechanism allows both actors to transfer beneficial behaviors to each other. This approach successfully integrates RL into end-to-end driving using **offline real-world driving data without an external simulator**, achieving significant improvements in cross-city generalization and long-tail scenarios.
@@ -46,10 +58,6 @@ item_total: 8
 **[Constrained Multi-Objective Reinforcement Learning with Max-Min Criterion](constrained_multi-objective_reinforcement_learning_with_max-min_criterion.md)**
 
 :   This paper unifies "max-min multi-objective fairness" and "hard constraint satisfaction" into a single MORL framework. By reformulating the problem as a convex program via occupancy measures, the authors derive a dual convex optimization problem over weights $(u,w)$. This allows a projected gradient descent algorithm to simultaneously achieve fairness and constraint feasibility with theoretical guarantees of geometric convergence.
-
-**[DeepSight: Long-Horizon World Modeling via Latent States Prediction for End-to-End Autonomous Driving](deepsight_long-horizon_world_modeling_via_latent_states_prediction_for_end-to-en.md)**
-
-:   DeepSight shifts "future world prediction" from explicit pixel reconstruction (single-frame codebook) to **parallel implicit multi-frame prediction** of DINOv3 semantic features in BEV space. Combined with an on-demand Adaptive Chain-of-Thought, it achieves a Driving Score of 86.23 (+7.39) and a Success Rate of 71.36% (+13.63) on the Bench2Drive closed-loop benchmark while adding only ~4% inference latency.
 
 **[Mitigating Error Accumulation in Continuous Navigation via Memory-Augmented Kalman Filtering](mitigating_error_accumulation_in_continuous_navigation_via_memory-augmented_kalm.md)**
 
@@ -59,14 +67,6 @@ item_total: 8
 
 :   This paper proposes PLMD: a framework that merges BEV semantic and obstacle maps into a unified Label Map. It utilizes DDPM, modulated by obstacle priors, to complete semantic and obstacle labels in unexplored regions. As a plug-and-play module, it can be integrated with any GON policy and consistently achieves new SOTA results on HM3D/MP3D across three tasks: ON, IIN, and MRON.
 
-**[RoCA: Robust Cross-Domain End-to-End Autonomous Driving](roca_robust_cross-domain_end-to-end_autonomous_driving.md)**
-
-:   RoCA attaches a plug-and-play module based on Gaussian Processes (GP) to end-to-end autonomous driving models. By learning a set of basis tokens and corresponding trajectories that cover diverse scenarios, it probabilistically infers future trajectories based on similarity for new scenarios. This approach uses GP uncertainty for regularization to enhance generalization during source domain training and enables efficient adaptation via pseudo-labels and active learning in new domains, without requiring LLMs or increasing inference overhead.
-
 **[Threshold-Based Exclusive Batching for LLM Inference](threshold-based_exclusive_batching_for_llm_inference.md)**
 
 :   This paper systematically characterizes the performance crossover conditions between mixed batching (MB) and exclusive batching (EB) in LLM inference. It proves that on bandwidth-constrained GPUs, co-batching prefill and decode stages slows down Attention due to bandwidth contention. Consequently, the authors derive an optimal phase-switching threshold $\theta^*$ and a memory-safe batch size based on the hazard rate, designing an online adaptive scheduler EB+. This scheduler improves throughput by up to 41.9% on bandwidth-constrained hardware and up to 36.4% under non-stationary traffic compared to MB.
-
-**[TSRBench: A Comprehensive Multi-task Multi-modal Time Series Reasoning Benchmark for Generalist Models](tsrbench_a_comprehensive_multi-task_multi-modal_time_series_reasoning_benchmark_.md)**
-
-:   TSRBench constructs a time series reasoning benchmark covering 14 domains, 4 major dimensions (Perception/Reasoning/Prediction/Decision-making), 15 tasks, and 4,125 questions. It supports four input modalities (Text, Visual, Text+Image, Embedding) and systematically evaluates 30+ mainstream LLMs, VLMs, and TSLLMs. It reveals that "scaling holds in perception/reasoning but fails in prediction" and that "text and visual modalities are highly complementary, yet current models struggle to fuse them."

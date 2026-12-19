@@ -13,28 +13,28 @@ tags:
   - "Alignment/RLHF"
   - "Few-/Zero-Shot Learning"
 item_list:
-  - u: "adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/"
-    t: "Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation"
-  - u: "exploring_the_translation_mechanism_of_large_language_models/"
-    t: "Exploring the Translation Mechanism of Large Language Models"
   - u: "helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_/"
     t: "HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages"
-  - u: "how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/"
-    t: "How Data Mixing Shapes In-Context Learning: Asymptotic Equivalence for Transformers with MLPs"
-  - u: "merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/"
-    t: "MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query"
+  - u: "xifbench_evaluating_large_language_models_on_multilingual_instruction_following/"
+    t: "XIFBench: Evaluating Large Language Models on Multilingual Instruction Following"
   - u: "on_extending_direct_preference_optimization_to_accommodate_ties/"
     t: "On Extending Direct Preference Optimization to Accommodate Ties"
+  - u: "merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query/"
+    t: "MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query"
+  - u: "exploring_the_translation_mechanism_of_large_language_models/"
+    t: "Exploring the Translation Mechanism of Large Language Models"
   - u: "parallelprompt_extracting_parallelism_from_large_language_model_queries/"
     t: "ParallelPrompt: Extracting Parallelism from Large Language Model Queries"
+  - u: "zero-shot_performance_prediction_for_probabilistic_scaling_laws/"
+    t: "Zero-Shot Performance Prediction for Probabilistic Scaling Laws"
+  - u: "how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme/"
+    t: "How Data Mixing Shapes In-Context Learning: Asymptotic Equivalence for Transformers with MLPs"
+  - u: "adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/"
+    t: "Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation"
   - u: "quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-/"
     t: "Quantifying Climate Policy Action and Its Links to Development Outcomes: A Cross-National Data-Driven Analysis"
   - u: "reflective_translation_improving_low-resource_machine_translation_via_structured/"
     t: "Reflective Translation: Improving Low-Resource Machine Translation via Structured Self-Reflection"
-  - u: "xifbench_evaluating_large_language_models_on_multilingual_instruction_following/"
-    t: "XIFBench: Evaluating Large Language Models on Multilingual Instruction Following"
-  - u: "zero-shot_performance_prediction_for_probabilistic_scaling_laws/"
-    t: "Zero-Shot Performance Prediction for Probabilistic Scaling Laws"
 item_total: 11
 ---
 
@@ -47,33 +47,41 @@ item_total: 11
 
 🔥 **Top topics:** LLM ×3 · Translation ×2
 
-**[Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation](adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul.md)**
-
-:   This paper proposes Adaptive Originality Filtering (AOF)—a semantic rejection-sampling prompting strategy that filters repetitive or templated outputs via MiniLM embedding cosine similarity, compelling LLMs to generate more novel, diverse, and culturally grounded multilingual riddles. It also introduces the RiddleScore composite evaluation metric (Novelty + Diversity + Fluency + Alignment), achieving a human correlation of $\rho=0.83$.
-
-**[Exploring the Translation Mechanism of Large Language Models](exploring_the_translation_mechanism_of_large_language_models.md)**
-
-:   This paper proposes a subspace-intervened path patching method for fine-grained causal analysis of the translation mechanism in LLMs. The study finds that translation is driven by a sparse set of attention heads comprising fewer than 5% of all heads, categorized into three functional roles: source heads, indicator heads, and positional heads. MLP layers integrate these features into an English-centric intermediate representation, and fine-tuning only 64 critical heads achieves performance comparable to full-parameter fine-tuning.
-
 **[HelpSteer3-Preference: Open Human-Annotated Preference Data across Diverse Tasks and Languages](helpsteer3-preference_open_human-annotated_preference_data_across_diverse_tasks_.md)**
 
 :   NVIDIA releases a 40K+ open-source human-annotated preference dataset covering general, STEM, code, and multilingual (13 languages) tasks. The reward model trained on this dataset achieves 82.4% (+10%) on RM-Bench, with a commercially friendly CC-BY-4.0 license.
 
-**[How Data Mixing Shapes In-Context Learning: Asymptotic Equivalence for Transformers with MLPs](how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme.md)**
+**[XIFBench: Evaluating Large Language Models on Multilingual Instruction Following](xifbench_evaluating_large_language_models_on_multilingual_instruction_following.md)**
 
-:   Under a high-dimensional asymptotic framework, this paper proves that Transformers with nonlinear MLP heads are asymptotically equivalent to structured polynomial predictors in terms of ICL error, revealing the gain mechanism of nonlinear MLPs on nonlinear tasks and establishing that low noise and structured covariance are key characteristics of high-quality data sources in multi-source data mixing.
-
-**[MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query](merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query.md)**
-
-:   This paper introduces MERIT, the first multilingual interleaved multi-condition semantic retrieval dataset (320K queries, 135K products, 5 languages, 7 product categories), exposes the bottleneck of existing retrieval models that focus solely on global semantics while neglecting condition-level details, and proposes the Coral fine-tuning framework that combines embedding reconstruction with contrastive learning to achieve a 45.9% improvement in retrieval performance.
+:   This paper proposes XIFBench — the first constraint-driven benchmark systematically evaluating LLMs' multilingual instruction-following capabilities. It comprises 558 instructions (0–5 constraints, 5 categories × 21 dimensions) across 6 languages (high/mid/low resource), and introduces an English-requirement anchoring evaluation protocol that achieves 94.7% cross-lingual evaluation consistency.
 
 **[On Extending Direct Preference Optimization to Accommodate Ties](on_extending_direct_preference_optimization_to_accommodate_ties.md)**
 
 :   This paper replaces the Bradley-Terry preference model in DPO with the Rao-Kupper and Davidson extensions, enabling preference optimization to explicitly model "tie" data. This avoids discarding ambiguous preference pairs and yields improved regularization and performance on translation and mathematical reasoning tasks.
 
+**[MERIT: Multilingual Semantic Retrieval with Interleaved Multi-Condition Query](merit_multilingual_semantic_retrieval_with_interleaved_multi-condition_query.md)**
+
+:   This paper introduces MERIT, the first multilingual interleaved multi-condition semantic retrieval dataset (320K queries, 135K products, 5 languages, 7 product categories), exposes the bottleneck of existing retrieval models that focus solely on global semantics while neglecting condition-level details, and proposes the Coral fine-tuning framework that combines embedding reconstruction with contrastive learning to achieve a 45.9% improvement in retrieval performance.
+
+**[Exploring the Translation Mechanism of Large Language Models](exploring_the_translation_mechanism_of_large_language_models.md)**
+
+:   This paper proposes a subspace-intervened path patching method for fine-grained causal analysis of the translation mechanism in LLMs. The study finds that translation is driven by a sparse set of attention heads comprising fewer than 5% of all heads, categorized into three functional roles: source heads, indicator heads, and positional heads. MLP layers integrate these features into an English-centric intermediate representation, and fine-tuning only 64 critical heads achieves performance comparable to full-parameter fine-tuning.
+
 **[ParallelPrompt: Extracting Parallelism from Large Language Model Queries](parallelprompt_extracting_parallelism_from_large_language_model_queries.md)**
 
 :   This work presents ParallelPrompt, the first benchmark for intra-query parallelism, comprising structured decomposition annotations for 37,000+ real user prompts. It demonstrates that approximately 10% of user queries contain exploitable parallel structure, and that parallel execution can achieve up to 5.7× latency speedup with limited quality degradation.
+
+**[Zero-Shot Performance Prediction for Probabilistic Scaling Laws](zero-shot_performance_prediction_for_probabilistic_scaling_laws.md)**
+
+:   This paper frames NLP learning curve prediction as a multi-task learning problem, employing a latent-variable multi-output Gaussian process (MaGP) to capture the bi-level hierarchical structure of datasets and inter-task correlations, enabling zero-shot prediction of learning curves and deriving probabilistic scaling laws via Monte Carlo simulation.
+
+**[How Data Mixing Shapes In-Context Learning: Asymptotic Equivalence for Transformers with MLPs](how_data_mixing_shapes_in-context_learning_asymptotic_equivalence_for_transforme.md)**
+
+:   Under a high-dimensional asymptotic framework, this paper proves that Transformers with nonlinear MLP heads are asymptotically equivalent to structured polynomial predictors in terms of ICL error, revealing the gain mechanism of nonlinear MLPs on nonlinear tasks and establishing that low noise and structured covariance are key characteristics of high-quality data sources in multi-source data mixing.
+
+**[Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation](adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul.md)**
+
+:   This paper proposes Adaptive Originality Filtering (AOF)—a semantic rejection-sampling prompting strategy that filters repetitive or templated outputs via MiniLM embedding cosine similarity, compelling LLMs to generate more novel, diverse, and culturally grounded multilingual riddles. It also introduces the RiddleScore composite evaluation metric (Novelty + Diversity + Fluency + Alignment), achieving a human correlation of $\rho=0.83$.
 
 **[Quantifying Climate Policy Action and Its Links to Development Outcomes: A Cross-National Data-Driven Analysis](quantifying_climate_policy_action_and_its_links_to_development_outcomes_a_cross-.md)**
 
@@ -82,11 +90,3 @@ item_total: 11
 **[Reflective Translation: Improving Low-Resource Machine Translation via Structured Self-Reflection](reflective_translation_improving_low-resource_machine_translation_via_structured.md)**
 
 :   This paper proposes the Reflective Translation framework, which enables LLMs to perform structured self-critique of their initial translations at inference time—identifying mistranslations, omissions, and semantic distortions—and subsequently generate revised translations based on this critique. The approach requires no fine-tuning or additional annotated data, yet achieves statistically significant improvements in BLEU and COMET on low-resource African languages such as isiZulu and isiXhosa.
-
-**[XIFBench: Evaluating Large Language Models on Multilingual Instruction Following](xifbench_evaluating_large_language_models_on_multilingual_instruction_following.md)**
-
-:   This paper proposes XIFBench — the first constraint-driven benchmark systematically evaluating LLMs' multilingual instruction-following capabilities. It comprises 558 instructions (0–5 constraints, 5 categories × 21 dimensions) across 6 languages (high/mid/low resource), and introduces an English-requirement anchoring evaluation protocol that achieves 94.7% cross-lingual evaluation consistency.
-
-**[Zero-Shot Performance Prediction for Probabilistic Scaling Laws](zero-shot_performance_prediction_for_probabilistic_scaling_laws.md)**
-
-:   This paper frames NLP learning curve prediction as a multi-task learning problem, employing a latent-variable multi-output Gaussian process (MaGP) to capture the bi-level hierarchical structure of datasets and inter-task correlations, enabling zero-shot prediction of learning curves and deriving probabilistic scaling laws via Monte Carlo simulation.

@@ -2,23 +2,23 @@
 title: >-
   CVPR2026 Causal Inference Papers · 4 Notes
 description: >-
-  4 CVPR2026 papers in the Causal Inference area, covering Domain Adaptation, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  4 CVPR2026 papers in the Causal Inference area, covering Diffusion Models, Domain Adaptation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2026"
   - "Causal Inference"
   - "AI paper notes"
   - "paper summaries"
-  - "Domain Adaptation"
   - "Diffusion Models"
+  - "Domain Adaptation"
 item_list:
-  - u: "a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/"
-    t: "A Polynomial Chaos Framework for Causal Discovery in Nonlinear Uncertain Systems"
-  - u: "cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/"
-    t: "CGU-Bayes: Causal Graph Uncertainty-Guided Bayesian Inference for Domain Generalization"
   - u: "maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu/"
     t: "MaskDiME: Adaptive Masked Diffusion for Precise and Efficient Visual Counterfactual Explanations"
   - u: "retrieving_counterfactuals_improves_visual_in-context_learning/"
     t: "Retrieving Counterfactuals Improves Visual In-Context Learning"
+  - u: "cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali/"
+    t: "CGU-Bayes: Causal Graph Uncertainty-Guided Bayesian Inference for Domain Generalization"
+  - u: "a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems/"
+    t: "A Polynomial Chaos Framework for Causal Discovery in Nonlinear Uncertain Systems"
 item_total: 4
 ---
 
@@ -29,14 +29,6 @@ item_total: 4
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (64)](../../ICLR2026/causal_inference/index.md) · [💬 ACL2026 (7)](../../ACL2026/causal_inference/index.md) · [🧪 ICML2026 (19)](../../ICML2026/causal_inference/index.md) · [🤖 AAAI2026 (7)](../../AAAI2026/causal_inference/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/causal_inference/index.md) · [📹 ICCV2025 (2)](../../ICCV2025/causal_inference/index.md)
 
-**[A Polynomial Chaos Framework for Causal Discovery in Nonlinear Uncertain Systems](a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems.md)**
-
-:   This paper embeds noise terms into structural equations using Polynomial Chaos Expansion (PCE) to develop PCE-LiNGAM. It proves that causal Directed Acyclic Graphs (DAGs) are uniquely identifiable under mild sparsity conditions. Using a polynomial-time algorithm involving "PCE signature contamination testing + recursive sink finding," the method improves average F1 scores from 0.50 to 0.756 on extreme non-Gaussian industrial data while providing uncertainty quantification based on Sobol indices.
-
-**[CGU-Bayes: Causal Graph Uncertainty-Guided Bayesian Inference for Domain Generalization](cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali.md)**
-
-:   Addressing the issue that "causal graphs are inaccurately estimated under data scarcity or noise when using Structural Causal Models (SCM) for domain generalization," this paper moves away from point-estimating a single causal graph. Instead, it performs **Bayesian inference on the causal graph posterior**, selects a set of Causal Markov Blanket (CMB) features from each sampled graph to train predictors, and performs a weighted ensemble using the "alignment uncertainty" between each graph and the test samples. This approach achieves SOTA performance on datasets with strong distribution shifts, such as BLT and CMNIST.
-
 **[MaskDiME: Adaptive Masked Diffusion for Precise and Efficient Visual Counterfactual Explanations](maskdime_adaptive_masked_diffusion_for_precise_and_efficient_visual_counterfactu.md)**
 
 :   MaskDiME is proposed, a training-free diffusion framework that transforms global classifier guidance into decision-driven local editing via an adaptive dual-masking mechanism. This achieves precise and efficient visual counterfactual explanations, with inference speeds over 30 times faster than DiME and GPU memory consumption only one-tenth that of ACE/RCSB.
@@ -44,3 +36,11 @@ item_total: 4
 **[Retrieving Counterfactuals Improves Visual In-Context Learning](retrieving_counterfactuals_improves_visual_in-context_learning.md)**
 
 :   The CIRCLES framework is proposed to retrieve counterfactual examples through attribute-guided composed image retrieval, constructing a dual-channel in-context demonstration of "causality + correlation" to significantly enhance the fine-grained visual reasoning capabilities of VLMs.
+
+**[CGU-Bayes: Causal Graph Uncertainty-Guided Bayesian Inference for Domain Generalization](cgu-bayes_causal_graph_uncertainty-guided_bayesian_inference_for_domain_generali.md)**
+
+:   Addressing the issue that "causal graphs are inaccurately estimated under data scarcity or noise when using Structural Causal Models (SCM) for domain generalization," this paper moves away from point-estimating a single causal graph. Instead, it performs **Bayesian inference on the causal graph posterior**, selects a set of Causal Markov Blanket (CMB) features from each sampled graph to train predictors, and performs a weighted ensemble using the "alignment uncertainty" between each graph and the test samples. This approach achieves SOTA performance on datasets with strong distribution shifts, such as BLT and CMNIST.
+
+**[A Polynomial Chaos Framework for Causal Discovery in Nonlinear Uncertain Systems](a_polynomial_chaos_framework_for_causal_discovery_in_nonlinear_uncertain_systems.md)**
+
+:   This paper embeds noise terms into structural equations using Polynomial Chaos Expansion (PCE) to develop PCE-LiNGAM. It proves that causal Directed Acyclic Graphs (DAGs) are uniquely identifiable under mild sparsity conditions. Using a polynomial-time algorithm involving "PCE signature contamination testing + recursive sink finding," the method improves average F1 scores from 0.50 to 0.756 on extreme non-Gaussian industrial data while providing uncertainty quantification based on Sobol indices.

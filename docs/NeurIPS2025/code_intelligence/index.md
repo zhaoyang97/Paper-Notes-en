@@ -13,44 +13,44 @@ tags:
   - "Reasoning"
   - "Layout & Composition"
 item_list:
-  - u: "a_selfimproving_coding_agent/"
-    t: "A Self-Improving Coding Agent"
-  - u: "a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/"
-    t: "A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions"
-  - u: "astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/"
-    t: "AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy"
-  - u: "automated_multi-agent_workflows_for_rtl_design/"
-    t: "VeriMaAS: Automated Multi-Agent Workflows for RTL Design"
   - u: "co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning/"
     t: "Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning"
-  - u: "codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/"
-    t: "CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning"
-  - u: "embedding_alignment_in_code_generation_for_audio/"
-    t: "Embedding Alignment in Code Generation for Audio"
-  - u: "learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/"
-    t: "Learning From Design Procedure To Generate CAD Programs for Data Augmentation"
-  - u: "learning_to_solve_complex_problems_via_dataset_decomposition/"
-    t: "Learning to Solve Complex Problems via Dataset Decomposition"
-  - u: "maintaincoder_maintainable_code_generation_under_dynamic_requirements/"
-    t: "MaintainCoder: Maintainable Code Generation Under Dynamic Requirements"
-  - u: "mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/"
-    t: "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research"
-  - u: "once_upon_an_input_reasoning_via_per-instance_program_synthesis/"
-    t: "Once Upon an Input: Reasoning via Per-Instance Program Synthesis"
-  - u: "preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/"
-    t: "Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization"
-  - u: "principled_fine-tuning_of_llms_from_user-edits_a_medley_of_preference_supervisio/"
-    t: "Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward"
-  - u: "program_synthesis_via_test-time_transduction/"
-    t: "Program Synthesis via Test-Time Transduction"
-  - u: "qimeng-salv_signal-aware_learning_for_verilog_code_generation/"
-    t: "QiMeng-SALV: Signal-Aware Learning for Verilog Code Generation"
   - u: "searching_latent_program_spaces/"
     t: "Searching Latent Program Spaces"
   - u: "swe-rebench_an_automated_pipeline_for_task_collection_and_decontaminated_evaluat/"
     t: "SWE-rebench: An Automated Pipeline for Task Collection and Decontaminated Evaluation of Software Engineering Agents"
+  - u: "mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research/"
+    t: "MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research"
+  - u: "a_selfimproving_coding_agent/"
+    t: "A Self-Improving Coding Agent"
+  - u: "maintaincoder_maintainable_code_generation_under_dynamic_requirements/"
+    t: "MaintainCoder: Maintainable Code Generation Under Dynamic Requirements"
+  - u: "codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin/"
+    t: "CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning"
+  - u: "astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast/"
+    t: "AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy"
+  - u: "preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o/"
+    t: "Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization"
+  - u: "qimeng-salv_signal-aware_learning_for_verilog_code_generation/"
+    t: "QiMeng-SALV: Signal-Aware Learning for Verilog Code Generation"
+  - u: "program_synthesis_via_test-time_transduction/"
+    t: "Program Synthesis via Test-Time Transduction"
   - u: "text-to-code_generation_for_modular_building_layouts_in_building_information_mod/"
     t: "Text-to-Code Generation for Modular Building Layouts in Building Information Modeling"
+  - u: "embedding_alignment_in_code_generation_for_audio/"
+    t: "Embedding Alignment in Code Generation for Audio"
+  - u: "a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction/"
+    t: "A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions"
+  - u: "learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation/"
+    t: "Learning From Design Procedure To Generate CAD Programs for Data Augmentation"
+  - u: "learning_to_solve_complex_problems_via_dataset_decomposition/"
+    t: "Learning to Solve Complex Problems via Dataset Decomposition"
+  - u: "once_upon_an_input_reasoning_via_per-instance_program_synthesis/"
+    t: "Once Upon an Input: Reasoning via Per-Instance Program Synthesis"
+  - u: "principled_fine-tuning_of_llms_from_user-edits_a_medley_of_preference_supervisio/"
+    t: "Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward"
+  - u: "automated_multi-agent_workflows_for_rtl_design/"
+    t: "VeriMaAS: Automated Multi-Agent Workflows for RTL Design"
 item_total: 19
 ---
 
@@ -63,69 +63,9 @@ item_total: 19
 
 🔥 **Top topics:** LLM ×4 · Code Intelligence ×4 · Agents ×2 · Reasoning ×2 · Layout & Composition ×2
 
-**[A Self-Improving Coding Agent](a_selfimproving_coding_agent.md)**
-
-:   This paper proposes SICA (Self-Improving Coding Agent), a coding agent capable of autonomously editing its own codebase to improve performance. By eliminating the distinction between meta-agent and target-agent, SICA achieves iterative self-improvement, advancing from 17% to 53% on a subset of SWE-Bench Verified.
-
-**[A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions](a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction.md)**
-
-:   This paper models multi-objective optimization in iterative LLM interactions as an SDE (drift-diffusion process), quantifies inter-objective coupling via an interference matrix, and analyzes strategy convergence behavior through eigenvalue spectral analysis. Validation on code generation (three objectives: security, efficiency, functionality) demonstrates convergence rates ranging from 0.33 to 1.29 and predictability up to $R^2 = 0.74$ across different strategies.
-
-**[AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy](astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast.md)**
-
-:   AstroVisBench introduces the first code benchmark for evaluating LLMs on astronomical scientific computing and visualization. It extracts 864 tasks (processing + visualization) from 110 Jupyter Notebooks, and designs a dual evaluation pipeline (execution-based variable inspection + VLM-as-Judge visualization scoring, achieving Spearman ρ=0.822 with expert ratings). Evaluation of 8 state-of-the-art models reveals that Gemini 2.5 Pro performs best, yet attains only a 15.7% error-free rate, with FileNotFoundError accounting for 43% of all errors.
-
-**[VeriMaAS: Automated Multi-Agent Workflows for RTL Design](automated_multi-agent_workflows_for_rtl_design.md)**
-
-:   VeriMaAS proposes a framework for automatically composing multi-agent workflows for RTL code generation. Its core innovation is the direct integration of formal verification feedback from HDL tools (Yosys synthesis + OpenSTA timing analysis) into workflow orchestration, achieving a 2–12% pass@1 improvement on VeriThoughts while requiring only a few hundred samples for controller tuning—an order of magnitude fewer than full fine-tuning.
-
 **[Co-Evolving LLM Coder and Unit Tester via Reinforcement Learning](co-evolving_llm_coder_and_unit_tester_via_reinforcement_learning.md)**
 
 :   This paper proposes CURE, a framework in which a single LLM simultaneously assumes the roles of code generator and unit test generator. Cross-execution between generated code and generated tests constructs a pairwise reward matrix; theoretically derived reward signals then drive reinforcement learning. Without any ground-truth code annotations, CURE achieves co-evolution of both code generation and unit test generation capabilities, substantially outperforming dedicated coder models of comparable scale across five programming benchmarks.
-
-**[CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning](codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin.md)**
-
-:   This paper proposes CodeCrash, a stress-testing framework that systematically evaluates the code reasoning robustness of 17 LLMs through functionally equivalent structural perturbations and misleading natural language injections (comments, print statements, and hints). The framework reveals an average performance drop of 23.2% across models, with CoT recovering only to 13.8%, and is the first to identify the "Reasoning Collapse" phenomenon in large reasoning models (LRMs).
-
-**[Embedding Alignment in Code Generation for Audio](embedding_alignment_in_code_generation_for_audio.md)**
-
-:   A dual-MLP + InfoNCE contrastive learning framework is proposed to align code embeddings (distilroberta-base) and audio embeddings (wav2vec2) into a shared space, enabling LLM-based code generation pipelines to infer musical similarity directly from code without compilation or execution. CKA improves from 0.090 to 0.590.
-
-**[Learning From Design Procedure To Generate CAD Programs for Data Augmentation](learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation.md)**
-
-:   This paper proposes a CAD program data augmentation paradigm inspired by industrial design workflows. By providing reference surface programs and design procedure descriptions as LLM prompts, the method guides the generation of CAD programs containing B-Spline organic shapes, substantially narrowing the geometric complexity gap between public CAD datasets and industrial-grade designs.
-
-**[Learning to Solve Complex Problems via Dataset Decomposition](learning_to_solve_complex_problems_via_dataset_decomposition.md)**
-
-:   This paper proposes Decomp, a method that employs a teacher model (GPT-4o) to recursively decompose complex math problems into simpler subproblems along reasoning steps, constructs a concept dependency graph to quantify difficulty, and trains student models following an easy-to-hard curriculum. Qwen2.5-1.5B achieves 51.6% on MATH-500 (surpassing MuggleMath's 50.4% with 147K samples), while Qwen3-4B reaches 16.7% on AIME2025 using only 385 samples (surpassing Qwen2.5-72B's 15.0%).
-
-**[MaintainCoder: Maintainable Code Generation Under Dynamic Requirements](maintaincoder_maintainable_code_generation_under_dynamic_requirements.md)**
-
-:   This work is the first to systematically define and address the **maintainability** problem in LLM-based code generation, contributing both a benchmark and a method. MaintainBench evaluates code maintainability under requirement evolution using 4 change patterns and dynamic metrics; MaintainCoder integrates the Waterfall model, design patterns, and 6 specialized agents, achieving 60%+ improvement on dynamic maintainability metrics while also improving initial code correctness.
-
-**[MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research](mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research.md)**
-
-:   This paper proposes MLR-Bench, a comprehensive benchmark comprising 201 open-ended ML research tasks, accompanied by MLR-Judge (an LLM-based evaluation framework) and MLR-Agent (a modular research agent). The study finds that state-of-the-art coding agents fabricate or fail to verify experimental results in approximately 80% of cases, exposing a fundamental bottleneck in AI-automated scientific research.
-
-**[Once Upon an Input: Reasoning via Per-Instance Program Synthesis](once_upon_an_input_reasoning_via_per-instance_program_synthesis.md)**
-
-:   This paper proposes PIPS (Per-Instance Program Synthesis), which iteratively refines programs through instance-level program synthesis and structured feedback, while dynamically selecting between direct reasoning and program synthesis via a confidence measure. PIPS achieves an 8.6% improvement in harmonic mean accuracy across 30 benchmarks.
-
-**[Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization](preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o.md)**
-
-:   This paper systematically investigates how compositional properties of calibration data (sequence length, sample size, source, format) and domain correspondence affect capability preservation after LLM compression. It finds that representativeness and diversity in the activation space are the fundamental determinants of calibration data quality, and proposes a three-stage calibration data curation framework, COLA.
-
-**[Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward](principled_fine-tuning_of_llms_from_user-edits_a_medley_of_preference_supervisio.md)**
-
-:   This paper systematically investigates how to fine-tune LLMs using user-edit data, unifying three feedback types—preference, supervision, and cost—and proposes a simple ensembling procedure that achieves robust adaptation across diverse user distributions.
-
-**[Program Synthesis via Test-Time Transduction](program_synthesis_via_test-time_transduction.md)**
-
-:   This paper proposes SYNTRA, a framework that reframes program synthesis as transductive learning — at test time, it leverages visible test inputs and LLM judgment to iteratively eliminate inconsistent candidate program hypotheses. A greedy maximin algorithm minimizes the number of LLM queries, achieving accuracy improvements of up to 196% across 4 benchmarks.
-
-**[QiMeng-SALV: Signal-Aware Learning for Verilog Code Generation](qimeng-salv_signal-aware_learning_for_verilog_code_generation.md)**
-
-:   This paper proposes QiMeng-SALV, a signal-aware learning method that extracts functionally correct signal-level code snippets from partially incorrect Verilog modules as reward signals for DPO training, elevating the optimization granularity from module level to signal level and achieving SOTA on VerilogEval and RTLLM.
 
 **[Searching Latent Program Spaces](searching_latent_program_spaces.md)**
 
@@ -135,6 +75,66 @@ item_total: 19
 
 :   A fully automated pipeline is developed to continuously mine real-world software engineering interaction tasks from GitHub, producing the SWE-rebench dataset of 21,000+ executable Python tasks and a decontaminated benchmark. The work reveals that several models exhibit contamination-inflated performance on SWE-bench Verified (e.g., DeepSeek-V3: 39.7% on SWE-bench vs. 21.3% on SWE-rebench).
 
+**[MLR-Bench: Evaluating AI Agents on Open-Ended Machine Learning Research](mlr-bench_evaluating_ai_agents_on_open-ended_machine_learning_research.md)**
+
+:   This paper proposes MLR-Bench, a comprehensive benchmark comprising 201 open-ended ML research tasks, accompanied by MLR-Judge (an LLM-based evaluation framework) and MLR-Agent (a modular research agent). The study finds that state-of-the-art coding agents fabricate or fail to verify experimental results in approximately 80% of cases, exposing a fundamental bottleneck in AI-automated scientific research.
+
+**[A Self-Improving Coding Agent](a_selfimproving_coding_agent.md)**
+
+:   This paper proposes SICA (Self-Improving Coding Agent), a coding agent capable of autonomously editing its own codebase to improve performance. By eliminating the distinction between meta-agent and target-agent, SICA achieves iterative self-improvement, advancing from 17% to 53% on a subset of SWE-Bench Verified.
+
+**[MaintainCoder: Maintainable Code Generation Under Dynamic Requirements](maintaincoder_maintainable_code_generation_under_dynamic_requirements.md)**
+
+:   This work is the first to systematically define and address the **maintainability** problem in LLM-based code generation, contributing both a benchmark and a method. MaintainBench evaluates code maintainability under requirement evolution using 4 change patterns and dynamic metrics; MaintainCoder integrates the Waterfall model, design patterns, and 6 specialized agents, achieving 60%+ improvement on dynamic maintainability metrics while also improving initial code correctness.
+
+**[CodeCrash: Exposing LLM Fragility to Misleading Natural Language in Code Reasoning](codecrash_exposing_llm_fragility_to_misleading_natural_language_in_code_reasonin.md)**
+
+:   This paper proposes CodeCrash, a stress-testing framework that systematically evaluates the code reasoning robustness of 17 LLMs through functionally equivalent structural perturbations and misleading natural language injections (comments, print statements, and hints). The framework reveals an average performance drop of 23.2% across models, with CoT recovering only to 13.8%, and is the first to identify the "Reasoning Collapse" phenomenon in large reasoning models (LRMs).
+
+**[AstroVisBench: A Code Benchmark for Scientific Computing and Visualization in Astronomy](astrovisbench_a_code_benchmark_for_scientific_computing_and_visualization_in_ast.md)**
+
+:   AstroVisBench introduces the first code benchmark for evaluating LLMs on astronomical scientific computing and visualization. It extracts 864 tasks (processing + visualization) from 110 Jupyter Notebooks, and designs a dual evaluation pipeline (execution-based variable inspection + VLM-as-Judge visualization scoring, achieving Spearman ρ=0.822 with expert ratings). Evaluation of 8 state-of-the-art models reveals that Gemini 2.5 Pro performs best, yet attains only a 15.7% error-free rate, with FileNotFoundError accounting for 43% of all errors.
+
+**[Preserving LLM Capabilities through Calibration Data Curation: From Analysis to Optimization](preserving_llm_capabilities_through_calibration_data_curation_from_analysis_to_o.md)**
+
+:   This paper systematically investigates how compositional properties of calibration data (sequence length, sample size, source, format) and domain correspondence affect capability preservation after LLM compression. It finds that representativeness and diversity in the activation space are the fundamental determinants of calibration data quality, and proposes a three-stage calibration data curation framework, COLA.
+
+**[QiMeng-SALV: Signal-Aware Learning for Verilog Code Generation](qimeng-salv_signal-aware_learning_for_verilog_code_generation.md)**
+
+:   This paper proposes QiMeng-SALV, a signal-aware learning method that extracts functionally correct signal-level code snippets from partially incorrect Verilog modules as reward signals for DPO training, elevating the optimization granularity from module level to signal level and achieving SOTA on VerilogEval and RTLLM.
+
+**[Program Synthesis via Test-Time Transduction](program_synthesis_via_test-time_transduction.md)**
+
+:   This paper proposes SYNTRA, a framework that reframes program synthesis as transductive learning — at test time, it leverages visible test inputs and LLM judgment to iteratively eliminate inconsistent candidate program hypotheses. A greedy maximin algorithm minimizes the number of LLM queries, achieving accuracy improvements of up to 196% across 4 benchmarks.
+
 **[Text-to-Code Generation for Modular Building Layouts in Building Information Modeling](text-to-code_generation_for_modular_building_layouts_in_building_information_mod.md)**
 
 :   This paper proposes Text2MBL, a framework that translates natural language descriptions into executable BIM code (rather than coordinate sequences). Through an object-oriented code architecture and LLM fine-tuning, it enables automatic generation of modular building layouts, achieving 10%+ IoU improvement in geometric consistency over coordinate-driven methods.
+
+**[Embedding Alignment in Code Generation for Audio](embedding_alignment_in_code_generation_for_audio.md)**
+
+:   A dual-MLP + InfoNCE contrastive learning framework is proposed to align code embeddings (distilroberta-base) and audio embeddings (wav2vec2) into a shared space, enabling LLM-based code generation pipelines to infer musical similarity directly from code without compilation or execution. CKA improves from 0.090 to 0.590.
+
+**[A Stochastic Differential Equation Framework for Multi-Objective LLM Interactions](a_stochastic_differential_equation_framework_for_multi-objective_llm_interaction.md)**
+
+:   This paper models multi-objective optimization in iterative LLM interactions as an SDE (drift-diffusion process), quantifies inter-objective coupling via an interference matrix, and analyzes strategy convergence behavior through eigenvalue spectral analysis. Validation on code generation (three objectives: security, efficiency, functionality) demonstrates convergence rates ranging from 0.33 to 1.29 and predictability up to $R^2 = 0.74$ across different strategies.
+
+**[Learning From Design Procedure To Generate CAD Programs for Data Augmentation](learning_from_design_procedure_to_generate_cad_programs_for_data_augmentation.md)**
+
+:   This paper proposes a CAD program data augmentation paradigm inspired by industrial design workflows. By providing reference surface programs and design procedure descriptions as LLM prompts, the method guides the generation of CAD programs containing B-Spline organic shapes, substantially narrowing the geometric complexity gap between public CAD datasets and industrial-grade designs.
+
+**[Learning to Solve Complex Problems via Dataset Decomposition](learning_to_solve_complex_problems_via_dataset_decomposition.md)**
+
+:   This paper proposes Decomp, a method that employs a teacher model (GPT-4o) to recursively decompose complex math problems into simpler subproblems along reasoning steps, constructs a concept dependency graph to quantify difficulty, and trains student models following an easy-to-hard curriculum. Qwen2.5-1.5B achieves 51.6% on MATH-500 (surpassing MuggleMath's 50.4% with 147K samples), while Qwen3-4B reaches 16.7% on AIME2025 using only 385 samples (surpassing Qwen2.5-72B's 15.0%).
+
+**[Once Upon an Input: Reasoning via Per-Instance Program Synthesis](once_upon_an_input_reasoning_via_per-instance_program_synthesis.md)**
+
+:   This paper proposes PIPS (Per-Instance Program Synthesis), which iteratively refines programs through instance-level program synthesis and structured feedback, while dynamically selecting between direct reasoning and program synthesis via a confidence measure. PIPS achieves an 8.6% improvement in harmonic mean accuracy across 30 benchmarks.
+
+**[Principled Fine-tuning of LLMs from User-Edits: A Medley of Preference, Supervision, and Reward](principled_fine-tuning_of_llms_from_user-edits_a_medley_of_preference_supervisio.md)**
+
+:   This paper systematically investigates how to fine-tune LLMs using user-edit data, unifying three feedback types—preference, supervision, and cost—and proposes a simple ensembling procedure that achieves robust adaptation across diverse user distributions.
+
+**[VeriMaAS: Automated Multi-Agent Workflows for RTL Design](automated_multi-agent_workflows_for_rtl_design.md)**
+
+:   VeriMaAS proposes a framework for automatically composing multi-agent workflows for RTL code generation. Its core innovation is the direct integration of formal verification feedback from HDL tools (Yosys synthesis + OpenSTA timing analysis) into workflow orchestration, achieving a 2–12% pass@1 improvement on VeriThoughts while requiring only a few hundred samples for controller tuning—an order of magnitude fewer than full fine-tuning.

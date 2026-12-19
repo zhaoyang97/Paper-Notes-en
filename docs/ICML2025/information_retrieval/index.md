@@ -11,18 +11,18 @@ tags:
   - "RAG"
   - "Adversarial Robustness"
 item_list:
-  - u: "dont_lag_rag_training-free_adversarial_detection_using_rag/"
-    t: "Don't Lag, RAG: Training-Free Adversarial Detection Using RAG"
-  - u: "fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/"
-    t: "FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems"
-  - u: "poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval/"
-    t: "POQD: Performance-Oriented Query Decomposer for Multi-Vector Retrieval"
   - u: "rapid_long-context_inference_with_retrieval-augmented_speculative_decoding/"
     t: "RAPID: Long-Context Inference with Retrieval-Augmented Speculative Decoding"
   - u: "unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/"
     t: "Unable to Forget: Proactive Interference Reveals Working Memory Limits in LLMs Beyond Context Length"
   - u: "understanding_synthetic_context_extension_via_retrieval_heads/"
     t: "Understanding Synthetic Context Extension via Retrieval Heads"
+  - u: "dont_lag_rag_training-free_adversarial_detection_using_rag/"
+    t: "Don't Lag, RAG: Training-Free Adversarial Detection Using RAG"
+  - u: "poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval/"
+    t: "POQD: Performance-Oriented Query Decomposer for Multi-Vector Retrieval"
+  - u: "fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems/"
+    t: "FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems"
 item_total: 6
 ---
 
@@ -35,18 +35,6 @@ item_total: 6
 
 🔥 **Top topics:** RAG ×3
 
-**[Don't Lag, RAG: Training-Free Adversarial Detection Using RAG](dont_lag_rag_training-free_adversarial_detection_using_rag.md)**
-
-:   This paper proposes the VRAG framework, which constructs a training-free pipeline using an adversarial patch database + Vision Retrieval-Augmented Generation (VRAG) + VLM inference. It achieves highly efficient detection of various adversarial patch attacks, with Gemini-2.0 reaching 98% accuracy and the open-source model UI-TARS-72B-DPO reaching 95%.
-
-**[FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems](fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems.md)**
-
-:   FedRAG proposes a fine-tuning framework for RAG systems that supports both centralized and federated architectures. It fills the gap of lacking unified fine-tuning tools in the RAG ecosystem and achieves seamless transition from centralized to federated training through lightweight abstractions.
-
-**[POQD: Performance-Oriented Query Decomposer for Multi-Vector Retrieval](poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval.md)**
-
-:   POQD, a performance-oriented query decomposition framework, is proposed. It utilizes an LLM-based Prompt Optimizer to iteratively optimize query decomposition prompts, and jointly optimizes the prompts and downstream RAG model parameters through an alternating training algorithm, significantly outperforming existing methods on retrieval and end-to-end QA tasks.
-
 **[RAPID: Long-Context Inference with Retrieval-Augmented Speculative Decoding](rapid_long-context_inference_with_retrieval-augmented_speculative_decoding.md)**
 
 :   This paper proposes RAPID, a framework combining RAG with speculative decoding. It utilizes a RAG drafter (an LLM running on compressed retrieval contexts) to generate candidate tokens for a long-context target LLM, and enhances the target distribution through test-time knowledge distillation. This simultaneously delivers a >2× speedup and improved generation quality in long-context inference.
@@ -58,3 +46,15 @@ item_total: 6
 **[Understanding Synthetic Context Extension via Retrieval Heads](understanding_synthetic_context_extension_via_retrieval_heads.md)**
 
 :   This paper reveals the underlying mechanism of why synthetic context extension works through systematic experiments: the "retrieval heads" trained on synthetic data highly overlap with those trained on real data. The recall rate of retrieval heads can predict downstream long-context task performance. Mechanistic necessity of retrieval heads is demonstrated using attention knockout and activation patching.
+
+**[Don't Lag, RAG: Training-Free Adversarial Detection Using RAG](dont_lag_rag_training-free_adversarial_detection_using_rag.md)**
+
+:   This paper proposes the VRAG framework, which constructs a training-free pipeline using an adversarial patch database + Vision Retrieval-Augmented Generation (VRAG) + VLM inference. It achieves highly efficient detection of various adversarial patch attacks, with Gemini-2.0 reaching 98% accuracy and the open-source model UI-TARS-72B-DPO reaching 95%.
+
+**[POQD: Performance-Oriented Query Decomposer for Multi-Vector Retrieval](poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval.md)**
+
+:   POQD, a performance-oriented query decomposition framework, is proposed. It utilizes an LLM-based Prompt Optimizer to iteratively optimize query decomposition prompts, and jointly optimizes the prompts and downstream RAG model parameters through an alternating training algorithm, significantly outperforming existing methods on retrieval and end-to-end QA tasks.
+
+**[FedRAG: A Framework for Fine-Tuning Retrieval-Augmented Generation Systems](fedrag_a_framework_for_fine-tuning_retrieval-augmented_generation_systems.md)**
+
+:   FedRAG proposes a fine-tuning framework for RAG systems that supports both centralized and federated architectures. It fills the gap of lacking unified fine-tuning tools in the RAG ecosystem and achieves seamless transition from centralized to federated training through lightweight abstractions.

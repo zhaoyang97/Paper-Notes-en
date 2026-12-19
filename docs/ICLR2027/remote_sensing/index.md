@@ -23,7 +23,7 @@ item_total: 3
 
 **🔬 ICLR2027** · **3** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (6)](../../AAAI2027/remote_sensing/index.md) · [🧠 NeurIPS2026 (11)](../../NeurIPS2026/remote_sensing/index.md) · [🎞️ ECCV2026 (41)](../../ECCV2026/remote_sensing/index.md) · [📷 CVPR2026 (63)](../../CVPR2026/remote_sensing/index.md) · [🔬 ICLR2026 (11)](../../ICLR2026/remote_sensing/index.md) · [🧪 ICML2026 (3)](../../ICML2026/remote_sensing/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (6)](../../AAAI2027/remote_sensing/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/remote_sensing/index.md) · [📷 CVPR2026 (65)](../../CVPR2026/remote_sensing/index.md) · [🔬 ICLR2026 (13)](../../ICLR2026/remote_sensing/index.md) · [🧪 ICML2026 (3)](../../ICML2026/remote_sensing/index.md) · [🤖 AAAI2026 (8)](../../AAAI2026/remote_sensing/index.md)
 
 **[ELDOR: A Dataset and Benchmark for Illegal Gold Mining in the Amazon Rainforest](eldor_a_dataset_and_benchmark_for_illegal_gold_mining_in_the_amazon_rainforest.md)**
 

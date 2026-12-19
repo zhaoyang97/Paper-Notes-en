@@ -2,24 +2,24 @@
 title: >-
   ICML2025 Medical LLM Papers · 4 Notes
 description: >-
-  4 ICML2025 papers in the Medical LLM area, covering Personalized Generation, Agents, RAG and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  4 ICML2025 papers in the Medical LLM area, covering RAG, Personalized Generation, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Medical LLM"
   - "AI paper notes"
   - "paper summaries"
+  - "RAG"
   - "Personalized Generation"
   - "Agents"
-  - "RAG"
 item_list:
-  - u: "agent_warpp_workflow_adherence_via_runtime_parallel_personalization/"
-    t: "Agent WARPP: Workflow Adherence via Runtime Parallel Personalization"
   - u: "autoformulation_of_mathematical_optimization_models_using_llms/"
     t: "Autoformulation of Mathematical Optimization Models Using LLMs"
   - u: "evolve_evaluating_and_optimizing_llms_for_in-context_exploration/"
     t: "EVOLvE: Evaluating and Optimizing LLMs For In-Context Exploration"
   - u: "on_the_vulnerability_of_applying_retrieval-augmented_generation_within_knowledge/"
     t: "On the Vulnerability of Applying Retrieval-Augmented Generation within Knowledge-Intensive Application Domains"
+  - u: "agent_warpp_workflow_adherence_via_runtime_parallel_personalization/"
+    t: "Agent WARPP: Workflow Adherence via Runtime Parallel Personalization"
 item_total: 4
 ---
 
@@ -29,10 +29,6 @@ item_total: 4
 **🧪 ICML2025** · **4** paper notes
 
 📌 **Same area in other venues:** [📷 CVPR2026 (1)](../../CVPR2026/medical_nlp/index.md) · [🔬 ICLR2026 (20)](../../ICLR2026/medical_nlp/index.md) · [💬 ACL2026 (47)](../../ACL2026/medical_nlp/index.md) · [🧪 ICML2026 (4)](../../ICML2026/medical_nlp/index.md) · [🤖 AAAI2026 (12)](../../AAAI2026/medical_nlp/index.md) · [🧠 NeurIPS2025 (17)](../../NeurIPS2025/medical_nlp/index.md)
-
-**[Agent WARPP: Workflow Adherence via Runtime Parallel Personalization](agent_warpp_workflow_adherence_via_runtime_parallel_personalization.md)**
-
-:   Proposes WARPP, a training-free multi-agent framework that dynamically prunes conditional branch workflows at runtime based on user attributes, executing them through a parallelized Personalizer agent in coordination with modular domain-specific agents, thereby improving tool call precision and parameter fidelity while reducing token consumption.
 
 **[Autoformulation of Mathematical Optimization Models Using LLMs](autoformulation_of_mathematical_optimization_models_using_llms.md)**
 
@@ -45,3 +41,7 @@ item_total: 4
 **[On the Vulnerability of Applying Retrieval-Augmented Generation within Knowledge-Intensive Application Domains](on_the_vulnerability_of_applying_retrieval-augmented_generation_within_knowledge.md)**
 
 :   This paper systematically reveals the vulnerability of RAG retrieval systems in knowledge-intensive domains (healthcare, law) to **universal poisoning attacks**. It proposes the "orthogonal augmentation" property to explain the cause of the attack and designs a detection-based defense method using distribution-aware distance, achieving near-perfect detection rates in almost all scenarios.
+
+**[Agent WARPP: Workflow Adherence via Runtime Parallel Personalization](agent_warpp_workflow_adherence_via_runtime_parallel_personalization.md)**
+
+:   Proposes WARPP, a training-free multi-agent framework that dynamically prunes conditional branch workflows at runtime based on user attributes, executing them through a parallelized Personalizer agent in coordination with modular domain-specific agents, thereby improving tool call precision and parameter fidelity while reducing token consumption.

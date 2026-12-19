@@ -1,54 +1,91 @@
 ---
 title: >-
-  ICCV2025 Self-Supervised Learning Papers · 13 Notes
+  ICCV2025 Self-Supervised Learning Papers · 20 Notes
 description: >-
-  13 ICCV2025 papers in the Self-Supervised Learning area, covering Few-/Zero-Shot Learning, Self-Supervised Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  20 ICCV2025 papers in the Self-Supervised Learning area, covering Point Cloud, Self-Supervised Learning, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "Self-Supervised Learning"
   - "AI paper notes"
   - "paper summaries"
-  - "Few-/Zero-Shot Learning"
+  - "Point Cloud"
+  - "Multimodal/VLM"
 item_list:
-  - u: "a_hidden_stumbling_block_in_generalized_category_discovery_d/"
-    t: "A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention"
+  - u: "loftup_learning_a_coordinatebased_feature_upsampler_for_visi/"
+    t: "LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models"
+  - u: "wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction/"
+    t: "WIR3D: Visually-Informed and Geometry-Aware 3D Shape Abstraction"
+  - u: "scaling_languagefree_visual_representation_learning/"
+    t: "Scaling Language-Free Visual Representation Learning"
+  - u: "cobl_toward_zero-shot_ordinal_layering_without_user_prompting/"
+    t: "CObL: Toward Zero-Shot Ordinal Layering without User Prompting"
+  - u: "dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai/"
+    t: "DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning"
+  - u: "from_image_to_video_an_empirical_study_of_diffusion_representations/"
+    t: "From Image to Video: An Empirical Study of Diffusion Representations"
   - u: "a_tokenlevel_text_image_foundation_model_for_document_unders/"
     t: "A Token-level Text Image Foundation Model for Document Understanding (TokenFD/TokenVL)"
   - u: "always_skip_attention/"
     t: "Always Skip Attention"
-  - u: "cobl_toward_zero-shot_ordinal_layering_without_user_prompting/"
-    t: "CObL: Toward Zero-Shot Ordinal Layering without User Prompting"
-  - u: "from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/"
-    t: "From Linearity to Non-Linearity: How Masked Autoencoders Capture Spatial Correlations"
-  - u: "generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/"
-    t: "Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery"
-  - u: "improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/"
-    t: "Improving Large Vision and Language Models by Learning from a Panel of Peers"
-  - u: "loftup_learning_a_coordinatebased_feature_upsampler_for_visi/"
-    t: "LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models"
   - u: "manual-pa_learning_3d_part_assembly_from_instruction_diagrams/"
     t: "Manual-PA: Learning 3D Part Assembly from Instruction Diagrams"
+  - u: "generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f/"
+    t: "Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery"
+  - u: "a_hidden_stumbling_block_in_generalized_category_discovery_d/"
+    t: "A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention"
   - u: "mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/"
     t: "MoSiC: Optimal-Transport Motion Trajectory for Dense Self-Supervised Learning"
-  - u: "scaling_languagefree_visual_representation_learning/"
-    t: "Scaling Language-Free Visual Representation Learning"
+  - u: "from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat/"
+    t: "From Linearity to Non-Linearity: How Masked Autoencoders Capture Spatial Correlations"
   - u: "to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie/"
     t: "To Label or Not to Label: PALM – A Predictive Model for Evaluating Sample Efficiency in Active Learning Models"
-  - u: "wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction/"
-    t: "WIR3D: Visually-Informed and Geometry-Aware 3D Shape Abstraction"
-item_total: 13
+  - u: "improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers/"
+    t: "Improving Large Vision and Language Models by Learning from a Panel of Peers"
+  - u: "egom2p_egocentric_multimodal_multitask_pretraining/"
+    t: "EgoM2P: Egocentric Multimodal Multitask Pretraining"
+  - u: "g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection/"
+    t: "G2SF: Geometry-Guided Score Fusion for Multimodal Industrial Anomaly Detection"
+  - u: "layerlock_non-collapsing_representation_learning_with_progressive_freezing/"
+    t: "LayerLock: Non-collapsing Representation Learning with Progressive Freezing"
+  - u: "towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-/"
+    t: "Towards More Diverse and Challenging Pre-training for Point Cloud Learning: Self-Supervised Cross Reconstruction with Decoupled Views"
+  - u: "vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti/"
+    t: "ViT-Split: Unleashing the Power of Vision Foundation Models via Efficient Splitting Heads"
+item_total: 20
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🔄 Self-Supervised Learning
 
-**📹 ICCV2025** · **13** paper notes
+**📹 ICCV2025** · **20** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (92)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (81)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/self_supervised/index.md) · [🧠 NeurIPS2025 (35)](../../NeurIPS2025/self_supervised/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (7)](../../ICLR2027/self_supervised/index.md) · [🧠 NeurIPS2026 (9)](../../NeurIPS2026/self_supervised/index.md) · [📷 CVPR2026 (98)](../../CVPR2026/self_supervised/index.md) · [🔬 ICLR2026 (82)](../../ICLR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md)
 
-**[A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention](a_hidden_stumbling_block_in_generalized_category_discovery_d.md)**
+🔥 **Top topics:** Point Cloud ×2 · Self-Supervised Learning ×2 · Multimodal/VLM ×2
 
-:   This paper identifies a previously overlooked issue in GCD—ViT attention on unlabeled data (especially novel categories) tends to disperse onto background regions (distracted attention)—and proposes an Attention Focusing (AF) module that corrects attention via multi-scale token importance measurement combined with adaptive pruning. As a plug-and-play module on top of SimGCD, AF achieves up to 15.4% performance improvement.
+**[LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models](loftup_learning_a_coordinatebased_feature_upsampler_for_visi.md)**
+
+:   LoftUp is proposed to map low-resolution VFM features to arbitrary high resolutions via a coordinate-cross-attention architecture, with class-agnostic mask refinement and self-distillation to construct full-resolution pseudo-GT for training, achieving average improvements of 10–20% across 6 downstream tasks and nearly 50% on video object segmentation.
+
+**[WIR3D: Visually-Informed and Geometry-Aware 3D Shape Abstraction](wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction.md)**
+
+:   > WIR3D optimizes a set of 3D Bézier curve parameters under the spatial guidance of CLIP intermediate-layer activations to faithfully represent the geometric structure and visually salient features (including texture) of 3D shapes from arbitrary viewpoints, achieving sparse yet semantically rich 3D shape abstraction.
+
+**[Scaling Language-Free Visual Representation Learning](scaling_languagefree_visual_representation_learning.md)**
+
+:   By training DINOv2/MAE-series models (1B–7B parameters) on MetaCLIP's 2 billion web images, this work systematically demonstrates that purely visual self-supervised learning (SSL) exhibits superior scaling behavior compared to CLIP in both model and data dimensions, surpassing CLIP on average VQA performance at 5B+ parameters—including OCR/Chart tasks conventionally assumed to require language supervision.
+
+**[CObL: Toward Zero-Shot Ordinal Layering without User Prompting](cobl_toward_zero-shot_ordinal_layering_without_user_prompting.md)**
+
+:   This paper presents CObL, an architecture based on multiple frozen Stable Diffusion UNets operating in parallel, capable of inferring an occlusion-ordered object layer representation (one amodally-completed object per layer) from a single image without any user prompts or prior knowledge of object count. Trained on only a few thousand synthetic tabletop scenes, CObL generalizes zero-shot to real-world photographs.
+
+**[DAP-MAE: Domain-Adaptive Point Cloud Masked Autoencoder for Effective Cross-Domain Learning](dap-mae_domain-adaptive_point_cloud_masked_autoencoder_for_effective_cross-domai.md)**
+
+:   DAP-MAE is proposed to jointly learn multi-domain point cloud data via a Heterogeneous Domain Adapter (HDA) and a Domain Feature Generator (DFG), enabling a single pretraining run to adapt to diverse downstream tasks including object classification, expression recognition, part segmentation, and 3D detection.
+
+**[From Image to Video: An Empirical Study of Diffusion Representations](from_image_to_video_an_empirical_study_of_diffusion_representations.md)**
+
+:   This paper systematically compares diffusion models trained under image vs. video generation objectives using the same architecture (WALT) on a suite of downstream visual understanding tasks. Video diffusion models consistently outperform their image counterparts across all tasks, with particularly large gains on tasks requiring motion and 3D spatial understanding (point tracking +68%, camera pose +60%).
 
 **[A Token-level Text Image Foundation Model for Document Understanding (TokenFD/TokenVL)](a_tokenlevel_text_image_foundation_model_for_document_unders.md)**
 
@@ -58,42 +95,50 @@ item_total: 13
 
 :   This paper theoretically demonstrates that the self-attention mechanism in Vision Transformers is inherently ill-conditioned, leading to training collapse in the absence of skip connections. It further proposes Token Graying (TG), a method that improves the condition number of input tokens to enhance ViT training stability and performance.
 
-**[CObL: Toward Zero-Shot Ordinal Layering without User Prompting](cobl_toward_zero-shot_ordinal_layering_without_user_prompting.md)**
+**[Manual-PA: Learning 3D Part Assembly from Instruction Diagrams](manual-pa_learning_3d_part_assembly_from_instruction_diagrams.md)**
 
-:   This paper presents CObL, an architecture based on multiple frozen Stable Diffusion UNets operating in parallel, capable of inferring an occlusion-ordered object layer representation (one amodally-completed object per layer) from a single image without any user prompts or prior knowledge of object count. Trained on only a few thousand synthetic tabletop scenes, CObL generalizes zero-shot to real-world photographs.
-
-**[From Linearity to Non-Linearity: How Masked Autoencoders Capture Spatial Correlations](from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat.md)**
-
-:   This paper theoretically analyzes how MAE learns spatial correlations in images. It derives a closed-form solution for linear MAE, reveals how masking ratio and patch size select short- or long-range spatial features, and extends the analysis to nonlinear MAE, providing theoretical guidance for hyperparameter selection in practice.
+:   This paper proposes Manual-PA, a Transformer-based instruction-guided 3D part assembly framework that infers assembly order by aligning 3D parts with instruction step diagrams via contrastive learning, then uses the learned order as soft guidance through positional encoding for 6DoF pose prediction, significantly outperforming existing methods on PartNet.
 
 **[Generate, Refine, and Encode: Leveraging Synthesized Novel Samples for On-the-Fly Fine-Grained Category Discovery](generate_refine_and_encode_leveraging_synthesized_novel_samples_for_on-the-fly_f.md)**
 
 :   This paper proposes DiffGRE, a diffusion-model-based framework for on-the-fly category discovery. It synthesizes novel samples containing virtual category information via Attribute Composition Generation (ACG), filters low-quality samples through Diversity-Driven Refinement (DDR), and injects additional category knowledge via Semi-supervised Leader Encoding (SLE). DiffGRE achieves substantial performance gains over existing OCD methods across 6 fine-grained datasets (average ACC-ALL improvement of 6.5%).
 
-**[Improving Large Vision and Language Models by Learning from a Panel of Peers](improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers.md)**
+**[A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention](a_hidden_stumbling_block_in_generalized_category_discovery_d.md)**
 
-:   This paper proposes the Panel-of-Peers (PoP) learning framework, in which multiple LVLMs of comparable capability mutually generate candidate responses and score each other to construct preference data. Combined with iterative self-improvement via SimPO, PoP raises the average score across 15 benchmarks from 48% to 57% without any human-annotated data.
-
-**[LoftUp: Learning a Coordinate-Based Feature Upsampler for Vision Foundation Models](loftup_learning_a_coordinatebased_feature_upsampler_for_visi.md)**
-
-:   LoftUp is proposed to map low-resolution VFM features to arbitrary high resolutions via a coordinate-cross-attention architecture, with class-agnostic mask refinement and self-distillation to construct full-resolution pseudo-GT for training, achieving average improvements of 10–20% across 6 downstream tasks and nearly 50% on video object segmentation.
-
-**[Manual-PA: Learning 3D Part Assembly from Instruction Diagrams](manual-pa_learning_3d_part_assembly_from_instruction_diagrams.md)**
-
-:   This paper proposes Manual-PA, a Transformer-based instruction-guided 3D part assembly framework that infers assembly order by aligning 3D parts with instruction step diagrams via contrastive learning, then uses the learned order as soft guidance through positional encoding for 6DoF pose prediction, significantly outperforming existing methods on PartNet.
+:   This paper identifies a hidden vulnerability in GCD—ViT models exhibit distracted attention (attending to backgrounds rather than foreground targets) when processing unlabeled data—and proposes the Attention Focusing (AF) mechanism, which cascades Token Importance Measurement (TIME) and Token Adaptive Pruning (TAP) to remove irrelevant tokens. AF achieves up to 15.4% improvement on SimGCD with negligible computational overhead.
 
 **[MoSiC: Optimal-Transport Motion Trajectory for Dense Self-Supervised Learning](mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning.md)**
 
 :   MoSiC extracts long-range motion trajectories via an offline point tracker and propagates cluster assignments along the temporal dimension through an Optimal Transport (Sinkhorn-Knopp)-based clustering mechanism. This enables learning spatially and temporally consistent dense representations from video data, improving DINOv2 by 1%–6% across multiple image and video benchmarks using only video for training.
 
-**[Scaling Language-Free Visual Representation Learning](scaling_languagefree_visual_representation_learning.md)**
+**[From Linearity to Non-Linearity: How Masked Autoencoders Capture Spatial Correlations](from_linearity_to_non-linearity_how_masked_autoencoders_capture_spatial_correlat.md)**
 
-:   By training DINOv2/MAE-series models (1B–7B parameters) on MetaCLIP's 2 billion web images, this work systematically demonstrates that purely visual self-supervised learning (SSL) exhibits superior scaling behavior compared to CLIP in both model and data dimensions, surpassing CLIP on average VQA performance at 5B+ parameters—including OCR/Chart tasks conventionally assumed to require language supervision.
+:   This paper theoretically analyzes how MAE learns spatial correlations in images. It derives a closed-form solution for linear MAE, reveals how masking ratio and patch size select short- or long-range spatial features, and extends the analysis to nonlinear MAE, providing theoretical guidance for hyperparameter selection in practice.
 
 **[To Label or Not to Label: PALM – A Predictive Model for Evaluating Sample Efficiency in Active Learning Models](to_label_or_not_to_label_palm_-_a_predictive_model_for_evaluating_sample_efficie.md)**
 
 :   This paper proposes PALM — a unified mathematical model that characterizes active learning trajectories using four interpretable parameters (maximum accuracy $A_{\max}$, coverage efficiency $\delta$, initial learning offset $\alpha$, and scalability $\beta$). The model predicts complete learning curves from limited labeled data, enabling quantitative and fair comparison of active learning strategies.
 
-**[WIR3D: Visually-Informed and Geometry-Aware 3D Shape Abstraction](wir3d_visually-informed_and_geometry-aware_3d_shape_abstraction.md)**
+**[Improving Large Vision and Language Models by Learning from a Panel of Peers](improving_large_vision_and_language_models_by_learning_from_a_panel_of_peers.md)**
 
-:   > WIR3D optimizes a set of 3D Bézier curve parameters under the spatial guidance of CLIP intermediate-layer activations to faithfully represent the geometric structure and visually salient features (including texture) of 3D shapes from arbitrary viewpoints, achieving sparse yet semantically rich 3D shape abstraction.
+:   This paper proposes the Panel-of-Peers (PoP) learning framework, in which multiple LVLMs of comparable capability mutually generate candidate responses and score each other to construct preference data. Combined with iterative self-improvement via SimPO, PoP raises the average score across 15 benchmarks from 48% to 57% without any human-annotated data.
+
+**[EgoM2P: Egocentric Multimodal Multitask Pretraining](egom2p_egocentric_multimodal_multitask_pretraining.md)**
+
+:   EgoM2P is the first large-scale multimodal multitask model for egocentric 4D understanding. It unifies four modalities — RGB video, depth, gaze, and camera trajectory — within a temporally-aware masked modeling framework, matching or surpassing task-specific models on multiple downstream tasks while being an order of magnitude faster.
+
+**[G2SF: Geometry-Guided Score Fusion for Multimodal Industrial Anomaly Detection](g2sf_geometry-guided_score_fusion_for_multimodal_industrial_anomaly_detection.md)**
+
+:   G2SF reinterprets memory-bank-based anomaly scores as isotropic Euclidean distances in a local feature space, and progressively evolves them into an anisotropic unified fusion metric by learning direction-aware scaling factors via a Local Scale Prediction Network (LSPN), achieving state-of-the-art performance on multimodal industrial anomaly detection.
+
+**[LayerLock: Non-collapsing Representation Learning with Progressive Freezing](layerlock_non-collapsing_representation_learning_with_progressive_freezing.md)**
+
+:   This paper proposes LayerLock, a self-supervised video representation learning method that progressively freezes network layers while dynamically shifting prediction targets from pixels to increasingly deep intermediate layer features. It combines the training stability of pixel prediction with the semantic efficiency of latent variable prediction, and is applied to video models with up to 4B parameters.
+
+**[Towards More Diverse and Challenging Pre-training for Point Cloud Learning: Self-Supervised Cross Reconstruction with Decoupled Views](towards_more_diverse_and_challenging_pre-training_for_point_cloud_learning_self-.md)**
+
+:   This paper proposes Point-PQAE, the first framework to introduce cross-view reconstruction into 3D generative self-supervised learning. By designing a point cloud cropping mechanism to generate decoupled views, a View-Relative Positional Embedding (VRPE), and a Positional Query module, the pre-training task becomes more challenging and informative. Point-PQAE surpasses Point-MAE by an average of 6.7% on ScanObjectNN under the Mlp-Linear protocol.
+
+**[ViT-Split: Unleashing the Power of Vision Foundation Models via Efficient Splitting Heads](vit-split_unleashing_the_power_of_vision_foundation_models_via_efficient_splitti.md)**
+
+:   Grounded in the key observation that VFM layers can be partitioned into low-level feature extractors and high-level task adapters, this paper proposes ViT-Split, which freezes the VFM backbone and introduces a task head (replicating the last $K_t$ layers) and a prior head (a lightweight CNN aggregating multi-scale prior features). On ADE20K, ViT-Split achieves 58.2 mIoU (DINOv2-L) with only a linear head, offers 4× faster training, and requires only 1/4–1/5 of the trainable parameters compared to conventional adapters.

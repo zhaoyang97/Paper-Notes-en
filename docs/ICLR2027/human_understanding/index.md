@@ -23,7 +23,7 @@ item_total: 2
 
 **🔬 ICLR2027** · **2** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (3)](../../AAAI2027/human_understanding/index.md) · [🧠 NeurIPS2026 (50)](../../NeurIPS2026/human_understanding/index.md) · [💬 EMNLP2026 (3)](../../EMNLP2026/human_understanding/index.md) · [🎞️ ECCV2026 (171)](../../ECCV2026/human_understanding/index.md) · [📷 CVPR2026 (218)](../../CVPR2026/human_understanding/index.md) · [🔬 ICLR2026 (55)](../../ICLR2026/human_understanding/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (3)](../../AAAI2027/human_understanding/index.md) · [🧠 NeurIPS2026 (7)](../../NeurIPS2026/human_understanding/index.md) · [📷 CVPR2026 (218)](../../CVPR2026/human_understanding/index.md) · [🔬 ICLR2026 (55)](../../ICLR2026/human_understanding/index.md) · [🧪 ICML2026 (7)](../../ICML2026/human_understanding/index.md) · [🤖 AAAI2026 (24)](../../AAAI2026/human_understanding/index.md)
 
 **[IMU4D: 4D Human-Object Understanding from Wearable IMUs](imu4d_4d_human-object_understanding_from_wearable_imus.md)**
 

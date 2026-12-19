@@ -2,7 +2,7 @@
 title: >-
   NeurIPS2025 Medical LLM Papers · 17 Notes
 description: >-
-  17 NeurIPS2025 papers in the Medical LLM area, covering Medical Imaging, LLM, Reasoning, RAG, Summarization, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  17 NeurIPS2025 papers in the Medical LLM area, covering Medical Imaging, LLM, Time-Series Forecasting, Summarization, Reasoning, RAG and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "NeurIPS2025"
   - "Medical LLM"
@@ -10,45 +10,45 @@ tags:
   - "paper summaries"
   - "Medical Imaging"
   - "LLM"
+  - "Time-Series Forecasting"
+  - "Summarization"
   - "Reasoning"
   - "RAG"
-  - "Summarization"
-  - "Time-Series Forecasting"
 item_list:
-  - u: "ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/"
-    t: "AI Should Sense Better, Not Just Scale Bigger: Adaptive Sensing as a Paradigm Shift"
+  - u: "patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/"
+    t: "PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions"
+  - u: "time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/"
+    t: "Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series"
+  - u: "document_summarization_with_conformal_importance_guarantees/"
+    t: "Document Summarization with Conformal Importance Guarantees"
+  - u: "healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/"
+    t: "HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring"
   - u: "cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r/"
     t: "CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research"
+  - u: "shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms/"
+    t: "Shallow Robustness, Deep Vulnerabilities: Multi-Turn Evaluation of Medical LLMs"
+  - u: "ai_should_sense_better_not_just_scale_bigger_adaptive_sensin/"
+    t: "AI Should Sense Better, Not Just Scale Bigger: Adaptive Sensing as a Paradigm Shift"
   - u: "cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/"
     t: "CureAgent: A Training-Free Executor-Analyst Framework for Clinical Reasoning"
   - u: "demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/"
     t: "Demo: Guide-RAG: Evidence-Driven Corpus Curation for Retrieval-Augmented Generation in Long COVID"
-  - u: "document_summarization_with_conformal_importance_guarantees/"
-    t: "Document Summarization with Conformal Importance Guarantees"
   - u: "faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with/"
     t: "Faithful Summarization of Consumer Health Queries: A Cross-Lingual Framework with LLMs"
   - u: "h-ddx_a_hierarchical_evaluation_framework_for_differential_diagnosis/"
     t: "H-DDx: A Hierarchical Evaluation Framework for Differential Diagnosis"
-  - u: "healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt/"
-    t: "HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring"
   - u: "large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/"
     t: "Large Language Models as Medical Codes Selectors: A Benchmark Using the International Classification of Primary Care"
-  - u: "llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/"
-    t: "LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation"
   - u: "mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/"
     t: "Mind the Gap: Aligning Knowledge Bases with User Needs to Enhance Mental Health Retrieval"
-  - u: "patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions/"
-    t: "PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions"
+  - u: "the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/"
+    t: "The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum"
+  - u: "llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel/"
+    t: "LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation"
   - u: "position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu/"
     t: "Position: Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models"
   - u: "raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/"
     t: "RAxSS: Retrieval-Augmented Sparse Sampling for Explainable Variable-Length Medical Time Series Classification"
-  - u: "shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms/"
-    t: "Shallow Robustness, Deep Vulnerabilities: Multi-Turn Evaluation of Medical LLMs"
-  - u: "the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a/"
-    t: "The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum"
-  - u: "time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri/"
-    t: "Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series"
 item_total: 17
 ---
 
@@ -59,15 +59,35 @@ item_total: 17
 
 📌 **Same area in other venues:** [📷 CVPR2026 (1)](../../CVPR2026/medical_nlp/index.md) · [🔬 ICLR2026 (20)](../../ICLR2026/medical_nlp/index.md) · [💬 ACL2026 (47)](../../ACL2026/medical_nlp/index.md) · [🧪 ICML2026 (4)](../../ICML2026/medical_nlp/index.md) · [🤖 AAAI2026 (12)](../../AAAI2026/medical_nlp/index.md) · [🧪 ICML2025 (4)](../../ICML2025/medical_nlp/index.md)
 
-🔥 **Top topics:** Medical Imaging ×6 · LLM ×4 · Reasoning ×2 · RAG ×2 · Summarization ×2
+🔥 **Top topics:** Medical Imaging ×6 · LLM ×4 · Time-Series Forecasting ×2 · Summarization ×2 · Reasoning ×2
 
-**[AI Should Sense Better, Not Just Scale Bigger: Adaptive Sensing as a Paradigm Shift](ai_should_sense_better_not_just_scale_bigger_adaptive_sensin.md)**
+**[PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions](patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions.md)**
 
-:   Inspired by biological sensory systems, this position paper argues that AI research must shift from simply scaling models to optimizing inputs—by dynamically adjusting sensor-level parameters (exposure, gain, multimodal configuration, etc.) to produce inputs most favorable to the model. Under ideal sensor adaptation, a small model (EfficientNet-B0, 5M parameters) can outperform a large model (OpenCLIP-H, 632M parameters), and the paper proposes a progressive formalization framework ranging from single-shot perception to closed-loop perception–action coupling.
+:   This paper introduces PatientSim — an LLM-based patient simulator grounded in real MIMIC clinical data and a four-dimensional persona framework (personality, language proficiency, medical history recall, and cognitive confusion), generating 37 unique persona combinations. The system is evaluated across 8 LLMs for factual accuracy and persona fidelity, and validated by 4 clinical experts with a mean quality score of 3.89/4.
+
+**[Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series](time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri.md)**
+
+:   This work constructs Time-IMM — the first multimodal multivariate time series benchmark that categorizes irregularity according to causal mechanisms (9 irregularity types organized into three classes: Trigger, Constraint, and Artifact, spanning 9 datasets). An accompanying forecasting library, IMM-TSF, supports asynchronous multimodal fusion. Experiments demonstrate that explicitly modeling multimodal information reduces MSE by 6.71% on average across irregular time series settings, with a maximum improvement of 38.38%.
+
+**[Document Summarization with Conformal Importance Guarantees](document_summarization_with_conformal_importance_guarantees.md)**
+
+:   This work presents the first application of Conformal Prediction to document summarization. By calibrating a threshold on sentence importance scores, it provides rigorous statistical guarantees on user-controllable coverage ($1-\alpha$) and recall ($\beta$) for extractive summaries. The method is model-agnostic and requires only a small calibration set.
+
+**[HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring](healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt.md)**
+
+:   The first benchmark systematically evaluating small language models (SLMs, 1–4B parameters) on mobile and wearable health monitoring tasks, covering zero-shot, few-shot, and instruction fine-tuning paradigms, with on-device deployment validated on an iPhone.
 
 **[CGBench: Benchmarking Language Model Scientific Reasoning for Clinical Genetics Research](cgbench_benchmarking_language_model_scientific_reasoning_for_clinical_genetics_r.md)**
 
 :   This paper introduces CGBench, a clinical genetics benchmark grounded in ClinGen expert annotations, designed to evaluate the scientific literature reasoning capabilities of LLMs from both variant and gene curation perspectives. The benchmark encompasses three tasks—evidence scoring, evidence verification, and experimental evidence extraction—and finds that reasoning models perform best on fine-grained tasks but underperform non-reasoning models on high-level judgments.
+
+**[Shallow Robustness, Deep Vulnerabilities: Multi-Turn Evaluation of Medical LLMs](shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms.md)**
+
+:   This paper proposes the MedQA-Followup framework to systematically evaluate the multi-turn robustness of medical LLMs. It reveals that models exhibit acceptable performance under single-turn perturbations (shallow robustness), yet accuracy can catastrophically drop from 91.2% to 13.5% under multi-turn follow-up challenges (deep vulnerability). Notably, indirect contextual manipulation proves more destructive than direct incorrect suggestions.
+
+**[AI Should Sense Better, Not Just Scale Bigger: Adaptive Sensing as a Paradigm Shift](ai_should_sense_better_not_just_scale_bigger_adaptive_sensin.md)**
+
+:   Inspired by biological sensory systems, this position paper argues that AI research must shift from simply scaling models to optimizing inputs—by dynamically adjusting sensor-level parameters (exposure, gain, multimodal configuration, etc.) to produce inputs most favorable to the model. Under ideal sensor adaptation, a small model (EfficientNet-B0, 5M parameters) can outperform a large model (OpenCLIP-H, 632M parameters), and the paper proposes a progressive formalization framework ranging from single-shot perception to closed-loop perception–action coupling.
 
 **[CureAgent: A Training-Free Executor-Analyst Framework for Clinical Reasoning](cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning.md)**
 
@@ -77,10 +97,6 @@ item_total: 17
 
 :   This paper systematically evaluates six RAG corpus configurations for Long COVID clinical QA. The GS-4 configuration—combining clinical guidelines with high-quality systematic reviews—consistently outperforms both single-guideline and large-scale literature retrieval baselines across faithfulness, relevance, and comprehensiveness. The authors further introduce the Guide-RAG framework and the LongCOVID-CQ evaluation dataset.
 
-**[Document Summarization with Conformal Importance Guarantees](document_summarization_with_conformal_importance_guarantees.md)**
-
-:   This work presents the first application of Conformal Prediction to document summarization. By calibrating a threshold on sentence importance scores, it provides rigorous statistical guarantees on user-controllable coverage ($1-\alpha$) and recall ($\beta$) for extractive summaries. The method is model-agnostic and requires only a small calibration set.
-
 **[Faithful Summarization of Consumer Health Queries: A Cross-Lingual Framework with LLMs](faithful_summarization_of_consumer_health_queries_a_cross-lingual_framework_with.md)**
 
 :   A framework combining TextRank-based extractive sentence selection and medical Named Entity Recognition (NER) is proposed to guide LLMs in generating faithful medical summaries. By fine-tuning LLaMA-2-7B on the English MeQSum and Bengali BanglaCHQ-Summ datasets, consistent improvements in both quality and faithfulness are achieved, with SummaC reaching 0.57 and human evaluation showing that 82% of the summaries retain key medical information.
@@ -89,25 +105,21 @@ item_total: 17
 
 :   H-DDx proposes a differential diagnosis evaluation framework grounded in the ICD-10 classification hierarchy. By expanding both predicted and ground-truth diagnoses to their ancestor nodes and computing a Hierarchical Diagnostic F1 (HDF1), the framework rewards "clinically relevant approximate correctness" rather than exact match only. Evaluating 22 LLMs reveals that the domain-specialized model MediPhi rises from 20th to 2nd place under HDF1, an advantage completely obscured by Top-5 metrics.
 
-**[HealthSLM-Bench: Benchmarking Small Language Models for Mobile and Wearable Healthcare Monitoring](healthslm-bench_benchmarking_small_language_models_for_mobile_and_wearable_healt.md)**
-
-:   The first benchmark systematically evaluating small language models (SLMs, 1–4B parameters) on mobile and wearable health monitoring tasks, covering zero-shot, few-shot, and instruction fine-tuning paradigms, with on-device deployment validated on an iPhone.
-
 **[Large Language Models as Medical Codes Selectors: A Benchmark Using the International Classification of Primary Care](large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati.md)**
 
 :   This work constructs a medical coding benchmark based on an extract-retrieve-select framework, evaluating ICPC-2 code selection capability across 33 LLMs. Results show that 28 models achieve F1 > 0.8, demonstrating that LLMs can effectively automate primary care coding without fine-tuning.
-
-**[LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation](llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel.md)**
-
-:   This work constructs an open, LLM-assisted emergency triage benchmark based on MIMIC-IV-ED, defining two evaluation scenarios—hospital-rich and mass casualty incident (MCI)-like field simulation—and providing baseline models along with SHAP-based interpretability analysis to promote reproducibility and accessibility in triage prediction research.
 
 **[Mind the Gap: Aligning Knowledge Bases with User Needs to Enhance Mental Health Retrieval](mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r.md)**
 
 :   This paper proposes a knowledge base augmentation framework grounded in "demand gap" analysis. By overlaying real user data (forum posts) onto existing mental health resource repositories to identify content voids, the framework applies targeted augmentation strategies to achieve near-full-corpus RAG retrieval quality with minimal document additions.
 
-**[PatientSim: A Persona-Driven Simulator for Realistic Doctor-Patient Interactions](patientsim_a_persona-driven_simulator_for_realistic_doctor-patient_interactions.md)**
+**[The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum](the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a.md)**
 
-:   This paper introduces PatientSim — an LLM-based patient simulator grounded in real MIMIC clinical data and a four-dimensional persona framework (personality, language proficiency, medical history recall, and cognitive confusion), generating 37 unique persona combinations. The system is evaluated across 8 LLMs for factual accuracy and persona fidelity, and validated by 4 clinical experts with a mean quality score of 3.89/4.
+:   This paper proposes a framework for studying world model formation in human neural organoids, comprising three progressively complex virtual environments (conditioned avoidance, predator–prey, Pong) and a meta-learning approach in which an LLM automatically generates experimental protocols, complemented by a multi-scale biophysical evaluation strategy to quantify the physical basis of biological learning.
+
+**[LLM-Assisted Emergency Triage Benchmark: Bridging Hospital-Rich and MCI-Like Field Simulation](llm-assisted_emergency_triage_benchmark_bridging_hospital-rich_and_mci-like_fiel.md)**
+
+:   This work constructs an open, LLM-assisted emergency triage benchmark based on MIMIC-IV-ED, defining two evaluation scenarios—hospital-rich and mass casualty incident (MCI)-like field simulation—and providing baseline models along with SHAP-based interpretability analysis to promote reproducibility and accessibility in triage prediction research.
 
 **[Position: Thematic Analysis of Unstructured Clinical Transcripts with Large Language Models](position_thematic_analysis_of_unstructured_clinical_transcripts_with_large_langu.md)**
 
@@ -116,15 +128,3 @@ item_total: 17
 **[RAxSS: Retrieval-Augmented Sparse Sampling for Explainable Variable-Length Medical Time Series Classification](raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica.md)**
 
 :   This paper proposes RAxSS, a framework that integrates retrieval augmentation into the random sparse sampling (SSS) pipeline. By replacing uniform averaging with intra-window similarity-weighted aggregation, RAxSS maintains competitive performance on variable-length medical time series classification while providing an interpretable evidence chain spanning from "where" to "why."
-
-**[Shallow Robustness, Deep Vulnerabilities: Multi-Turn Evaluation of Medical LLMs](shallow_robustness_deep_vulnerabilities_multi-turn_evaluation_of_medical_llms.md)**
-
-:   This paper proposes the MedQA-Followup framework to systematically evaluate the multi-turn robustness of medical LLMs. It reveals that models exhibit acceptable performance under single-turn perturbations (shallow robustness), yet accuracy can catastrophically drop from 91.2% to 13.5% under multi-turn follow-up challenges (deep vulnerability). Notably, indirect contextual manipulation proves more destructive than direct incorrect suggestions.
-
-**[The Physical Basis of Prediction: World Model Formation in Neural Organoids via an LLM-Generated Curriculum](the_physical_basis_of_prediction_world_model_formation_in_neural_organoids_via_a.md)**
-
-:   This paper proposes a framework for studying world model formation in human neural organoids, comprising three progressively complex virtual environments (conditioned avoidance, predator–prey, Pong) and a meta-learning approach in which an LLM automatically generates experimental protocols, complemented by a multi-scale biophysical evaluation strategy to quantify the physical basis of biological learning.
-
-**[Time-IMM: A Dataset and Benchmark for Irregular Multimodal Multivariate Time Series](time-imm_a_dataset_and_benchmark_for_irregular_multimodal_multivariate_time_seri.md)**
-
-:   This work constructs Time-IMM — the first multimodal multivariate time series benchmark that categorizes irregularity according to causal mechanisms (9 irregularity types organized into three classes: Trigger, Constraint, and Artifact, spanning 9 datasets). An accompanying forecasting library, IMM-TSF, supports asynchronous multimodal fusion. Experiments demonstrate that explicitly modeling multimodal information reduces MSE by 6.71% on average across irregular time series settings, with a maximum improvement of 38.38%.

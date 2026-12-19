@@ -14,66 +14,66 @@ tags:
   - "Continual Learning"
   - "Reasoning"
 item_list:
+  - u: "abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/"
+    t: "ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via α-β-Divergence"
+  - u: "from_language_models_over_tokens_to_language_models_over_characters/"
+    t: "From Language Models over Tokens to Language Models over Characters"
+  - u: "safe_finding_sparse_and_flat_minima_to_improve_pruning/"
+    t: "SAFE: Finding Sparse and Flat Minima to Improve Pruning"
+  - u: "beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/"
+    t: "Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics"
+  - u: "lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la/"
+    t: "LaCache: Ladder-Shaped KV Caching for Efficient Long-Context Modeling of Large Language Models"
+  - u: "semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/"
+    t: "Semantic Shift Estimation via Dual-Projection and Classifier Reconstruction for Exemplar-Free Class-Incremental Learning"
+  - u: "dlp_dynamic_layerwise_pruning_in_large_language_models/"
+    t: "DLP: Dynamic Layerwise Pruning in Large Language Models"
+  - u: "any4_learned_4-bit_numeric_representation_for_llms/"
+    t: "any4: Learned 4-bit Numeric Representation for LLMs"
+  - u: "when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/"
+    t: "When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution"
+  - u: "fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/"
+    t: "FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression"
+  - u: "flatquant_flatness_matters_for_llm_quantization/"
+    t: "FlatQuant: Flatness Matters for LLM Quantization"
+  - u: "weak-to-strong_jailbreaking_on_large_language_models/"
+    t: "Weak-to-Strong Jailbreaking on Large Language Models"
+  - u: "core_context_aware_transformers_for_long_context_language_modeling/"
+    t: "Core Context Aware Transformers for Long Context Language Modeling"
+  - u: "rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch/"
+    t: "Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective"
   - u: "a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran/"
     t: "A Cross Modal Knowledge Distillation & Data Augmentation Recipe for Improving Transcriptomics Representations through Morphological Features"
   - u: "a_mathematical_framework_for_ai-human_integration_in_work/"
     t: "A Mathematical Framework for AI-Human Integration in Work"
-  - u: "abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat/"
-    t: "ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via α-β-Divergence"
   - u: "an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar/"
     t: "An Efficient Matrix Multiplication Algorithm for Accelerating Inference in Binary and Ternary Neural Networks"
-  - u: "any4_learned_4-bit_numeric_representation_for_llms/"
-    t: "any4: Learned 4-bit Numeric Representation for LLMs"
   - u: "became_bayesian_continual_learning_with_adaptive_model_merging/"
     t: "BECAME: BayEsian Continual Learning with Adaptive Model MErging"
   - u: "best_subset_selection_optimal_pursuit_for_feature_selection_and_elimination/"
     t: "Best Subset Selection: Optimal Pursuit for Feature Selection and Elimination"
   - u: "beyond_communication_overhead_a_multilevel_monte_carlo_approach_for_mitigating_c/"
     t: "Beyond Communication Overhead: A Multilevel Monte Carlo Approach for Mitigating Compression Bias in Distributed Learning"
-  - u: "beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o/"
-    t: "Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics"
   - u: "blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici/"
     t: "BlockDialect: Block-wise Fine-grained Mixed Format Quantization for Energy-Efficient LLM Inference"
   - u: "boa_attention-aware_post-training_quantization_without_backpropagation/"
     t: "BoA: Attention-aware Post-training Quantization without Backpropagation"
   - u: "bring_reason_to_vision_understanding_perception_and_reasoning_through_model_merg/"
     t: "Bring Reason to Vision: Understanding Perception and Reasoning through Model Merging"
-  - u: "come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat/"
-    t: "Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation"
   - u: "confpo_exploiting_policy_model_confidence_for_critical_token_selection_in_prefer/"
     t: "ConfPO: Exploiting Policy Model Confidence for Critical Token Selection in Preference Optimization"
   - u: "context_tuning_for_in-context_optimization/"
     t: "Context Tuning for In-Context Optimization"
-  - u: "core_context_aware_transformers_for_long_context_language_modeling/"
-    t: "Core Context Aware Transformers for Long Context Language Modeling"
   - u: "diffusion_sampling_correction_via_approximately_10_parameters/"
     t: "Diffusion Sampling Correction via Approximately 10 Parameters"
   - u: "distilling_tool_knowledge_into_language_models_via_back-translated_traces/"
     t: "Distilling Tool Knowledge into Language Models via Back-Translated Traces"
-  - u: "dlp_dynamic_layerwise_pruning_in_large_language_models/"
-    t: "DLP: Dynamic Layerwise Pruning in Large Language Models"
   - u: "efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for/"
     t: "Efficient Logit-based Knowledge Distillation of Deep Spiking Neural Networks for Full-Range Timestep Deployment"
   - u: "eigenspectrum_analysis_of_neural_networks_without_aspect_ratio_bias/"
     t: "Eigenspectrum Analysis of Neural Networks without Aspect Ratio Bias"
-  - u: "fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi/"
-    t: "FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression"
-  - u: "flatquant_flatness_matters_for_llm_quantization/"
-    t: "FlatQuant: Flatness Matters for LLM Quantization"
   - u: "floe_on-the-fly_moe_inference_on_memory-constrained_gpu/"
     t: "FloE: On-the-Fly MoE Inference on Memory-constrained GPU"
-  - u: "from_language_models_over_tokens_to_language_models_over_characters/"
-    t: "From Language Models over Tokens to Language Models over Characters"
-  - u: "from_logits_to_hierarchies_hierarchical_clustering_made_simple/"
-    t: "From Logits to Hierarchies: Hierarchical Clustering made Simple"
-  - u: "from_low_rank_gradient_subspace_stabilization_to_low-rank_weights_observations_t/"
-    t: "From Low Rank Gradient Subspace Stabilization to Low-Rank Weights: Observations, Theories, and Applications"
-  - u: "function-space_learning_rates/"
-    t: "Function-Space Learning Rates"
-  - u: "generalization_bounds_via_meta-learned_model_representations_pac-bayes_and_sampl/"
-    t: "Generalization Bounds via Meta-Learned Model Representations: PAC-Bayes and Sample Compression Hypernetworks"
-  - u: "gptaq_efficient_finetuning-free_quantization_for_asymmetric_calibration/"
-    t: "GPTAQ: Efficient Finetuning-Free Quantization for Asymmetric Calibration"
 item_total: 74
 ---
 
@@ -86,6 +86,62 @@ item_total: 74
 
 🔥 **Top topics:** LLM ×17 · Model Compression ×15 · Compression ×8 · Knowledge Distillation ×4 · Continual Learning ×4
 
+**[ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via α-β-Divergence](abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat.md)**
+
+:   This paper provides an in-depth analysis of the probability mass allocation deficiencies of FKLD and RKLD in knowledge distillation, finding that they represent extremes in two effects: Hardness-Concentration and Confidence-Concentration. Based on this, the ABKD framework utilizing $\alpha$-$\beta$-divergence is proposed to flexibly balance these two effects by tuning $\alpha$ and $\beta$, achieving SOTA performance across 17 language/vision datasets and 12 teacher-student configurations.
+
+**[From Language Models over Tokens to Language Models over Characters](from_language_models_over_tokens_to_language_models_over_characters.md)**
+
+:   An algorithmic framework is proposed to precisely convert token-level language models into character-level language models. By defining "covering" (minimally covering prefix encoding sets) and approximating it using beam search, user-end issues caused by tokenization, such as the prompt boundary problem, are resolved, while improving the compression rate (bits/byte).
+
+**[SAFE: Finding Sparse and Flat Minima to Improve Pruning](safe_finding_sparse_and_flat_minima_to_improve_pruning.md)**
+
+:   Models the pruning problem as a sharpness-aware optimization problem under sparse constraints, solved via the Alternating Direction Method of Multipliers (ADMM), simultaneously achieving sparsity and flat minima to improve generalization performance and robustness of pruned networks.
+
+**[Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics](beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o.md)**
+
+:   This work theoretically analyzes and experimentally validates, from an infinite-width perspective, that initializing both the A and B matrices of LoRA as non-zero (Init[AB]), compared to the traditional zero initialization (Init[A]), significantly enhances robustness to suboptimal learning rates. Furthermore, the introduced random noise does not impair the fine-tuning performance—meaning that fine-tuning does not strictly need to start from the pre-trained model.
+
+**[LaCache: Ladder-Shaped KV Caching for Efficient Long-Context Modeling of Large Language Models](lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la.md)**
+
+:   This paper proposes a ladder-shaped KV caching pattern that retains KV states of different token ranges across different layers, thereby expanding the capturable context span within a fixed cache budget, and supports infinite-length continuous generation through an iterative compaction mechanism.
+
+**[Semantic Shift Estimation via Dual-Projection and Classifier Reconstruction for Exemplar-Free Class-Incremental Learning](semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_.md)**
+
+:   This work proposes the DPCR method, which estimates semantic shift through dual projection (task-level TSSP + category-level CIP) and reconstructs the classifier without backpropagation (BP) using ridge regression. It simultaneously addresses semantic shift and decision bias in exemplar-free class-incremental learning, outperforming SOTA on multiple benchmarks.
+
+**[DLP: Dynamic Layerwise Pruning in Large Language Models](dlp_dynamic_layerwise_pruning_in_large_language_models.md)**
+
+:   Proposes a dynamic layerwise pruning method, DLP, which adaptively calculates the relative importance of each layer using the median of weights and activation values. It performs non-uniform pruning based on the principle of "more important layers get lower sparsity ratios", reducing the perplexity of LLaMA2-7B by 7.79 and improving the average zero-shot accuracy by 2.7% at a high sparsity ratio of 70%.
+
+**[any4: Learned 4-bit Numeric Representation for LLMs](any4_learned_4-bit_numeric_representation_for_llms.md)**
+
+:   This paper proposes any4, a method that learns the optimal 4-bit non-uniform quantization codebook for each row of the weight matrix via k-means clustering. Without requiring weight/activation preprocessing, any4 outperforms int4/fp4/nf4 on Llama 2/3, Mistral, and Mixtral, using only a single calibration sample.
+
+**[When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution](when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou.md)**
+
+:   This paper investigates the challenges faced by Data-Free Knowledge Distillation (DFKD) when the teacher model is designed to be "non-transferable." Since synthetic samples tend to fall into out-of-distribution (OOD) regions which leads to distillation failure, this work proposes an "escaping OOD" approach to achieve effective distillation.
+
+**[FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression](fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi.md)**
+
+:   The FGFP framework is proposed, which integrates fractional calculus with Gaussian functions to construct a fractional Gaussian filter (FGF), requiring only 7 parameters per kernel. In conjunction with adaptive unstructured pruning (AUP), it achieves an 85.2% model compression rate with only a 1.52% accuracy drop for ResNet-20 on CIFAR-10, and a 69.1% compression rate with a 1.63% accuracy drop for ResNet-50 on ImageNet.
+
+**[FlatQuant: Flatness Matters for LLM Quantization](flatquant_flatness_matters_for_llm_quantization.md)**
+
+:   This paper proposes FlatQuant, which uses learnable affine transformations (via Kronecker decomposition) to flatten weight and activation distributions. This achieves a $\le 1\%$ accuracy loss on LLaMA-3-70B under W4A4 quantization for the first time, while yielding a $2.3\times$ speedup in the prefill stage and a $1.7\times$ speedup during decoding.
+
+**[Weak-to-Strong Jailbreaking on Large Language Models](weak-to-strong_jailbreaking_on_large_language_models.md)**
+
+:   This paper proposes the weak-to-strong jailbreak attack: using two small models (one safe, one unsafe) during inference to modify the decoding distribution of a large model via log-probability algebra. It requires only a single forward pass to increase the malicious response rate of aligned LLMs to over 99%, revealing a previously unnoticed, highly efficient attack surface in LLM alignment.
+
+**[Core Context Aware Transformers for Long Context Language Modeling](core_context_aware_transformers_for_long_context_language_modeling.md)**
+
+:   Proposes Core Context Aware (CCA) Attention, which dynamically compresses input tokens into a small number of core tokens through globality-aware pooling, combined with a locality-preserving module to capture adjacent fine-grained information. It achieves plug-and-play replacement of standard self-attention, yielding a 7.9× speedup and 46% GPU memory savings under 128K context while maintaining modeling performance.
+
+**[Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective](rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch.md)**
+
+:   This paper reveals an inherent conflict between stability and plasticity at the **architectural level** in continual learning: wide-and-shallow networks exhibit better stability, whereas deep-and-narrow networks possess stronger plasticity. Consequently, the authors propose the Dual-Arch framework, which delegates stability and plasticity to two dedicated lightweight architectures and coordinates them via knowledge distillation. This achieves up to an 87% reduction in parameter count while simultaneously improving CL performance.
+
 **[A Cross Modal Knowledge Distillation & Data Augmentation Recipe for Improving Transcriptomics Representations through Morphological Features](a_cross_modal_knowledge_distillation_data_augmentation_recipe_for_improving_tran.md)**
 
 :   Proposes Semi-Clipped (a CLIP-based cross-modal distillation method) and PEA (Perturbation Embedding Augmentation). In weakly paired data scenarios, these methods distill rich morphological features from microscopy images into transcriptomics representations, significantly improving their predictive power while maintaining the interpretability of gene expression.
@@ -94,17 +150,9 @@ item_total: 74
 
 :   This paper proposes a mathematical framework for evaluating AI-human work integration, decomposing skills into decision-level and execution-level sub-skills. It theoretically proves that the probability of work success exhibits a phase transition effect, and that merging complementary skills can yield super-additive gains. It also mathematically explains the "productivity compression" phenomenon where low-to-medium skilled workers benefit more from GenAI assistance, validating the framework using O*NET and Big-bench Lite data.
 
-**[ABKD: Pursuing a Proper Allocation of the Probability Mass in Knowledge Distillation via α-β-Divergence](abkd_pursuing_a_proper_allocation_of_the_probability_mass_in_knowledge_distillat.md)**
-
-:   This paper provides an in-depth analysis of the probability mass allocation deficiencies of FKLD and RKLD in knowledge distillation, finding that they represent extremes in two effects: Hardness-Concentration and Confidence-Concentration. Based on this, the ABKD framework utilizing $\alpha$-$\beta$-divergence is proposed to flexibly balance these two effects by tuning $\alpha$ and $\beta$, achieving SOTA performance across 17 language/vision datasets and 12 teacher-student configurations.
-
 **[An Efficient Matrix Multiplication Algorithm for Accelerating Inference in Binary and Ternary Neural Networks](an_efficient_matrix_multiplication_algorithm_for_accelerating_inference_in_binar.md)**
 
 :   Proposes the RSR/RSR++ algorithm—by preprocessing fixed binary/ternary weight matrices to build bucketed permutation indices, it achieves vector-matrix multiplication with $O(n^2/\log n)$ complexity, achieving up to 29× faster matrix multiplication and 6× memory savings compared to the standard $O(n^2)$ method, as well as a 5.24× speedup in 1.58-bit LLM inference.
-
-**[any4: Learned 4-bit Numeric Representation for LLMs](any4_learned_4-bit_numeric_representation_for_llms.md)**
-
-:   This paper proposes any4, a method that learns the optimal 4-bit non-uniform quantization codebook for each row of the weight matrix via k-means clustering. Without requiring weight/activation preprocessing, any4 outperforms int4/fp4/nf4 on Llama 2/3, Mistral, and Mixtral, using only a single calibration sample.
 
 **[BECAME: BayEsian Continual Learning with Adaptive Model MErging](became_bayesian_continual_learning_with_adaptive_model_merging.md)**
 
@@ -118,10 +166,6 @@ item_total: 74
 
 :   This paper proposes a gradient compression scheme based on Multilevel Monte Carlo (MLMC), which constructs statistically unbiased gradient estimators from biased compressors, turning compression bias into manageable variance. This allows the approach to enjoy the theoretical guarantees of unbiased methods while maintaining the empirical efficiency of biased compressors. Combined with adaptive probability optimization, its superiority is validated on BERT fine-tuning and CIFAR-10.
 
-**[Beyond Zero Initialization: Investigating the Impact of Non-Zero Initialization on LoRA Fine-Tuning Dynamics](beyond_zero_initialization_investigating_the_impact_of_non-zero_initialization_o.md)**
-
-:   This work theoretically analyzes and experimentally validates, from an infinite-width perspective, that initializing both the A and B matrices of LoRA as non-zero (Init[AB]), compared to the traditional zero initialization (Init[A]), significantly enhances robustness to suboptimal learning rates. Furthermore, the introduced random noise does not impair the fine-tuning performance—meaning that fine-tuning does not strictly need to start from the pre-trained model.
-
 **[BlockDialect: Block-wise Fine-grained Mixed Format Quantization for Energy-Efficient LLM Inference](blockdialect_block-wise_fine-grained_mixed_format_quantization_for_energy-effici.md)**
 
 :   Proposes BlockDialect—a block-wise fine-grained mixed-format quantization method for weights and activations. It selects the optimal numerical format for each block from a formatbook of FP4 variants (dialects), improving accuracy on LLaMA3-8B by 10.78% compared to MXFP4, and remaining only 5.45% below full precision.
@@ -134,10 +178,6 @@ item_total: 74
 
 :   By directly perform weighted averaging of the parameters of a mathematical reasoning LLM and the text components of a VLM (model merging), reasoning capability is transferred to the VLM without any training. Furthermore, a layer-wise distribution pattern is discovered where perception capabilities are concentrated in the early layers, while reasoning capabilities are concentrated in the middle and late layers.
 
-**[Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation](come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat.md)**
-
-:   > Proposes CoTo (Come Together), a progressive training strategy: randomly deactivates LoRA adapters during the early phase of fine-tuning, with the activation probability linearly increasing from 0 to 1, encouraging even gradient distribution across all layers. It theoretically guarantees dropout stability and linear mode connectivity (LMC). Empirical results demonstrate simultaneous improvements in single-task generalization, multi-task merging, and pruning robustness while reducing training overhead.
-
 **[ConfPO: Exploiting Policy Model Confidence for Critical Token Selection in Preference Optimization](confpo_exploiting_policy_model_confidence_for_critical_token_selection_in_prefer.md)**
 
 :   This paper proposes ConfPO, which identifies preference-critical tokens using the policy model's own confidence scores and optimizes only these tokens without requiring extra models or computational overhead. It consistently outperforms uniformly optimized DAA methods on AlpacaEval 2 and Arena-Hard while alleviating reward hacking.
@@ -145,10 +185,6 @@ item_total: 74
 **[Context Tuning for In-Context Optimization](context_tuning_for_in-context_optimization.md)**
 
 :   This paper proposes Context Tuning, which initializes trainable prompt/KV prefixes using few-shot exemplars and optimizes these context representations (instead of model parameters) via gradient descent to enhance the few-shot adaptation of LLMs. The CT-KV variant achieves competitive accuracy to TTT with linear time complexity.
-
-**[Core Context Aware Transformers for Long Context Language Modeling](core_context_aware_transformers_for_long_context_language_modeling.md)**
-
-:   Proposes Core Context Aware (CCA) Attention, which dynamically compresses input tokens into a small number of core tokens through globality-aware pooling, combined with a locality-preserving module to capture adjacent fine-grained information. It achieves plug-and-play replacement of standard self-attention, yielding a 7.9× speedup and 46% GPU memory savings under 128K context while maintaining modeling performance.
 
 **[Diffusion Sampling Correction via Approximately 10 Parameters](diffusion_sampling_correction_via_approximately_10_parameters.md)**
 
@@ -158,10 +194,6 @@ item_total: 74
 
 :   This paper proposes a multi-agent back-translation pipeline: it first utilizes a Solver Agent to invoke tools (code interpreters) for solving mathematical problems and generating Tool-Integrated Reasoning (TIR) traces, then leverages a Translator Agent and a Rephrase Agent to translate the tool-execution trajectories into pure natural language reasoning chains. Finally, these synthetic data are used to fine-tune small language models, enabling them to internalize tool knowledge and structured reasoning capabilities without requiring tool access at inference time.
 
-**[DLP: Dynamic Layerwise Pruning in Large Language Models](dlp_dynamic_layerwise_pruning_in_large_language_models.md)**
-
-:   Proposes a dynamic layerwise pruning method, DLP, which adaptively calculates the relative importance of each layer using the median of weights and activation values. It performs non-uniform pruning based on the principle of "more important layers get lower sparsity ratios", reducing the perplexity of LLaMA2-7B by 7.79 and improving the average zero-shot accuracy by 2.7% at a high sparsity ratio of 70%.
-
 **[Efficient Logit-based Knowledge Distillation of Deep Spiking Neural Networks for Full-Range Timestep Deployment](efficient_logit-based_knowledge_distillation_of_deep_spiking_neural_networks_for.md)**
 
 :   A temporally decoupled logit distillation framework is proposed, which exploits the inherent spatio-temporal dynamics of SNNs to decompose the training objective to each timestep. This achieves high-performance deployment of a single model across a full range of inference timesteps without needing to retrain for different timesteps.
@@ -170,21 +202,9 @@ item_total: 74
 
 :   The paper proposes FARMS (Fixed-Aspect-Ratio Matrix Subsampling) to eliminate the aspect ratio bias in weight eigenspectrum analysis via fixed-aspect-ratio submatrix sampling, thereby significantly improving HT-SR-based layer-wise learning rate allocation and model pruning.
 
-**[FGFP: A Fractional Gaussian Filter and Pruning for Deep Neural Networks Compression](fgfp_a_fractional_gaussian_filter_and_pruning_for_deep_neural_networks_compressi.md)**
-
-:   The FGFP framework is proposed, which integrates fractional calculus with Gaussian functions to construct a fractional Gaussian filter (FGF), requiring only 7 parameters per kernel. In conjunction with adaptive unstructured pruning (AUP), it achieves an 85.2% model compression rate with only a 1.52% accuracy drop for ResNet-20 on CIFAR-10, and a 69.1% compression rate with a 1.63% accuracy drop for ResNet-50 on ImageNet.
-
-**[FlatQuant: Flatness Matters for LLM Quantization](flatquant_flatness_matters_for_llm_quantization.md)**
-
-:   This paper proposes FlatQuant, which uses learnable affine transformations (via Kronecker decomposition) to flatten weight and activation distributions. This achieves a $\le 1\%$ accuracy loss on LLaMA-3-70B under W4A4 quantization for the first time, while yielding a $2.3\times$ speedup in the prefill stage and a $1.7\times$ speedup during decoding.
-
 **[FloE: On-the-Fly MoE Inference on Memory-constrained GPU](floe_on-the-fly_moe_inference_on_memory-constrained_gpu.md)**
 
 :   Proposes FloE, an on-the-fly MoE inference system tailored for consumer-grade GPUs. By design of specialized intra-expert hybrid compression (contextual sparsification + ultra-low-bit quantization) and dual predictors, FloE pipelines computation and transmission. It successfully deploys Mixtral-8×7B on a single RTX 3090 with only 11GB VRAM, achieving a 48.7x speedup compared to DeepSpeed-MII with only a 4.4%--7.6% performance degradation.
-
-**[From Language Models over Tokens to Language Models over Characters](from_language_models_over_tokens_to_language_models_over_characters.md)**
-
-:   An algorithmic framework is proposed to precisely convert token-level language models into character-level language models. By defining "covering" (minimally covering prefix encoding sets) and approximating it using beam search, user-end issues caused by tokenization, such as the prompt boundary problem, are resolved, while improving the compression rate (bits/byte).
 
 **[From Logits to Hierarchies: Hierarchical Clustering made Simple](from_logits_to_hierarchies_hierarchical_clustering_made_simple.md)**
 
@@ -221,10 +241,6 @@ item_total: 74
 **[Joker: Joint Optimization Framework for Lightweight Kernel Machines](joker_joint_optimization_framework_for_lightweight_kernel_machines.md)**
 
 :   The Joker framework is proposed, which achieves unified and efficient training of various large-scale kernel models (KRR / KLR / SVM, etc.) with ~2GB of memory through dual block coordinate descent with trust region (DBCD-TR) and random Fourier feature approximation, achieving memory savings of up to 90% without performance loss.
-
-**[LaCache: Ladder-Shaped KV Caching for Efficient Long-Context Modeling of Large Language Models](lacache_ladder-shaped_kv_caching_for_efficient_long-context_modeling_of_large_la.md)**
-
-:   This paper proposes a ladder-shaped KV caching pattern that retains KV states of different token ranges across different layers, thereby expanding the capturable context span within a fixed cache budget, and supports infinite-length continuous generation through an iterative compaction mechanism.
 
 **[Lego Sketch: A Scalable Memory-augmented Neural Network for Sketching Data Streams](lego_sketch_a_scalable_memory-augmented_neural_network_for_sketching_data_stream.md)**
 
@@ -302,21 +318,9 @@ item_total: 74
 
 :   This paper proposes TAPE (contexTualized equivariAnt Position Encoding), which replaces traditional fixed positional patterns by dynamically updating positional encodings in each layer based on the sequence content. It simultaneously enforces permutation and orthogonal equivariance to guarantee stability, significantly outperforming existing positional encoding methods on language modeling, arithmetic reasoning, and long-context retrieval tasks.
 
-**[Rethinking the Stability-Plasticity Trade-off in Continual Learning from an Architectural Perspective](rethinking_the_stability-plasticity_trade-off_in_continual_learning_from_an_arch.md)**
-
-:   This paper reveals an inherent conflict between stability and plasticity at the **architectural level** in continual learning: wide-and-shallow networks exhibit better stability, whereas deep-and-narrow networks possess stronger plasticity. Consequently, the authors propose the Dual-Arch framework, which delegates stability and plasticity to two dedicated lightweight architectures and coordinates them via knowledge distillation. This achieves up to an 87% reduction in parameter count while simultaneously improving CL performance.
-
 **[RocketKV: Accelerating Long-Context LLM Inference via Two-Stage KV Cache Compression](rocketkv_accelerating_long-context_llm_inference_via_two-stage_kv_cache_compress.md)**
 
 :   RocketKV is proposed, a training-free two-stage KV cache compression method. The first stage employs SnapKV for coarse-grained permanent eviction, and the second stage utilizes Hybrid Sparse Attention (HSA) for fine-grained dynamic top-k selection. RocketKV achieves up to a 400× compression ratio, 3.7× end-to-end speedup, and 32.6% peak memory savings with negligible accuracy loss on models such as Mistral-7B.
-
-**[SAFE: Finding Sparse and Flat Minima to Improve Pruning](safe_finding_sparse_and_flat_minima_to_improve_pruning.md)**
-
-:   Models the pruning problem as a sharpness-aware optimization problem under sparse constraints, solved via the Alternating Direction Method of Multipliers (ADMM), simultaneously achieving sparsity and flat minima to improve generalization performance and robustness of pruned networks.
-
-**[Semantic Shift Estimation via Dual-Projection and Classifier Reconstruction for Exemplar-Free Class-Incremental Learning](semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_.md)**
-
-:   This work proposes the DPCR method, which estimates semantic shift through dual projection (task-level TSSP + category-level CIP) and reconstructs the classifier without backpropagation (BP) using ridge regression. It simultaneously addresses semantic shift and decision bias in exemplar-free class-incremental learning, outperforming SOTA on multiple benchmarks.
 
 **[SepLLM: Accelerate Large Language Models by Compressing One Segment into One Separator](sepllm_accelerate_large_language_models_by_compressing_one_segment_into_one_sepa.md)**
 
@@ -370,14 +374,10 @@ item_total: 74
 
 :   Proposed VocabTrim, a training-free method that reduces draft latency in speculative decoding by pruning the vocabulary of the draft model's LM head, achieving up to 16% memory-bound speedup on Llama-3.
 
-**[Weak-to-Strong Jailbreaking on Large Language Models](weak-to-strong_jailbreaking_on_large_language_models.md)**
-
-:   This paper proposes the weak-to-strong jailbreak attack: using two small models (one safe, one unsafe) during inference to modify the decoding distribution of a large model via log-probability algebra. It requires only a single forward pass to increase the malicious response rate of aligned LLMs to over 99%, revealing a previously unnoticed, highly efficient attack surface in LLM alignment.
-
-**[When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution](when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou.md)**
-
-:   This paper investigates the challenges faced by Data-Free Knowledge Distillation (DFKD) when the teacher model is designed to be "non-transferable." Since synthetic samples tend to fall into out-of-distribution (OOD) regions which leads to distillation failure, this work proposes an "escaping OOD" approach to achieve effective distillation.
-
 **[WildChat-50m: A Deep Dive Into the Role of Synthetic Data in Post-Training](wildchat-50m_a_deep_dive_into_the_role_of_synthetic_data_in_post-training.md)**
 
 :   Constructs the largest public chat dataset to date, WildChat-50m (50+ open-source models $\times$ 1M+ conversations = 125 million transcripts), systematically investigates the synthetic data quality of different data generation models (DGMs), and designs the Re-Wild SFT mixing scheme, which outperforms Tulu-3 using only 40% of its SFT data volume.
+
+**[Come Together, But Not Right Now: A Progressive Strategy to Boost Low-Rank Adaptation](come_together_but_not_right_now_a_progressive_strategy_to_boost_low-rank_adaptat.md)**
+
+:   > Proposes CoTo (Come Together), a progressive training strategy: randomly deactivates LoRA adapters during the early phase of fine-tuning, with the activation probability linearly increasing from 0 to 1, encouraging even gradient distribution across all layers. It theoretically guarantees dropout stability and linear mode connectivity (LMC). Empirical results demonstrate simultaneous improvements in single-task generalization, multi-task merging, and pruning robustness while reducing training overhead.

@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 LLM Efficiency Papers · 171 Notes
 description: >-
-  171 ICLR2026 papers in the LLM Efficiency area, covering LLM, Diffusion Models, Reasoning, Alignment/RLHF, Compression, Federated Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  171 ICLR2026 papers in the LLM Efficiency area, covering LLM, Diffusion Models, Reasoning, Alignment/RLHF, Compression, Continual Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "LLM Efficiency"
@@ -13,8 +13,58 @@ tags:
   - "Reasoning"
   - "Alignment/RLHF"
   - "Compression"
-  - "Federated Learning"
+  - "Continual Learning"
 item_list:
+  - u: "swingarena_competitive_programming_arena_for_long-context_github_issue_solving/"
+    t: "SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving"
+  - u: "efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio/"
+    t: "Efficient Resource-Constrained Training of Transformers via Subspace Optimization"
+  - u: "global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati/"
+    t: "Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization"
+  - u: "in-place_test-time_training/"
+    t: "In-Place Test-Time Training"
+  - u: "memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent/"
+    t: "MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent"
+  - u: "mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource/"
+    t: "Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource"
+  - u: "overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding/"
+    t: "Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding"
+  - u: "pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models/"
+    t: "ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models"
+  - u: "thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models/"
+    t: "ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models"
+  - u: "wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms/"
+    t: "Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs"
+  - u: "log-linear_attention/"
+    t: "Log-Linear Attention"
+  - u: "iterresearch_rethinking_long-horizon_agents_with_interaction_scaling/"
+    t: "IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling"
+  - u: "semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/"
+    t: "Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling"
+  - u: "when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra/"
+    t: "When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework"
+  - u: "fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin/"
+    t: "Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws"
+  - u: "lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco/"
+    t: "LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding"
+  - u: "not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll/"
+    t: "Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs"
+  - u: "understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti/"
+    t: "Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models"
+  - u: "deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/"
+    t: "Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models"
+  - u: "group_representational_position_encoding/"
+    t: "Group Representational Position Encoding (GRAPE)"
+  - u: "randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective/"
+    t: "Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective"
+  - u: "xlstm_scaling_laws_competitive_performance_with_linear_time-complexity/"
+    t: "xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity"
+  - u: "expert_divergence_learning_for_moe-based_language_models/"
+    t: "Expert Divergence Learning for MoE-based Language Models"
+  - u: "one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea/"
+    t: "One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning"
+  - u: "dnd_boosting_large_language_models_with_dynamic_nested_depth/"
+    t: "DND: Boosting Large Language Models with Dynamic Nested Depth"
   - u: "a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo/"
     t: "A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling"
   - u: "accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/"
@@ -25,56 +75,6 @@ item_list:
     t: "Autoencoding-Free Context Compression for LLMs via Contextual Semantic Anchors"
   - u: "autosp_unlocking_long-context_llm_training_via_compiler-based_sequence_paralleli/"
     t: "AutoSP: Unlocking Long-Context LLM Training Via Compiler-Based Sequence Parallelism"
-  - u: "ba-lora_bias-alleviating_low-rank_adaptation_to_mitigate_catastrophic_inheritanc/"
-    t: "BA-LoRA: Bias-Alleviating Low-Rank Adaptation to Mitigate Catastrophic Inheritance in Large Language Models"
-  - u: "beyond_fixed_training-free_variable-length_denoising_for_diffusion_large_languag/"
-    t: "Beyond Fixed: Training-Free Variable-Length Denoising for Diffusion Large Language Models"
-  - u: "beyond_masks_efficient_flexible_diffusion_language_models_via_deletion-insertion/"
-    t: "Beyond Masks: Efficient, Flexible Diffusion Language Models via Deletion-Insertion Processes"
-  - u: "beyond_real_imaginary_extension_of_rotary_position_embeddings_for_long-context_l/"
-    t: "Beyond Real: Imaginary Extension of Rotary Position Embeddings for Long-Context LLMs"
-  - u: "bora_towards_more_expressive_low-rank_adaptation_with_block_diversity/"
-    t: "BoRA: Towards More Expressive Low-Rank Adaptation with Block Diversity"
-  - u: "cache_what_lasts_token_retention_for_memory-bounded_kv_cache_in_llms/"
-    t: "Cache What Lasts: Token Retention for Memory-Bounded KV Cache in LLMs"
-  - u: "cactus_accelerating_auto-regressive_decoding_with_constrained_acceptance_specula/"
-    t: "Cactus: Accelerating Auto-Regressive Decoding with Constrained Acceptance Speculative Sampling"
-  - u: "cartridges_lightweight_and_general-purpose_long_context_representations_via_self/"
-    t: "Cartridges: Lightweight and General-Purpose Long Context Representations via Self-Study"
-  - u: "cascadia_an_efficient_cascade_serving_system_for_large_language_models/"
-    t: "Cascadia: An Efficient Cascade Serving System for Large Language Models"
-  - u: "command-v_training-free_representation_finetuning_transfer/"
-    t: "Command-V: Training-Free Representation Finetuning Transfer"
-  - u: "composer_a_search_framework_for_hybrid_neural_architecture_design/"
-    t: "Composer: A Search Framework for Hybrid Neural Architecture Design"
-  - u: "concur_a_framework_for_continual_constrained_and_unconstrained_routing/"
-    t: "CONCUR: A Framework for Continual Constrained and Unconstrained Routing"
-  - u: "cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/"
-    t: "CPQS-Tuning: A Model Self-Perception-Based Data Filtering Algorithm for Efficient Instruction Fine-Tuning"
-  - u: "cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/"
-    t: "CR-Net: Scaling Parameter-Efficient Training with Cross-Layer Low-Rank Structure"
-  - u: "dash_deterministic_attention_scheduling_for_high-throughput_reproducible_llm_tra/"
-    t: "DASH: Deterministic Attention Scheduling for High-throughput Reproducible LLM Training"
-  - u: "deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode/"
-    t: "Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models"
-  - u: "defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/"
-    t: "DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference"
-  - u: "demystifying_and_enhancing_the_efficiency_of_large_language_model_based_search_a/"
-    t: "Demystifying and Enhancing the Efficiency of Large Language Model Based Search Agents"
-  - u: "developmental_federated_tuning_a_cognitive-inspired_paradigm_for_efficient_llm_a/"
-    t: "Developmental Federated Tuning: A Cognitive-Inspired Paradigm for Efficient LLM Adaptation"
-  - u: "diffadapt_difficulty-adaptive_reasoning_for_token-efficient_llm_inference/"
-    t: "DiffAdapt: Difficulty-Adaptive Reasoning for Token-Efficient LLM Inference"
-  - u: "difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/"
-    t: "Difficulty–Diversity Collaborative Filtering for Data-Efficient LLM Fine-Tuning"
-  - u: "diffusion_language_model_knows_the_answer_before_it_decodes/"
-    t: "Diffusion Language Models Know the Answer Before Decoding"
-  - u: "diffusion_llms_can_do_faster-than-ar_inference_via_discrete_diffusion_forcing/"
-    t: "Diffusion LLMs Can Do Faster-Than-AR Inference via Discrete Diffusion Forcing"
-  - u: "dirmoe_dirichlet-routed_mixture_of_experts/"
-    t: "DirMoE: Dirichlet-Routed Mixture of Experts"
-  - u: "disrouter_distributed_self-routing_for_llm_selections/"
-    t: "DiSRouter: Distributed Self-Routing for LLM Selections"
 item_total: 171
 ---
 
@@ -86,6 +86,106 @@ item_total: 171
 📌 **Same area in other venues:** [📷 CVPR2026 (8)](../../CVPR2026/llm_efficiency/index.md) · [💬 ACL2026 (23)](../../ACL2026/llm_efficiency/index.md) · [🧪 ICML2026 (48)](../../ICML2026/llm_efficiency/index.md) · [🤖 AAAI2026 (9)](../../AAAI2026/llm_efficiency/index.md) · [🧠 NeurIPS2025 (34)](../../NeurIPS2025/llm_efficiency/index.md) · [📹 ICCV2025 (1)](../../ICCV2025/llm_efficiency/index.md)
 
 🔥 **Top topics:** LLM ×45 · Diffusion Models ×20 · Reasoning ×7 · Alignment/RLHF ×5 · Compression ×3
+
+**[SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving](swingarena_competitive_programming_arena_for_long-context_github_issue_solving.md)**
+
+:   Ours proposes SwingArena, an adversarial evaluation framework where two LLMs alternately play the roles of patch submitter and test reviewer on real GitHub issues. Verified end-to-end via repository-native CI pipelines (compilation/lint/regression testing), across 400 instances in C++, Python, Rust, and Go, it reveals a behavioral divergence between "aggressive patch generation" and "defensive quality assurance."
+
+**[Efficient Resource-Constrained Training of Transformers via Subspace Optimization](efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio.md)**
+
+:   The authors propose WASI (Weight-Activation Subspace Iteration), which leverages the hypothesis that "parameter subspaces remain stable during fine-tuning." It simultaneously compresses Transformer weights (via SVD + Gram-Schmidt subspace iteration) and activations (via Tucker decomposition). Both training and inference are performed within low-rank representations, achieving 62× training memory compression and 1.4× acceleration on Raspberry Pi 5 with negligible accuracy loss.
+
+**[Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization](global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati.md)**
+
+:   This paper provides the first efficient algorithm for the **exact solution of the Optimal Transport (OT) verification criterion** in multi-draft speculative sampling. It simplifies the exponential-scale Optimal Transport Linear Programming (OTLP) into a convex minimization problem with at most $V$ variables, achieving a 90% acceptance rate with a per-token overhead under 100 ms under the i.i.d. draft setting.
+
+**[In-Place Test-Time Training](in-place_test-time_training.md)**
+
+:   This paper treats the down-projection matrix $W_{down}$ of the MLP block in Transformers as "fast weights" that can be updated during inference. By combining an alignment objective for Next-Token Prediction with a chunk-based update mechanism, existing pre-trained LLMs can achieve "plug-and-play" Test-Time Training (TTT) capabilities without changing the architecture or training from scratch. This approach consistently outperforms the original models and competitors like GLA / DeltaNet / LaCT on long contexts ranging from 128k to 256k.
+
+**[MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent.md)**
+
+:   MemAgent segments "unbounded long documents" into fixed-length chunks for streaming processing, replacing the ever-expanding context with a fixed-length, overwritable token memory. By utilizing an extended version of Multi-Conv DAPO for end-to-end training of memory read/write strategies, 8K window models can extrapolate to 3.5M token QA tasks with nearly no performance loss and strictly linear inference complexity.
+
+**[Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource](mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource.md)**
+
+:   Under the premise of **strictly equal total parameters N, training compute C, and data volume D**, the authors optimize the MoE backbone and control the activation rate within an optimal range of approximately 20%. This demonstrates for the first time that MoE can consistently surpass dense models of equivalent resources. A data reuse strategy is employed to eliminate MoE's additional data requirements.
+
+**[Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding](overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding.md)**
+
+:   This paper proposes Hierarchical Speculative Decoding (HSD), a novel verification strategy using "hierarchical branch resampling + capping." Without altering the target model distribution (provably lossless), it significantly improves the number of draft tokens accepted per step, increasing average decoding speed by 6.7%, with gains exceeding 12% when integrated into EAGLE-3.
+
+**[ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models](pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models.md)**
+
+:   The authors recast the sequential recursion of nonlinear RNNs into a system of $L$ nonlinear equations, solved simultaneously using Newton iteration combined with block bi-diagonal parallel reduction. This enables classic nonlinear RNNs (GRU/LSTM) to be trained in parallel along the sequence length for the first time—achieving up to 665× speedup over naive sequential application and resulting in 7B-scale RNN language models with competitive perplexity against similarly sized Transformer and Mamba2 models.
+
+**[ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models](thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models.md)**
+
+:   ThinKV observes that attention sparsity in the long Chain-of-Thought (CoT) of reasoning models can categorize tokens into three types: "Reasoning, Execution, and Transition." It assigns quantization precision based on thought importance and progressively evicts low-value thought segments when the reasoning trajectory changes. By pairing this with an extended PagedAttention kernel that reuses evicted memory slots in-place, ThinKV achieves near-lossless accuracy with less than 5% of the KV cache, delivering up to 5.8x higher throughput than the SOTA.
+
+**[Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs](wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms.md)**
+
+:   Addressing the "quality-speed dilemma" in Diffusion Large Language Models (DLLMs) where parallel decoding inevitably leads to performance degradation, this paper proposes WINO, a training-free decoding algorithm. By employing a parallel draft-and-verify mechanism—consisting of a low-threshold "aggressive drafting (Wide-In)" and a high-threshold "strict verification and re-masking of suspicious tokens (Narrow-Out)"—early errors can be revoked and rewritten with richer subsequent context. This achieves a $6\times\sim10\times$ speedup on LLaDA / MMaDA while even improving accuracy.
+
+**[Log-Linear Attention](log-linear_attention.md)**
+
+:   The authors replace the "fixed-size hidden state" in linear attention with a set of multi-scale hidden states that grow **logarithmically with sequence length**. This maintains matrix-multiply-friendly parallel training ($O(T \log T)$ computation, $O(\log T)$ decoding memory) while pushing the expressivity of linear attention toward that of softmax attention.
+
+**[IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling](iterresearch_rethinking_long-horizon_agents_with_interaction_scaling.md)**
+
+:   IterResearch proposes an MDP-based iterative deep research paradigm. By replacing linear context accumulation with periodic workspace reconstruction, the agent scales to 2048 interactions within a 40K context limit (improving performance from 3.5% to 42.5%), outperforming open-source agents by 14.5 percentage points on average across six benchmarks.
+
+**[Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling](semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu.md)**
+
+:   The authors propose the Semantic Parallelism paradigm, which significantly reduces all-to-all communication overhead in MoE inference by predicting token-expert routing paths and co-scheduling model placement and data distribution. This achieves up to 2.78× throughput improvement in Attention-DP scenarios and up to 24.9% latency reduction in Attention-TP scenarios.
+
+**[When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework](when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra.md)**
+
+:   This paper proposes a theoretical framework that decomposes long-context task failures into three types of noise (task, model, and aggregator noise). It proves that when model noise grows super-linearly, a weak model combined with chunking can outperform a strong model using single-pass processing. Furthermore, it introduces a method to quickly estimate the optimal chunk size using only 3-5 samples.
+
+**[Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws](fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin.md)**
+
+:   This paper theoretically derives the optimal strategy for batch size scheduling through the Functional Scaling Law framework—for difficult tasks, the optimal strategy involves training with a small batch size for most of the duration and switching to a large batch size only in the final stage (late switching). It reveals the "fast catch-up" effect—where the loss rapidly catches up to the trajectory of a constant large batch after the switch—and validates this principle in 1.1B parameter, 1T token LLM pretraining.
+
+**[LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding](lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco.md)**
+
+:   Ours proposes LycheeDecode, which fine-grains attention heads into a few retrieval heads (responsible for full attention to select key tokens) and numerous sparse heads (reusing selected tokens for sparse computation). Using the HardKuma distribution for end-to-end head type learning, it achieves a 2.7× speedup on 128K contexts without performance degradation.
+
+**[Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs](not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll.md)**
+
+:   Addressing the problem of "how to dynamically select the optimal drafter from multiple domain experts for each query," this paper points out that **exploration is redundant** in speculative decoding. A single trajectory verified by the target can counterfactually evaluate all drafters. Thus, the original multi-armed bandit problem is transformed into a full-information online learning problem. The proposed HedgeSpec achieves no-regret across $N$ drafters, accelerating EAGLE-3 by up to 83.7% and improving MAT by up to 49% compared to bandit baselines.
+
+**[Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models](understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti.md)**
+
+:   This paper systematically dissects chunk-based sparse attention architectures and identifies three critical design principles (Non-linear Chunk Encoder + CLS token, Bypassing Residual Path, and Forced Sparsity during training). These principles enable a model trained on a 4K context to successfully extrapolate to 32 million tokens.
+
+**[Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models](deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode.md)**
+
+:   The paper proposes Nested Subspace Networks (NSN), which utilize low-rank decomposition to form strictly nested subspace hierarchies in linear layers. Combined with uncertainty-aware multi-rank training, a single model can adjust the trade-off between computation and performance on-the-fly during inference (50% FLOPs reduction with only 5% accuracy loss) and can be applied post-hoc to pretrained LLMs.
+
+**[Group Representational Position Encoding (GRAPE)](group_representational_position_encoding.md)**
+
+:   Ours proposes the GRAPE framework to unify the multiplicative (RoPE) and additive (ALiBi/FoX) position encoding families in Transformers based on group actions. It proves RoPE and ALiBi are exact special cases and introduces a path-integral additive variant, GRAPE-AP, which outperforms existing methods on downstream tasks.
+
+**[Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective](randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective.md)**
+
+:   The authors propose the first unified mathematical model for KV cache-aware load balancing, designing the Randomized Leaf-node Token eviction algorithm (RLT) with an $O(\log n)$ competitive ratio and the Learning-Based Greedy Routing (LBGR). This approach reduces latency by up to 11.96× and TTFT by 14.06× in multi-LLM serving scenarios.
+
+**[xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity](xlstm_scaling_laws_competitive_performance_with_linear_time-complexity.md)**
+
+:   This paper systematically compares the scaling laws of xLSTM and Transformer, demonstrating that xLSTM consistently outperforms Transformers of the same scale in terms of the training loss-compute Pareto frontier, overtraining regime, and inference speed, with the advantage increasing as context length grows.
+
+**[Expert Divergence Learning for MoE-based Language Models](expert_divergence_learning_for_moe-based_language_models.md)**
+
+:   This work addresses the expert homogenization problem in MoE training by maximizing the Jensen-Shannon divergence of routing distributions across different data domains. This encourages different domains to activate distinct subsets of experts, improving expert specialization and language modeling performance on models ranging from 3B to 15B parameters.
+
+**[One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea.md)**
+
+:   The SMoPE framework is proposed, organizing a single shared prompt into multiple prompt experts within a sparse MoE structure. By implementing dynamic sparse activation via prompt-attention score aggregation, it significantly alleviates knowledge interference while maintaining high parameter efficiency, achieving SOTA results across multiple continual learning benchmarks.
+
+**[DND: Boosting Large Language Models with Dynamic Nested Depth](dnd_boosting_large_language_models_with_dynamic_nested_depth.md)**
+
+:   DND selects key tokens via a router at the end of Transformer layers and sends them back to the same layer for additional processing (nested depth). Combined with routing control loss and threshold schemes for precise token selection, it achieves average performance gains of 1.88% on Qwen3-1.7B and 0.87% on Qwen3-30B-A3B with minimal parameter increase (<0.1M).
 
 **[A Two-Phase Deep Learning Framework for Adaptive Time-Stepping in High-Speed Flow Modeling](a_two-phase_deep_learning_framework_for_adaptive_time-stepping_in_high-speed_flo.md)**
 
@@ -167,10 +267,6 @@ item_total: 171
 
 :   DASH abstracts deterministic attention backward propagation as a DAG scheduling problem with the goal of minimizing critical path length. By employing two complementary strategies—"Descending Q-Tile Iteration" and "Shift Scheduling"—it eliminates pipeline bubbles, achieving up to a $1.28\times$ throughput improvement for deterministic attention backward operators on H800 compared to FlashAttention-3's deterministic mode, making reproducible LLM training nearly cost-free.
 
-**[Deep Hierarchical Learning with Nested Subspace Networks for Large Language Models](deep_hierarchical_learning_with_nested_subspace_networks_for_large_language_mode.md)**
-
-:   The paper proposes Nested Subspace Networks (NSN), which utilize low-rank decomposition to form strictly nested subspace hierarchies in linear layers. Combined with uncertainty-aware multi-rank training, a single model can adjust the trade-off between computation and performance on-the-fly during inference (50% FLOPs reduction with only 5% accuracy loss) and can be applied post-hoc to pretrained LLMs.
-
 **[DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference](defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference.md)**
 
 :   Addressing the issue where the "importance stability assumption" relied upon by KV cache eviction is fragile, and standard mean aggregation fails during critical moments, this paper proposes linear-time "Defensive Aggregation" (estimating worst-case risk using historical maximums + adaptive prior correction). Based on this, DefensiveKV and its cross-layer version Layer-DefensiveKV are constructed, reducing generation quality loss by 2.3$\times$ and 4.3$\times$ compared to the strongest baseline across 18 datasets with a 20% cache budget.
@@ -211,10 +307,6 @@ item_total: 171
 
 :   When distilling a pre-trained softmax attention Transformer into a hybrid model with "few softmax layers + many linear attention layers," the importance of each layer is scored by temporarily restoring it to softmax and measuring the reduction in KL distillation loss. By greedily selecting the $K$ most critical layers to remain as softmax, the method significantly improves inference efficiency while maintaining long-context retrieval capabilities.
 
-**[DND: Boosting Large Language Models with Dynamic Nested Depth](dnd_boosting_large_language_models_with_dynamic_nested_depth.md)**
-
-:   DND selects key tokens via a router at the end of Transformer layers and sends them back to the same layer for additional processing (nested depth). Combined with routing control loss and threshold schemes for precise token selection, it achieves average performance gains of 1.88% on Qwen3-1.7B and 0.87% on Qwen3-30B-A3B with minimal parameter increase (<0.1M).
-
 **[DPad: Efficient Diffusion Language Models with Suffix Dropout](dpad_efficient_diffusion_language_models_with_suffix_dropout.md)**
 
 :   DPad discovers that Diffusion Language Models (dLLMs) compute attention for all future suffix tokens at every step but retain very few, causing significant redundancy. It employs a "sliding window + distance-decay dropout" to discard distant suffix tokens **before** attention computation. This training-free, plug-and-play method achieves up to 61.39× acceleration on LLaDA-1.5/GSM8K (1024 tokens, 1-shot) when combined with parallel decoding and prefix caching, with accuracy even slightly improved.
@@ -227,21 +319,17 @@ item_total: 171
 
 :   DualMap utilizes two independent hash functions to map each request to two candidate instances and selects the optimal one based on system status. By leveraging the "power of two choices" principle, it **simultaneously achieves cache affinity and load balancing** within a single scheduling framework, increasing effective request capacity by up to 2.25× under the same TTFT SLO.
 
-**[Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM](dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr.md)**
-
-:   Dynamic-dLLM is a training-free inference acceleration framework for Diffusion LLMs. Addressing the "dynamic" variations of tokens across different layers and decoding steps, it employs Dynamic Cache Update (DCU) to adaptively allocate cache update budgets per layer and Adaptive Parallel Decoding (APD) to dynamically calibrate decoding thresholds per token. It achieves an average speedup of over 3× (up to 4.48×) on models like LLaDA and Dream with negligible accuracy loss.
-
 **[Dynamic Speculative Agent Planning](dynamic_speculative_agent_planning.md)**
 
 :   Addressing the issue where fixed speculative step length $k$ in "plan-while-speculating" LLM agents either fails to save time or wastes excessive redundant tokens, this paper proposes DSP. DSP utilizes a lightweight DistilBERT regressor to predict the optimal speculation distance for each step online (without pre-deployment preparation). The prediction is modeled as a state-value function in reinforcement learning and updated using TD learning. While maintaining "lossless acceleration," DSP reduces total costs by 30% and invalid costs by up to 60%, while providing a knob for users to navigate the latency-cost trade-off.
 
+**[Dynamic-dLLM: Dynamic Cache-Budget and Adaptive Parallel Decoding for Training-Free Acceleration of Diffusion LLM](dynamic-dllm_dynamic_cache-budget_and_adaptive_parallel_decoding_for_training-fr.md)**
+
+:   Dynamic-dLLM is a training-free inference acceleration framework for Diffusion LLMs. Addressing the "dynamic" variations of tokens across different layers and decoding steps, it employs Dynamic Cache Update (DCU) to adaptively allocate cache update budgets per layer and Adaptive Parallel Decoding (APD) to dynamically calibrate decoding thresholds per token. It achieves an average speedup of over 3× (up to 4.48×) on models like LLaDA and Dream with negligible accuracy loss.
+
 **[DynamicInfer: Runtime-Aware Sparse Offloading for LLMs Inference on a Consumer-Grade GPU](dynamicinfer_runtime-aware_sparse_offloading_for_llms_inference_on_a_consumer-gr.md)**
 
 :   DynamicInfer targets consumer-grade GPUs with insufficient VRAM by dynamically scheduling LLM FFN neurons between CPU and GPU based on runtime activation patterns. It utilizes cross-layer prediction, layered neuron caching, and load-aware thresholds to ensure more neurons that are actually used reside on the GPU, achieving significant speedups over llama.cpp and PowerInfer while maintaining near-constant accuracy.
-
-**[Efficient Resource-Constrained Training of Transformers via Subspace Optimization](efficient_resource-constrained_training_of_transformers_via_subspace_optimizatio.md)**
-
-:   The authors propose WASI (Weight-Activation Subspace Iteration), which leverages the hypothesis that "parameter subspaces remain stable during fine-tuning." It simultaneously compresses Transformer weights (via SVD + Gram-Schmidt subspace iteration) and activations (via Tucker decomposition). Both training and inference are performed within low-rank representations, achieving 62× training memory compression and 1.4× acceleration on Raspberry Pi 5 with negligible accuracy loss.
 
 **[EntropyLong: Effective Long-Context Training via Predictive Uncertainty](entropylong_effective_long-context_training_via_predictive_uncertainty.md)**
 
@@ -250,10 +338,6 @@ item_total: 171
 **[Equilibrium Language Models](equilibrium_language_models.md)**
 
 :   Replaces a continuous segment of intermediate Transformer layers with a lightweight "fixed-point module" that uses equilibrium state solving to equivalently represent deep stacking. This achieves a 28% parameter reduction while retaining 99% accuracy, specifically designed for low-memory edge deployment.
-
-**[Expert Divergence Learning for MoE-based Language Models](expert_divergence_learning_for_moe-based_language_models.md)**
-
-:   This work addresses the expert homogenization problem in MoE training by maximizing the Jensen-Shannon divergence of routing distributions across different data domains. This encourages different domains to activate distinct subsets of experts, improving expert specialization and language modeling performance on models ranging from 3B to 15B parameters.
 
 **[Expert Merging in Sparse Mixture of Experts with Nash Bargaining](expert_merging_in_sparse_mixture_of_experts_with_nash_bargaining.md)**
 
@@ -267,17 +351,13 @@ item_total: 171
 
 :   RoPE is a critical inductive bias for accelerating convergence during pretraining but serves as the root cause hindering length extrapolation. This paper proposes **DroPE**: by directly removing all positional embeddings after pretraining and performing a brief "re-calibration" with a minimal number of tokens, LLMs can zero-shot generalize to sequences far exceeding their training length without any long-context fine-tuning.
 
-**[Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p.md)**
-
-:   Fast-dLLM accelerates bidirectional Diffusion LLMs without retraining by introducing a block-wise approximate KV Cache and replacing fixed top-K parallel decoding with a "confidence threshold" strategy. It achieves up to a 27.6× end-to-end throughput gain on LLaDA and Dream with almost no loss in accuracy.
-
 **[Fast-dLLM v2: Efficient Block-Diffusion LLM](fast-dllm_v2_efficient_block-diffusion_llm.md)**
 
 :   Fast-dLLM v2 transforms pre-trained autoregressive Qwen2.5 models into block-diffusion language models via lightweight fine-tuning with approximately 1B tokens. Combined with hierarchical caching and confidence-based parallel decoding, it achieves up to 2.5× speedup over AR decoding without performance degradation.
 
-**[Fast Catch-Up, Late Switching: Optimal Batch Size Scheduling via Functional Scaling Laws](fast_catch-up_late_switching_optimal_batch_size_scheduling_via_functional_scalin.md)**
+**[Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding](fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p.md)**
 
-:   This paper theoretically derives the optimal strategy for batch size scheduling through the Functional Scaling Law framework—for difficult tasks, the optimal strategy involves training with a small batch size for most of the duration and switching to a large batch size only in the final stage (late switching). It reveals the "fast catch-up" effect—where the loss rapidly catches up to the trajectory of a constant large batch after the switch—and validates this principle in 1.1B parameter, 1T token LLM pretraining.
+:   Fast-dLLM accelerates bidirectional Diffusion LLMs without retraining by introducing a block-wise approximate KV Cache and replacing fixed top-K parallel decoding with a "confidence threshold" strategy. It achieves up to a 27.6× end-to-end throughput gain on LLaDA and Dream with almost no loss in accuracy.
 
 **[FlashDLM: Accelerating Diffusion Language Model Inference via Efficient KV Caching and Guided Diffusion](flashdlm_accelerating_diffusion_language_model_inference_via_efficient_kv_cachin.md)**
 
@@ -315,14 +395,6 @@ item_total: 171
 
 :   To address the slow autoregressive decoding of convolutional/spectral sequence models (e.g., STU, Hyena), this paper proposes the **FutureFill** primitive. By using FFT to precompute the "contribution of generated tokens to future tokens," it reduces the time to generate $L$ tokens from $O(L^2)$ to quasi-linear $O(L\log^2 L)$. For prompted generation, the cache is reduced from $O(L+K)$ to $O(K)$ (related only to generation length), all while remaining **exact and without approximation**.
 
-**[Global Resolution: Optimal Multi-Draft Speculative Sampling via Convex Optimization](global_resolution_optimal_multi-draft_speculative_sampling_via_convex_optimizati.md)**
-
-:   This paper provides the first efficient algorithm for the **exact solution of the Optimal Transport (OT) verification criterion** in multi-draft speculative sampling. It simplifies the exponential-scale Optimal Transport Linear Programming (OTLP) into a convex minimization problem with at most $V$ variables, achieving a 90% acceptance rate with a per-token overhead under 100 ms under the i.i.d. draft setting.
-
-**[Group Representational Position Encoding (GRAPE)](group_representational_position_encoding.md)**
-
-:   Ours proposes the GRAPE framework to unify the multiplicative (RoPE) and additive (ALiBi/FoX) position encoding families in Transformers based on group actions. It proves RoPE and ALiBi are exact special cases and introduces a path-integral additive variant, GRAPE-AP, which outperforms existing methods on downstream tasks.
-
 **[Guided Speculative Inference for Efficient Test-Time Alignment of LLMs](guided_speculative_inference_for_efficient_test-time_alignment_of_llms.md)**
 
 :   GSI utilizes a small draft model to sample reasoning steps and performs soft best-of-n using a "tilted reward" corrected by reward and log-likelihood ratios. It falls back to the target model for resampling when scores are too low. On mathematical reasoning benchmarks, GSI approaches or even exceeds the precision of the large model's best-of-n while reducing end-to-end latency by up to 28%. It is the first speculative test-time expansion method with distribution guarantees for the optimal tilted policy.
@@ -347,10 +419,6 @@ item_total: 171
 
 :   IceCache integrates "clustering tokens by semantic similarity" with the paging mechanism of PagedAttention. By utilizing an incrementally updatable multi-level DCI tree, it packs semantically similar tokens into the same physical memory pages. This ensures that relevant tokens are highly co-located during query-aware retrieval, significantly improving hit rates and maintaining near-full cache accuracy with lower latency while using only 25% of the KV-cache budget.
 
-**[In-Place Test-Time Training](in-place_test-time_training.md)**
-
-:   This paper treats the down-projection matrix $W_{down}$ of the MLP block in Transformers as "fast weights" that can be updated during inference. By combining an alignment objective for Next-Token Prediction with a chunk-based update mechanism, existing pre-trained LLMs can achieve "plug-and-play" Test-Time Training (TTT) capabilities without changing the architecture or training from scratch. This approach consistently outperforms the original models and competitors like GLA / DeltaNet / LaCT on long contexts ranging from 128k to 256k.
-
 **[Inference-Cost-Aware Dynamic Tree Construction for Efficient Inference in Large Language Models](inference-cost-aware_dynamic_tree_construction_for_efficient_inference_in_large_.md)**
 
 :   CAST introduces the overlooked system variable of "inference cost" (GPU model, batch size) into the dynamic draft tree construction of EAGLE-2/3. By modeling tree width, depth, and the number of verification tokens as a utility maximization problem of "acceptance gain vs. inference cost," it achieves slight improvements in single-sample scenarios and significant gains in batch scenarios over existing SOTA, reaching up to 5.2× acceleration.
@@ -362,10 +430,6 @@ item_total: 171
 **[Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-Tuning](influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning.md)**
 
 :   IPROX abandons off-the-shelf small models as proxies for gradient-based influence data selection. Instead, it "distills" a low-rank proxy that preserves influence information directly from the target LLM—combining influence-weighted SVD compression with gradient-alignment fine-tuning. This allows a smaller proxy to outperform larger off-the-shelf models in data selection tasks.
-
-**[IterResearch: Rethinking Long-Horizon Agents with Interaction Scaling](iterresearch_rethinking_long-horizon_agents_with_interaction_scaling.md)**
-
-:   IterResearch proposes an MDP-based iterative deep research paradigm. By replacing linear context accumulation with periodic workspace reconstruction, the agent scales to 2048 interactions within a 40K context limit (improving performance from 3.5% to 42.5%), outperforming open-source agents by 14.5 percentage points on average across six benchmarks.
 
 **[KnowProxy: Adapting Large Language Models by Knowledge-guided Proxy](knowproxy_adapting_large_language_models_by_knowledge-guided_proxy.md)**
 
@@ -391,10 +455,6 @@ item_total: 171
 
 :   Viewing attention as a "test-time regression solver," the authors upgrade Softmax attention using **local linear regression** from statistics to derive Local Linear Attention (LLA). LLA combines the asymptotic convergence of linear attention with the strength of Softmax. Additionally, a hardware-efficient FlashLLA tiling algorithm is designed to reduce the memory complexity of a naive implementation from quadratic back to linear.
 
-**[Log-Linear Attention](log-linear_attention.md)**
-
-:   The authors replace the "fixed-size hidden state" in linear attention with a set of multi-scale hidden states that grow **logarithmically with sequence length**. This maintains matrix-multiply-friendly parallel training ($O(T \log T)$ computation, $O(\log T)$ decoding memory) while pushing the expressivity of linear attention toward that of softmax attention.
-
 **[Long-Context Attention Benchmark: From Kernel Efficiency to Distributed Context Parallelism](long-context_attention_benchmark_from_kernel_efficiency_to_distributed_context_p.md)**
 
 :   This paper introduces **LongCA-bench**, a long-context attention benchmark that unifies 7 dense operators, 5 sparse operators, and 5 context parallelism mechanisms under a single data interface. Using up to 96 H100 GPUs and 768K sequence lengths, the study systematically evaluates the speed/memory trade-offs of various methods across a three-dimensional space of "mask patterns × sequence length × distributed scale."
@@ -414,14 +474,6 @@ item_total: 171
 **[LouisKV: Efficient KV Cache Retrieval for Long Input-Output Sequences](louiskv_efficient_kv_cache_retrieval_for_long_input-output_sequences.md)**
 
 :   LouisKV observes that key KVs exhibit strong temporal locality during decoding and distinct distribution patterns across input and output sequences. By replacing "per-token retrieval + page-level management" with "semantic boundary-triggered retrieval + decoupled fine-grained management (input clustering/output segmenting)," it achieves up to a 4.7× speedup over SOTA retrieval methods on various long-sequence tasks with near-zero accuracy loss.
-
-**[LycheeDecode: Accelerating Long-Context LLM Inference via Hybrid-Head Sparse Decoding](lycheedecode_accelerating_long-context_llm_inference_via_hybrid-head_sparse_deco.md)**
-
-:   Ours proposes LycheeDecode, which fine-grains attention heads into a few retrieval heads (responsible for full attention to select key tokens) and numerous sparse heads (reusing selected tokens for sparse computation). Using the HardKuma distribution for end-to-end head type learning, it achieves a 2.7× speedup on 128K contexts without performance degradation.
-
-**[MemAgent: Reshaping Long-Context LLM with Multi-Conv RL-based Memory Agent](memagent_reshaping_long-context_llm_with_multi-conv_rl-based_memory_agent.md)**
-
-:   MemAgent segments "unbounded long documents" into fixed-length chunks for streaming processing, replacing the ever-expanding context with a fixed-length, overwritable token memory. By utilizing an extended version of Multi-Conv DAPO for end-to-end training of memory read/write strategies, 8K window models can extrapolate to 3.5M token QA tasks with nearly no performance loss and strictly linear inference complexity.
 
 **[Merge before Forget: A Single LoRA Continual Learning via Continual Merging](merge_before_forget_a_single_lora_continual_learning_via_continual_merging.md)**
 
@@ -451,10 +503,6 @@ item_total: 171
 
 :   The paper proposes MEERKAT—a sparse zeroth-order federated fine-tuning method that updates only 0.1% of pre-trained sensitive parameters. It suppresses Non-IID drift through "extreme sparsity + high-frequency synchronization." Based on traceable virtual paths, the GradIP phenomenon is discovered, enabling MEERKAT-VP to identify and early-stop extreme Non-IID clients to improve global model quality.
 
-**[Mixture-of-Experts Can Surpass Dense LLMs Under Strictly Equal Resource](mixture-of-experts_can_surpass_dense_llms_under_strictly_equal_resource.md)**
-
-:   Under the premise of **strictly equal total parameters N, training compute C, and data volume D**, the authors optimize the MoE backbone and control the activation rate within an optimal range of approximately 20%. This demonstrates for the first time that MoE can consistently surpass dense models of equivalent resources. A data reuse strategy is employed to eliminate MoE's additional data requirements.
-
 **[MoL: Adaptive Mixture-of-Length Reasoning for Efficient Question Answering with Context](mol_adaptive_mixture-of-length_reasoning_for_efficient_question_answering_with_c.md)**
 
 :   MoL utilizes a difficulty assessment based on cross-document information redundancy to assign a "difficulty score" to each question. It employs a dual-objective reward—rewarding expansion for incorrect answers and compression for correct ones—integrated with GRPO training. This encourages the model to naturally exhibit "intelligent conciseness": answering simple questions briefly and complex ones extensively, simultaneously improving accuracy and significantly compressing tokens across multiple contextual QA tasks.
@@ -471,10 +519,6 @@ item_total: 171
 
 :   The study transforms the conservative "unlocking only a few tokens per step" sampling of Discrete Diffusion Language Models (dLLMs) into "unlocking all correctly predictable tokens at once." It replaces fixed confidence thresholds with a lightweight neural network (Neural Indicator) to perform this judgment. Compared to full-step sampling, it achieves up to 14.3× acceleration (25.0× when combined with KV caching) on LLaDA / Dream with almost no performance degradation.
 
-**[Not-a-Bandit: Provably No-Regret Drafter Selection in Speculative Decoding for LLMs](not-a-bandit_provably_no-regret_drafter_selection_in_speculative_decoding_for_ll.md)**
-
-:   Addressing the problem of "how to dynamically select the optimal drafter from multiple domain experts for each query," this paper points out that **exploration is redundant** in speculative decoding. A single trajectory verified by the target can counterfactually evaluate all drafters. Thus, the original multi-armed bandit problem is transformed into a full-information online learning problem. The proposed HedgeSpec achieves no-regret across $N$ drafters, accelerating EAGLE-3 by up to 83.7% and improving MAT by up to 49% compared to bandit baselines.
-
 **[Not All Bits Are Equal: Scale-Dependent Memory Optimization Strategies for Reasoning Models](not_all_bits_are_equal_scale-dependent_memory_optimization_strategies_for_reason.md)**
 
 :   Through 1700+ groups of experiments, this paper systematically demonstrates that the conclusion "4-bit quantization is memory-optimal" for non-reasoning models fails for reasoning models. The memory-optimal strategy is determined by the model's **effective size** (parameter count × bit-width), with a critical point at "8-bit 4B". Small models should spend memory on larger weights, while large models should spend it on longer generation or more parallel sampling.
@@ -487,10 +531,6 @@ item_total: 171
 
 :   CoA-LoRA trains a "configuration-aware model" that directly maps any layer-wise quantization configuration to lightweight low-rank adjustments. This allows a single LoRA adapter to adapt to various bit-width combinations without per-configuration fine-tuning. Combined with a Pareto-based Gaussian Process configuration search to select high-quality training sets, it achieves a $1.74\%–8.89\%$ accuracy improvement over SOTA on four GLUE tasks, with total fine-tuning time staying nearly constant regardless of the number of configurations.
 
-**[One-Prompt Strikes Back: Sparse Mixture of Experts for Prompt-based Continual Learning](one-prompt_strikes_back_sparse_mixture_of_experts_for_prompt-based_continual_lea.md)**
-
-:   The SMoPE framework is proposed, organizing a single shared prompt into multiple prompt experts within a sparse MoE structure. By implementing dynamic sparse activation via prompt-attention score aggregation, it significantly alleviates knowledge interference while maintaining high parameter efficiency, achieving SOTA results across multiple continual learning benchmarks.
-
 **[OPPO: Accelerating PPO-based RLHF via Pipeline Overlap](oppo_accelerating_ppo-based_rlhf_via_pipeline_overlap.md)**
 
 :   OPPO is a lightweight, model-agnostic framework for accelerating PPO-RLHF training. By overlapping actor generation and reward scoring via chunked streaming within a single step and utilizing inter-step "overcommitment" to defer tail latencies, it achieves training speedups of 1.8×–2.8× and increases GPU utilization by 1.4×–2.1× without altering PPO updates or degrading convergence quality.
@@ -499,17 +539,9 @@ item_total: 171
 
 :   OOMB transforms million-token context LLM training into a system that proceeds serially by chunks, discards activations immediately, and recomputes them during the backward pass. It utilizes paged KV cache, asynchronous CPU offloading, and page-level sparse attention to manage the states that truly grow with sequence length, enabling Qwen2.5-7B to be trained with 4M token contexts on a single H200.
 
-**[Overcoming Joint Intractability with Lossless Hierarchical Speculative Decoding](overcoming_joint_intractability_with_lossless_hierarchical_speculative_decoding.md)**
-
-:   This paper proposes Hierarchical Speculative Decoding (HSD), a novel verification strategy using "hierarchical branch resampling + capping." Without altering the target model distribution (provably lossless), it significantly improves the number of draft tokens accepted per step, increasing average decoding speed by 6.7%, with gains exceeding 12% when integrated into EAGLE-3.
-
 **[Parallel Sampling from Masked Diffusion Models via Conditional Independence Testing](parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test.md)**
 
 :   PUNT is a training-free and model-agnostic sampler for Masked Diffusion Models (MDMs). In each step, it utilizes "contextual independence" testing combined with divide-and-conquer pruning to select a batch of non-interfering, high-confidence tokens for simultaneous decoding in only $O(\log |M|)$ forward passes. It achieves higher generation quality with fewer forward passes on long-text alignment benchmarks (up to 16% higher on IFEval compared to baselines).
-
-**[ParaRNN: Unlocking Parallel Training of Nonlinear RNNs for Large Language Models](pararnn_unlocking_parallel_training_of_nonlinear_rnns_for_large_language_models.md)**
-
-:   The authors recast the sequential recursion of nonlinear RNNs into a system of $L$ nonlinear equations, solved simultaneously using Newton iteration combined with block bi-diagonal parallel reduction. This enables classic nonlinear RNNs (GRU/LSTM) to be trained in parallel along the sequence length for the first time—achieving up to 665× speedup over naive sequential application and resulting in 7B-scale RNN language models with competitive perplexity against similarly sized Transformer and Mamba2 models.
 
 **[PARD: Accelerating LLM Inference with Low-Cost Parallel Draft Model Adaptation](pard_accelerating_llm_inference_with_lowcost_parallel_draft_model_adaptation.md)**
 
@@ -550,10 +582,6 @@ item_total: 171
 **[RACE Attention: A Strictly Linear-Time Attention Layer for Training on Outrageously Large Contexts](race_attention_a_strictly_linear-time_attention_layer_for_training_on_outrageous.md)**
 
 :   This paper replaces Softmax attention with a "sharpened angular kernel + differentiable LSH sketch (RACE)," turning attention into an operator that is **strictly linear** in both sequence length and embedding dimension. This pushes the manageable context for a single-layer attention from FlashAttention's ~4 million tokens to 12 million on GPU and 75 million on CPU, while maintaining parity or better accuracy on real-world tasks within 64K.
-
-**[Randomization Boosts KV Caching, Learning Balances Query Load: A Joint Perspective](randomization_boosts_kv_caching_learning_balances_query_load_a_joint_perspective.md)**
-
-:   The authors propose the first unified mathematical model for KV cache-aware load balancing, designing the Randomized Leaf-node Token eviction algorithm (RLT) with an $O(\log n)$ competitive ratio and the Learning-Based Greedy Routing (LBGR). This approach reduces latency by up to 11.96× and TTFT by 14.06× in multi-LLM serving scenarios.
 
 **[Reasoning Language Model Inference Serving Unveiled: An Empirical Study](reasoning_language_model_inference_serving_unveiled_an_empirical_study.md)**
 
@@ -627,10 +655,6 @@ item_total: 171
 
 :   Self-Speculative Masked Diffusions integrates the non-causal parallel draft distribution of masked diffusion and an arbitrary-order causal target distribution into the same Transformer. By using in-model speculative sampling to verify multiple masked tokens in a single primary forward pass, it reduces the number of network forward passes by approximately $2\times$ for text modeling and protein sequence generation with nearly identical quality.
 
-**[Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling](semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu.md)**
-
-:   The authors propose the Semantic Parallelism paradigm, which significantly reduces all-to-all communication overhead in MoE inference by predicting token-expert routing paths and co-scheduling model placement and data distribution. This achieves up to 2.78× throughput improvement in Attention-DP scenarios and up to 24.9% latency reduction in Attention-TP scenarios.
-
 **[Sequential Parallel Duality in Prefix Scannable Models](sequential_parallel_duality_in_prefix_scannable_models.md)**
 
 :   This paper utilizes parallel prefix scans to provide a unified characterization of efficient sequence models that are "parallelizable during training and streamable during inference." It extends this class of models to Prefix-Scannable Models (PSMs) by allowing non-associative aggregation operators, enabling Transformer-style softmax aggregation to achieve approximately linear training and $O(\log n)$ memory streaming inference under fixed chunking.
@@ -683,10 +707,6 @@ item_total: 171
 
 :   STEM replaces the up-projection matrix in the SwiGLU FFN with a layer-local embedding table indexed by token ID. By utilizing static sparsity instead of dynamic MoE routing, it eliminates approximately one-third of FFN parameters and reduces per-token FLOPs. This approach results in more stable training and larger knowledge capacity, improving downstream average scores by approximately 3–4% at the 350M/1B scales.
 
-**[SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving](swingarena_competitive_programming_arena_for_long-context_github_issue_solving.md)**
-
-:   Ours proposes SwingArena, an adversarial evaluation framework where two LLMs alternately play the roles of patch submitter and test reviewer on real GitHub issues. Verified end-to-end via repository-native CI pipelines (compilation/lint/regression testing), across 400 instances in C++, Python, Rust, and Go, it reveals a behavioral divergence between "aggressive patch generation" and "defensive quality assurance."
-
 **[Tactic: Adaptive Sparse Attention with Clustering and Distribution Fitting for Long-Context LLMs](tactic_adaptive_sparse_attention_with_clustering_and_distribution_fitting_for_lo.md)**
 
 :   Tactic replaces fixed token budgets in sparse attention with a "cumulative attention score" target $P$. It selects tokens in descending order of attention scores until the cumulative sum reaches $P$. To efficiently approximate this selection during decoding, it employs K-means clustering for similarity-based sorting and distribution fitting to estimate token scores. This approach achieves up to 7.29× speedup in decoding attention and 1.58× end-to-end speedup while maintaining accuracy close to full attention.
@@ -702,10 +722,6 @@ item_total: 171
 **[The Pensieve Paradigm: Stateful Language Models Mastering Their Own Context](the_pensieve_paradigm_stateful_language_models_mastering_their_own_context.md)**
 
 :   This paper proposes StateLM—a class of foundation models endowed with the ability to "edit their own context." By utilizing a set of memory tools (deleting context, indexing, note-taking), the model reads, records key points, and deletes original text during multi-turn reasoning. This maintains a "sawtooth" context length rather than monotonic accumulation, allowing StateLM to significantly outperform standard LLMs on long-document QA, dialogue memory, and deep retrieval tasks while using only 1/4 of the active context.
-
-**[ThinKV: Thought-Adaptive KV Cache Compression for Efficient Reasoning Models](thinkv_thought-adaptive_kv_cache_compression_for_efficient_reasoning_models.md)**
-
-:   ThinKV observes that attention sparsity in the long Chain-of-Thought (CoT) of reasoning models can categorize tokens into three types: "Reasoning, Execution, and Transition." It assigns quantization precision based on thought importance and progressively evicts low-value thought segments when the reasoning trajectory changes. By pairing this with an extended PagedAttention kernel that reuses evicted memory slots in-place, ThinKV achieves near-lossless accuracy with less than 5% of the KV cache, delivering up to 5.8x higher throughput than the SOTA.
 
 **[Three Forward, One Backward: Memory-Efficient Full-Rank Fine-Tuning of Large Models via Extra Forward Passes](three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model.md)**
 
@@ -739,10 +755,6 @@ item_total: 171
 
 :   UltraMemV2 redesigns the memory-layer sparse architecture by integrating memory layers into every Transformer block and utilizing more efficient retrieval, value processing, initialization, and computational proportions. This allows the memory network to approach the performance of an 8-expert MoE under the same active computation while demonstrating stronger long-context memory and in-context learning with lower inference memory access.
 
-**[Understanding and Improving Length Generalization in Hierarchical Sparse Attention Models](understanding_and_improving_length_generalization_in_hierarchical_sparse_attenti.md)**
-
-:   This paper systematically dissects chunk-based sparse attention architectures and identifies three critical design principles (Non-linear Chunk Encoder + CLS token, Bypassing Residual Path, and Forced Sparsity during training). These principles enable a model trained on a 4K context to successfully extrapolate to 32 million tokens.
-
 **[Understanding the Mixture-of-Experts with Nadaraya-Watson Kernel](understanding_the_mixture-of-experts_with_nadaraya-watson_kernel.md)**
 
 :   This paper reinterprets MoE routing using classical Nadaraya-Watson kernel regression (routing weights = kernel function, expert outputs = weighted "labels"). Based on this, MoE is viewed as a "large FFN," leading to the proposal of KERN—a zero-additional-overhead FFN-style routing function (ReLU activation + $\ell_2$ normalization). KERN consistently outperforms Softmax/Sigmoid routing across various model scales, sequence lengths, and sparsity levels.
@@ -758,15 +770,3 @@ item_total: 171
 **[vAttention: Verified Sparse Attention via Sampling](vattention_verified_sparse_attention_via_sampling.md)**
 
 :   vAttention unifies "deterministic top-k selection of key tokens" and "random sampling of the long tail" into a single attention calculation framework. By using the Central Limit Theorem to adaptively determine the sampling budget, it provides the first user-specified $(\epsilon, \delta)$ approximation guarantee for each attention head. On RULER-HARD at 10% sparsity, it outperforms HashAttention by approximately 4.5 percentage points.
-
-**[When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework](when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra.md)**
-
-:   This paper proposes a theoretical framework that decomposes long-context task failures into three types of noise (task, model, and aggregator noise). It proves that when model noise grows super-linearly, a weak model combined with chunking can outperform a strong model using single-pass processing. Furthermore, it introduces a method to quickly estimate the optimal chunk size using only 3-5 samples.
-
-**[Wide-In, Narrow-Out: Revokable Decoding for Efficient and Effective DLLMs](wide-in_narrow-out_revokable_decoding_for_efficient_and_effective_dllms.md)**
-
-:   Addressing the "quality-speed dilemma" in Diffusion Large Language Models (DLLMs) where parallel decoding inevitably leads to performance degradation, this paper proposes WINO, a training-free decoding algorithm. By employing a parallel draft-and-verify mechanism—consisting of a low-threshold "aggressive drafting (Wide-In)" and a high-threshold "strict verification and re-masking of suspicious tokens (Narrow-Out)"—early errors can be revoked and rewritten with richer subsequent context. This achieves a $6\times\sim10\times$ speedup on LLaDA / MMaDA while even improving accuracy.
-
-**[xLSTM Scaling Laws: Competitive Performance with Linear Time-Complexity](xlstm_scaling_laws_competitive_performance_with_linear_time-complexity.md)**
-
-:   This paper systematically compares the scaling laws of xLSTM and Transformer, demonstrating that xLSTM consistently outperforms Transformers of the same scale in terms of the training loss-compute Pareto frontier, overtraining regime, and inference speed, with the advantage increasing as context length grows.

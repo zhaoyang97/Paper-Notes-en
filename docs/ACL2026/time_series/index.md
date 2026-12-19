@@ -2,7 +2,7 @@
 title: >-
   ACL2026 Time Series Papers · 8 Notes
 description: >-
-  8 ACL2026 papers in the Time Series area, covering Time-Series Forecasting, Reasoning, Question Answering, Reinforcement Learning, LLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  8 ACL2026 papers in the Time Series area, covering Time-Series Forecasting, Reasoning, Reinforcement Learning, LLM, Question Answering and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ACL2026"
   - "Time Series"
@@ -10,26 +10,26 @@ tags:
   - "paper summaries"
   - "Time-Series Forecasting"
   - "Reasoning"
-  - "Question Answering"
   - "Reinforcement Learning"
   - "LLM"
+  - "Question Answering"
 item_list:
-  - u: "a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/"
-    t: "A Unified Framework for Modeling Heterogeneous Financial Data via Dual-Granularity Prompting"
-  - u: "odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/"
-    t: "ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning"
-  - u: "stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/"
-    t: "STK-Adapter: Incorporating Evolving Graph and Event Chain for Temporal Knowledge Graph Extrapolation"
   - u: "streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/"
     t: "STReasoner: Empowering LLMs for Spatio-Temporal Reasoning in Time Series via Spatial-Aware Reinforcement Learning"
-  - u: "temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/"
-    t: "Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study"
-  - u: "test_of_time_rethinking_temporal_signal_of_benchmark_contamination/"
-    t: "Test of Time: Rethinking Temporal Signal of Benchmark Contamination"
   - u: "time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback/"
     t: "Time-RA: Towards Time Series Reasoning for Anomaly Diagnosis with LLM Feedback"
   - u: "tsaqa_time_series_analysis_question_and_answering_benchmark/"
     t: "TSAQA: Time Series Analysis Question And Answering Benchmark"
+  - u: "a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari/"
+    t: "A Unified Framework for Modeling Heterogeneous Financial Data via Dual-Granularity Prompting"
+  - u: "test_of_time_rethinking_temporal_signal_of_benchmark_contamination/"
+    t: "Test of Time: Rethinking Temporal Signal of Benchmark Contamination"
+  - u: "stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_/"
+    t: "STK-Adapter: Incorporating Evolving Graph and Event Chain for Temporal Knowledge Graph Extrapolation"
+  - u: "odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for/"
+    t: "ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning"
+  - u: "temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo/"
+    t: "Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study"
 item_total: 8
 ---
 
@@ -42,29 +42,9 @@ item_total: 8
 
 🔥 **Top topics:** Time-Series Forecasting ×5 · Reasoning ×3
 
-**[A Unified Framework for Modeling Heterogeneous Financial Data via Dual-Granularity Prompting](a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari.md)**
-
-:   The FinLangNet framework is proposed, utilizing a dual-module architecture (DeepFM for static features and a Transformer with a dual-granularity prompting mechanism for temporal behavior) to achieve multi-scale credit risk prediction. Its deployment on the Didi Finance platform resulted in a 6.3pp increase in KS and a 9.9% reduction in the bad debt rate.
-
-**[ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning](odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for.md)**
-
-:   ODTQA-FoRe introduces an open-domain tabular question answering task focused on future numerical forecasting and post-forecast reasoning. It provides the TimeFore three-agent framework, which chains table retrieval, SQL data acquisition, specialized time-series forecasting, and answer normalization into an evaluable baseline.
-
-**[STK-Adapter: Incorporating Evolving Graph and Event Chain for Temporal Knowledge Graph Extrapolation](stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_.md)**
-
-:   This paper proposes STK-Adapter, which embeds three MoE modules in each layer of a Large Language Model (LLM)—ST-MoE for capturing spatio-temporal structures, EA-MoE for modeling event chain semantics, and CMA-MoE for deep cross-modal alignment. It addresses the issues of spatio-temporal information loss and layer-wise dilution caused by shallow alignment between TKG embeddings and LLMs, significantly outperforming SOTA on four benchmark datasets.
-
 **[STReasoner: Empowering LLMs for Spatio-Temporal Reasoning in Time Series via Spatial-Aware Reinforcement Learning](streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat.md)**
 
 :   STReasoner utilizes Network SDEs to synthesize spatio-temporal time series data with graph structures and textual semantics. By integrating a time-series encoder, a three-stage training pipeline, and a spatial-aware S-GRPO, the model learns to perform explicit reasoning based on temporal dynamics and spatial dependencies.
-
-**[Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study](temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo.md)**
-
-:   This paper systematically audits the date filters of Google and DuckDuckGo, finding that search engine date filtering fails significantly in retrospective forecasting (RF) evaluations—$71\%$ (Google) and $81\%$ (DuckDuckGo) of questions contain at least one page with major post-cutoff information leakage, causing prediction Brier scores to artificially drop from $0.24$ to $0.10$.
-
-**[Test of Time: Rethinking Temporal Signal of Benchmark Contamination](test_of_time_rethinking_temporal_signal_of_benchmark_contamination.md)**
-
-:   This paper demonstrates that "performance decay after cutoff" is not robust evidence of benchmark contamination: as long as the same set of source documents is converted from original fill-in-the-blank questions to LLM-rephrased questions, the temporal decay signal changes significantly or even disappears.
 
 **[Time-RA: Towards Time Series Reasoning for Anomaly Diagnosis with LLM Feedback](time-ra_towards_time_series_reasoning_for_anomaly_diagnosis_with_llm_feedback.md)**
 
@@ -73,3 +53,23 @@ item_total: 8
 **[TSAQA: Time Series Analysis Question And Answering Benchmark](tsaqa_time_series_analysis_question_and_answering_benchmark.md)**
 
 :   TSAQA is a unified time series question answering benchmark: it casts 6 types of temporal analysis tasks (anomaly detection, classification, representation, comparison, data transformation, and temporal relations) into 3 closed-form question types (true/false TF, multiple-choice MC, and the newly proposed puzzling PZ). Across 13 domains with 210k samples, LLMs and time series foundation models are evaluated under a unified zero-shot protocol—results indicate that even the strongest commercial model, Gemini-2.5-Flash, achieves an average accuracy of only 65.08%, leaving significant room for improvement.
+
+**[A Unified Framework for Modeling Heterogeneous Financial Data via Dual-Granularity Prompting](a_unified_framework_for_modeling_heterogeneous_financial_data_via_dual-granulari.md)**
+
+:   The FinLangNet framework is proposed, utilizing a dual-module architecture (DeepFM for static features and a Transformer with a dual-granularity prompting mechanism for temporal behavior) to achieve multi-scale credit risk prediction. Its deployment on the Didi Finance platform resulted in a 6.3pp increase in KS and a 9.9% reduction in the bad debt rate.
+
+**[Test of Time: Rethinking Temporal Signal of Benchmark Contamination](test_of_time_rethinking_temporal_signal_of_benchmark_contamination.md)**
+
+:   This paper demonstrates that "performance decay after cutoff" is not robust evidence of benchmark contamination: as long as the same set of source documents is converted from original fill-in-the-blank questions to LLM-rephrased questions, the temporal decay signal changes significantly or even disappears.
+
+**[STK-Adapter: Incorporating Evolving Graph and Event Chain for Temporal Knowledge Graph Extrapolation](stk-adapter_incorporating_evolving_graph_and_event_chain_for_temporal_knowledge_.md)**
+
+:   This paper proposes STK-Adapter, which embeds three MoE modules in each layer of a Large Language Model (LLM)—ST-MoE for capturing spatio-temporal structures, EA-MoE for modeling event chain semantics, and CMA-MoE for deep cross-modal alignment. It addresses the issues of spatio-temporal information loss and layer-wise dilution caused by shallow alignment between TKG embeddings and LLMs, significantly outperforming SOTA on four benchmark datasets.
+
+**[ODTQA-FoRe: An Open-Domain Tabular Question Answering Dataset for Future Data Forecasting and Reasoning](odtqa-fore_an_open-domain_tabular_question_answering_dataset_for_future_data_for.md)**
+
+:   ODTQA-FoRe introduces an open-domain tabular question answering task focused on future numerical forecasting and post-forecast reasoning. It provides the TimeFore three-agent framework, which chains table retrieval, SQL data acquisition, specialized time-series forecasting, and answer normalization into an evaluable baseline.
+
+**[Temporal Leakage in Search-Engine Date-Filtered Web Retrieval: A Retrospective Forecasting Case Study](temporal_leakage_in_search-engine_date-filtered_web_retrieval_a_retrospective_fo.md)**
+
+:   This paper systematically audits the date filters of Google and DuckDuckGo, finding that search engine date filtering fails significantly in retrospective forecasting (RF) evaluations—$71\%$ (Google) and $81\%$ (DuckDuckGo) of questions contain at least one page with major post-cutoff information leakage, causing prediction Brier scores to artificially drop from $0.24$ to $0.10$.

@@ -2,22 +2,22 @@
 title: >-
   CVPR2026 Social Computing Papers · 3 Notes
 description: >-
-  3 CVPR2026 papers in the Social Computing area, covering Multimodal/VLM, Object Tracking, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  3 CVPR2026 papers in the Social Computing area, covering Object Tracking, Agents, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2026"
   - "Social Computing"
   - "AI paper notes"
   - "paper summaries"
-  - "Multimodal/VLM"
   - "Object Tracking"
   - "Agents"
+  - "Multimodal/VLM"
 item_list:
-  - u: "bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/"
-    t: "Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification"
   - u: "instance-level_visual_active_tracking_with_occlusion-aware_planning/"
     t: "Instance-level Visual Active Tracking with Occlusion-Aware Planning"
   - u: "revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning/"
     t: "Revisiting Unknowns: Towards Effective and Efficient Open-Set Active Learning"
+  - u: "bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_/"
+    t: "Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification"
 item_total: 3
 ---
 
@@ -28,10 +28,6 @@ item_total: 3
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (17)](../../ICLR2026/social_computing/index.md) · [💬 ACL2026 (45)](../../ACL2026/social_computing/index.md) · [🧪 ICML2026 (9)](../../ICML2026/social_computing/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/social_computing/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/social_computing/index.md) · [📹 ICCV2025 (4)](../../ICCV2025/social_computing/index.md)
 
-**[Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification](bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_.md)**
-
-:   The MaLSF framework is proposed, utilizing mask-label pairs as semantic anchors to achieve active local semantic conflict detection through Bidirectional Cross-modal Verification (BCV) and Hierarchical Semantic Aggregation (HSA) modules, achieving SOTA on DGM4 and fake news detection tasks.
-
 **[Instance-level Visual Active Tracking with Occlusion-Aware Planning](instance-level_visual_active_tracking_with_occlusion-aware_planning.md)**
 
 :   OA-VAT constructs discriminative "instance prototypes" offline from a single reference image to resist similar distractors. It utilizes online EMA-enhanced prototypes and confidence-adaptive Kalman filtering to maintain stable tracking, while training a target-box-conditioned diffusion trajectory planner to actively bypass obstacles and recover the target upon occlusion—achieving an average SR of 0.93 on UnrealCV, 90.8% average CAR on real images, and 81.6% TSR on real UAVs, reaching 35 FPS on an RTX 3090.
@@ -39,3 +35,7 @@ item_total: 3
 **[Revisiting Unknowns: Towards Effective and Efficient Open-Set Active Learning](revisiting_unknowns_towards_effective_and_efficient_open-set_active_learning.md)**
 
 :   Ours proposes E2OAL, a detector-free open-set active learning framework that discovers latent structures of unknown classes via label-guided clustering, jointly models known and unknown categories using a Dirichlet-calibrated auxiliary head, and designs a two-stage adaptive querying strategy to simultaneously achieve high accuracy, high query purity, and high training efficiency across multiple benchmarks.
+
+**[Bridging Pixels and Words: Mask-Aware Local Semantic Fusion for Multimodal Media Verification](bridging_pixels_and_words_mask-aware_local_semantic_fusion_for_multimodal_media_.md)**
+
+:   The MaLSF framework is proposed, utilizing mask-label pairs as semantic anchors to achieve active local semantic conflict detection through Bidirectional Cross-modal Verification (BCV) and Hierarchical Semantic Aggregation (HSA) modules, achieving SOTA on DGM4 and fake news detection tasks.

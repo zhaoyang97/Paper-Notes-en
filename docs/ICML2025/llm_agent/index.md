@@ -1,91 +1,133 @@
 ---
 title: >-
-  ICML2025 LLM Agent Papers · 11 Notes
+  ICML2025 LLM Agent Papers · 18 Notes
 description: >-
-  11 ICML2025 papers in the LLM Agent area, covering LLM, Reasoning, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  18 ICML2025 papers in the LLM Agent area, covering Agents, LLM, Reasoning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "LLM Agent"
   - "AI paper notes"
   - "paper summaries"
+  - "Agents"
   - "LLM"
   - "Reasoning"
-  - "Agents"
 item_list:
-  - u: "advagent_controllable_blackbox_red-teaming_on_web_agents/"
-    t: "AdvAgent: Controllable Blackbox Red-teaming on Web Agents"
-  - u: "agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/"
-    t: "AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts"
+  - u: "cross-environment_cooperation_enables_zero-shot_multi-agent_coordination/"
+    t: "Cross-environment Cooperation Enables Zero-shot Multi-agent Coordination"
   - u: "aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/"
     t: "Aguvis: Unified Pure Vision Agents for Autonomous GUI Interaction"
-  - u: "evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/"
-    t: "Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics"
-  - u: "from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/"
-    t: "From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?"
+  - u: "automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/"
+    t: "AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML"
   - u: "guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/"
     t: "GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning"
-  - u: "improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/"
-    t: "Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search"
+  - u: "advagent_controllable_blackbox_red-teaming_on_web_agents/"
+    t: "AdvAgent: Controllable Blackbox Red-teaming on Web Agents"
+  - u: "researchtown_simulator_of_human_research_community/"
+    t: "ResearchTown: Simulator of Human Research Community"
+  - u: "from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_/"
+    t: "From Debate to Equilibrium: Belief-Driven Multi-Agent LLM Reasoning via Bayesian Nash Equilibrium"
   - u: "kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search/"
     t: "KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search"
-  - u: "open_source_planning_control_system_with_language_agents_for_autonomous_scientif/"
-    t: "Open Source Planning & Control System with Language Agents for Autonomous Scientific Discovery"
+  - u: "from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/"
+    t: "From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?"
+  - u: "metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/"
+    t: "MetaAgent: Automatically Constructing Multi-Agent Systems Based on Finite State Machines"
+  - u: "is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/"
+    t: "Is Your LLM-Based Multi-Agent a Reliable Real-World Planner? Exploring Fraud Detection in Travel Planning"
   - u: "towards_llm_agents_for_earth_observation/"
     t: "Towards LLM Agents for Earth Observation"
+  - u: "improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati/"
+    t: "Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search"
+  - u: "open_source_planning_control_system_with_language_agents_for_autonomous_scientif/"
+    t: "Open Source Planning & Control System with Language Agents for Autonomous Scientific Discovery"
+  - u: "theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive/"
+    t: "Theorem-of-Thought: A Multi-Agent Framework for Abductive, Deductive, and Inductive Reasoning in Language Models"
   - u: "xchemagents_agentic_ai_for_explainable_quantum_chemistry/"
     t: "xChemAgents: Agentic AI for Explainable Quantum Chemistry"
-item_total: 11
+  - u: "agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c/"
+    t: "AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts"
+  - u: "evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco/"
+    t: "Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics"
+item_total: 18
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🦾 LLM Agent
 
-**🧪 ICML2025** · **11** paper notes
+**🧪 ICML2025** · **18** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (42)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (162)](../../ICLR2026/llm_agent/index.md) · [💬 ACL2026 (82)](../../ACL2026/llm_agent/index.md) · [🧪 ICML2026 (59)](../../ICML2026/llm_agent/index.md) · [🤖 AAAI2026 (33)](../../AAAI2026/llm_agent/index.md) · [🧠 NeurIPS2025 (39)](../../NeurIPS2025/llm_agent/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (45)](../../ICLR2027/llm_agent/index.md) · [🤖 AAAI2027 (13)](../../AAAI2027/llm_agent/index.md) · [🧠 NeurIPS2026 (156)](../../NeurIPS2026/llm_agent/index.md) · [💬 EMNLP2026 (34)](../../EMNLP2026/llm_agent/index.md) · [📷 CVPR2026 (45)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (211)](../../ICLR2026/llm_agent/index.md)
 
-🔥 **Top topics:** LLM ×4 · Reasoning ×2 · Agents ×2
+🔥 **Top topics:** Agents ×8 · LLM ×7 · Reasoning ×4
 
-**[AdvAgent: Controllable Blackbox Red-teaming on Web Agents](advagent_controllable_blackbox_red-teaming_on_web_agents.md)**
+**[Cross-environment Cooperation Enables Zero-shot Multi-agent Coordination](cross-environment_cooperation_enables_zero-shot_multi-agent_coordination.md)**
 
-:   This paper proposes AdvAgent, a reinforcement learning (DPO)-based blackbox red-teaming framework. It trains an adversarial prompter model to automatically generate invisible HTML adversarial prompts. When injected into web pages, these prompts mislead GPT-4V-driven Web Agents into executing attacker-specified target actions (e.g., changing buying Microsoft stock to buying NVIDIA stock). AdvAgent achieves a 97.5% attack success rate across 440 tasks and maintains over 88.8% effectiveness against existing defense methods.
-
-**[AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts](agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c.md)**
-
-:   AGACCI proposes a multi-agent evaluation framework consisting of 9 specialized agents. It decomposes the evaluation task of educational programming assignments into roles such as rubric parsing, code execution validation, visual evaluation, and explanatory reasoning assessment. Through collaboration, it achieves more accurate, consistent, and interpretable rubric-aligned feedback than single-model baselines.
+:   > Proposes the Cross-Environment Cooperation (CEC) paradigm, which trains agents via self-play across a large number of procedurally generated, diverse environments (rather than increasing partner diversity). This enables agents to learn general cooperative norms, achieving zero-shot coordination with unseen partners in unseen environments.
 
 **[Aguvis: Unified Pure Vision Agents for Autonomous GUI Interaction](aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction.md)**
 
 :   Proposes Aguvis, the first fully pure vision-based cross-platform autonomous GUI Agent framework. By unifying visual observation space, standardizing action spaces, and utilizing an inner monologue mechanism, Aguvis achieves SOTA results on offline and online benchmarks without relying on closed-source models.
 
-**[Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics](evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco.md)**
+**[AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML](automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl.md)**
 
-:   This paper constructs CosmoPaperQA (105 expert QA pairs), a RAG evaluation benchmark in the cosmology domain, to systematically evaluate nine RAG agent configurations (covering commercial APIs, hybrid architectures, and academic tools). It finds that the OpenAI RAG solution leads with a 91.4% accuracy rate and calibrates an LLM-as-a-Judge system that can substitute for manual human review.
-
-**[From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?](from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio.md)**
-
-:   This paper introduces AR-Bench, a benchmark specifically designed to evaluate the active reasoning capabilities of LLMs. It features three task families: detective cases, situation puzzles, and guessing numbers. Experiments reveal that state-of-the-art models such as GPT-4o perform far worse than humans in scenarios where they must actively ask questions to retrieve missing information, exposing a massive gap between passive and active reasoning.
+:   This paper proposes AutoML-Agent, a multi-agent LLM collaborative framework for full-pipeline AutoML. It expands the search space using a Retrieval-Augmented Planning strategy, decomposes tasks into parallel subtasks handled by specialized agents, and introduces a multi-stage verification mechanism to guarantee code generation quality, achieving higher automation success rates and model performance across 14 datasets in 7 task categories.
 
 **[GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning](guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning.md)**
 
 :   GuardAgent is the first "Agent-safeguarding-Agent" framework that dynamically converts safety rules into executable guardrail code to verify if the actions of a target Agent violate safety policies. It achieves guardrail accuracies of over 98% and 83% on new benchmarks for medical access control and web safety control, respectively.
 
-**[Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search](improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati.md)**
+**[AdvAgent: Controllable Blackbox Red-teaming on Web Agents](advagent_controllable_blackbox_red-teaming_on_web_agents.md)**
 
-:   Proposes LWM-Planner, which extracts "atomic facts" from interaction trajectories to enhance LLM world model simulation and combines this with recursive lookahead search to improve agent planning purely in-context. It significantly outperforms ReAct and Reflexion on tasks like ALFWorld.
+:   This paper proposes AdvAgent, a reinforcement learning (DPO)-based blackbox red-teaming framework. It trains an adversarial prompter model to automatically generate invisible HTML adversarial prompts. When injected into web pages, these prompts mislead GPT-4V-driven Web Agents into executing attacker-specified target actions (e.g., changing buying Microsoft stock to buying NVIDIA stock). AdvAgent achieves a 97.5% attack success rate across 440 tasks and maintains over 88.8% effectiveness against existing defense methods.
+
+**[ResearchTown: Simulator of Human Research Community](researchtown_simulator_of_human_research_community.md)**
+
+:   This paper proposes ResearchTown, a multi-agent framework based on agent-data graphs and TextGNN (text-space message passing), which models human scientific communities as heterogeneous graphs to unify the simulation of three core research activities: literature reading, paper writing, and peer review. A scalable and objective simulation quality evaluation is conducted via a node masking prediction task (ResearchBench).
+
+**[From Debate to Equilibrium: Belief-Driven Multi-Agent LLM Reasoning via Bayesian Nash Equilibrium](from_debate_to_equilibrium_belief-driven_multi-agent_llm_reasoning_via_bayesian_.md)**
+
+:   This paper models multi-LLM coordination as an incomplete information game and proposes the ECON framework. It achieves implicit belief-driven multi-agent coordinated reasoning via Bayesian Nash Equilibrium (BNE) without explicit message passing while providing theoretical convergence guarantees, yielding an average improvement of 11.2% across six reasoning benchmarks.
 
 **[KBQA-o1: Agentic Knowledge Base Question Answering with Monte Carlo Tree Search](kbqa-o1_agentic_knowledge_base_question_answering_with_monte_carlo_tree_search.md)**
 
 :   KBQA-o1 is proposed, which combines a ReAct Agent with Monte Carlo Tree Search (MCTS) to perform knowledge base question answering through heuristic search driven by policy and reward models. Under low-resource settings, it improves the GrailQA F1 from 48.5% (GPT-3.5-turbo SOTA) to 78.5% using Llama-3.1-8B.
 
-**[Open Source Planning & Control System with Language Agents for Autonomous Scientific Discovery](open_source_planning_control_system_with_language_agents_for_autonomous_scientif.md)**
+**[From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?](from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio.md)**
 
-:   This paper proposes cmbagent, a multi-agent system composed of approximately 30 LLM agents. It adopts a Planning & Control strategy to orchestrate fully autonomous scientific research workflows. Individual agents are responsible for specialized tasks such as literature retrieval, code generation, result interpretation, and output review, with the capability of executing code locally. The system successfully completes a PhD-level cosmology task (measuring cosmological parameters using supernova data) and outperforms state-of-the-art LLMs on two benchmark datasets.
+:   This paper introduces AR-Bench, a benchmark specifically designed to evaluate the active reasoning capabilities of LLMs. It features three task families: detective cases, situation puzzles, and guessing numbers. Experiments reveal that state-of-the-art models such as GPT-4o perform far worse than humans in scenarios where they must actively ask questions to retrieve missing information, exposing a massive gap between passive and active reasoning.
+
+**[MetaAgent: Automatically Constructing Multi-Agent Systems Based on Finite State Machines](metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m.md)**
+
+:   Proposes MetaAgent, a framework based on Finite State Machines (FSMs) that automatically designs multi-agent systems given only task descriptions, without requiring external training data. Supporting tool invocation and state backtracking, it outperforms existing automated design methods and approaches the performance of hand-crafted systems across text-based, ML, and software development tasks.
+
+**[Is Your LLM-Based Multi-Agent a Reliable Real-World Planner? Exploring Fraud Detection in Travel Planning](is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete.md)**
+
+:   This paper proposes WandaPlan, an evaluation environment that systematically assesses the vulnerability of LLM-based multi-agent planning systems to false information by injecting three progressive types of fraud (single-source misinformation, team-coordinated manipulation, and level-escalating attacks) in travel planning scenarios, and designs an Anti-Fraud Agent to mitigate these risks.
 
 **[Towards LLM Agents for Earth Observation](towards_llm_agents_for_earth_observation.md)**
 
 :   This paper proposes UnivEARTH—a Earth Observation benchmark featuring 140 yes/no questions, covering 13 topics and 17 satellite sensors. Evaluation reveals that the best LLM Agent (generating code to use Google Earth Engine) achieves an accuracy of only 33%, primarily limited by the fact that 58% of the generated code fails to execute.
 
+**[Improving LLM Agent Planning with In-Context Learning via Atomic Fact Augmentation and Lookahead Search](improving_llm_agent_planning_with_in-context_learning_via_atomic_fact_augmentati.md)**
+
+:   Proposes LWM-Planner, which extracts "atomic facts" from interaction trajectories to enhance LLM world model simulation and combines this with recursive lookahead search to improve agent planning purely in-context. It significantly outperforms ReAct and Reflexion on tasks like ALFWorld.
+
+**[Open Source Planning & Control System with Language Agents for Autonomous Scientific Discovery](open_source_planning_control_system_with_language_agents_for_autonomous_scientif.md)**
+
+:   This paper proposes cmbagent, a multi-agent system composed of approximately 30 LLM agents. It adopts a Planning & Control strategy to orchestrate fully autonomous scientific research workflows. Individual agents are responsible for specialized tasks such as literature retrieval, code generation, result interpretation, and output review, with the capability of executing code locally. The system successfully completes a PhD-level cosmology task (measuring cosmological parameters using supernova data) and outperforms state-of-the-art LLMs on two benchmark datasets.
+
+**[Theorem-of-Thought: A Multi-Agent Framework for Abductive, Deductive, and Inductive Reasoning in Language Models](theorem-of-thought_a_multi-agent_framework_for_abductive_deductive_and_inductive.md)**
+
+:   The Theorem-of-Thought (ToTh) framework is proposed, where three agents simulating abductive, deductive, and inductive reasoning independently generate reasoning trajectories. These trajectories are constructed into a Formal Reasoning Graph (FRG) and consistently scored using NLI-calibrated Bayesian belief propagation. The terminal node of the highest-scoring graph is selected as the final answer, consistently outperforming CoT, Self-Consistency, and CoT-Decoding on symbolic and numerical reasoning tasks.
+
 **[xChemAgents: Agentic AI for Explainable Quantum Chemistry](xchemagents_agentic_ai_for_explainable_quantum_chemistry.md)**
 
 :   xChemAgents proposes a Selector-Validator dual-agent collaborative framework that injects physics-aware reasoning into multimodal molecular property prediction: the Selector Agent adaptively selects a sparsely weighted subset of descriptors with natural language explanations, while the Validator Agent iteratively verifies them through dimensional consistency and scaling law checks, achieving up to a 22% reduction in MAE on the QM9 benchmark.
+
+**[AGACCI: Affiliated Grading Agents for Criteria-Centric Interface in Educational Coding Contexts](agacci_affiliated_grading_agents_for_criteria-centric_interface_in_educational_c.md)**
+
+:   AGACCI proposes a multi-agent evaluation framework consisting of 9 specialized agents. It decomposes the evaluation task of educational programming assignments into roles such as rubric parsing, code execution validation, visual evaluation, and explanatory reasoning assessment. Through collaboration, it achieves more accurate, consistent, and interpretable rubric-aligned feedback than single-model baselines.
+
+**[Evaluating Retrieval-Augmented Generation Agents for Autonomous Scientific Discovery in Astrophysics](evaluating_retrieval-augmented_generation_agents_for_autonomous_scientific_disco.md)**
+
+:   This paper constructs CosmoPaperQA (105 expert QA pairs), a RAG evaluation benchmark in the cosmology domain, to systematically evaluate nine RAG agent configurations (covering commercial APIs, hybrid architectures, and academic tools). It finds that the OpenAI RAG solution leads with a 91.4% accuracy rate and calibrates an LLM-as-a-Judge system that can substitute for manual human review.

@@ -51,7 +51,7 @@ item_total: 15
 
 **🔬 ICLR2027** · **15** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (12)](../../AAAI2027/multimodal_vlm/index.md) · [🧠 NeurIPS2026 (220)](../../NeurIPS2026/multimodal_vlm/index.md) · [💬 EMNLP2026 (170)](../../EMNLP2026/multimodal_vlm/index.md) · [🎞️ ECCV2026 (227)](../../ECCV2026/multimodal_vlm/index.md) · [📷 CVPR2026 (428)](../../CVPR2026/multimodal_vlm/index.md) · [🔬 ICLR2026 (214)](../../ICLR2026/multimodal_vlm/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (12)](../../AAAI2027/multimodal_vlm/index.md) · [🧠 NeurIPS2026 (47)](../../NeurIPS2026/multimodal_vlm/index.md) · [💬 EMNLP2026 (24)](../../EMNLP2026/multimodal_vlm/index.md) · [📷 CVPR2026 (428)](../../CVPR2026/multimodal_vlm/index.md) · [🔬 ICLR2026 (214)](../../ICLR2026/multimodal_vlm/index.md) · [💬 ACL2026 (82)](../../ACL2026/multimodal_vlm/index.md)
 
 🔥 **Top topics:** Multimodal/VLM ×9
 

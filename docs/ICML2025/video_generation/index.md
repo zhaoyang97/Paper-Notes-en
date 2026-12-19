@@ -12,20 +12,20 @@ tags:
   - "Multimodal/VLM"
   - "Adversarial Robustness"
 item_list:
-  - u: "asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/"
-    t: "AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration"
-  - u: "ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/"
-    t: "Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing"
   - u: "data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop/"
     t: "Data-Juicer Sandbox: A Feedback-Driven Suite for Multimodal Data-Model Co-development"
-  - u: "diffusion_adversarial_post-training_for_one-step_video_generation/"
-    t: "Diffusion Adversarial Post-Training for One-Step Video Generation"
   - u: "how_far_is_video_generation_from_world_model_a_physical_law_perspective/"
     t: "How Far is Video Generation from World Model: A Physical Law Perspective"
   - u: "mimicmotion_high-quality_human_motion_video_generation_with_confidence-aware_pos/"
     t: "MimicMotion: High-Quality Human Motion Video Generation with Confidence-aware Pose Guidance"
   - u: "riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers/"
     t: "RIFLEx: A Free Lunch for Length Extrapolation in Video Diffusion Transformers"
+  - u: "asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_/"
+    t: "AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration"
+  - u: "ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an/"
+    t: "Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing"
+  - u: "diffusion_adversarial_post-training_for_one-step_video_generation/"
+    t: "Diffusion Adversarial Post-Training for One-Step Video Generation"
 item_total: 7
 ---
 
@@ -38,21 +38,9 @@ item_total: 7
 
 🔥 **Top topics:** Diffusion Models ×4 · Video Generation ×3
 
-**[AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration](asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_.md)**
-
-:   Proposes AsymRnR—a training-free video DiT acceleration method. Based on the observation that redundancy levels vary across different attention components (Q/K/V), layers, and denoising steps, it asymmetrically reduces tokens to achieve lossless acceleration.
-
-**[Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing](ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an.md)**
-
-:   Ca2-VDM is proposed, which eliminates redundant calculations of conditional frames in autoregressive video diffusion models through two key designs: Causal Generation and Cache Sharing. It reduces computational complexity from quadratic to linear, generating 80-frame videos 2.5 times faster than the baseline while maintaining state-of-the-art generation quality.
-
 **[Data-Juicer Sandbox: A Feedback-Driven Suite for Multimodal Data-Model Co-development](data-juicer_sandbox_a_feedback-driven_suite_for_multimodal_data-model_co-develop.md)**
 
 :   This work proposes Data-Juicer Sandbox, a feedback-driven sandbox suite that systematically explores the interactions between data processing operators (OPs) and model performance in low-cost, small-scale experiments through a "Probe-Analyze-Refine" workflow, transferring the obtained data recipes to large-scale scenarios and achieving first place on the VBench leaderboard.
-
-**[Diffusion Adversarial Post-Training for One-Step Video Generation](diffusion_adversarial_post-training_for_one-step_video_generation.md)**
-
-:   This paper proposes the Adversarial Post-Training (APT) framework, which introduces an adversarial training phase after diffusion model pre-training to achieve high-quality one-step video generation (2 seconds, 1280×720, 24fps) with a model named Seaweed-APT.
 
 **[How Far is Video Generation from World Model: A Physical Law Perspective](how_far_is_video_generation_from_world_model_a_physical_law_perspective.md)**
 
@@ -65,3 +53,15 @@ item_total: 7
 **[RIFLEx: A Free Lunch for Length Extrapolation in Video Diffusion Transformers](riflex_a_free_lunch_for_length_extrapolation_in_video_diffusion_transformers.md)**
 
 :   By systematically analyzing the roles of different frequency components in RoPE positional encoding, this paper identifies an "intrinsic frequency" that dominates temporal repetition during extrapolation. It proposes RIFLEx, a minimal intervention scheme that scales down only this frequency to keep it within a single period after extrapolation, achieving high-quality training-free 2× video extrapolation on CogVideoX-5B and HunyuanVideo.
+
+**[AsymRnR: Video Diffusion Transformers Acceleration with Asymmetric Reduction and Restoration](asymrnr_video_diffusion_transformers_acceleration_with_asymmetric_reduction_and_.md)**
+
+:   Proposes AsymRnR—a training-free video DiT acceleration method. Based on the observation that redundancy levels vary across different attention components (Q/K/V), layers, and denoising steps, it asymmetrically reduces tokens to achieve lossless acceleration.
+
+**[Ca2-VDM: Efficient Autoregressive Video Diffusion Model with Causal Generation and Cache Sharing](ca2-vdm_efficient_autoregressive_video_diffusion_model_with_causal_generation_an.md)**
+
+:   Ca2-VDM is proposed, which eliminates redundant calculations of conditional frames in autoregressive video diffusion models through two key designs: Causal Generation and Cache Sharing. It reduces computational complexity from quadratic to linear, generating 80-frame videos 2.5 times faster than the baseline while maintaining state-of-the-art generation quality.
+
+**[Diffusion Adversarial Post-Training for One-Step Video Generation](diffusion_adversarial_post-training_for_one-step_video_generation.md)**
+
+:   This paper proposes the Adversarial Post-Training (APT) framework, which introduces an adversarial training phase after diffusion model pre-training to achieve high-quality one-step video generation (2 seconds, 1280×720, 24fps) with a model named Seaweed-APT.

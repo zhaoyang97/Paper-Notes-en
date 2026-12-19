@@ -2,7 +2,7 @@
 title: >-
   ICCV2025 LLM Reasoning Papers · 3 Notes
 description: >-
-  3 ICCV2025 papers in the LLM Reasoning area, covering Reasoning, LLM, Multimodal/VLM, Alignment/RLHF, Video Generation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  3 ICCV2025 papers in the LLM Reasoning area, covering Reasoning, LLM, Multimodal/VLM, Video Generation, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "LLM Reasoning"
@@ -11,15 +11,15 @@ tags:
   - "Reasoning"
   - "LLM"
   - "Multimodal/VLM"
-  - "Alignment/RLHF"
   - "Video Generation"
+  - "Alignment/RLHF"
 item_list:
   - u: "corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/"
     t: "CoRVid: Improving Multimodal Large Language Models Towards Chain-of-Thought Reasoning"
-  - u: "unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/"
-    t: "Unsupervised Visual Chain-of-Thought Reasoning via Preference Optimization"
   - u: "video-t1_test-time_scaling_for_video_generation/"
     t: "Video-T1: Test-Time Scaling for Video Generation"
+  - u: "unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/"
+    t: "Unsupervised Visual Chain-of-Thought Reasoning via Preference Optimization"
 item_total: 3
 ---
 
@@ -36,10 +36,10 @@ item_total: 3
 
 :   This paper proposes Corvid, which comprehensively enhances the chain-of-thought reasoning capability of MLLMs through a hybrid visual encoder, a GateMixer connector, a high-quality CoT dataset, and a test-time self-verification strategy, surpassing open-source models of comparable parameter scale on mathematical reasoning and scientific problem solving.
 
-**[Unsupervised Visual Chain-of-Thought Reasoning via Preference Optimization](unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization.md)**
-
-:   This paper proposes UV-CoT, a framework that enables image-level chain-of-thought (Visual CoT) reasoning without any manual bounding box annotations, by automatically constructing preference data and introducing an improved Score-DPO loss. UV-CoT surpasses the supervised Visual-CoT method on 6 benchmarks.
-
 **[Video-T1: Test-Time Scaling for Video Generation](video-t1_test-time_scaling_for_video_generation.md)**
 
 :   This paper transfers the test-time scaling (TTS) paradigm from LLMs to video generation by reformulating TTS as a search problem over trajectories from Gaussian noise space to the target video distribution. It proposes the Tree-of-Frames (ToF) search algorithm for efficient inference-time compute scaling, achieving consistent quality improvements across diverse video generation models on VBench.
+
+**[Unsupervised Visual Chain-of-Thought Reasoning via Preference Optimization](unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization.md)**
+
+:   This paper proposes UV-CoT, a framework that enables image-level chain-of-thought (Visual CoT) reasoning without any manual bounding box annotations, by automatically constructing preference data and introducing an improved Score-DPO loss. UV-CoT surpasses the supervised Visual-CoT method on 6 benchmarks.

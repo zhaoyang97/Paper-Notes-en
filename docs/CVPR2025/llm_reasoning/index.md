@@ -2,18 +2,24 @@
 title: >-
   CVPR2025 LLM Reasoning Papers · 7 Notes
 description: >-
-  7 CVPR2025 papers in the LLM Reasoning area, covering Reasoning, LLM, Agents, Few-/Zero-Shot Learning, Object Detection and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  7 CVPR2025 papers in the LLM Reasoning area, covering Reasoning, Few-/Zero-Shot Learning, Object Detection, LLM, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2025"
   - "LLM Reasoning"
   - "AI paper notes"
   - "paper summaries"
   - "Reasoning"
-  - "LLM"
-  - "Agents"
   - "Few-/Zero-Shot Learning"
   - "Object Detection"
+  - "LLM"
+  - "Agents"
 item_list:
+  - u: "videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/"
+    t: "VideoEspresso: A Large-Scale Chain-of-Thought Dataset for Fine-Grained Video Reasoning via Core Frame Selection"
+  - u: "osrcir_reflective_cot/"
+    t: "Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval"
+  - u: "style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/"
+    t: "Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection"
   - u: "argus_vision-centric_reasoning_with_grounded_chain-of-thought/"
     t: "Argus: Vision-Centric Reasoning with Grounded Chain-of-Thought"
   - u: "enhancing_video-llm_reasoning_via_agent-of-thoughts_distillation/"
@@ -22,12 +28,6 @@ item_list:
     t: "Interleaved-Modal Chain-of-Thought"
   - u: "learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/"
     t: "Learning-enabled Polynomial Lyapunov Function Synthesis via High-Accuracy Counterexample-Guided Framework"
-  - u: "osrcir_reflective_cot/"
-    t: "Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval"
-  - u: "style_evolving_along_chain-of-thought_for_unknown-domain_object_detection/"
-    t: "Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection"
-  - u: "videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas/"
-    t: "VideoEspresso: A Large-Scale Chain-of-Thought Dataset for Fine-Grained Video Reasoning via Core Frame Selection"
 item_total: 7
 ---
 
@@ -39,6 +39,18 @@ item_total: 7
 📌 **Same area in other venues:** [📷 CVPR2026 (16)](../../CVPR2026/llm_reasoning/index.md) · [🔬 ICLR2026 (241)](../../ICLR2026/llm_reasoning/index.md) · [💬 ACL2026 (82)](../../ACL2026/llm_reasoning/index.md) · [🧪 ICML2026 (78)](../../ICML2026/llm_reasoning/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/llm_reasoning/index.md) · [🧠 NeurIPS2025 (82)](../../NeurIPS2025/llm_reasoning/index.md)
 
 🔥 **Top topics:** Reasoning ×6
+
+**[VideoEspresso: A Large-Scale Chain-of-Thought Dataset for Fine-Grained Video Reasoning via Core Frame Selection](videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas.md)**
+
+:   VideoEspresso constructs a large-scale video CoT reasoning dataset of over 200k samples (containing spatial bounding box and temporal grounding annotations). It also proposes a hybrid framework, VideoQA-SC, which employs a lightweight 1.5B model to select an average of 2.36 core frames, followed by an 8B reasoning model performing two-stage evidence extraction and answer generation. With only 1.8% of the frames and 14.7% of the computation, it outperforms GPT-4o and all open-source LVLMs.
+
+**[Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval](osrcir_reflective_cot.md)**
+
+:   This paper proposes OSrCIR, a training-free one-stage zero-shot composed image retrieval method. It utilizes multimodal large language models to directly process the reference image and modification text, and accurately understands the user's implicit intent through reflective Chain-of-Thought reasoning, outperforming existing training-free methods by 1.80% to 6.44% across multiple benchmarks.
+
+**[Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection](style_evolving_along_chain-of-thought_for_unknown-domain_object_detection.md)**
+
+:   This paper proposes a Chain-of-Thought Guided Style Evolution (CGSE) method. By generating three-level progressive style descriptions (word $\rightarrow$ phrase $\rightarrow$ sentence), combined with feature disentanglement and class-specific prototype clustering, CGSE achieves significant performance improvements in domain generalization object detection on five adverse weather scenarios and the Real-to-Art benchmark.
 
 **[Argus: Vision-Centric Reasoning with Grounded Chain-of-Thought](argus_vision-centric_reasoning_with_grounded_chain-of-thought.md)**
 
@@ -55,15 +67,3 @@ item_total: 7
 **[Learning-enabled Polynomial Lyapunov Function Synthesis via High-Accuracy Counterexample-Guided Framework](learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte.md)**
 
 :   This paper proposes a learning-enabled polynomial Lyapunov function synthesis method which combines learning and verification. It uses data-driven machine learning to guide the selection of polynomial forms and iteratively optimizes them through a high-accuracy counterexample-guided framework, striking a balance between flexibility and mathematical rigor.
-
-**[Reason-before-Retrieve: One-Stage Reflective Chain-of-Thoughts for Training-Free Zero-Shot Composed Image Retrieval](osrcir_reflective_cot.md)**
-
-:   This paper proposes OSrCIR, a training-free one-stage zero-shot composed image retrieval method. It utilizes multimodal large language models to directly process the reference image and modification text, and accurately understands the user's implicit intent through reflective Chain-of-Thought reasoning, outperforming existing training-free methods by 1.80% to 6.44% across multiple benchmarks.
-
-**[Style Evolving along Chain-of-Thought for Unknown-Domain Object Detection](style_evolving_along_chain-of-thought_for_unknown-domain_object_detection.md)**
-
-:   This paper proposes a Chain-of-Thought Guided Style Evolution (CGSE) method. By generating three-level progressive style descriptions (word $\rightarrow$ phrase $\rightarrow$ sentence), combined with feature disentanglement and class-specific prototype clustering, CGSE achieves significant performance improvements in domain generalization object detection on five adverse weather scenarios and the Real-to-Art benchmark.
-
-**[VideoEspresso: A Large-Scale Chain-of-Thought Dataset for Fine-Grained Video Reasoning via Core Frame Selection](videoespresso_a_large-scale_chain-of-thought_dataset_for_fine-grained_video_reas.md)**
-
-:   VideoEspresso constructs a large-scale video CoT reasoning dataset of over 200k samples (containing spatial bounding box and temporal grounding annotations). It also proposes a hybrid framework, VideoQA-SC, which employs a lightweight 1.5B model to select an average of 2.36 core frames, followed by an 8B reasoning model performing two-stage evidence extraction and answer generation. With only 1.8% of the frames and 14.7% of the computation, it outperforms GPT-4o and all open-source LVLMs.

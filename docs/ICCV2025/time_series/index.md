@@ -2,25 +2,25 @@
 title: >-
   ICCV2025 Time Series Papers · 4 Notes
 description: >-
-  4 ICCV2025 papers in the Time Series area, covering Time-Series Forecasting, Dynamic Scenes, Agents, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  4 ICCV2025 papers in the Time Series area, covering Time-Series Forecasting, Agents, Multimodal/VLM, Dynamic Scenes and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "Time Series"
   - "AI paper notes"
   - "paper summaries"
   - "Time-Series Forecasting"
-  - "Dynamic Scenes"
   - "Agents"
   - "Multimodal/VLM"
+  - "Dynamic Scenes"
 item_list:
-  - u: "i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/"
-    t: "I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting"
   - u: "v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/"
     t: "V2XPnP: Vehicle-to-Everything Spatio-Temporal Fusion for Multi-Agent Perception and Prediction"
-  - u: "va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/"
-    t: "VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting"
   - u: "vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m/"
     t: "VLRMBench: A Comprehensive and Challenging Benchmark for Vision-Language Reward Models"
+  - u: "i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting/"
+    t: "I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting"
+  - u: "va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting/"
+    t: "VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting"
 item_total: 4
 ---
 
@@ -33,18 +33,18 @@ item_total: 4
 
 🔥 **Top topics:** Time-Series Forecasting ×2
 
-**[I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting](i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting.md)**
-
-:   This paper proposes I²-World, which decouples 3D scene tokenization into two complementary processes — intra-scene multi-scale residual quantization and inter-scene temporal quantization — thereby retaining the high compression ratio of 3D tokenizers while incorporating the temporal modeling capability of 4D tokenizers, enabling efficient and high-quality 4D occupancy forecasting.
-
 **[V2XPnP: Vehicle-to-Everything Spatio-Temporal Fusion for Multi-Agent Perception and Prediction](v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a.md)**
 
 :   This paper proposes V2XPnP, a V2X spatio-temporal fusion framework built upon a unified Transformer architecture, which achieves multi-agent end-to-end perception and prediction under a one-step communication strategy. The work also introduces the first large-scale real-world sequential dataset supporting all V2X collaboration modes, achieving state-of-the-art performance on both perception and prediction tasks.
 
-**[VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting](va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting.md)**
-
-:   This paper proposes a novel incremental weather forecasting paradigm and the VA-MoE framework. Through a variables-adaptive MoE architecture and index embedding mechanism, VA-MoE achieves forecasting accuracy comparable to full training with only 25% trainable parameters and 50% of the initial training data.
-
 **[VLRMBench: A Comprehensive and Challenging Benchmark for Vision-Language Reward Models](vlrmbench_a_comprehensive_and_challenging_benchmark_for_vision-language_reward_m.md)**
 
 :   This paper proposes VLRMBench, a comprehensive and challenging benchmark for vision-language reward models (VLRMs) comprising 12,634 questions across 12 tasks, covering three dimensions: process understanding, outcome judgment, and criticism generation. Extensive experiments on 26 models reveal significant deficiencies in current VLRMs.
+
+**[I²-World: Intra-Inter Tokenization for Efficient Dynamic 4D Scene Forecasting](i2-world_intra-inter_tokenization_for_efficient_dynamic_4d_scene_forecasting.md)**
+
+:   This paper proposes I²-World, which decouples 3D scene tokenization into two complementary processes — intra-scene multi-scale residual quantization and inter-scene temporal quantization — thereby retaining the high compression ratio of 3D tokenizers while incorporating the temporal modeling capability of 4D tokenizers, enabling efficient and high-quality 4D occupancy forecasting.
+
+**[VA-MoE: Variables-Adaptive Mixture of Experts for Incremental Weather Forecasting](va-moe_variables-adaptive_mixture_of_experts_for_incremental_weather_forecasting.md)**
+
+:   This paper proposes a novel incremental weather forecasting paradigm and the VA-MoE framework. Through a variables-adaptive MoE architecture and index embedding mechanism, VA-MoE achieves forecasting accuracy comparable to full training with only 25% trainable parameters and 50% of the initial training data.

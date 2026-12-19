@@ -11,38 +11,38 @@ tags:
   - "LLM"
   - "Personalized Generation"
 item_list:
-  - u: "aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/"
-    t: "AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images"
-  - u: "authorship_attribution_in_multilingual_machine-generated_texts/"
-    t: "Authorship Attribution in Multilingual Machine-Generated Texts"
   - u: "beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr/"
     t: "Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection"
-  - u: "biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/"
-    t: "BIASEDTALES-ML: A Multilingual Dataset for Analyzing Narrative Attribute Distributions in LLM-Generated Stories"
+  - u: "authorship_attribution_in_multilingual_machine-generated_texts/"
+    t: "Authorship Attribution in Multilingual Machine-Generated Texts"
+  - u: "exagpt_example-based_machine-generated_text_detection_for_human_interpretability/"
+    t: "ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability"
+  - u: "frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/"
+    t: "Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries"
+  - u: "mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/"
+    t: "MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization"
+  - u: "when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene/"
+    t: "When Personalization Tricks Detectors: The Feature-Inversion Trap in Machine-Generated Text Detection"
+  - u: "aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad/"
+    t: "AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images"
   - u: "c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_/"
     t: "C-ReD: A Comprehensive Chinese Benchmark for AI-Generated Text Detection Derived from Real-World Prompts"
   - u: "can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/"
     t: "Can AI-Generated Persuasion Be Detected? Persuaficial Benchmark and AI vs. Human Linguistic Differences"
   - u: "detectrl-x_towards_reliable_multilingual_and_real-world_llm-generated_text_detec/"
     t: "DetectRL-X: Towards Reliable Multilingual and Real-World LLM-Generated Text Detection"
-  - u: "exagpt_example-based_machine-generated_text_detection_for_human_interpretability/"
-    t: "ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability"
-  - u: "frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries/"
-    t: "Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries"
-  - u: "from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/"
-    t: "From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment"
   - u: "gigacheck_detecting_llm-generated_content_via_object-centric_span_localization/"
     t: "GigaCheck: Detecting LLM-generated Content via Object-Centric Span Localization"
-  - u: "mash_evading_black-box_ai-generated_text_detectors_via_style_humanization/"
-    t: "MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization"
   - u: "mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection/"
     t: "mdok-style at SemEval-2026 Task 10: Finetuning LLMs for Conspiracy Detection"
   - u: "reflex_self-refining_explainable_fact-checking_via_verdict-anchored_style_contro/"
     t: "REFLEX: Self-Refining Explainable Fact-Checking via Verdict-Anchored Style Control"
+  - u: "biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu/"
+    t: "BIASEDTALES-ML: A Multilingual Dataset for Analyzing Narrative Attribute Distributions in LLM-Generated Stories"
+  - u: "from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based/"
+    t: "From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment"
   - u: "temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec/"
     t: "Temporal Flattening in LLM-Generated Text: Comparing Human and LLM Writing Trajectories"
-  - u: "when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene/"
-    t: "When Personalization Tricks Detectors: The Feature-Inversion Trap in Machine-Generated Text Detection"
   - u: "who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_/"
     t: "Who Wrote This Line? Evaluating the Detection of LLM-Generated Classical Chinese Poetry"
 item_total: 17
@@ -57,21 +57,33 @@ item_total: 17
 
 🔥 **Top topics:** LLM ×8
 
-**[AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images](aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad.md)**
+**[Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection](beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr.md)**
 
-:   AEGIS is the first comprehensive benchmark for academic image forgery forensics, covering 7 major academic image categories with 39 subcategories, 4 forgery strategies (entirely fabricated, reference-based rewriting, local inpainting, and local editing), and 25 generative models. It proposes four tasks: forgery scope discrimination, text artifact recognition, manipulation type classification, and tampered pixel localization. Evaluating 25 MLLMs and 9 expert models reveals a structural complementarity: even GPT-5.1 achieves an overall score of only 48.80%, and expert models reach a pixel IoU of only 30.09%, highlighting that "generation evolves faster than forensics" and the trade-off between "MLLM reasoning vs. expert model sensitivity."
+:   Ours proposes RACE (Rhetorical Analysis for Creator-Editor Modeling), which utilizes Rhetorical Structure Theory (RST) to construct logic graphs for modeling the thought architecture of the "Creator," while extracting discourse unit-level features to capture the linguistic style of the "Editor." This enables four-way fine-grained LLM-generated text detection (Human-written / LLM-generated / LLM-polished Human / Human-rewritten LLM).
 
 **[Authorship Attribution in Multilingual Machine-Generated Texts](authorship_attribution_in_multilingual_machine-generated_texts.md)**
 
 :   Existing research on machine-generated text authorship attribution (identifying which specific LLM or human produced a text) is almost entirely monolingual (primarily English). This paper is the first to formally define **Multilingual Authorship Attribution (ML-MGT)** and **Cross-Lingual Authorship Attribution (CL-MGT)**. Through a systematic evaluation of 18 languages $\times$ 8 generators (7 LLMs + human) using statistical methods, fine-tuned encoders, contrastive learning, and fine-tuned decoders, it finds that while fine-tuned/contrastive methods adapt well to multiple languages (best macro-F1 > 0.9), they **degrade severely when transferring across different language families or writing systems**, revealing the challenges of real-world multilingual scenarios.
 
-**[Beyond the Final Actor: Modeling the Dual Roles of Creator and Editor for Fine-Grained LLM-Generated Text Detection](beyond_the_final_actor_modeling_the_dual_roles_of_creator_and_editor_for_fine-gr.md)**
+**[ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability](exagpt_example-based_machine-generated_text_detection_for_human_interpretability.md)**
 
-:   Ours proposes RACE (Rhetorical Analysis for Creator-Editor Modeling), which utilizes Rhetorical Structure Theory (RST) to construct logic graphs for modeling the thought architecture of the "Creator," while extracting discourse unit-level features to capture the linguistic style of the "Editor." This enables four-way fine-grained LLM-generated text detection (Human-written / LLM-generated / LLM-polished Human / Human-rewritten LLM).
+:   ExaGPT reframes the task of "determining whether a text is human-written or LLM-generated" as "identifying which side has more similar spans in a data store." By utilizing BERT embeddings, k-NN retrieval, and dynamic programming for optimal span segmentation, it provides interpretable evidence (most similar retrieved span examples) while improving accuracy by up to $+37.0$ points over previous explainable detectors at 1% FPR.
 
-**[BIASEDTALES-ML: A Multilingual Dataset for Analyzing Narrative Attribute Distributions in LLM-Generated Stories](biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu.md)**
+**[Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries](frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries.md)**
 
-:   BiasedTales-ML constructs a corpus of approximately 350,000 LLM-generated children's stories across 8 languages. Through a factorial prompt design and a distributional analysis framework, it reveals that **the distribution of social attributes in narratives varies significantly across different languages**, and English-centric evaluations fail to reflect bias patterns in multilingual scenarios.
+:   This paper proposes FIFO, a method that uses an LLM jury with expert calibration to measure whether LLM news summaries introduce framing bias on XSum at scale. It finds that several high-capacity models exhibit higher proportions of framed expressions compared to human summary baselines.
+
+**[MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization](mash_evading_black-box_ai-generated_text_detectors_via_style_humanization.md)**
+
+:   This paper proposes MASH (Multi-Stage Style Humanization Alignment), which utilizes a three-stage pipeline consisting of style-injection SFT → DPO alignment → inference-time refinement. By training a rewriter with only 0.1B parameters, it evades AI text detectors with an average attack success rate of 92% in black-box settings while maintaining excellent linguistic quality.
+
+**[When Personalization Tricks Detectors: The Feature-Inversion Trap in Machine-Generated Text Detection](when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene.md)**
+
+:   This work reveals the "Feature-Inversion Trap" of MGT detectors in personalized scenarios—where features distinguishing human-written text (HWT) and machine-generated text (MGT) in general domains invert in personalized domains, causing detector performance to collapse or even flip. The authors propose the StyloCheck framework to predict cross-domain performance changes by quantifying the detector's reliance on inverted features, achieving a prediction correlation of over 0.85.
+
+**[AEGIS: A Holistic Benchmark for Evaluating Forensic Analysis of AI-Generated Academic Images](aegis_a_holistic_benchmark_for_evaluating_forensic_analysis_of_ai-generated_acad.md)**
+
+:   AEGIS is the first comprehensive benchmark for academic image forgery forensics, covering 7 major academic image categories with 39 subcategories, 4 forgery strategies (entirely fabricated, reference-based rewriting, local inpainting, and local editing), and 25 generative models. It proposes four tasks: forgery scope discrimination, text artifact recognition, manipulation type classification, and tampered pixel localization. Evaluating 25 MLLMs and 9 expert models reveals a structural complementarity: even GPT-5.1 achieves an overall score of only 48.80%, and expert models reach a pixel IoU of only 30.09%, highlighting that "generation evolves faster than forensics" and the trade-off between "MLLM reasoning vs. expert model sensitivity."
 
 **[C-ReD: A Comprehensive Chinese Benchmark for AI-Generated Text Detection Derived from Real-World Prompts](c-red_a_comprehensive_chinese_benchmark_for_ai-generated_text_detection_derived_.md)**
 
@@ -85,25 +97,9 @@ item_total: 17
 
 :   DetectRL-X constructs a benchmark containing 3.456 million samples across multiple languages, domains, attacks, and lengths with parallel binary/ternary classification, proving that existing detectors still have significant robustness gaps in real-world multilingual and human-AI collaborative writing scenarios.
 
-**[ExaGPT: Example-Based Machine-Generated Text Detection for Human Interpretability](exagpt_example-based_machine-generated_text_detection_for_human_interpretability.md)**
-
-:   ExaGPT reframes the task of "determining whether a text is human-written or LLM-generated" as "identifying which side has more similar spans in a data store." By utilizing BERT embeddings, k-NN retrieval, and dynamic programming for optimal span segmentation, it provides interpretable evidence (most similar retrieved span examples) while improving accuracy by up to $+37.0$ points over previous explainable detectors at 1% FPR.
-
-**[Frame In, Frame Out: Measuring Framing Bias in LLM-Generated News Summaries](frame_in_frame_out_measuring_framing_bias_in_llm-generated_news_summaries.md)**
-
-:   This paper proposes FIFO, a method that uses an LLM jury with expert calibration to measure whether LLM news summaries introduce framing bias on XSum at scale. It finds that several high-capacity models exhibit higher proportions of framed expressions compared to human summary baselines.
-
-**[From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment](from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based.md)**
-
-:   This paper proposes a sentence-level explanation evaluation framework for automated rubric scoring. Comparing fine-tuned PLMs, prompted LLMs, SHAP attribution, and LLM rationales on a classroom feedback quality scoring task, the study finds that fine-tuned PLMs are more accurate, while SHAP provides more faithful and transferable explanations than LLM-generated ones.
-
 **[GigaCheck: Detecting LLM-generated Content via Object-Centric Span Localization](gigacheck_detecting_llm-generated_content_via_object-centric_span_localization.md)**
 
 :   GigaCheck is proposed as a dual-strategy framework: it utilizes a fine-tuned LLM for document-level classification and innovatively treats AI-generated text spans as "objects," employing a DETR-like architecture to achieve end-to-end, character-level localization.
-
-**[MASH: Evading Black-Box AI-Generated Text Detectors via Style Humanization](mash_evading_black-box_ai-generated_text_detectors_via_style_humanization.md)**
-
-:   This paper proposes MASH (Multi-Stage Style Humanization Alignment), which utilizes a three-stage pipeline consisting of style-injection SFT → DPO alignment → inference-time refinement. By training a rewriter with only 0.1B parameters, it evades AI text detectors with an average attack success rate of 92% in black-box settings while maintaining excellent linguistic quality.
 
 **[mdok-style at SemEval-2026 Task 10: Finetuning LLMs for Conspiracy Detection](mdok-style_at_semeval-2026_task_10_finetuning_llms_for_conspiracy_detection.md)**
 
@@ -113,13 +109,17 @@ item_total: 17
 
 :   REFLEX binds verdict prediction and explanation generation in fact-checking by constructing internal steering vectors from self-disagreement samples between the backbone and fine-tuned models. Without relying on search APIs or closed-source teacher models, it improves the verdict Macro-F1 and produces shorter, more consistent, and less misleading explanations.
 
+**[BIASEDTALES-ML: A Multilingual Dataset for Analyzing Narrative Attribute Distributions in LLM-Generated Stories](biasedtales-ml_a_multilingual_dataset_for_analyzing_narrative_attribute_distribu.md)**
+
+:   BiasedTales-ML constructs a corpus of approximately 350,000 LLM-generated children's stories across 8 languages. Through a factorial prompt design and a distributional analysis framework, it reveals that **the distribution of social attributes in narratives varies significantly across different languages**, and English-centric evaluations fail to reflect bias patterns in multilingual scenarios.
+
+**[From Scoring to Explanations: Evaluating SHAP and LLM Rationales for Rubric-based Teaching Quality Assessment](from_scoring_to_explanations_evaluating_shap_and_llm_rationales_for_rubric-based.md)**
+
+:   This paper proposes a sentence-level explanation evaluation framework for automated rubric scoring. Comparing fine-tuned PLMs, prompted LLMs, SHAP attribution, and LLM rationales on a classroom feedback quality scoring task, the study finds that fine-tuned PLMs are more accurate, while SHAP provides more faithful and transferable explanations than LLM-generated ones.
+
 **[Temporal Flattening in LLM-Generated Text: Comparing Human and LLM Writing Trajectories](temporal_flattening_in_llm-generated_text_comparing_human_and_llm_writing_trajec.md)**
 
 :   By constructing a longitudinal writing dataset spanning 12 years, this study discovers a "temporal flattening" phenomenon in LLM-generated text—while lexical diversity is high, temporal drift in semantic and cognitive-emotional dimensions is significantly lower than in humans. Human and LLM texts can be distinguished with 94% accuracy based solely on temporal variation patterns.
-
-**[When Personalization Tricks Detectors: The Feature-Inversion Trap in Machine-Generated Text Detection](when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene.md)**
-
-:   This work reveals the "Feature-Inversion Trap" of MGT detectors in personalized scenarios—where features distinguishing human-written text (HWT) and machine-generated text (MGT) in general domains invert in personalized domains, causing detector performance to collapse or even flip. The authors propose the StyloCheck framework to predict cross-domain performance changes by quantifying the detector's reliance on inverted features, achieving a prediction correlation of over 0.85.
 
 **[Who Wrote This Line? Evaluating the Detection of LLM-Generated Classical Chinese Poetry](who_wrote_this_line_evaluating_the_detection_of_llm-generated_classical_chinese_.md)**
 

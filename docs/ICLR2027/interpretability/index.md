@@ -83,7 +83,7 @@ item_total: 30
 
 **🔬 ICLR2027** · **30** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (4)](../../AAAI2027/interpretability/index.md) · [🧠 NeurIPS2026 (134)](../../NeurIPS2026/interpretability/index.md) · [💬 EMNLP2026 (39)](../../EMNLP2026/interpretability/index.md) · [🎞️ ECCV2026 (32)](../../ECCV2026/interpretability/index.md) · [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md) · [🔬 ICLR2026 (197)](../../ICLR2026/interpretability/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (4)](../../AAAI2027/interpretability/index.md) · [🧠 NeurIPS2026 (26)](../../NeurIPS2026/interpretability/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/interpretability/index.md) · [📷 CVPR2026 (34)](../../CVPR2026/interpretability/index.md) · [🔬 ICLR2026 (197)](../../ICLR2026/interpretability/index.md) · [💬 ACL2026 (63)](../../ACL2026/interpretability/index.md)
 
 🔥 **Top topics:** LLM ×4 · Adversarial Robustness ×2
 

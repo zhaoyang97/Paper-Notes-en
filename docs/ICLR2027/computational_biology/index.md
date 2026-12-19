@@ -56,7 +56,7 @@ item_total: 18
 
 **🔬 ICLR2027** · **18** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/computational_biology/index.md) · [🧠 NeurIPS2026 (85)](../../NeurIPS2026/computational_biology/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/computational_biology/index.md) · [🎞️ ECCV2026 (7)](../../ECCV2026/computational_biology/index.md) · [📷 CVPR2026 (21)](../../CVPR2026/computational_biology/index.md) · [🔬 ICLR2026 (155)](../../ICLR2026/computational_biology/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/computational_biology/index.md) · [🧠 NeurIPS2026 (8)](../../NeurIPS2026/computational_biology/index.md) · [📷 CVPR2026 (21)](../../CVPR2026/computational_biology/index.md) · [🔬 ICLR2026 (155)](../../ICLR2026/computational_biology/index.md) · [💬 ACL2026 (5)](../../ACL2026/computational_biology/index.md) · [🧪 ICML2026 (52)](../../ICML2026/computational_biology/index.md)
 
 🔥 **Top topics:** Biomolecules ×5 · Few-/Zero-Shot Learning ×2 · Diffusion Models ×2
 

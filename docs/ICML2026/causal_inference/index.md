@@ -11,44 +11,44 @@ tags:
   - "Adversarial Robustness"
   - "Reasoning"
 item_list:
-  - u: "an_odd_estimator_for_shapley_values/"
-    t: "An Odd Estimator for Shapley Values"
-  - u: "causal-jepa_learning_world_models_through_object-level_latent_masking/"
-    t: "Causal-JEPA: Learning World Models through Object-Level Latent Masking"
   - u: "causal_modeling_of_selection_in_evolution/"
     t: "Causal Modeling of Selection in Evolution"
-  - u: "controllable_generative_sandbox_for_causal_inference/"
-    t: "Controllable Generative Sandbox for Causal Inference"
-  - u: "density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/"
-    t: "Density-Guided Robust Counterfactual Explanations on Tabular Data under Model Multiplicity"
+  - u: "causal-jepa_learning_world_models_through_object-level_latent_masking/"
+    t: "Causal-JEPA: Learning World Models through Object-Level Latent Masking"
+  - u: "an_odd_estimator_for_shapley_values/"
+    t: "An Odd Estimator for Shapley Values"
+  - u: "the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/"
+    t: "The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents"
   - u: "ecsel_explainable_classification_via_signomial_equation_learning/"
     t: "ECSEL: Explainable Classification via Signomial Equation Learning"
+  - u: "from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/"
+    t: "From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models"
+  - u: "outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/"
+    t: "Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression"
+  - u: "rank-learner_orthogonal_ranking_of_treatment_effects/"
+    t: "Rank-Learner: Orthogonal Ranking of Treatment Effects"
+  - u: "the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/"
+    t: "The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions"
+  - u: "unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs/"
+    t: "Unveiling the Structure of Do-Calculus Reasoning via Derivation Graphs"
+  - u: "controllable_generative_sandbox_for_causal_inference/"
+    t: "Controllable Generative Sandbox for Causal Inference"
+  - u: "tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/"
+    t: "Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference"
+  - u: "toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/"
+    t: "Toward Scalable and Valid Conditional Independence Testing with Spectral Representations"
+  - u: "density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu/"
+    t: "Density-Guided Robust Counterfactual Explanations on Tabular Data under Model Multiplicity"
   - u: "evaluating_bivariate_causal_statements_based_on_mutual_compatibility/"
     t: "Evaluating Bivariate Causal Statements Based on Mutual Compatibility"
   - u: "finding_most_influential_sets/"
     t: "Finding Most Influential Sets"
   - u: "formalizing_and_falsifying_causal_pathways_of_rare_events/"
     t: "Formalizing and Falsifying Causal Pathways of Rare Events"
-  - u: "from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-/"
-    t: "From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models"
   - u: "investigating_memory_in_model-free_rl_with_popgym_arcade/"
     t: "Investigating Memory in Model-Free RL with POPGym Arcade"
-  - u: "outcome-aware_spectral_feature_learning_for_instrumental_variable_regression/"
-    t: "Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression"
-  - u: "rank-learner_orthogonal_ranking_of_treatment_effects/"
-    t: "Rank-Learner: Orthogonal Ranking of Treatment Effects"
-  - u: "tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c/"
-    t: "Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference"
-  - u: "the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second/"
-    t: "The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions"
-  - u: "the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_/"
-    t: "The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents"
-  - u: "toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe/"
-    t: "Toward Scalable and Valid Conditional Independence Testing with Spectral Representations"
   - u: "towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat/"
     t: "Towards a Holistic Understanding of Selection Bias for Causal Effect Identification"
-  - u: "unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs/"
-    t: "Unveiling the Structure of Do-Calculus Reasoning via Derivation Graphs"
 item_total: 19
 ---
 
@@ -61,29 +61,61 @@ item_total: 19
 
 🔥 **Top topics:** Adversarial Robustness ×2
 
-**[An Odd Estimator for Shapley Values](an_odd_estimator_for_shapley_values.md)**
+**[Causal Modeling of Selection in Evolution](causal_modeling_of_selection_in_evolution.md)**
 
-:   This paper demonstrates that the Shapley value depends solely on the odd component of a set function. Based on this, it proposes OddSHAP: a method that isolates odd signals via paired sampling, screens high-order odd Fourier interactions using GBT, and performs sparse odd regression. It significantly outperforms flexible-budget Shapley estimators on mid-to-high dimensional explanation tasks.
+:   The paper argues that "selection" consists of two types: **static selection** (one-time filtering) and **evolutionary selection** (accumulation of differential reproduction over multiple generations). Existing graphical models conflate the two, leading to erroneous causal discoveries on evolutionary data. The authors define a causal graphical model that explicitly characterizes evolution and prove that its conditional independence (CI) constraints can be losslessly represented by a "clique-expanded DAG." This allows for the direct application of standard PC/GES/CDNOD algorithms, requiring only a reinterpretation of the output semantics.
 
 **[Causal-JEPA: Learning World Models through Object-Level Latent Masking](causal-jepa_learning_world_models_through_object-level_latent_masking.md)**
 
 :   Ours proposes C-JEPA, which extends JEPA's mask prediction from image patch-level to object-level latent representations. By using object-level masking as latent interventions, the model is forced to learn interaction-dependent dynamics. It achieves approximately a 20% gain in counterfactual reasoning over non-masked baselines and reaches comparable performance in control tasks using only 1% of tokens with over 8x planning acceleration.
 
-**[Causal Modeling of Selection in Evolution](causal_modeling_of_selection_in_evolution.md)**
+**[An Odd Estimator for Shapley Values](an_odd_estimator_for_shapley_values.md)**
 
-:   The paper argues that "selection" consists of two types: **static selection** (one-time filtering) and **evolutionary selection** (accumulation of differential reproduction over multiple generations). Existing graphical models conflate the two, leading to erroneous causal discoveries on evolutionary data. The authors define a causal graphical model that explicitly characterizes evolution and prove that its conditional independence (CI) constraints can be losslessly represented by a "clique-expanded DAG." This allows for the direct application of standard PC/GES/CDNOD algorithms, requiring only a reinterpretation of the output semantics.
+:   This paper demonstrates that the Shapley value depends solely on the odd component of a set function. Based on this, it proposes OddSHAP: a method that isolates odd signals via paired sampling, screens high-order odd Fourier interactions using GBT, and performs sparse odd regression. It significantly outperforms flexible-budget Shapley estimators on mid-to-high dimensional explanation tasks.
+
+**[The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents](the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_.md)**
+
+:   This paper constructs a procedurally generated "Synthetic Web" environment. By injecting a single high-credibility honeypot misinformation piece at search rank 0, it causally demonstrates that the accuracy of frontier LLM agents like GPT-5 plummets from 65% to 18% under a 1/1000 adversarial contamination. Notably, models do not increase search efforts and continue to answer with high confidence, revealing a deep-seated "positional anchoring" failure mode.
+
+**[ECSEL: Explainable Classification via Signomial Equation Learning](ecsel_explainable_classification_via_signomial_equation_learning.md)**
+
+:   ECSEL employs "one signomial (sum of power-law terms with real exponents) per category + softmax" as a classifier. Combined with L1 sparse regularization and multi-stage optimization, it recovers 95.86% of target equations on symbolic regression benchmarks like AI Feynman with significantly lower compute than SOTA, while achieving parity with XGBoost/MLP on 11 classification datasets. All feature attributions are derived in closed-form from model parameters.
+
+**[From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models](from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-.md)**
+
+:   The authors use an interventional audit of "per-token ablation" to test the implicit assumption in MoE pruning that "observational routing statistics can predict which experts are deletable." On three high-redundancy MoE models, they obtain a clean "three-model null result": none of the 60 metric-layer combinations predict the causal importance of experts after multiple-comparison correction. This suggests that existing pruning methods are effective not because metrics successfully identify "useless experts," but because redundancy in early and middle layers makes almost any selection criterion equally safe.
+
+**[Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression](outcome-aware_spectral_feature_learning_for_instrumental_variable_regression.md)**
+
+:   Addressing the blind spot in Nonparametric Instrumental Variable (NPIV) regression where SpecIV learns spectral features focusing solely on the $X-Z$ relationship while ignoring the outcome $Y$, this paper proposes Augmented Spectral Feature Learning. By adding a regression loss of $Y$ projected onto $Z$ features to the contrastive loss of SpecIV, the method is equivalent to performing a truncated SVD on an "augmented operator" $\mathcal{T}_\delta = [\mathcal{T} \mid \delta r_0]$ that incorporates $Y$ information. This allows for causal effect recovery using extremely low-rank features even in "bad" cases where the structural function $h_0$ is poorly aligned with the top singular functions of $\mathcal{T}$.
+
+**[Rank-Learner: Orthogonal Ranking of Treatment Effects](rank-learner_orthogonal_ranking_of_treatment_effects.md)**
+
+:   The authors propose Rank-Learner, the first Neyman-orthogonal two-stage treatment effect **ranking** learner for observational data. By replacing the indirect "estimate CATE then rank" approach with pairwise soft labels and a doubly robust correction term, it consistently outperforms T/DR-learners and non-orthogonal plug-in rankers on synthetic, semi-synthetic, and Criteo uplift real-world datasets.
+
+**[The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions](the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second.md)**
+
+:   This paper models the true value of search advertisements as the treatment effect of "winning vs. losing." It designs an online causal learning algorithm that utilizes payment rules under binary feedback in repeated second-price auctions (SPA), achieving a minimax optimal regret of $\widetilde\Theta(\sqrt{dT})$, which is strictly easier to learn than first-price auctions (FPA) under the same setting.
+
+**[Unveiling the Structure of Do-Calculus Reasoning via Derivation Graphs](unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs.md)**
+
+:   Explicitly representing all equivalent transformations of do-calculus rules through derivation graphs—revealing the structure of the causal expression space and proving that any equivalent expression is reachable within at most 4 rule applications.
 
 **[Controllable Generative Sandbox for Causal Inference](controllable_generative_sandbox_for_causal_inference.md)**
 
 :   This paper proposes CausalMix, a variational generative framework that jointly optimizes a type-specific multi-head decoder and a Bayesian Gaussian Mixture Model (GMM) latent prior with three independently adjustable causal "knobs" (overlap $\alpha(X)$, CATE function $\tau(X)$, and unobserved confounding $\kappa(X,T)$). While maintaining the fidelity of real-world data distributions, CausalMix allows users to design counterfactual benchmarks. Validated on real metastatic castration-resistant prostate cancer (mCRPC) patient records, CausalMix high-fidelity reproduces mixed-type tables and stably injects overlap, confounding, and heterogeneous effects as needed for controllable stress-testing of CATE estimators.
 
+**[Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference](tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c.md)**
+
+:   This paper proposes a universal framework: by matching the local second-order curvature of the training loss $w_\ell(p)$ with the curvature of the downstream task error $w_{\text{task}}(p)$, one can derive a strictly proper scoring rule that is "geometrically aligned" with the downstream task. Applying this to IPW estimation of ATE yields a closed-form loss and a closed-form canonical activation function (solving a quartic equation), which consistently outperforms log-loss and covariate balancing baselines on IHDP, Jobs, Kang-Schafer, and ACIC 2017.
+
+**[Toward Scalable and Valid Conditional Independence Testing with Spectral Representations](toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe.md)**
+
+:   SpectralCIT approximates the "partial covariance operator"—a core concept in kernel methods for characterizing conditional independence—using low-dimensional spectral features learned by neural networks. It then constructs a simple HSIC-like statistic for testing. By employing a bi-level contrastive algorithm to learn the leading singular features of the operator, the authors prove that the statistic asymptotically follows a chi-squared distribution under the null hypothesis and possesses power guarantees under the alternative hypothesis. This approach effectively bridges the theoretical rigor of kernel methods with the scalability of modern representation learning.
+
 **[Density-Guided Robust Counterfactual Explanations on Tabular Data under Model Multiplicity](density-guided_robust_counterfactual_explanations_on_tabular_data_under_model_mu.md)**
 
 :   DensityFlow reformulates "generating Robust Counterfactual Explanations (RCE) under model multiplicity" as an optimal transport problem with density constraints. It uses Noise Contrastive Estimation (NCE) to train a (K+1)-way discriminator that simultaneously learns classification and class-conditional density. It then employs a Neural ODE to transport query samples along density gradients to the high-density manifold of the target class. In black-box scenarios, it aligns the surrogate only via local distillation on generated trajectories, achieving higher cross-model validity with significantly fewer queries than ensemble baselines.
-
-**[ECSEL: Explainable Classification via Signomial Equation Learning](ecsel_explainable_classification_via_signomial_equation_learning.md)**
-
-:   ECSEL employs "one signomial (sum of power-law terms with real exponents) per category + softmax" as a classifier. Combined with L1 sparse regularization and multi-stage optimization, it recovers 95.86% of target equations on symbolic regression benchmarks like AI Feynman with significantly lower compute than SOTA, while achieving parity with XGBoost/MLP on 11 classification datasets. All feature attributions are derived in closed-form from model parameters.
 
 **[Evaluating Bivariate Causal Statements Based on Mutual Compatibility](evaluating_bivariate_causal_statements_based_on_mutual_compatibility.md)**
 
@@ -97,42 +129,10 @@ item_total: 19
 
 :   This paper formalizes "verbal causal explanations" of rare events as **causal pathways**—subgraphs composed of binarized events. By defining a **pathway explanation score** to quantify the explanatory power of "root causes + mediation pathways" relative to the target event, the authors establish a falsifiable evaluation framework for causal explanations.
 
-**[From Observation to Intervention: A Causal Audit of Expert Importance in Mixture-of-Experts Models](from_observation_to_intervention_a_causal_audit_of_expert_importance_in_mixture-.md)**
-
-:   The authors use an interventional audit of "per-token ablation" to test the implicit assumption in MoE pruning that "observational routing statistics can predict which experts are deletable." On three high-redundancy MoE models, they obtain a clean "three-model null result": none of the 60 metric-layer combinations predict the causal importance of experts after multiple-comparison correction. This suggests that existing pruning methods are effective not because metrics successfully identify "useless experts," but because redundancy in early and middle layers makes almost any selection criterion equally safe.
-
 **[Investigating Memory in Model-Free RL with POPGym Arcade](investigating_memory_in_model-free_rl_with_popgym_arcade.md)**
 
 :   This paper argues that comparing RL memory models solely by returns is unreliable. The authors construct a GPU-accelerated MDP/POMDP "twin" benchmark, POPGym Arcade, and propose four diagnostic tools: Observability Gap, Memory Bias, pixel saliency, and Recall Density. These tools reveal a "value smearing" pathology: memory models incorrectly distribute value credit across irrelevant historical observations, causing a single OOD observation to persistently contaminate policies through the recurrent state.
 
-**[Outcome-Aware Spectral Feature Learning for Instrumental Variable Regression](outcome-aware_spectral_feature_learning_for_instrumental_variable_regression.md)**
-
-:   Addressing the blind spot in Nonparametric Instrumental Variable (NPIV) regression where SpecIV learns spectral features focusing solely on the $X-Z$ relationship while ignoring the outcome $Y$, this paper proposes Augmented Spectral Feature Learning. By adding a regression loss of $Y$ projected onto $Z$ features to the contrastive loss of SpecIV, the method is equivalent to performing a truncated SVD on an "augmented operator" $\mathcal{T}_\delta = [\mathcal{T} \mid \delta r_0]$ that incorporates $Y$ information. This allows for causal effect recovery using extremely low-rank features even in "bad" cases where the structural function $h_0$ is poorly aligned with the top singular functions of $\mathcal{T}$.
-
-**[Rank-Learner: Orthogonal Ranking of Treatment Effects](rank-learner_orthogonal_ranking_of_treatment_effects.md)**
-
-:   The authors propose Rank-Learner, the first Neyman-orthogonal two-stage treatment effect **ranking** learner for observational data. By replacing the indirect "estimate CATE then rank" approach with pairwise soft labels and a doubly robust correction term, it consistently outperforms T/DR-learners and non-orthogonal plug-in rankers on synthetic, semi-synthetic, and Criteo uplift real-world datasets.
-
-**[Tailoring Strictly Proper Scoring Rules for Downstream Tasks: An Application to Causal Inference](tailoring_strictly_proper_scoring_rules_for_downstream_tasks_an_application_to_c.md)**
-
-:   This paper proposes a universal framework: by matching the local second-order curvature of the training loss $w_\ell(p)$ with the curvature of the downstream task error $w_{\text{task}}(p)$, one can derive a strictly proper scoring rule that is "geometrically aligned" with the downstream task. Applying this to IPW estimation of ATE yields a closed-form loss and a closed-form canonical activation function (solving a quartic equation), which consistently outperforms log-loss and covariate balancing baselines on IHDP, Jobs, Kang-Schafer, and ACIC 2017.
-
-**[The (Marginal) Value of a Search Ad: An Online Causal Framework for Repeated Second-price Auctions](the_marginal_value_of_a_search_ad_an_online_causal_framework_for_repeated_second.md)**
-
-:   This paper models the true value of search advertisements as the treatment effect of "winning vs. losing." It designs an online causal learning algorithm that utilizes payment rules under binary feedback in repeated second-price auctions (SPA), achieving a minimax optimal regret of $\widetilde\Theta(\sqrt{dT})$, which is strictly easier to learn than first-price auctions (FPA) under the same setting.
-
-**[The Synthetic Web: Adversarially-Curated Mini-Internets for Diagnosing Epistemic Weaknesses of Language Agents](the_synthetic_web_adversarially-curated_mini-internets_for_diagnosing_epistemic_.md)**
-
-:   This paper constructs a procedurally generated "Synthetic Web" environment. By injecting a single high-credibility honeypot misinformation piece at search rank 0, it causally demonstrates that the accuracy of frontier LLM agents like GPT-5 plummets from 65% to 18% under a 1/1000 adversarial contamination. Notably, models do not increase search efforts and continue to answer with high confidence, revealing a deep-seated "positional anchoring" failure mode.
-
-**[Toward Scalable and Valid Conditional Independence Testing with Spectral Representations](toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe.md)**
-
-:   SpectralCIT approximates the "partial covariance operator"—a core concept in kernel methods for characterizing conditional independence—using low-dimensional spectral features learned by neural networks. It then constructs a simple HSIC-like statistic for testing. By employing a bi-level contrastive algorithm to learn the leading singular features of the operator, the authors prove that the statistic asymptotically follows a chi-squared distribution under the null hypothesis and possesses power guarantees under the alternative hypothesis. This approach effectively bridges the theoretical rigor of kernel methods with the scalability of modern representation learning.
-
 **[Towards a Holistic Understanding of Selection Bias for Causal Effect Identification](towards_a_holistic_understanding_of_selection_bias_for_causal_effect_identificat.md)**
 
 :   This paper provides a unified "distribution-class" framework, characterizing the necessary and sufficient conditions (Condition 1) for the identifiability of the Average Treatment Effect (ATE) across the entire population under selection bias. It proves that this condition is satisfied under c-overlap propensity scores and common distributions such as polynomial exponential families, Gaussian, Laplace, Pareto, and Log-normal. Two estimators, MLE and Score Matching, are proposed with correction using a selection function $\beta(x,y,t)$, which significantly outperform IPW and polynomial regression in synthetic and All of Us semi-synthetic experiments.
-
-**[Unveiling the Structure of Do-Calculus Reasoning via Derivation Graphs](unveiling_the_structure_of_do-calculus_reasoning_via_derivation_graphs.md)**
-
-:   Explicitly representing all equivalent transformations of do-calculus rules through derivation graphs—revealing the structure of the causal expression space and proving that any equivalent expression is reachable within at most 4 rule applications.

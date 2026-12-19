@@ -10,12 +10,12 @@ tags:
   - "paper summaries"
   - "Alignment/RLHF"
 item_list:
-  - u: "accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/"
-    t: "Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity"
-  - u: "oscbench_benchmarking_object_state_change_in_text-to-video_generation/"
-    t: "OSCBench: Benchmarking Object State Change in Text-to-Video Generation"
   - u: "self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz/"
     t: "Self-Correcting Text-to-Video Generation with Misalignment Detection and Localized Refinement"
+  - u: "oscbench_benchmarking_object_state_change_in_text-to-video_generation/"
+    t: "OSCBench: Benchmarking Object State Change in Text-to-Video Generation"
+  - u: "accelerating_training_of_autoregressive_video_generation_models_via_local_optimi/"
+    t: "Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity"
   - u: "teachmaster_generative_teaching_via_code/"
     t: "TeachMaster: Generative Teaching via Code"
 item_total: 4
@@ -30,17 +30,17 @@ item_total: 4
 
 🔥 **Top topics:** Video Generation ×3
 
-**[Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity](accelerating_training_of_autoregressive_video_generation_models_via_local_optimi.md)**
+**[Self-Correcting Text-to-Video Generation with Misalignment Detection and Localized Refinement](self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz.md)**
 
-:   The authors propose the Local Optimization + Representation Continuity (ReCo) training strategy. By optimizing within local windows and constraining smooth transitions of hidden states, they achieve a 2x acceleration in training autoregressive video generation models without sacrificing generation quality.
+:   VideoRepair is introduced as the first training-free, model-agnostic self-correction framework for text-to-video generation. It utilizes MLLMs to detect fine-grained text-video misalignments, preserving correct regions while selectively refining problematic ones. It consistently improves alignment quality across four different T2V backbone models on EvalCrafter and T2V-CompBench.
 
 **[OSCBench: Benchmarking Object State Change in Text-to-Video Generation](oscbench_benchmarking_object_state_change_in_text-to-video_generation.md)**
 
 :   The authors propose OSCBench—the first benchmark specifically designed to evaluate Object State Change (OSC) capabilities in text-to-video (T2V) models. Built on cooking scenarios with 1,120 prompts covering Regular, Novel, and Compositional scenarios, the benchmark reveals that even the strongest T2V models achieve an OSC accuracy of only 0.786.
 
-**[Self-Correcting Text-to-Video Generation with Misalignment Detection and Localized Refinement](self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz.md)**
+**[Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity](accelerating_training_of_autoregressive_video_generation_models_via_local_optimi.md)**
 
-:   VideoRepair is introduced as the first training-free, model-agnostic self-correction framework for text-to-video generation. It utilizes MLLMs to detect fine-grained text-video misalignments, preserving correct regions while selectively refining problematic ones. It consistently improves alignment quality across four different T2V backbone models on EvalCrafter and T2V-CompBench.
+:   The authors propose the Local Optimization + Representation Continuity (ReCo) training strategy. By optimizing within local windows and constraining smooth transitions of hidden states, they achieve a 2x acceleration in training autoregressive video generation models without sacrificing generation quality.
 
 **[TeachMaster: Generative Teaching via Code](teachmaster_generative_teaching_via_code.md)**
 

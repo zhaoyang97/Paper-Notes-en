@@ -2,19 +2,19 @@
 title: >-
   ECCV2024 Time Series Papers · 3 Notes
 description: >-
-  3 ECCV2024 papers in the Time Series area, covering Time-Series Forecasting, Self-Supervised Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  3 ECCV2024 papers in the Time Series area, covering Self-Supervised Learning, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ECCV2024"
   - "Time Series"
   - "AI paper notes"
   - "paper summaries"
-  - "Time-Series Forecasting"
   - "Self-Supervised Learning"
+  - "Time-Series Forecasting"
 item_list:
-  - u: "multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/"
-    t: "Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning"
   - u: "omnisat_self-supervised_modality_fusion_for_earth_observation/"
     t: "OmniSat: Self-Supervised Modality Fusion for Earth Observation"
+  - u: "multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l/"
+    t: "Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning"
   - u: "semantically_guided_representation_learning_for_action_anticipation/"
     t: "Semantically Guided Representation Learning For Action Anticipation"
 item_total: 3
@@ -27,13 +27,13 @@ item_total: 3
 
 📌 **Same area in other venues:** [📷 CVPR2026 (7)](../../CVPR2026/time_series/index.md) · [🔬 ICLR2026 (121)](../../ICLR2026/time_series/index.md) · [💬 ACL2026 (8)](../../ACL2026/time_series/index.md) · [🧪 ICML2026 (45)](../../ICML2026/time_series/index.md) · [🤖 AAAI2026 (31)](../../AAAI2026/time_series/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/time_series/index.md)
 
-**[Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning](multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l.md)**
-
-:   This paper proposes IAFormer (Interaction-Aware Pose Forecasting Transformer). By designing the Interaction Perceptron Module (IPM) to evaluate the level of individual interaction with events, and introducing the Interaction Prior Learning Module (IPLM) to accumulate prior knowledge of high-frequency interaction patterns, it achieves semantic-level multi-person pose forecasting, significantly outperforming existing methods on multiple multi-person scene datasets.
-
 **[OmniSat: Self-Supervised Modality Fusion for Earth Observation](omnisat_self-supervised_modality_fusion_for_earth_observation.md)**
 
 :   This paper proposes OmniSat, a unified framework that fuses heterogeneous remote sensing data—including multi-spectral time-series (S2), SAR time-series (S1), and high-resolution single-temporal images (SPOT/Aerial)—into a unified representation using modality-specific encoders and cross-modal contrastive self-supervised pre-training. It outperforms all unimodal and multimodal baselines on semantic segmentation and crop classification.
+
+**[Multi-person Pose Forecasting with Individual Interaction Perceptron and Prior Learning](multi-person_pose_forecasting_with_individual_interaction_perceptron_and_prior_l.md)**
+
+:   This paper proposes IAFormer (Interaction-Aware Pose Forecasting Transformer). By designing the Interaction Perceptron Module (IPM) to evaluate the level of individual interaction with events, and introducing the Interaction Prior Learning Module (IPLM) to accumulate prior knowledge of high-frequency interaction patterns, it achieves semantic-level multi-person pose forecasting, significantly outperforming existing methods on multiple multi-person scene datasets.
 
 **[Semantically Guided Representation Learning For Action Anticipation](semantically_guided_representation_learning_for_action_anticipation.md)**
 

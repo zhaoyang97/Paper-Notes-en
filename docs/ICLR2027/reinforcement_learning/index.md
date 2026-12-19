@@ -79,7 +79,7 @@ item_total: 47
 
 **🔬 ICLR2027** · **47** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/reinforcement_learning/index.md) · [🧠 NeurIPS2026 (265)](../../NeurIPS2026/reinforcement_learning/index.md) · [💬 EMNLP2026 (16)](../../EMNLP2026/reinforcement_learning/index.md) · [🎞️ ECCV2026 (12)](../../ECCV2026/reinforcement_learning/index.md) · [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md) · [🔬 ICLR2026 (401)](../../ICLR2026/reinforcement_learning/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/reinforcement_learning/index.md) · [🧠 NeurIPS2026 (35)](../../NeurIPS2026/reinforcement_learning/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/reinforcement_learning/index.md) · [📷 CVPR2026 (25)](../../CVPR2026/reinforcement_learning/index.md) · [🔬 ICLR2026 (401)](../../ICLR2026/reinforcement_learning/index.md) · [💬 ACL2026 (46)](../../ACL2026/reinforcement_learning/index.md)
 
 🔥 **Top topics:** Reinforcement Learning ×9 · Adversarial Robustness ×4 · LLM ×2
 

@@ -13,26 +13,26 @@ tags:
   - "Reasoning"
   - "Robotics"
 item_list:
-  - u: "breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/"
-    t: "Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents"
-  - u: "cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/"
-    t: "Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection"
-  - u: "elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/"
-    t: "ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation"
   - u: "govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r/"
     t: "GoViG: Goal-Conditioned Visual Navigation Instruction Generation via Multimodal Reasoning"
-  - u: "groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/"
-    t: "GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap"
+  - u: "breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat/"
+    t: "Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents"
   - u: "libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy/"
     t: "Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System"
   - u: "limited_linguistic_diversity_in_embodied_ai_datasets/"
     t: "Limited Linguistic Diversity in Embodied AI Datasets"
-  - u: "mango_multi-agent_web_navigation_via_global-view_optimization/"
-    t: "Mango: Multi-Agent Web Navigation via Global-View Optimization"
+  - u: "cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti/"
+    t: "Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection"
   - u: "vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr/"
     t: "VLN-NF: Feasibility-Aware Vision-and-Language Navigation with False-Premise Instructions"
   - u: "when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se/"
     t: "When Does Language Matter? Multilingual Instructions Reveal Step-wise Language Sensitivity in Vision-Language-Action Models"
+  - u: "groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens/"
+    t: "GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap"
+  - u: "elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la/"
+    t: "ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation"
+  - u: "mango_multi-agent_web_navigation_via_global-view_optimization/"
+    t: "Mango: Multi-Agent Web Navigation via Global-View Optimization"
   - u: "where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan/"
     t: "Ability-Oriented Failure Attribution for Vision-Language Navigation Agents"
 item_total: 11
@@ -47,25 +47,13 @@ item_total: 11
 
 🔥 **Top topics:** Navigation ×6 · Multimodal/VLM ×4 · Reasoning ×3 · Robotics ×2
 
-**[Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents](breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat.md)**
-
-:   SkillNav decomposes the vision-language navigation task into 5 atomic skills (Direction Adjustment, Vertical Movement, Stop, Landmark Identification, Area Identification) + 1 Temporal Order Planning skill. Each skill fine-tunes a DUET sub-agent using synthetic data, while a training-free VLM router performs temporal reordering + sub-goal localization + skill selection. It achieves SOTA generalization capabilities on GSA-R2R (Test-N-Scene SPL 48% vs. the previous highest of 43%).
-
-**[Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection](cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti.md)**
-
-:   This paper proposes REFORM, shifting multimodal forgery detection from "direct label fitting" to "learning a verifiable forensic reasoning process." Through the ROM reasoning-annotated dataset, dual decoders, and GRPO training, REFORM achieves superior cross-domain generalization and interpretable detection results on ROM, DGM4, and MMFakeBench.
-
-**[ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation](elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la.md)**
-
-:   The paper proposes ElasticFlow, which replaces instantaneous velocity fields with MeanFlow (mean velocity fields) for learning language-conditioned robotic actions. By explicitly encoding control granularity using an "Elastic Time Horizon $\Delta t=t-r$", it achieves 1-NFE single-step inference (~71Hz) and outperforms OpenVLA and $\pi_0$ on long-horizon tasks such as LIBERO-Long and CALVIN ABC-D.
-
 **[GoViG: Goal-Conditioned Visual Navigation Instruction Generation via Multimodal Reasoning](govig_goal-conditioned_visual_navigation_instruction_generation_via_multimodal_r.md)**
 
 :   GoViG proposes a new task of generating navigation instructions based only on initial and goal egocentric observations. It decomposes the task into two steps: "imagining intermediate frames then writing instructions." By jointly training Anole-7B with a dual objective of token-level MSE and label-smoothing CE, and employing one-pass or interleaved multimodal reasoning strategies, the method improves the BLEU-4 score from a baseline of 0.08 to 0.32, maintaining 0.27 on cross-domain real-world videos.
 
-**[GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap](groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens.md)**
+**[Breaking Down and Building Up: Mixture of Skill-Based Vision-and-Language Navigation Agents](breaking_down_and_building_up_mixture_of_skill-based_vision-and-language_navigat.md)**
 
-:   GROKE proposes evaluating navigation instructions **without any vision** by serializing OpenStreetMap (OSM) data into JSON and utilizing Gemini-3 Pro as a follower agent to execute instructions on the graph. Navigation metrics (Navigation Error / SR / SDTW) serve as proxies for instruction quality. Compared to heuristic baselines on Map2Seq, it reduces Navigation Error (NE) by 68.5%, and results show that NE is significantly correlated with human judgment of "instruction clarity" ($r = -0.31, p < 0.01$).
+:   SkillNav decomposes the vision-language navigation task into 5 atomic skills (Direction Adjustment, Vertical Movement, Stop, Landmark Identification, Area Identification) + 1 Temporal Order Planning skill. Each skill fine-tunes a DUET sub-agent using synthetic data, while a training-free VLM router performs temporal reordering + sub-goal localization + skill selection. It achieves SOTA generalization capabilities on GSA-R2R (Test-N-Scene SPL 48% vs. the previous highest of 43%).
 
 **[Libra-VLA: Achieving Learning Equilibrium via Asynchronous Coarse-to-Fine Dual-System](libra-vla_achieving_learning_equilibrium_via_asynchronous_coarse-to-fine_dual-sy.md)**
 
@@ -75,9 +63,9 @@ item_total: 11
 
 :   This paper performs a systematic "linguistic diversity audit" on mainstream VLA training corpora (RT-1, BRIDGE, TacoPlay, Language Table, LIBERO). By quantifying lexical, semantic, and syntactic dimensions, it reveals that VLA data contains **< 2% unique instructions, RT-1 has only 49 unique words in the entire corpus, and negation/conditional sentences account for < 1%**. This "template-based poverty" compared to instruction-tuning corpora (OASST2 93%, Alpaca 99.8% unique) may be the root cause of VLA models' vulnerability to paraphrasing and generalization failures.
 
-**[Mango: Multi-Agent Web Navigation via Global-View Optimization](mango_multi-agent_web_navigation_via_global-view_optimization.md)**
+**[Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection](cultivating_forensic_reasoning_for_generalizable_multimodal_manipulation_detecti.md)**
 
-:   Mango constructs a global approximate structure of a website before navigation and employs Thompson Sampling to dynamically allocate a limited navigation budget among candidate URLs. This prevents LLM web agents from blindly exploring from the homepage and significantly outperforms baselines such as AgentOccam and WebWalker on WebVoyager and WebWalkerQA.
+:   This paper proposes REFORM, shifting multimodal forgery detection from "direct label fitting" to "learning a verifiable forensic reasoning process." Through the ROM reasoning-annotated dataset, dual decoders, and GRPO training, REFORM achieves superior cross-domain generalization and interpretable detection results on ROM, DGM4, and MMFakeBench.
 
 **[VLN-NF: Feasibility-Aware Vision-and-Language Navigation with False-Premise Instructions](vln-nf_feasibility-aware_vision-and-language_navigation_with_false-premise_instr.md)**
 
@@ -86,6 +74,18 @@ item_total: 11
 **[When Does Language Matter? Multilingual Instructions Reveal Step-wise Language Sensitivity in Vision-Language-Action Models](when_does_language_matter_multilingual_instructions_reveal_step-wise_language_se.md)**
 
 :   By translating the LIBERO robotic manipulation benchmark into ten languages, this paper systematically reveals for the first time that VLA models suffer a 30–50% drop in success rates under non-English instructions. It identifies that "linguistic influence is highly non-uniform across execution steps"—where only a few critical steps are sensitive to language but dominate failure cases. Based on this, a method for inference-time representation alignment specifically on these steps is proposed, significantly recovering multilingual performance.
+
+**[GROKE: Vision-Free Navigation Instruction Evaluation via Graph Reasoning on OpenStreetMap](groke_vision-free_navigation_instruction_evaluation_via_graph_reasoning_on_opens.md)**
+
+:   GROKE proposes evaluating navigation instructions **without any vision** by serializing OpenStreetMap (OSM) data into JSON and utilizing Gemini-3 Pro as a follower agent to execute instructions on the graph. Navigation metrics (Navigation Error / SR / SDTW) serve as proxies for instruction quality. Compared to heuristic baselines on Map2Seq, it reduces Navigation Error (NE) by 68.5%, and results show that NE is significantly correlated with human judgment of "instruction clarity" ($r = -0.31, p < 0.01$).
+
+**[ElasticFlow: One-Step Physics-Consistent Policy with Elastic Time Horizons for Language-Guided Manipulation](elasticflow_one-step_physics-consistent_policy_with_elastic_time_horizons_for_la.md)**
+
+:   The paper proposes ElasticFlow, which replaces instantaneous velocity fields with MeanFlow (mean velocity fields) for learning language-conditioned robotic actions. By explicitly encoding control granularity using an "Elastic Time Horizon $\Delta t=t-r$", it achieves 1-NFE single-step inference (~71Hz) and outperforms OpenVLA and $\pi_0$ on long-horizon tasks such as LIBERO-Long and CALVIN ABC-D.
+
+**[Mango: Multi-Agent Web Navigation via Global-View Optimization](mango_multi-agent_web_navigation_via_global-view_optimization.md)**
+
+:   Mango constructs a global approximate structure of a website before navigation and employs Thompson Sampling to dynamically allocate a limited navigation budget among candidate URLs. This prevents LLM web agents from blindly exploring from the homepage and significantly outperforms baselines such as AgentOccam and WebWalker on WebVoyager and WebWalkerQA.
 
 **[Ability-Oriented Failure Attribution for Vision-Language Navigation Agents](where_did_it_go_wrong_capability-oriented_failure_attribution_for_vision-and-lan.md)**
 

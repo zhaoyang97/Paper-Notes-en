@@ -10,6 +10,8 @@ tags:
   - "paper summaries"
   - "Adversarial Robustness"
 item_list:
+  - u: "project-probe-aggregate_efficient_fine-tuning_for_group_robustness/"
+    t: "Project-Probe-Aggregate: Efficient Fine-Tuning for Group Robustness"
   - u: "as_language_models_scale_low-order_linear_depth_dynamics_emerge/"
     t: "As Language Models Scale, Low-order Linear Depth Dynamics Emerge"
   - u: "classifier-guided_clip_distillation_for_unsupervised_multi-label_classification/"
@@ -20,8 +22,6 @@ item_list:
     t: "Learning from Neighbors: Category Extrapolation for Long-Tail Learning"
   - u: "let_samples_speak_mitigating_spurious_correlation_by_exploiting_the_clusterness_/"
     t: "Let Samples Speak: Mitigating Spurious Correlation by Exploiting the Clusterness of Samples"
-  - u: "project-probe-aggregate_efficient_fine-tuning_for_group_robustness/"
-    t: "Project-Probe-Aggregate: Efficient Fine-Tuning for Group Robustness"
 item_total: 6
 ---
 
@@ -31,6 +31,10 @@ item_total: 6
 **📷 CVPR2025** · **6** paper notes
 
 📌 **Same area in other venues:** [📷 CVPR2026 (3)](../../CVPR2026/social_computing/index.md) · [🔬 ICLR2026 (17)](../../ICLR2026/social_computing/index.md) · [💬 ACL2026 (45)](../../ACL2026/social_computing/index.md) · [🧪 ICML2026 (9)](../../ICML2026/social_computing/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/social_computing/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/social_computing/index.md)
+
+**[Project-Probe-Aggregate: Efficient Fine-Tuning for Group Robustness](project-probe-aggregate_efficient_fine-tuning_for_group_robustness.md)**
+
+:   This paper proposes Project-Probe-Aggregate (PPA), a three-step framework that improves the group robustness of foundation models without group annotations, using less than 0.01% of trainable parameters. PPA projects features to remove class proxies and amplify bias, probes group labels corrected with group priors, and aggregates group weights.
 
 **[As Language Models Scale, Low-order Linear Depth Dynamics Emerge](as_language_models_scale_low-order_linear_depth_dynamics_emerge.md)**
 
@@ -51,7 +55,3 @@ item_total: 6
 **[Let Samples Speak: Mitigating Spurious Correlation by Exploiting the Clusterness of Samples](let_samples_speak_mitigating_spurious_correlation_by_exploiting_the_clusterness_.md)**
 
 :   > Based on abstract: Deep learning models are known to often learn features that spuriously correlate with the class label during training but are irrelevant to the prediction task. Existing methods typically address this issue by annotating potential spurious attributes, or filtering spurious features based on some emp
-
-**[Project-Probe-Aggregate: Efficient Fine-Tuning for Group Robustness](project-probe-aggregate_efficient_fine-tuning_for_group_robustness.md)**
-
-:   This paper proposes Project-Probe-Aggregate (PPA), a three-step framework that improves the group robustness of foundation models without group annotations, using less than 0.01% of trainable parameters. PPA projects features to remove class proxies and amplify bias, probes group labels corrected with group priors, and aggregates group weights.

@@ -2,7 +2,7 @@
 title: >-
   ACL2025 Recommender Systems Papers · 7 Notes
 description: >-
-  7 ACL2025 papers in the Recommender Systems area, covering Recommendation, LLM, Dialogue, Compression, Personalized Generation and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  7 ACL2025 papers in the Recommender Systems area, covering Recommendation, LLM, Personalized Generation, Dialogue, Compression and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ACL2025"
   - "Recommender Systems"
@@ -10,22 +10,22 @@ tags:
   - "paper summaries"
   - "Recommendation"
   - "LLM"
+  - "Personalized Generation"
   - "Dialogue"
   - "Compression"
-  - "Personalized Generation"
 item_list:
+  - u: "lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/"
+    t: "LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences"
+  - u: "kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/"
+    t: "KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models"
   - u: "beyond_single_labels_improving_conversational_recommendation_through_llm-powered/"
     t: "Beyond Single Labels: Improving Conversational Recommendation through LLM-Powered Data Augmentation"
-  - u: "bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/"
-    t: "Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation"
   - u: "cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems/"
     t: "CoVE: Compressed Vocabulary Expansion Makes Better LLM-based Recommender Systems"
   - u: "gram_generative_recommendation/"
     t: "GRAM: Generative Recommendation via Semantic-aware Multi-granular Late Fusion"
-  - u: "kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_/"
-    t: "KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models"
-  - u: "lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_/"
-    t: "LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences"
+  - u: "bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r/"
+    t: "Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation"
   - u: "reclm_recommendation_instruction_tuning/"
     t: "RecLM: Recommendation Instruction Tuning"
 item_total: 7
@@ -40,13 +40,17 @@ item_total: 7
 
 🔥 **Top topics:** Recommendation ×6 · LLM ×4
 
+**[LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences](lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_.md)**
+
+:   Proposed the LOTUS leaderboard, which uniformly evaluates the detailed image captioning capabilities of Large Vision-Language Models across three dimensions: description quality (alignment, descriptiveness, language complexity), side effects (hallucinations, toxicity), and societal bias (gender, skin tone), while supporting customized evaluation based on user preferences.
+
+**[KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models](kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_.md)**
+
+:   Proposes KERL, a unified food recommendation system that combines the FoodKG knowledge graph with Multi-LoRA fine-tuning of Phi-3-mini. It accomplishes three functions: personalized recipe recommendation (F1=0.973), recipe generation, and micronutrient estimation, performance-wise significantly outperforming baseline LLMs and traditional embedding methods.
+
 **[Beyond Single Labels: Improving Conversational Recommendation through LLM-Powered Data Augmentation](beyond_single_labels_improving_conversational_recommendation_through_llm-powered.md)**
 
 :   To address the false negative problem in conversational recommender systems (where items users might like are incorrectly labeled as negative samples), an LLM-powered data augmentation framework is proposed. It generates synthetic labels through semantic retrieval and relevance scoring, and balances semantic relevance with collaborative information via a two-stage training strategy.
-
-**[Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation](bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r.md)**
-
-:   This paper proposes the Laser framework, which inserts trainable virtual tokens as prefixes and suffixes to a frozen LLM (Bi-Tuning) to inject user-item collaborative information, and designs an MoE-based M-Former to capture diverse characteristics of different users, achieving parameter-efficient sequential recommendation.
 
 **[CoVE: Compressed Vocabulary Expansion Makes Better LLM-based Recommender Systems](cove_compressed_vocabulary_expansion_makes_better_llm-based_recommender_systems.md)**
 
@@ -56,13 +60,9 @@ item_total: 7
 
 :   This work proposes GRAM, a generative recommendation framework. By utilizing **semantic-to-lexical translation**, it encodes implicit hierarchical taxonomic and collaborative relationships of items into the LLM vocabulary space. Employing **multi-granular late fusion**, it independently encodes different-grained prompts and fuses them at the decoder side, yielding Recall@5 improvements of 11.5–16.0% and NDCG@5 improvements of 5.3–13.6% across four benchmarks.
 
-**[KERL: Knowledge-Enhanced Personalized Recipe Recommendation using Large Language Models](kerl_knowledge-enhanced_personalized_recipe_recommendation_using_large_language_.md)**
+**[Laser: Bi-Tuning with Collaborative Information for Controllable LLM-Based Sequential Recommendation](bi-tuning_with_collaborative_information_for_controllable_llm-based_sequential_r.md)**
 
-:   Proposes KERL, a unified food recommendation system that combines the FoodKG knowledge graph with Multi-LoRA fine-tuning of Phi-3-mini. It accomplishes three functions: personalized recipe recommendation (F1=0.973), recipe generation, and micronutrient estimation, performance-wise significantly outperforming baseline LLMs and traditional embedding methods.
-
-**[LOTUS: A Leaderboard for Detailed Image Captioning from Quality to Societal Bias and User Preferences](lotus_a_leaderboard_for_detailed_image_captioning_from_quality_to_societal_bias_.md)**
-
-:   Proposed the LOTUS leaderboard, which uniformly evaluates the detailed image captioning capabilities of Large Vision-Language Models across three dimensions: description quality (alignment, descriptiveness, language complexity), side effects (hallucinations, toxicity), and societal bias (gender, skin tone), while supporting customized evaluation based on user preferences.
+:   This paper proposes the Laser framework, which inserts trainable virtual tokens as prefixes and suffixes to a frozen LLM (Bi-Tuning) to inject user-item collaborative information, and designs an MoE-based M-Former to capture diverse characteristics of different users, achieving parameter-efficient sequential recommendation.
 
 **[RecLM: Recommendation Instruction Tuning](reclm_recommendation_instruction_tuning.md)**
 

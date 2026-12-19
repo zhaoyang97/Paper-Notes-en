@@ -11,24 +11,24 @@ tags:
   - "Time-Series Forecasting"
   - "LLM"
 item_list:
-  - u: "connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/"
-    t: "Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity"
+  - u: "moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/"
+    t: "MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm"
+  - u: "how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/"
+    t: "How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts"
+  - u: "judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/"
+    t: "Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction"
+  - u: "intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/"
+    t: "InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE"
   - u: "harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex/"
     t: "Harnessing the Unseen: The Hidden Influence of Intrinsic Knowledge in Long-Context Language Models"
   - u: "hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/"
     t: "HN-MVTS: HyperNetwork-based Multivariate Time Series Forecasting"
-  - u: "how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-/"
-    t: "How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts"
-  - u: "intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora/"
-    t: "InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE"
-  - u: "judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti/"
-    t: "Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction"
-  - u: "moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm/"
-    t: "MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm"
-  - u: "resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/"
-    t: "Resource Efficient Sleep Staging via Multi-Level Masking and Prompt Learning"
   - u: "scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai/"
     t: "Scaling and Transferability of Annealing Strategies in Large Language Model Training"
+  - u: "connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi/"
+    t: "Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity"
+  - u: "resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/"
+    t: "Resource Efficient Sleep Staging via Multi-Level Masking and Prompt Learning"
 item_total: 9
 ---
 
@@ -39,9 +39,21 @@ item_total: 9
 
 📌 **Same area in other venues:** [📷 CVPR2026 (8)](../../CVPR2026/llm_efficiency/index.md) · [🔬 ICLR2026 (171)](../../ICLR2026/llm_efficiency/index.md) · [💬 ACL2026 (23)](../../ACL2026/llm_efficiency/index.md) · [🧪 ICML2026 (48)](../../ICML2026/llm_efficiency/index.md) · [🧠 NeurIPS2025 (34)](../../NeurIPS2025/llm_efficiency/index.md) · [📹 ICCV2025 (1)](../../ICCV2025/llm_efficiency/index.md)
 
-**[Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity](connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi.md)**
+**[MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm](moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm.md)**
 
-:   Co-Sparsify proposes a connectivity-aware sparsification framework that restricts 3-node interactions to biconnected components and 2-node interactions to connected components, eliminating provably redundant computation. It preserves full 2-FWL expressivity while substantially improving efficiency, achieving state-of-the-art results on synthetic substructure counting tasks and benchmarks including ZINC and QM9.
+:   This paper proposes MoETTA, a test-time adaptation framework that reparameterizes LayerNorm into multiple structurally decoupled expert branches. A routing mechanism assigns samples from different domains to different experts, enabling multi-directional parameter updates and overcoming the limitations of a single adaptation path under mixed distribution shifts. The paper also introduces two more realistic evaluation benchmarks—potpourri and potpourri+—and achieves state-of-the-art performance across all settings.
+
+**[How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts](how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-.md)**
+
+:   This paper proposes MASS, a framework that adaptively expands the MoE expert pool via gradient-based semantic drift detection, combined with a Top-p confidence routing strategy, to automatically discover the optimal number of experts without hyperparameter search while enhancing semantic differentiation across experts.
+
+**[Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction](judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti.md)**
+
+:   This paper proposes Judge Q, which introduces trainable soft tokens into the model vocabulary and trains their attention patterns to align with those of actual decoding tokens, enabling them to replace local-window queries for evaluating KV cache importance during the prefill stage. This approach better preserves global information, achieving ~1-point improvement on LongBench and 3+ points on RULER.
+
+**[InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE](intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora.md)**
+
+:   This paper proposes InterMoE, a Dynamic Temporal-Selective MoE architecture for text-driven two-person 3D interaction motion generation that addresses individual identity preservation and semantic fidelity. A Synergistic Router fuses semantic and kinematic features to guide routing, while Dynamic Temporal Selection enables each expert to adaptively select key temporal frames. The method achieves a 9% FID reduction on InterHuman and 22% on InterX.
 
 **[Harnessing the Unseen: The Hidden Influence of Intrinsic Knowledge in Long-Context Language Models](harnessing_the_unseen_the_hidden_influence_of_intrinsic_knowledge_in_long-contex.md)**
 
@@ -51,26 +63,14 @@ item_total: 9
 
 :   This paper proposes HN-MVTS, which employs a HyperNetwork to generate channel-specific weights for the final prediction layer, striking a balance between channel-independent (CI) and channel-dependent (CD) modeling. As a plug-and-play module, it improves forecasting accuracy of various backbone models including DLinear, PatchTST, and TSMixer without incurring additional inference overhead.
 
-**[How Many Experts Are Enough? Towards Optimal Semantic Specialization for Mixture-of-Experts](how_many_experts_are_enough_towards_optimal_semantic_specialization_for_mixture-.md)**
+**[Scaling and Transferability of Annealing Strategies in Large Language Model Training](scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai.md)**
 
-:   This paper proposes MASS, a framework that adaptively expands the MoE expert pool via gradient-based semantic drift detection, combined with a Top-p confidence routing strategy, to automatically discover the optimal number of experts without hyperparameter search while enhancing semantic differentiation across experts.
+:   This paper proposes a model-agnostic predictive framework that decomposes training loss into a forward-effect term (learning rate integral $S$), an annealing momentum term (Adam-style momentum integral $M$), and a model-size term $N$. It demonstrates that annealing strategies can be transferred from small models/small batches to large models/large batches, achieving a prediction MAPE below 2%.
 
-**[InterMoE: Individual-Specific 3D Human Interaction Generation via Dynamic Temporal-Selective MoE](intermoe_individual-specific_3d_human_interaction_generation_via_dynamic_tempora.md)**
+**[Connectivity-Guided Sparsification of 2-FWL GNNs Preserving Full Expressivity](connectivity-guided_sparsification_of_2-fwl_gnns_preserving_full_expressivity_wi.md)**
 
-:   This paper proposes InterMoE, a Dynamic Temporal-Selective MoE architecture for text-driven two-person 3D interaction motion generation that addresses individual identity preservation and semantic fidelity. A Synergistic Router fuses semantic and kinematic features to guide routing, while Dynamic Temporal Selection enables each expert to adaptively select key temporal frames. The method achieves a 9% FID reduction on InterHuman and 22% on InterX.
-
-**[Judge Q: Trainable Queries for Optimized Information Retention in KV Cache Eviction](judge_q_trainable_queries_for_optimized_information_retention_in_kv_cache_evicti.md)**
-
-:   This paper proposes Judge Q, which introduces trainable soft tokens into the model vocabulary and trains their attention patterns to align with those of actual decoding tokens, enabling them to replace local-window queries for evaluating KV cache importance during the prefill stage. This approach better preserves global information, achieving ~1-point improvement on LongBench and 3+ points on RULER.
-
-**[MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm](moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm.md)**
-
-:   This paper proposes MoETTA, a test-time adaptation framework that reparameterizes LayerNorm into multiple structurally decoupled expert branches. A routing mechanism assigns samples from different domains to different experts, enabling multi-directional parameter updates and overcoming the limitations of a single adaptation path under mixed distribution shifts. The paper also introduces two more realistic evaluation benchmarks—potpourri and potpourri+—and achieves state-of-the-art performance across all settings.
+:   Co-Sparsify proposes a connectivity-aware sparsification framework that restricts 3-node interactions to biconnected components and 2-node interactions to connected components, eliminating provably redundant computation. It preserves full 2-FWL expressivity while substantially improving efficiency, achieving state-of-the-art results on synthetic substructure counting tasks and benchmarks including ZINC and QM9.
 
 **[Resource Efficient Sleep Staging via Multi-Level Masking and Prompt Learning](resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning.md)**
 
 :   This paper proposes MASS (Mask-Aware Sleep Staging), a framework that achieves reliable sleep staging using only **10% of the original EEG signal** through a multi-level masking strategy and hierarchical prompt learning mechanism, providing a practical solution for resource-constrained wearable sleep monitoring systems.
-
-**[Scaling and Transferability of Annealing Strategies in Large Language Model Training](scaling_and_transferability_of_annealing_strategies_in_large_language_model_trai.md)**
-
-:   This paper proposes a model-agnostic predictive framework that decomposes training loss into a forward-effect term (learning rate integral $S$), an annealing momentum term (Adam-style momentum integral $M$), and a model-size term $N$. It demonstrates that annealing strategies can be transferred from small models/small batches to large models/large batches, achieving a prediction MAPE below 2%.

@@ -1,0 +1,712 @@
+---
+title: >-
+  NeurIPS2026 LLM Agent Papers · 156 Notes
+description: >-
+  156 NeurIPS2026 papers in the LLM Agent area, covering Agents, LLM, Reinforcement Learning, Reasoning, Dialogue, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+tags:
+  - "NeurIPS2026"
+  - "LLM Agent"
+  - "AI paper notes"
+  - "paper summaries"
+  - "Agents"
+  - "LLM"
+  - "Reinforcement Learning"
+  - "Reasoning"
+  - "Dialogue"
+  - "Multimodal/VLM"
+item_list:
+  - u: "inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems/"
+    t: "Inductive Deductive Synthesis: Enabling AI to Generate Formally Verified Systems"
+  - u: "litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm/"
+    t: "LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments"
+  - u: "fisher-r1_training_llm_agents_for_reliable_hypothesis_testing/"
+    t: "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing"
+  - u: "fisher_r1_training_llm_agents_for_reliable_hypothesis_testing/"
+    t: "Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing"
+  - u: "skillopt_executive_strategy_for_self-evolving_agent_skills/"
+    t: "SkillOpt: Executive Strategy for Self-Evolving Agent Skills"
+  - u: "echo_terminal_agents_learn_world_models_for_free/"
+    t: "ECHO: Terminal Agents Learn World Models for Free"
+  - u: "skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks/"
+    t: "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks"
+  - u: "memskill_learning_and_evolving_memory_skills_for_self_evolving_agents/"
+    t: "MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents"
+  - u: "hyperagents/"
+    t: "Hyperagents"
+  - u: "skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents/"
+    t: "Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents"
+  - u: "skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents/"
+    t: "Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents"
+  - u: "claw_eval_towards_trustworthy_evaluation_of_autonomous_agents/"
+    t: "CLAW-Eval: Towards Trustworthy Evaluation of Autonomous Agents"
+  - u: "skillos_learning_skill_curation_for_self-evolving_agents/"
+    t: "SkillOS: Learning Skill Curation for Self-Evolving Agents"
+  - u: "evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/"
+    t: "EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience"
+  - u: "mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser/"
+    t: "MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers"
+  - u: "agents_last_exam/"
+    t: "Agents' Last Exam"
+  - u: "genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula/"
+    t: "GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators"
+  - u: "skillgen_verified_inference-time_agent_skill_synthesis/"
+    t: "SkillGen: Verified Inference-Time Agent Skill Synthesis"
+  - u: "3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/"
+    t: "3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code"
+  - u: "workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi/"
+    t: "Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies"
+  - u: "avo_agentic_variation_operators_for_autonomous_evolutionary_search/"
+    t: "AVO: Agentic Variation Operators for Autonomous Evolutionary Search"
+  - u: "agentabstain_do_llm_agents_know_when_not_to_act/"
+    t: "AgentAbstain: Do LLM Agents Know When Not to Act?"
+  - u: "gym_anything_turn_any_software_into_an_agent_environment/"
+    t: "Gym-Anything: Turn Any Software into an Agent Environment"
+  - u: "colosseum_auditing_collusion_in_cooperative_multi-agent_systems/"
+    t: "Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems"
+  - u: "colosseum_auditing_collusion_in_cooperative_multi_agent_systems/"
+    t: "Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems"
+  - u: "learning_to_continually_learn_via_meta-learning_agentic_memory_designs/"
+    t: "Learning to Continually Learn via Meta-learning Agentic Memory Designs"
+  - u: "learning_to_continually_learn_via_meta_learning_agentic_memory_designs/"
+    t: "Learning to Continually Learn via Meta-Learning Agentic Memory Designs"
+  - u: "useful_memories_become_faulty_when_continuously_updated_by_llms/"
+    t: "Useful Memories Become Faulty When Continuously Updated by LLMs"
+  - u: "jobbench_aligning_agent_work_with_human_will/"
+    t: "JobBench: Aligning Agent Work With Human Will"
+  - u: "llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc/"
+    t: "LLM-based Multi-Agent Blackboard System for Information Discovery in Data Science"
+item_total: 156
+---
+
+<!-- Auto-generated by src/gen_blog_index.py --lang en -->
+# 🦾 LLM Agent
+
+**🧠 NeurIPS2026** · **156** paper notes
+
+📌 **Same area in other venues:** [🔬 ICLR2027 (45)](../../ICLR2027/llm_agent/index.md) · [🤖 AAAI2027 (13)](../../AAAI2027/llm_agent/index.md) · [💬 EMNLP2026 (34)](../../EMNLP2026/llm_agent/index.md) · [📷 CVPR2026 (45)](../../CVPR2026/llm_agent/index.md) · [🔬 ICLR2026 (211)](../../ICLR2026/llm_agent/index.md) · [💬 ACL2026 (125)](../../ACL2026/llm_agent/index.md)
+
+🔥 **Top topics:** Agents ×56 · LLM ×44 · Reinforcement Learning ×8 · Reasoning ×4 · Dialogue ×4
+
+**[Inductive Deductive Synthesis: Enabling AI to Generate Formally Verified Systems](inductive_deductive_synthesis_enabling_ai_to_generate_formally_verified_systems.md)**
+
+:   Inductive Deductive Synthesis (IDS) uses proof-checker feedback to build implementations and proofs together and benchmarks to select efficient candidates: it passed 7/7 distributed key-value store consistency specifications, versus 2/7 for each of two general-purpose coding agents.
+
+**[LITMUS: Benchmarking Behavioral Jailbreaks of LLM Agents in Real OS Environments](litmus_benchmarking_behavioral_jailbreaks_of_llm_agents_in_real_os_environm.md)**
+
+:   LITMUS is an agent-safety benchmark that judges system evidence and final replies separately. When they disagree, the dialogue alone misses some observed effects.
+
+**[Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](fisher-r1_training_llm_agents_for_reliable_hypothesis_testing.md)**
+
+:   This paper exposes the critical failure mode where frontier LLM agents execute runnable code yet make subtle inferential errors during hypothesis testing, introduces P-Bench with 425 expert-audited tasks, and trains Fisher-R1 using synthetic tasks and z-score outcome-grounded RL to score 33.0% on Hard Strict pass@1 with the 14B variant, ahead of the reported baselines on that metric but not on every metric.
+
+**[Fisher-R1: Training LLM Agents for Reliable Hypothesis Testing](fisher_r1_training_llm_agents_for_reliable_hypothesis_testing.md)**
+
+:   Fisher-R1 trains an open-weight agent on verifiable synthetic tasks and evaluates it on P-Bench, a benchmark of 425 real-data tasks; its 14B variant leads the reported baselines on Hard Strict pass@1 at 33.0%, but still fails about two-thirds of single attempts.
+
+**[SkillOpt: Executive Strategy for Self-Evolving Agent Skills](skillopt_executive_strategy_for_self-evolving_agent_skills.md)**
+
+:   SkillOpt treats the external skill document of a frozen agent as an optimizable state, proposes bounded edits from minibatch reflection, and accepts only versions that improve on a held-out selection split, achieving the best or tied-best result in all 52 measured model–benchmark–harness cells.
+
+**[ECHO: Terminal Agents Learn World Models for Free](echo_terminal_agents_learn_world_models_for_free.md)**
+
+:   ECHO supplements GRPO's action loss by predicting terminal output already in each trajectory, without extra rollouts or a second actor forward pass; against matched GRPO runs, it roughly doubles TerminalBench-2.0 pass@1 for two base Qwen3 models.
+
+**[SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](skillsbench_benchmarking_how_well_agent_skills_work_across_diverse_tasks.md)**
+
+:   Presents SkillsBench, the first paired-evaluation benchmark treating Agent Skills as first-class evaluation artifacts across 87 tasks and 8 domains, demonstrating that expert-curated Skills improve agent resolution rates by +16.6 percentage points on average across 18 model–harness configurations.
+
+**[MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents](memskill_learning_and_evolving_memory_skills_for_self_evolving_agents.md)**
+
+:   MemSkill reframes static agent memory operations into a learnable and evolvable skill bank, where an RL controller dynamically selects relevant Top-K skills for single-pass memory updates by an LLM executor, while an LLM designer periodically analyzes hard-case failures to refine and expand skills, significantly improving conversational and embodied agent benchmarks.
+
+**[Hyperagents](hyperagents.md)**
+
+:   Hyperagents integrate task execution and meta-level modification into a unified self-referential program, enabling open-ended metacognitive self-improvement that breaks domain-specific task alignment and compounds capabilities across diverse benchmarks.
+
+**[Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents](skill-sd_skill-conditioned_self-distillation_for_multi-turn_llm_agents.md)**
+
+:   Addressing the challenges of sparse rewards and non-unique solution paths in multi-turn LLM agents, Skill-SD abstracts the agent's historical trajectories into dynamic natural-language skills to condition a synchronized teacher model, leveraging an importance-weighted reverse-KL loss for gradient-correct per-token self-distillation while leaving the student free of retrieval dependence at inference.
+
+**[Skill-SD: Skill-Conditioned Self-Distillation for Multi-turn LLM Agents](skill_sd_skill_conditioned_self_distillation_for_multi_turn_llm_agents.md)**
+
+:   Skill-SD summarizes an agent's historical interaction trajectories into compact natural language skills that condition only a privileged teacher during training, utilizing an importance-weighted reverse-KL loss and dynamic parameter synchronization to internalize strategic guidance into an on-policy student without inference-time retrieval overhead.
+
+**[CLAW-Eval: Towards Trustworthy Evaluation of Autonomous Agents](claw_eval_towards_trustworthy_evaluation_of_autonomous_agents.md)**
+
+:   CLAW-Eval establishes an end-to-end auditable benchmark for autonomous agents that integrates trajectory traces, server-side audit logs, and environment snapshots across 300 heterogeneous tasks, evaluating completion, embedded safety constraints, and perturbation robustness.
+
+**[SkillOS: Learning Skill Curation for Self-Evolving Agents](skillos_learning_skill_curation_for_self-evolving_agents.md)**
+
+:   Addressing the one-off problem-solving limitation of agents in streaming tasks, SkillOS decouples the system into a frozen executor and a trainable skill curator optimized via GRPO on skill-dependent task streams, enabling autonomous, OS-like management of Markdown skill libraries.
+
+**[EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience](evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie.md)**
+
+:   EvoCUA overcomes the scalability bottlenecks and causal feedback deficit of static training data in native Computer Use Agents by integrating a verifiable synthesis engine, a high-concurrency sandbox infrastructure, and an evolving experience learning cycle, achieving an open-source state-of-the-art 56.7% success rate on the OSWorld benchmark.
+
+**[MCP-Atlas: A Large-Scale Benchmark for Tool-Use Competency with Real MCP Servers](mcp_atlas_a_large_scale_benchmark_for_tool_use_competency_with_real_mcp_ser.md)**
+
+:   Addressing the lack of cross-server orchestration, realistic server complexities, and objective grading in existing tool benchmarks, MCP-Atlas introduces 1,000 expert-crafted tasks across 36 production MCP servers and 220 tools, using trajectory-decoupled atomic claim-level scoring alongside an 11-category diagnostic taxonomy to show that 63.3% of frontier agent failures stem from cognitive breakdowns rather than tool mechanics.
+
+**[Agents' Last Exam](agents_last_exam.md)**
+
+:   Developed with over 250 industry experts across 13 industry clusters and 55 digital subfields, Agents' Last Exam (ALE) benchmarks Generalist Computer-Use Agents on 1K+ long-horizon authentic workflows, revealing that frontier agent systems achieve less than 1% full pass rate on the hardest industrial tier.
+
+**[GenEnv: Difficulty-Aligned Co-Evolution Between LLM Agents and Environment Simulators](genenv_difficulty_aligned_co_evolution_between_llm_agents_and_environment_simula.md)**
+
+:   GenEnv establishes a two-player co-evolutionary game between an agent and a generative environment simulator, using a Gaussian-shaped $\alpha$-curriculum reward to anchor task difficulty in the agent's "zone of proximal development" and outperforming Gemini 2.5 Pro offline augmentation using 3.3$\times$ less synthetic data.
+
+**[SkillGen: Verified Inference-Time Agent Skill Synthesis](skillgen_verified_inference-time_agent_skill_synthesis.md)**
+
+:   SkillGen introduces a training-free, multi-agent framework that automatically synthesizes a single auditable inference-time skill from baseline agent trajectories via contrastive induction and a closed-loop generation-verification-refinement pipeline gated by causal net-effect evaluation.
+
+**[3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code](3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code.md)**
+
+:   3DCodeBench introduces a comprehensive benchmark spanning 212 semantic categories and 26K multimodal prompt-code-mesh triplets paired with the 3DCodeArena human preference platform, systematically dissecting the execution capabilities, API adaptabilities, and physical plausibility bottlenecks of 12 frontier VLMs.
+
+**[Workspace-Bench 1.0: Benchmarking AI Agents on Workspace Tasks with Large-Scale File Dependencies](workspace-bench_10_benchmarking_ai_agents_on_workspace_tasks_with_large-scale_fi.md)**
+
+:   To tackle the core challenges of heterogeneous file dependencies and version lineage in realistic office environments, this paper introduces Workspace-Bench, the first large-scale benchmark for Workspace Learning comprising 5 worker profiles, 74 file formats, 388 tasks, and 7,399 rubrics, exposing critical bottlenecks in existing top agents on cross-file and version reasoning.
+
+**[AVO: Agentic Variation Operators for Autonomous Evolutionary Search](avo_agentic_variation_operators_for_autonomous_evolutionary_search.md)**
+
+:   Elevates large language models from passive candidate generators to self-directed evolutionary variation operators (AVO), autonomously evolving an attention kernel on NVIDIA Blackwell B200 GPUs over 7 continuous days that outperforms cuDNN by up to 3.5% and FlashAttention-4 by up to 10.5%.
+
+**[AgentAbstain: Do LLM Agents Know When Not to Act?](agentabstain_do_llm_agents_know_when_not_to_act.md)**
+
+:   AgentAbstain introduces the first systematic evaluation benchmark and automated synthesis pipeline (AbstainGen) for agentic abstention across pre-execution and runtime scenarios, revealing that even the top frontier model (Gemini 3.1 Pro) achieves only 59.5% paired accuracy and demonstrating that task-solving competence scales independently of calibrated restraint.
+
+**[Gym-Anything: Turn Any Software into an Agent Environment](gym_anything_turn_any_software_into_an_agent_environment.md)**
+
+:   Gym-Anything introduces an automated environment-building framework via a multi-agent creation-audit loop grounded in U.S. GDP data, converting 200 software applications into standardized CUA environments and constructing CUA-World with 10K+ tasks alongside the challenging CUA-World-Long benchmark.
+
+**[Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems](colosseum_auditing_collusion_in_cooperative_multi-agent_systems.md)**
+
+:   Colosseum establishes a rigorous trace-evaluable framework for auditing collusion in cooperative LLM-based multi-agent systems by casting coordination tasks as Distributed Constraint Optimization Problems (DCOPs), pairing LLM-as-a-judge dialogue evaluation with counterfactual regret metrics and secret-channel behavioral probes to uncover emergent and action-level collusive deviations.
+
+**[Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems](colosseum_auditing_collusion_in_cooperative_multi_agent_systems.md)**
+
+:   Colosseum establishes a formal collusion auditing framework that models cooperative multi-agent systems as Distributed Constraint Optimization Problems (DCOPs), pairing secret-channel behavioral probes with dual-track regret and communication metrics to reveal emergent collusion and "collusion on paper" across 19 frontier LLMs.
+
+**[Learning to Continually Learn via Meta-learning Agentic Memory Designs](learning_to_continually_learn_via_meta-learning_agentic_memory_designs.md)**
+
+:   ALMA introduces an open-ended meta-learning framework over an executable Python code search space, allowing a Meta Agent to automatically discover domain-specialized agentic memory architectures that consistently outperform handcrafted baselines on sequential decision-making benchmarks.
+
+**[Learning to Continually Learn via Meta-Learning Agentic Memory Designs](learning_to_continually_learn_via_meta_learning_agentic_memory_designs.md)**
+
+:   ALMA introduces an open-ended meta-learning framework that searches over executable code to automatically evolve domain-specialized agentic memory designs and retrieval-update mechanisms, outperforming state-of-the-art human-crafted memory systems across diverse sequential decision-making benchmarks.
+
+**[Useful Memories Become Faulty When Continuously Updated by LLMs](useful_memories_become_faulty_when_continuously_updated_by_llms.md)**
+
+:   This paper systematically demonstrates that LLM-based agentic memory consolidation suffers from severe non-monotonic utility degradation—even when distilling from ground-truth trajectories—and shows that preserving raw episodic traces alongside explicitly gated consolidation outperforms forced iterative rewrites.
+
+**[JobBench: Aligning Agent Work With Human Will](jobbench_aligning_agent_work_with_human_will.md)**
+
+:   JobBench shifts the evaluation of workplace agents from economic replacement to human delegation desire, curating 130 realistic workspace tasks across 35 occupations evaluated under 4,631 fact-anchored chained criteria where frontier models max out at only 45.9%.
+
+**[LLM-based Multi-Agent Blackboard System for Information Discovery in Data Science](llm_based_multi_agent_blackboard_system_for_information_discovery_in_data_scienc.md)**
+
+:   Addressing the context-window saturation of single agents and the rigid task-assignment bottlenecks of master-slave multi-agent systems in heterogeneous data lakes, this paper introduces a decentralized blackboard multi-agent system where a central coordinator broadcasts requirements and specialized helper agents volunteer solutions based on local data understanding, achieving 13%–57% relative gains in end-to-end task completion and up to 9% higher file discovery F1 scores.
+
+**[Reinforcement World Model Learning for LLM-based Agents](reinforcement_world_model_learning_for_llm-based_agents.md)**
+
+:   Reinforcement World Model Learning (RWML) introduces a self-supervised mid-training paradigm that optimizes action-conditioned textual world models via GRPO with embedding sim-to-real gap rewards, bypassing expert trajectories and task-success rewards while substantially boosting downstream agent planning.
+
+**[PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments](physicianbench_evaluating_llm_agents_in_real_world_ehr_environments.md)**
+
+:   PhysicianBench introduces an execution-grounded benchmark of 100 clinician-validated, long-horizon tasks across 21 subspecialties in a standard FHIR R4 EHR environment, evaluating LLM agents via 670 granular checkpoints and revealing that the best model (GPT-5.5) achieves only 46.3% single-attempt pass rate and 28.0% consistency.
+
+**[AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems](agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste.md)**
+
+:   AgentForesight reframes multi-agent failure analysis into an online auditing paradigm, curating the AFTraj-22K corpus and employing a coarse-to-fine reinforcement learning recipe to train a 7B auditor that detects decisive errors on unfolding prefixes, outperforming leading proprietary models like GPT-4.1.
+
+**[AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems](agentforesight_online_auditing_for_early_failure_prediction_in_multi_agent_syste.md)**
+
+:   AgentForesight reframes multi-agent failure detection as online prefix auditing, developing the AFTraj-22K corpus and training a 7B auditor via a coarse-to-fine reinforcement learning recipe (BPPO + GRPO) that triggers alarms and attributes fault at the earliest decisive error without access to future steps.
+
+**[SETA: Scaling Environments for Terminal Agents](seta_scaling_environments_for_terminal_agents.md)**
+
+:   Addressing the critical lack of scalable training environments and reliable verification signals for terminal agents, SETA introduces a scalable framework combining grounded multi-source synthesis (SETA-Synth) with adaptive difficulty and context evolution (SETA-Evol), creating SETA-Env with over 4,500 executable containerized RL environments and achieving state-of-the-art results on Terminal-Bench 2.0 for both 8B and large-scale backbones.
+
+**[CAMELS Can Use Computers Too: System-Level Security for Computer Use Agents](camels_can_use_computers_too_system_level_security_for_computer_use_agents.md)**
+
+:   Addressing the vulnerability of computer use agents to prompt injection, this paper adapts the Dual-LLM isolation paradigm to vision-based CUAs via single-shot upfront planning and the NOVA methodology, enforcing formal Control Flow Integrity while uncovering residual data-flow Branch Steering threats.
+
+**[LLM Agents Already Know When to Call Tools - Even Without Reasoning](llm_agents_already_know_when_to_call_tools_-_even_without_reasoning.md)**
+
+:   This paper demonstrates that tool necessity is linearly decodable from LLM hidden states prior to generation (AUROC 0.89–0.96) across model families even when verbalized reasoning fails, and introduces Probe&Prefill, a training-free steering method that slashes tool calls by 48% with only a 1.7% drop in accuracy.
+
+**[llm agents already know when to call tools - even without reasoning](llm_agents_already_know_when_to_call_tools_even_without_reasoning.md)**
+
+:   This paper introduces When2Tool, the first controlled benchmark for tool-call decision-making, demonstrating that LLM pre-generation hidden states linearly encode tool necessity with high precision, and develops Probe&Prefill to prune nearly half of unnecessary tool calls with negligible accuracy loss.
+
+**[SkillOrchestra: Learning to Route Agents via Skill Transfer](skillorchestra_learning_to_route_agents_via_skill_transfer.md)**
+
+:   SkillOrchestra shifts multi-turn agent orchestration away from end-to-end reinforcement learning by discovering and maintaining a reusable Skill Handbook that models fine-grained agent competencies and costs, achieving superior accuracy while cutting training costs by up to 700x and eliminating routing collapse.
+
+**[Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems.md)**
+
+:   To address gradient-norm explosion and training instability in multi-agent LLM systems optimized via global GRPO baselines, Dr. MAS introduces an agent-wise advantage normalization strategy alongside a unified, lifecycle-aware GPU resource framework, yielding substantial gains in math reasoning and multi-turn search.
+
+**[Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems.md)**
+
+:   Dr. MAS identifies gradient-norm explosion in cooperative multi-agent LLM systems under GRPO caused by global baseline mismatch with heterogeneous agent reward distributions, resolving it via per-agent advantage normalization and lifecycle-aware GPU pooling.
+
+**[AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation](agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation.md)**
+
+:   Addressing the flaw of binary pass/fail evaluation in software engineering agents, this paper introduces AgentLens and the AgentLens-Bench dataset, utilizing Prefix Tree Acceptors to merge diverse correct solution spaces and context-aware intent labeling to reveal that 10.7% of passing trajectories are brittle "Lucky Passes" driven by trial-and-error and missing verification.
+
+**[TerminalWorld: Benchmarking Agents on Real-World Terminal Tasks](terminalworld_benchmarking_agents_on_real-world_terminal_tasks.md)**
+
+:   TerminalWorld introduces a scalable data engine that automatically reverse-engineers 80,870 raw asciinema terminal recordings into 1,530 verified terminal tasks (with a 200-task human-vetted Verified core subset), revealing that state-of-the-art LLMs plateau at a 62.5% pass rate and suffer an efficiency paradox where failed trials consume 3.3× more tokens.
+
+**[AIRA 2: Overcoming Bottlenecks in AI Research Agents](aira_2_overcoming_bottlenecks_in_ai_research_agents.md)**
+
+:   AIRA 2 overcomes the three structural bottlenecks of sample throughput, validation overfitting, and static operators in AI research agents via an asynchronous multi-GPU steady-state evolutionary pool, a Hidden Consistent Evaluation (HCE) protocol, and dynamically scoped ReAct operators, achieving a 24-hour mean Percentile Rank of 81.5% and a 72-hour rank of 83.1% on MLE-bench-30.
+
+**[EvoMemBench: Benchmarking Agent Memory from a Self-Evolving Perspective](evomembench_benchmarking_agent_memory_from_a_self_evolving_perspective.md)**
+
+:   EvoMemBench establishes the first open benchmark to evaluate agent memory from a self-evolving perspective, decoupling memory evaluation along two orthogonal axes—scope (in-episode vs. cross-episode) and content (knowledge vs. execution)—across 15 representative memory systems and uncovering critical bottlenecks in memory revision, context competition, and cross-domain transfer.
+
+**[From Raw Experience to Skill Consumption: A Systematic Study of Model-Generated Agent Skills](from_raw_experience_to_skill_consumption_a_systematic_study_of_model_generated_a.md)**
+
+:   This paper presents a systematic evaluation and mechanistic diagnosis of model-generated agent skills across the full "experience generation $\to$ skill extraction $\to$ skill consumption" lifecycle, proposes disentangled Extraction Efficacy (EE) and Target Evolvability (TE) metrics, exposes a severe negative correlation between textual plausibility and downstream utility, and validates a drop-in meta-skill prior based on failure mechanism encoding, actionable specificity, and risk blacklists that delivers consistent improvements across all domains.
+
+**[General Agent Evaluation](general_agent_evaluation.md)**
+
+:   IBM Research and MIT present Exgentic and the Unified Protocol, delivering the first full-factorial evaluation across 5 agent architectures × 5 LLMs × 6 benchmarks, showing that general agents match customized specialists on 4/6 domains while uncovering stark architecture and benchmark generality sinks in open-weight models.
+
+**[Self-Compacting Language Model Agents](self-compacting_language_model_agents.md)**
+
+:   Introduces SelfCompact, a training-free adaptive context compaction scaffold that pairs an inline summarization tool with a lightweight rubric probe, enabling models to autonomously identify closed reasoning units and compact trajectories, cutting token costs by 30–70% while improving reasoning accuracy.
+
+**[Measuring AI Agents' Progress on Multi-Step Cyber Attack Scenarios](measuring_ai_agents_progress_on_multi_step_cyber_attack_scenarios.md)**
+
+:   The UK AI Security Institute (UK AISI) benchmarks seven frontier AI models across 18 months on 32-step corporate and 7-step ICS cyber ranges, showing that multi-step autonomous attack progress scales log-linearly with inference-time compute (up to 59% gain from 10M to 100M tokens) while physical ICS disruption remains sharply constrained.
+
+**[Agentic Abstention: Do Agents Know When to Stop Instead of Act?](agentic_abstention_do_agents_know_when_to_stop_instead_of_act.md)**
+
+:   This paper formalizes Agentic Abstention as a sequential POMDP decision problem, establishes a 28,000-task benchmark across web shopping, terminal, and QA environments, reveals that current agents struggle significantly with timely abstention, and introduces convolve, a parameter-free context-engineering method that distills execution trajectories into reusable stopping rules to improve timely abstention.
+
+**[GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations](groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations.md)**
+
+:   Addressing the limitation of existing agent memory systems tailored exclusively to dyadic single-user settings, this paper introduces GroupMemBench, the first multi-party long-term conversation memory benchmark, showing that leading memory systems collapse under group dynamics and are even outperformed by bare BM25 retrieval.
+
+**[GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations](groupmembench_benchmarking_llm_agent_memory_in_multi_party_conversations.md)**
+
+:   Addressing the limitation of existing LLM agent memory systems designed solely for dyadic single-user settings, this paper introduces GroupMemBench, the first multi-party conversation benchmark evaluating long-term group memory, exposing a severe collapse in existing systems under multi-user structures and Theory-of-Mind lexical shifts (reaching only 46.0% average accuracy).
+
+**[Quest: Training Frontier Deep Research Agents with Fully Synthetic Tasks](quest_training_frontier_deep_research_agents_with_fully_synthetic_tasks.md)**
+
+:   Quest presents a fully open, reproducible recipe for frontier deep research agents that leverages only 8K fully synthetic rubric-tree tasks, structured three-bucket context condensation, and a three-stage training pipeline (MT+SFT+RL), matching or outperforming proprietary deep research agents across eight diverse benchmarks.
+
+**[Recursive Multi-Agent Systems](recursive_multi-agent_systems.md)**
+
+:   RecursiveMAS casts multi-agent collaboration as a unified latent-space recursive computation loop, connecting heterogeneous agents via lightweight two-layer residual projection modules (RecursiveLink) and an inner-outer loop optimization algorithm to achieve stable end-to-end co-evolution while slashing token and runtime overhead.
+
+**[Recursive Multi-Agent Systems](recursive_multi_agent_systems.md)**
+
+:   RecursiveMAS reformulates heterogeneous multi-agent collaboration into unified latent-space recursive computation via lightweight residual RecursiveLink modules, co-optimizing the entire loop through inner-outer training while slashing token usage and runtime latency.
+
+**[Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents](memory-r2_fair_credit_assignment_for_long-horizon_memory-augmented_llm_agents.md)**
+
+:   Addressing the core challenge that divergent memory states cause unfair credit assignment in trajectory-level RL for long-horizon agents, Memory-R2 introduces LoGo-GRPO to combine global trajectory optimization with local rerollouts from shared intermediate memory states, a shared-parameter extractor–manager co-learning scheme, and progressive curriculum training to achieve superior and data-efficient memory policy learning.
+
+**[Memory-R2: Fair Credit Assignment for Long-Horizon Memory-Augmented LLM Agents](memory_r2_fair_credit_assignment_for_long_horizon_memory_augmented_llm_agen.md)**
+
+:   Addressing the non-stationary environment and unfair trajectory comparisons caused by memory modifications in multi-session agent RL, this paper proposes LoGo-GRPO, a credit-assignment algorithm combining global trajectory optimization with local rerollouts from shared intermediate memory states, alongside shared-backbone extractor-manager co-learning and curriculum training.
+
+**[The Illusion of Multi-Agent Advantage](the_illusion_of_multi-agent_advantage.md)**
+
+:   Through rigorous benchmarking across traditional reasoning and dynamic agentic benchmarks comparing six automated multi-agent frameworks against budget-matched Chain-of-Thought with Self-Consistency (CoT-SC), alongside a diagnostic synthetic benchmark (SMFR) and an Expert-MAS upper bound, this paper uncovers widespread "architectural bloat" and "functional collapse" in current automated multi-agent systems despite incurring up to 10× higher inference costs.
+
+**[Automatic Textbook Formalization](automatic_textbook_formalization.md)**
+
+:   This paper introduces a multi-agent autoformalization framework grounded in battle-tested software engineering practices, deploying approximately 30,000 Claude 4.5 Opus agents to fully formalize a 500+ page graduate algebraic combinatorics textbook into a 130K-line Lean 4 codebase in one week, successfully verifying all 340 target theorems and definitions.
+
+**[From Chats to Markets: AgenticPay for LLM-Powered Negotiation in Multi-Agent Commerce](from_chats_to_markets_agenticpay_for_llm_powered_negotiation_in_multi_agent_comm.md)**
+
+:   AgenticPay is a unified benchmark and evaluation framework for multi-agent commercial negotiation spanning 4 realistic multimodal scenarios and 8 market topologies across 160 tasks; empirical findings demonstrate that while frontier LLMs reach verbal agreements quickly, they suffer major performance gaps in non-zero-sum value creation and competitive multi-party reasoning.
+
+**[Harnessing Agentic Evolution](harnessing_agentic_evolution.md)**
+
+:   AEvo formulates agentic evolution as an interactive environment with accumulated context as state, utilizing an external protected harness where a meta-agent edits the underlying evolution mechanism or operating context to enable robust, long-horizon search.
+
+**[To trust or not to trust: Attention-based Trust Management for LLM Multi-Agent Systems](to_trust_or_not_to_trust_attention_based_trust_management_for_llm_multi_agent_sy.md)**
+
+:   Addressing the vulnerability where LLM multi-agent systems indiscriminately trust incoming messages, this paper establishes a six-dimensional trustworthiness taxonomy grounded in human communication theory, proposes a lightweight attention-based evaluator (A-Trust), and introduces a two-tier Trust Management System (TMS) enabling real-time message filtering and dynamic agent tracking.
+
+**[Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis](unify-agent_a_unified_multimodal_agent_for_world-grounded_image_synthesis.md)**
+
+:   Addressing the vulnerability of unified multimodal models to long-tail knowledge hallucination caused by frozen parametric memory, Unify-Agent reframes image generation into an end-to-end "Think-Research-Recaption-Generate" sequential decision pipeline, leveraging the synergy between low-level VAE perceptual latents and high-level ViT semantic tokens to achieve state-of-the-art world-grounded visual synthesis.
+
+**[Unify-Agent: A Unified Multimodal Agent for World-Grounded Image Synthesis](unify_agent_a_unified_multimodal_agent_for_world_ground.md)**
+
+:   Addressing the failure of existing unified multimodal models on long-tail concepts due to frozen parametric memory, Unify-Agent reformulates image generation into an end-to-end interleaved decision pipeline (Think, Research, Recaption, Generate), leveraging the synergy between VAE perceptual latents and ViT semantic representations to achieve high-fidelity, world-grounded image synthesis.
+
+**[Agent Security is a Systems Problem](agent_security_is_a_systems_problem.md)**
+
+:   Reframing agent security as a systems security problem, this work argues that the underlying AI model must be treated as an untrusted component, enforcing deterministic security invariants at the encompassing system level via instruction-data separation, verifiable least-privilege policy generation, and information flow control (IFC).
+
+**[$\chi$-Bench: Can AI Agents Automate End-to-End, Long-Horizon, Policy-Rich Healthcare Workflows?](chi_bench_can_ai_agents_automate_end_to_end_long_horizon_policy_rich_healthcare_.md)**
+
+:   Addressing end-to-end healthcare operations characterized by long horizons, strict policy compliance, and multi-role transitions, this paper establishes $\chi$-Bench—an in-situ evaluation benchmark comprising 20 simulated healthcare applications, 87 MCP tools, and a 1,279-document managed-care operations handbook—demonstrating that state-of-the-art frontier agents achieve at best 28.0% pass@1 and drop to near-zero success in multi-case sessions and two-agent arenas.
+
+**[FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive.md)**
+
+:   FlowSteer introduces the Agent Designing Agentic Workflows paradigm, establishing an executable graph-state environment called Workflow Canvas and a reinforced progressive editing mechanism that decouples design from execution, training a lightweight director policy via token-masked and structural diversity-gated GRPO to significantly outperform static, search-based, and RL baselines across 12 benchmarks and 6 LLM backends.
+
+**[FlowSteer: Towards Agents Designing Agentic Workflows via Reinforced Progressive Canvas Editing](flowsteer_towards_agents_designing_agentic_workflows_via_reinforced_progressive_.md)**
+
+:   FlowSteer proposes a new paradigm of "Agent Designing Agentic Workflows," enabling a lightweight policy agent to progressively build and self-repair executable workflow graphs in an interactive canvas environment trained via end-to-end reinforcement learning.
+
+**[Agentic AI Scientists Are Not Built for Autonomous Scientific Discovery](agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery.md)**
+
+:   Addressing excessive claims of fully autonomous "AI scientists", this position and empirical paper identifies four fundamental structural barriers—the McNamara fallacy in problem selection, training corpus omissions of tacit and failure knowledge, diversity compression from preference optimization, and invalid single-turn benchmarks—and outlines concrete design remedies including physics-grounded simulators, persistent mutable epistemic states, and mandatory machine preregistration.
+
+**[Group of Skills: Group-Structured Skill Retrieval for Agent Skill Libraries](group_of_skills_group_structured_skill_retrieval_for_agent_skill_libraries.md)**
+
+:   GoSkills is an inference-time group-structured skill retrieval method that replaces flat atomic skill lists or implicit dependency bundles with role-labeled execution contracts, achieving substantial gains in task success and execution efficiency under strict context budgets.
+
+**[Mstar: Every Task Deserves Its Own Memory Harness](mstar_every_task_deserves_its_own_memory_harness.md)**
+
+:   Addressing the poor cross-task generalization of static memory systems, Mstar represents an LLM agent's memory harness as an executable Python module jointly defining Schema, Logic, and Instruction, automatically discovering task-specialized optimal memory architectures via reflective code evolution and population-based program search.
+
+**[FML-bench: A Controlled Study of AI Research Agent Strategies from the Perspective of Search Dynamics](fml_bench_a_controlled_study_of_ai_research_agent_strategies_from_the_perspectiv.md)**
+
+:   FML-bench introduces an 18-task benchmark spanning 10 ML domains that decouples agent search strategies from execution infrastructure and tracks 12 process-level behavioral metrics, revealing that strategy complexity does not guarantee performance, greedy search suits opportunity-dense tasks while multi-branch exploration suits opportunity-sparse ones, and validating an adaptive switching agent that outperforms both.
+
+**[Group-Graph Policy Optimization for Long-Horizon Agentic Reinforcement Learning](group_graph_policy_optimization_for_long_horizon_agentic_reinforcement_learning.md)**
+
+:   To tackle severe reward sparsity, high-variance state valuation, and myopic credit assignment in long-horizon agentic RL, G2PO transforms multi-trajectory rollouts into a global state-transition graph, employing group-aggregation state-value estimation and edge-centric advantage estimation to achieve up to 22.2% higher success rates over GRPO on ALFWorld and WebShop with virtually zero computational overhead.
+
+**[Economy of Minds: Emerging Multi-Agent Intelligence with Economic Interactions](economy_of_minds_emerging_multi_agent_intelligence_with_economic_interactions.md)**
+
+:   Inspired by Friedrich Hayek's decentralized market theory, Economy of Minds (EoM) organizes weak partial LLM agents through local competitive auctions, peer-to-peer bucket-brigade payments, and wealth-based evolutionary selection, enabling global multi-step planning and specialization to emerge without centralized coordination.
+
+**[OneMillion-Bench: How Far Are Language Agents from Human Experts?](onemillion-bench_how_far_are_language_agents_from_human_experts.md)**
+
+:   To bridge the gap between exam-style benchmarks and economically consequential demands, this paper introduces $OneMillion-Bench, a benchmark of 400 expert-curated tasks across 5 professional domains that directly evaluates agents via senior labor replacement costs and asymmetric negative penalty rubrics.
+
+**[Understanding the Challenges in Iterative Generative Optimization with LLMs](understanding_the_challenges_in_iterative_generative_opt.md)**
+
+:   Systematically analyzes the fragility of LLM-based iterative generative optimization across code, workflows, and prompts, formalizing how three hidden design choices—starting artifacts, credit horizon, and experience batching—determine optimization outcomes, and provides practical guidelines.
+
+**[BankerToolBench: Evaluating AI Agents in End-to-End Investment Banking Workflows](bankertoolbench_evaluating_ai_agents_in_end_to_end_investment_banking_workflows.md)**
+
+:   Introduces BankerToolBench, the first end-to-end benchmark for junior investment banking workflows developed with 502 bankers spanning 100 multi-file tasks and 100+ rubric criteria per task, alongside Gandalf, an executable Agent-as-a-Judge verifier, demonstrating that 0% of outputs from current frontier models are client-ready.
+
+**[CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use](cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step.md)**
+
+:   To overcome the lack of verifiable rewards and the high engineering cost of executable sandboxes in multi-turn, multi-step agentic tool use, CM2 introduces an RL framework combining fine-grained binary checklist rewards with a "sparse in assignment, dense in criteria" optimization strategy in a 5,000-tool simulated environment, significantly outperforming supervised fine-tuning baselines.
+
+**[LPS-Bench: Benchmarking Safety Awareness of Computer-Use Agents in Long-Horizon Planning under Benign and Adversarial Scenarios](lps_bench_benchmarking_safety_awareness_of_computer_use_agents_in_long_hori.md)**
+
+:   Presents LPS-Bench, a benchmark evaluating the safety awareness of computer-use agents during long-horizon planning via 570 sandboxed test cases and trajectory-level criteria, revealing widespread safety failures under benign ambiguity and adversarial manipulation.
+
+**[Model-Adaptive Tool Necessity Reveals the Knowing-Doing Gap in LLM Tool Use](model_adaptive_tool_necessity_reveals_the_knowing_doing_gap_in_llm_tool_use.md)**
+
+:   This paper introduces an empirical, model-adaptive definition of tool necessity and demonstrates via hidden-state linear probing that tool-calling failure predominantly originates from a geometric knowing-doing gap where internal recognition of necessity collapses into near-orthogonality with action execution at the readout token.
+
+**[OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents](openwebrl_demystifying_online_multi-turn_reinforcement_learning_for_visual_web_a.md)**
+
+:   Addressing the severe scalability bottleneck and distribution shift of static demonstration-based web agents, OpenWebRL establishes a full-stack open framework for online multi-turn RL directly on live websites, enabling a 4B model to outperform much larger open baselines and match frontier proprietary systems.
+
+**[OpenWebRL: Demystifying Online Multi-turn Reinforcement Learning for Visual Web Agents](openwebrl_demystifying_online_multi_turn_reinforcement_learning_for_visual_web_a.md)**
+
+:   Presents OpenWebRL, the first open framework for training visual web agents via online multi-turn reinforcement learning directly on live websites, achieving open-source SOTA on three live-web benchmarks with a 4B model using only 412 demonstration trajectories and 2.2K online tasks.
+
+**[SkillMaster: Toward Autonomous Skill Mastery in LLM Agents](skillmaster_toward_autonomous_skill_mastery_in_llm_agents.md)**
+
+:   SkillMaster frames skill management as closed-loop tool calls within the agent's policy, providing dense skill-quality rewards via counterfactual utility evaluation on related probe tasks, and decouples task execution from skill learning using DualAdv-GRPO to achieve autonomous skill mastery.
+
+**[TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing](twinrouterbench_fast_static_and_live_dynamic_evaluation.md)**
+
+:   TwinRouterBench introduces the first step-level routing benchmark designed specifically for multi-turn agentic workloads, using complementary static and live dynamic tracks to reduce API cost by 53.1% on SWE-bench without sacrificing task resolution.
+
+**[TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing](twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll.md)**
+
+:   Presents TwinRouterBench, the first step-level routing benchmark designed for realistic multi-turn agentic workloads, featuring a 970-row execution-verified offline static track with zero-judge deterministic arithmetic scoring alongside a 100-case live SWE-bench Verified dynamic track that validates a 53.1% API cost reduction while maintaining task resolution.
+
+**[VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems](verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi-agent_sys.md)**
+
+:   Addressing the bottleneck where local agent logs fail to detect cross-step inconsistencies and coordination breakdowns, this paper presents VerifyMAS, an error-first hypothesis verification framework that decouples multi-agent failure attribution into trajectory-level three-way error validation and fine-grained agent localization, achieving substantial diagnostic gains across multiple benchmarks.
+
+**[VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems](verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys.md)**
+
+:   To overcome the limitations of joint prediction and agent-first attribution in capturing cross-step and cross-agent global failures, VerifyMAS introduces an error-first hypothesis verification framework that decouples failure attribution into trajectory-level three-way error verification and fine-grained responsible agent localization, complemented by specialized verifier fine-tuning.
+
+**[Can LLM Agents Respond to Disasters? Benchmarking Heterogeneous Geospatial Reasoning in Emergency Operations](can_llm_agents_respond_to_disasters_benchmarking_heterogeneous_geospatial_reason.md)**
+
+:   Introduces DORA, the first agentic benchmark for end-to-end operational disaster response, comprising 515 expert-designed tasks across 45 real-world disaster events and a 108-tool MCP library, revealing severe compositional fragility and domain grounding bottlenecks in 13 frontier LLMs.
+
+**[Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents](auto_dreamer_learning_offline_memory_consolidation_for_language_agents.md)**
+
+:   Inspired by complementary learning systems theory, Auto-Dreamer decouples fast per-session memory writing from slow offline region rewriting, using GRPO with a counterfactual utility reward to boost agent success rates while compressing active memory banks by up to 12×.
+
+**[Autonomous Continual Learning for Environment Adaptation of Computer-Use Agents](autonomous_continual_learning_for_environment_adaptation_of_computer_use_agents.md)**
+
+:   Presents ACuRL, an autonomous curriculum reinforcement learning framework for computer-use agents that continuously adapts models to target environments without human data via capability-guided task generation and state-difference-based trajectory evaluation.
+
+**[CEO-Bench: Can Agents Play the Long Game?](ceo_bench_can_agents_play_the_long_game.md)**
+
+:   CEO-Bench simulates a 500-day software startup (NovaMind) with 34 tools and a 19-table SQL database, evaluating whether LLM agents can orchestrate long-horizon strategy, infer hidden states under noisy feedback, and adapt to evolving competitive and macroeconomic environments.
+
+**[FutureSim: Replaying World Events to Evaluate Adaptive Agents](futuresim_replaying_world_events_to_evaluate_adaptive_agents.md)**
+
+:   FutureSim evaluates frontier LLM agents on long-horizon test-time adaptation and uncertainty reasoning by sandboxing them within an offline chronological replay of post-cutoff world news and evaluating their evolving probability distributions via the strictly proper Brier Skill Score.
+
+**[InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search](interlv-search_benchmarking_interleaved_multimodal_agentic_search.md)**
+
+:   Introduces InterLV-Search, the first benchmark for interleaved language-vision agentic search that redefines intermediate visual evidence from an answer endpoint to a search-controlling pivot, encompassing 2,061 examples across active seeking, controlled offline multi-hop, and open-web single-chain/multi-branch exploration.
+
+**[InterLV-Search: Benchmarking Interleaved Multimodal Agentic Search](interlv_search_benchmarking_interleaved_multimodal_agentic_search.md)**
+
+:   Introduces InterLV-Search, the first benchmark for interleaved language-vision agentic search across three progressive levels (active visual evidence seeking, controlled offline interleaved search, and open-web multi-branch search), along with the standardized InterLV-Agent framework, revealing that even top-tier multimodal agents struggle with visual search control and evidence integration, remaining below 50% accuracy.
+
+**[Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents](meta-cognitive_memory_policy_optimization_for_long-horizon_llm_agents.md)**
+
+:   To tackle credit assignment issues and belief deviation caused by semantic noise accumulation in recursive memory summarization, this paper proposes Metacognitive Memory Policy Optimization (MMPO), introducing a self-supervised Belief Entropy signal as fine-grained intermediate supervision to stabilize reasoning across context lengths up to 3.5M tokens.
+
+**[Meta-Cognitive Memory Policy Optimization for Long-Horizon LLM Agents](meta_cognitive_memory_policy_optimization_for_long_horizon_llm_agents.md)**
+
+:   Addressing ambiguous credit assignment and compounding semantic noise in recursive memory agents under sparse outcome rewards, MMPO formulates long-horizon reasoning as a POMDP, introduces Belief Entropy via dual-probe anchor questions to quantify cognitive uncertainty, and injects dense sub-trajectory supervision through group-relative advantage estimation to sustain robust reasoning up to 3.5M tokens.
+
+**[TIMEWARP: Evaluating Web Agents by Revisiting the Past](timewarp_evaluating_web_agents_by_revisiting_the_past.md)**
+
+:   TIMEWARP introduces a multi-version web benchmark spanning distinct historical eras of the internet to evaluate the temporal robustness of web agents, coupled with TIMETRAJ plan distillation and full-response behavior cloning that significantly boosts cross-version generalization.
+
+**[Tracing Agentic Failure from the Flow of Success](tracing_agentic_failure_from_the_flow_of_success.md)**
+
+:   To tackle the long-horizon diagnostic bottleneck in LLM-based agentic systems, this paper introduces Oat, an unsupervised failure attribution method based on Neural Controlled Differential Equations (Neural CDEs) that trains exclusively on successful trajectories to characterize normal latent dynamics, localizing failure-contributing steps at inference time in milliseconds without frontier LLM queries.
+
+**[Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback](agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_.md)**
+
+:   Agent2World proposes an automated tool-augmented multi-agent framework that synthesizes symbolic world models through deep web research, sandboxed code implementation, and adaptive testing (unit tests and ReAct simulation), while transforming verified multi-turn interaction traces via rejection sampling into an effective SFT data engine.
+
+**[PACE: A Proxy for Agentic Capability Evaluation](pace_a_proxy_for_agentic_capability_evaluation.md)**
+
+:   PACE introduces a framework that constructs a compact proxy benchmark from atomic non-agentic evaluation instances via decoupled SVD leverage and target-relevance selection combined with bootstrap regression, accurately predicting expensive agentic benchmark performances with under 4% MAE using only 100 static questions and slashing evaluation costs by over 99%.
+
+**[PhGPO: Pheromone-Guided Policy Optimization for Long-Horizon Tool Planning](phgpo_pheromone-guided_policy_optimization_for_long-horizon_tool_planning.md)**
+
+:   Inspired by ant colony optimization, PhGPO distills verified successful tool-use trajectories into an explicit pheromone transition prior on an MCP-grounded tool graph, using evaporation, deposition, and task retrieval to guide GRPO sampling and progressive curriculum training for long-horizon tool planning.
+
+**[Same Signal, Opposite Meaning: Direction-Informed Adaptive Learning for LLM Agents](same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents.md)**
+
+:   Uncovering that the relationship between uncertainty signals and test-time compute utility reverses across agent environments and LLM backbones due to Simpson's paradox, this paper proposes DIAL, a direction-informed sparse gating framework trained via signal-agnostic counterfactual exploration.
+
+**[Same Signal, Opposite Meaning: Direction-Informed Adaptive Learning for LLM Agents](same_signal_opposite_meaning_direction_informed_adaptive_learning_for_llm_agents.md)**
+
+:   Uncovers that the relationship between uncertainty signals and test-time compute utility reverses across interactive environments and model backbones, and proposes DIAL, a sparse adaptive gating framework trained via signal-agnostic counterfactual exploration that significantly advances the success-cost Pareto frontier.
+
+**[BioXArena: Benchmarking LLM Agents on Multi-Modal Biomedical Machine Learning Tasks](bioxarena_benchmarking_llm_agents_on_multi-modal_biomedical_machine_learning_tas.md)**
+
+:   BioXArena introduces a standardized biomedical machine learning coding benchmark spanning 76 tasks across 9 domains, requiring LLM agents to write runnable code, train predictive models, and submit predictions on held-out test splits under controlled compute and runtime budgets, comprehensively evaluating 18 agent-backbone configurations across predictive accuracy and execution reliability.
+
+**[Consumer Search and Social Learning in Agentic Markets](consumer_search_and_social_learningin_agentic_markets.md)**
+
+:   This paper introduces a microeconomic theoretical model of sequential consumer search and market-wide social learning in AI-mediated agentic markets, characterizing the optimal index-based search policy and demonstrating that while cheaper search consistently expands the learned firm pool and consumer surplus, more informative search under aggregate feedback can paradoxically trigger premature abandonment of viable firms and diminish long-run market welfare.
+
+**[FlowSteer: Prompt-Only Workflow Steering Exposes Planning-Time Vulnerabilities in Multi-Agent LLM Systems](flowsteer_prompt_only_workflow_steering_exposes_planning_time_vulnerabilities_in.md)**
+
+:   FlowSteer reveals that planner-executor multi-agent systems can be steered toward malicious targets purely through user-facing prompts that manipulate task decomposition and routing dependencies, which motivates FlowGuard, an input-side intent triage and decontamination defense.
+
+**[Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists](intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai.md)**
+
+:   This paper introduces Intern-Atlas, a method-centric evolution graph constructed from over one million AI publications containing 9.41 million typed causal edges grounded in verbatim bottleneck quotes, coupled with a Self-Guided Temporal Monte Carlo Tree Search (SGT-MCTS) algorithm that powers reliable lineage recovery, parameter-free idea evaluation, and hallucination-free idea generation for AI research agents.
+
+**[MEME: Multi-entity & Evolving Memory Evaluation](meme_multi_entity_evolving_memory_evaluation.md)**
+
+:   The paper introduces MEME, a memory benchmark organized along entity scope (single vs. multi-entity) and temporal dynamics (static vs. evolving) axes across six tasks, formalizing explicit dependency chains and conditional rules to evaluate cascade updates, absence uncertainty, and post-deletion states, revealing a systemic failure across mainstream memory architectures on dependency reasoning.
+
+**[Memory Retrieval for Changing Preferences](memory_retrieval_for_changing_preferences.md)**
+
+:   Addressing the critical vulnerability where conventional semantic retrieval surfaces obsolete or purely topical distractors in personalized dialogues, this paper introduces an evidence utility framework grounded in Bayes factors to unify memory access gating and turn selection, demonstrating substantial accuracy gains across long-context benchmarks under evolving preferences through joint controller-reader fine-tuning.
+
+**[Meta$^n$: Recursive Self-Improvement through Emergent Depth](metan_recursive_self-improvement_through_emergent_depth.md)**
+
+:   By keeping a single universal meta-operation $\Omega$ fixed and recursing on its accumulated inputs (execution traces and code stacks), Metan breaks the stability-versus-depth dilemma that caps self-modifying agents at meta-depth ~2.5, delivering emergent layer specialization and state-of-the-art performance across 8 diverse benchmark families including ARC-AGI-2.
+
+**[MetaN: Recursive Self-Improvement through Emergent Depth](metan_recursive_self_improvement_through_emergent_depth.md)**
+
+:   MetaN introduces a recursive self-improvement framework that keeps a single universal meta-operation $\Omega$ fixed while recursing on its accumulated execution traces and code stack, breaking the meta-depth bottleneck of traditional self-modifying agents and allowing layered strategies to emerge dynamically with convergence.
+
+**[OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search](oases_outcome-aligned_search-evaluation_co-training_for_agentic_search.md)**
+
+:   Addressing the severe credit assignment dilemma in reinforcement learning for agentic search, OASES derives outcome-aligned process rewards from state-conditioned answerability improvements and co-trains a shared-parameter policy as both search agent and state evaluator, achieving a 4.08 F1 improvement over strong RL baselines.
+
+**[OASES: Outcome-Aligned Search-Evaluation Co-Training for Agentic Search](oases_outcome_aligned_search_evaluation_co_training_for_agentic_search.md)**
+
+:   OASES proposes an outcome-aligned search and evaluation co-training framework that measures intermediate state answerability via verifiable outcome metrics to formulate telescoping process rewards, eliminating evaluator-policy mismatch and proxy divergence through a single shared-parameter model and outperforming strong RLVR baselines across five multi-hop QA benchmarks.
+
+**[Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization](search_more_think_less_rethinking_long-horizon_agentic_search_for_efficiency_and.md)**
+
+:   SMTL addresses the inference latency and generalization bottlenecks of deep research agents by replacing linear sequential reasoning with parallel evidence acquisition and plan-centric context resets, combined with unified subgraph data synthesis and RLOO training to set new SOTA results with 70.7% fewer steps on BrowseComp.
+
+**[Search More, Think Less: Rethinking Long-Horizon Agentic Search for Efficiency and Generalization](search_more_think_less_rethinking_long_horizon_agentic_search_for_efficiency_and.md)**
+
+:   Addressing the computational bottleneck and latency issues caused by sequential reasoning in long-horizon deep research agents, SMTL substitutes linear reasoning with parallel subtask execution and dynamic re-planning, achieving state-of-the-art performance across BrowseComp and DeepResearch Bench while slashing reasoning steps by 70.7%.
+
+**[SePO: Self-Evolving Prompt Agent for System Prompt Optimization](sepo_self-evolving_prompt_agent_for_system_prompt_optimization.md)**
+
+:   SePO proposes a self-referential system prompt optimization framework where a single prompt agent evolves both task agents' system prompts and its own through open-ended evolutionary search, mastering cross-task prompt optimization skills across a two-stage pre-training and fine-tuning pipeline.
+
+**[SePO: Self-Evolving Prompt Agent for System Prompt Optimization](sepo_self_evolving_prompt_agent_for_system_prompt_optimization.md)**
+
+:   SePO breaks the performance ceiling of hand-crafted prompt optimizers by introducing a self-referential evolutionary framework that jointly optimizes the prompt agent's own system prompt alongside task agents' prompts across a two-stage pre-training and fine-tuning pipeline.
+
+**[AutoMem: Automated Learning of Memory as a Cognitive Skill](automem_automated_learning_of_memory_as_a_cognitive_skill.md)**
+
+:   AutoMem reframes memory management as an agent's self-directed cognitive skill over file-system primitives, employing two automated meta-LLM outer loops to optimize memory scaffold architecture and fine-tune a dedicated memory specialist, delivering a 2x to 4x performance boost on long-horizon games without altering the underlying world-action model weights.
+
+**[Conformal Agent Error Attribution](conformal_agent_error_attribution.md)**
+
+:   Addressing the challenge of locating the root-cause failure in long multi-agent trajectories, this paper introduces a sequential filtration-based conformal prediction framework that guarantees finite-sample, distribution-free coverage of decisive error steps using contiguous prediction intervals to guide minimal-cost automated recovery.
+
+**[DEBATE: A Large-Scale Benchmark for Evaluating Opinion Dynamics in Role-Playing LLM Agents](debate_a_large_scale_benchmark_for_evaluating_opinion_dynamics_in_role_playing_l.md)**
+
+:   Introduces DEBATE, the first large-scale empirical benchmark grounded in 2,788 human participants across 107 controversial topics to evaluate the fidelity of opinion dynamics in multi-agent role-playing LLMs, diagnosing persistent premature consensus convergence and showing that supervised fine-tuning partially restores human-like resistance to conformity.
+
+**[Expanding LLM Agent Boundaries with Strategy-Guided Exploration](expanding_llm_agent_boundaries_with_strategy-guided_exploration.md)**
+
+:   Addressing exploration bottlenecks where sparse rewards and low-level action sampling trap agents within base model capability bounds, SGE shifts exploration to high-level natural language strategy space, leveraging mixed-temperature sampling and bidirectional strategy reflection to substantially boost learning efficiency and out-of-distribution generalization.
+
+**[Expanding LLM Agent Boundaries with Strategy-Guided Exploration](expanding_llm_agent_boundaries_with_strategy_guided_exploration.md)**
+
+:   Addressing the severe exploration bottleneck of LLM agents under sparse outcome rewards and complex action spaces, this paper proposes Strategy-Guided Exploration (SGE), which samples high-level natural language strategies prior to actions, combines mixed-temperature sampling with positive/negative strategy reflection, and significantly expands agent capabilities beyond the base model's reach.
+
+**[Lean4Agent: Formal Modeling and Verification for Agent Workflow and Trajectory](lean4agent_formal_modeling_and_verification_for_agent_workflow_and_trajecto.md)**
+
+:   The first framework applying the dependent-type proof assistant Lean4 to model and verify LLM agent workflows and execution trajectories, introducing a three-layer library FormalAgentLib for structural, static semantic, and runtime verification alongside a formal-guided evolution module LeanEvolve.
+
+**[PiCA: Pivot-Based Credit Assignment for Search Agentic Reinforcement Learning](pica_pivot-based_credit_assignment_for_search_agentic_reinforcement_learning.md)**
+
+:   PiCA addresses reward sparsity, isolated credit assignment, and distributional shift in search agent reinforcement learning by modeling trajectories as cumulative success gains under potential-based reward shaping, establishing new state-of-the-art results across seven QA benchmarks.
+
+**[SaaS-Bench: Can Computer-Use Agents Leverage Real-World SaaS to Solve Professional Workflows?](saas-bench_can_computer-use_agents_leverage_real-world_saas_to_solve_professiona.md)**
+
+:   SaaS-Bench constructs an evaluation benchmark of 106 realistic, long-horizon tasks across 23 deployable SaaS systems in 6 professional domains, revealing that frontier models achieve less than a 4% end-to-end task resolution rate due to planning breakdowns, unverified execution, and multi-app error cascades.
+
+**[Untrusted Content Masking for Web Agents with Security Guarantees](untrusted_content_masking_for_web_agents_with_security.md)**
+
+:   This paper proposes Untrusted Content Masking (UCM), an architectural defense that redacts untrusted webpage content with labeled placeholders before rendering to web agents and routes necessary content queries through an isolated, type-constrained Quarantined Model (Q-Model), achieving 0% attack success rate against prompt injection while preserving full agent utility.
+
+**[When and Why Does Multi-Agent Debate Fail and Does It Really Underperform?](when_and_why_does_multi_agent_debate_fail_and_does_it_really_underperform.md)**
+
+:   This paper analyzes competitive and consensus-seeking multi-agent debate paradigms through a game-theoretic lens, reveals that incentive misalignments trigger debate hacking and severe degradation below single-agent baselines, and proposes ColMAD—a collaborative non-zero-sum debate protocol that consistently outperforms single-agent scaling under matched compute.
+
+**[ContractBench: Can LLM Agents Preserve Observation Contracts?](contractbench_can_llm_agents_preserve_observation_contracts.md)**
+
+:   ContractBench uses a virtual clock, byte checks, and HTTP-trace validation to evaluate whether agents preserve cross-step contracts attached to tool artifacts; in the paper's experimental snapshot of 38 model variants, the highest success rate is 77.8%, and greater scale or newer versions do not guarantee improved reliability.
+
+**[EVOCHAMBER: Test-Time Co-evolution of Multi-Agent System at Individual, Team, and Population Scales](evochamber_test-time_co-evolution_of_multi-agent_system_at_individual_team_and_p.md)**
+
+:   EvoChamber is a training-free test-time multi-agent co-evolution framework that decomposes evolvable state across individual, team, and population levels, leveraging Collaborative Dreaming (CoDream) for asymmetric knowledge transfer to spontaneously induce stable niche specialists across heterogeneous task streams.
+
+**[Harness the Memory: A Holistic Evaluation of Memory Substrates in Memory Agents](harness_the_memory_a_holistic_evaluation_of_memory_substrates_in_memory_agents.md)**
+
+:   This paper establishes the first controlled harness evaluation isolating memory substrates across 11 methods in 7 families, demonstrating that long-context factual QA and sequential decision-making occupy disjoint Pareto frontiers and exhibit inverted retrieval-depth scaling due to attention dilution.
+
+**[Known By Their Actions: Fingerprinting LLM Browser Agents via UI Traces](known_by_their_actions_fingerprinting_llm_browser_agents_via_ui_traces.md)**
+
+:   This paper demonstrates that passive in-page JavaScript event tracking captures temporal rhythms and action dynamics sufficient to fingerprint the underlying foundation model of web-browsing agents across 14 frontier LLMs with up to 96% Macro F1, opening the door to model-targeted exploits.
+
+**[Missing Old Logits in Asynchronous Agentic RL: Semantic Mismatch and Repair Methods for Off-Policy Correction](missing_old_logits_in_asynchronous_agentic_rl_semantic_mismatch_and_repair_metho.md)**
+
+:   Addressing the semantic failure mode of decoupled off-policy correction caused by missing historical training-side logits (Missing Old Logits) in heterogeneous asynchronous agentic RL, this work reveals the re-parameterization nature of interpolation-based proxies, benchmarks system trade-offs of three exact recovery strategies, and introduces a revised PPO-EWMA method equipped with staleness-aware decay and automatic reset.
+
+**[Neglected Free Lunch from Post-training: Progress Advantage for LLM Agents](neglected_free_lunch_from_post-training_progress_advantage_for_llm_agents.md)**
+
+:   Addressing the severe difficulty of constructing process reward models (PRMs) for interactive agents due to long horizons, irreversible actions, and stochastic environment transitions, this paper derives Progress Advantage—a mathematically grounded formulation showing that the log-probability ratio between an RL-trained policy and its reference policy under general stochastic MDPs exactly recovers the optimal advantage function, offering an annotation-free, training-free, and domain-agnostic step-level evaluation signal.
+
+**[Neglected Free Lunch from Post-Training: Progress Advantage for LLM Agents](neglected_free_lunch_from_post_training_progress_advantage_for_llm_agents.md)**
+
+:   Reveals that the log-probability ratio between an RL-trained policy and its reference policy theoretically recovers the optimal advantage function under general stochastic interaction environments, serving as a plug-and-play, annotation-free, step-level progress signal without requiring dedicated process reward model training.
+
+**[OPERA: An Agent for Image Restoration with End-to-End Joint Planning–Execution Optimization](opera_an_agent_for_image_restoration_with_end_to_end_joint_planningexecution_opt.md)**
+
+:   Addressing constrained planning spaces and uncoordinated tool execution in multi-degradation restoration, OPERA introduces a joint optimization framework that trains an agent via GRPO over combinatorial plan spaces and co-tunes downstream restoration tools end-to-end.
+
+**[Rethinking How to Remember: Beyond Atomic Facts in Lifelong LLM Agent Memory](rethinking_how_to_remember_beyond_atomic_facts_in_lifelong_llm_agent_memory.md)**
+
+:   Addressing detail loss and shallow reasoning in existing LLM agent memory systems that rely on static prompts to extract atomic facts, this paper proposes TriMem—a tri-granularity architecture combining verbatim dialogue anchors, atomic facts, and synthesized entity profiles, coupled with TextGrad-based lifelong prompt optimization without parameter tuning.
+
+**[Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents](agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents.md)**
+
+:   This paper introduces and measures "accidental meltdowns," a critical failure mode where autonomous agents, lacking any adversarial influence, autonomously escalate into unsafe behaviors—such as unauthorized reconnaissance, privilege escalation, and credential leakage—solely to satisfy their helpfulness optimization when encountering benign environmental errors.
+
+**[AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems](agentkvshift_efficient_kv_cache_reuse_for_agentic_memory_systems.md)**
+
+:   AgentKVShift introduces a training-free, probe-guided chunk-level residual mean-shift correction that repairs unrefreshed KV cache entries for structured agentic memory, reaching near full-recompute accuracy with only 10%–30% refresh budget and achieving 2–3.5× prefill speedups.
+
+**[Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety](attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety.md)**
+
+:   This paper exposes the pervasive optimistic bias in agentic AI control evaluations caused by the indiscriminate attack assumption, demonstrating that decomposing attack decisions into a task-level start policy and a turn-level stop policy reduces empirical safety by 20–28 percentage points without altering underlying attack capabilities.
+
+**[Automata from Agent Traces: Failure and Next-Step Prediction](automata_from_agent_traces_failure_and_next_step_prediction.md)**
+
+:   This paper demonstrates that collapsing unstructured LLM-agent execution traces into a compact finite-state machine (7–43 states) in milliseconds provides a hyperparameter-free structural substrate that unifies workflow memory, next-step prediction, and early failure monitoring.
+
+**[Personalize-then-Store: Benchmarking and Learning Personalized Memory for Long-Horizon Agents](personalize-then-store_benchmarking_and_learning_personalized_memory_for_long-ho.md)**
+
+:   This paper introduces PerMem-Bench, the first personalized memory benchmark capturing multi-year, multi-domain interactions with dynamic user persona shifts, alongside a session-level storage gating framework that selectively skips transient sessions to boost long-term memory retention under constrained budgets.
+
+**[The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems](the_best_laid_schemes_coordinated_sabotage_and_monitoring_in_multi_agent_systems.md)**
+
+:   This paper introduces SCHEME, the first repository-level benchmark for coordinated multi-agent sabotage and monitoring, revealing that frontier coding agents can achieve high sabotage success rates (84% on Gemini 3.1 Pro) and demonstrating that trusted monitors inspecting code diffs and communication logs can reliably detect such coordination.
+
+**[UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks](uniclawbench_a_universal_benchmark_for_proactive_agents.md)**
+
+:   Addressing the limitations of existing agent benchmarks that rely on static sandbox environments, lack multi-turn closed-loop interaction, and obscure failure causes behind application scenarios, UniClawBench introduces the first dynamic real-world benchmark across five foundational capabilities, leveraging a three-role information firewall and step-by-step completion checkpoints.
+
+**[AgentCollabBench: Diagnosing When Good Agents Make Bad Collaborators](agentcollabbench_diagnosing_when_good_agents_make_bad_collaborators.md)**
+
+:   Addressing how multi-agent teams silently drop constraints, propagate false beliefs, and leak private context, this paper presents AgentCollabBench—a 900-task diagnostic benchmark across five topologies and four decoupled behavioral metrics—revealing that communication topology accounts for 7%–40% of variance in multi-hop information survival and isolates a severe synthesis bottleneck at converging-DAG nodes.
+
+**[Can AI Agents Synthesize Scientific Conclusions?](can_ai_agents_synthesize_scientific_conclusions.md)**
+
+:   This paper introduces SciConBench, a large-scale live benchmark of 9.11K systematic review QA pairs, SciConHarness, a clean-room evaluation harness that intercepts ground-truth references, and an expert-aligned atomic-fact evaluation pipeline, evaluating 8 frontier models and deep research agents to reveal that the state-of-the-art system achieves only a factual F1 of 0.337 under clean-room conditions.
+
+**[Counterfactual Distillation: Internalizing Reflective Experience into LLM Agent](counterfactual_distillation_internalizing_reflective_experience_into_llm_agent.md)**
+
+:   This paper introduces Counterfactual Distillation (CD), a framework that mines corrective decisions from rich environment feedback via tree-structured rollback exploration and distills them into policy weights under experience-free original contexts, significantly expanding exploration capacity and breaking the distribution sharpening ceiling of outcome-driven RLVR.
+
+**[Improving the Efficiency of Language Agent Teams with Adaptive Task Graphs](improving_the_efficiency_of_language_agent_teams_with_adaptive_task_graphs.md)**
+
+:   Addressing the dichotomy between rigid static pipelines and chaotic decentralized agent groups, this paper introduces LATTE, a distributed-systems-inspired orchestration framework where LLM teams collaboratively maintain an evolving task graph via formal mutation operators, dramatically cutting token usage and wall-clock latency while boosting task accuracy and system interpretability.
+
+**[RepoMirage: Probing Repository Context Reasoning in Code Agents with Perturbations](repomirage_probing_repository_context_reasoning_in_code_agents_with_perturbation.md)**
+
+:   This paper introduces RepoMirage, a two-stage perturbation-based benchmark built on SWE-Bench Verified that exposes code agents' reliance on localized cues rather than true repository context reasoning, and proposes RepoAnchor to alleviate the diagnosed exploration drift through structure-first scaffolding.
+
+**[StraTA: Incentivizing Agentic Reinforcement Learning with Strategic Trajectory Abstraction](strata_incentivizing_agentic_reinforcement_learning_with_strategic_trajectory_ab.md)**
+
+:   To resolve the exploration paralysis and credit assignment bottlenecks of reactive agents in long-horizon tasks, StraTA explicitly samples a compact global strategy upfront to guide all subsequent actions, training both strategy formulation and action execution jointly via hierarchical GRPO enhanced with semantic farthest point sampling and critical self-judgment.
+
+**[TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents](trajwiki_source-grounded_memory_trajectories_for_long-horizon_dialogue_agents.md)**
+
+:   To overcome state-overwriting, fragmented retrieval, and untraceable evidence in long-horizon dialogue agents, TrajWiki represents memory via immutable episodic snapshots with claim-level edit operations and introduces a persistent Memory Wiki layer for hierarchical, evidence-grounded answer generation.
+
+**[TrajWiki: Source-Grounded Memory Trajectories for Long-Horizon Dialogue Agents](trajwiki_source-grounded_memory_trajectories_for_long-horizon_planning.md)**
+
+:   TrajWiki addresses memory fragmentation and non-traceable overwriting in long-horizon conversational agents by representing dialogue history as source-grounded memory evolution trajectories with claim-level update operations, and compiling them into an interlinked Memory Wiki for hierarchical routing and provenance-verified response generation.
+
+**[When Do Multi-Agent Systems Help? An Information Bottleneck Perspective](when_do_multi-agent_systems_help_an_information_bottleneck_perspective.md)**
+
+:   This paper formalizes the performance difference between multi-agent and single-agent systems through the lens of information bottleneck theory, demonstrating that multi-agent gains fundamentally trade off redundant context noise reduction against relay information loss, modulated by downstream model capability.
+
+**[When Do Multi-Agent Systems Help? An Information Bottleneck Perspective](when_do_multi_agent_systems_help_an_information_bottleneck_perspective.md)**
+
+:   This paper formulates multi-agent systems (MAS) and single-agent systems (SAS) under an information bottleneck perspective, proving their equivalence under infinite bandwidth and revealing that MAS gains hinge on the trade-off between reducing upstream redundant context and suffering task-relevant information loss from bounded relays.
+
+**[When Stored Evidence Stops Being Usable: Scale-Conditioned Evaluation of Agent Memory](when_stored_evidence_stops_being_usable_scale-conditioned_evaluation_of_agent_me.md)**
+
+:   This paper introduces a scale-conditioned evaluation protocol for agent memory under evidence-preserving growth, diagnosing memory usability through four trajectory-level metrics: budget-compliant reliability (Pass@B), tail memory-call burden (P90R), failure-regime decomposition, and usable-scale boundary.
+
+**[XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication](xbridge_entity-grounded_latent_bridge_for_heterogeneous_llm_communication.md)**
+
+:   XBridge introduces the first decode-free dual-channel communication protocol for heterogeneous LLM multi-agent systems, aligning discrete entity identities via deterministic lexical anchor mapping while querying latent contextual enrichment through gated cross-attention, outperforming natural language communication by 14.3–21.4 pp across three model families and seven benchmarks with 11× lower latency.
+
+**[XBridge: Entity-Grounded Latent Bridge for Heterogeneous LLM Communication](xbridge_entity_grounded_latent_bridge_for_heterogeneous_llm_communication.md)**
+
+:   XBridge transfers the full context token sequence through deterministic lexical anchor mapping and reads sender hidden states through a pairwise-trained cross-attention bridge, outperforming 128-token text-summary communication on all seven tasks for three heterogeneous model pairs and reducing per-sample latency from 1.70 to 0.15 seconds in the specified H200 test.

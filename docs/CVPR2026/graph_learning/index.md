@@ -2,7 +2,7 @@
 title: >-
   CVPR2026 Graph Learning Papers · 8 Notes
 description: >-
-  8 CVPR2026 papers in the Graph Learning area, covering Multimodal/VLM, Compression, GNNs, RAG, LLM, Reasoning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  8 CVPR2026 papers in the Graph Learning area, covering Multimodal/VLM, Compression, GNNs, Layout & Composition, Adversarial Robustness, Agents and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2026"
   - "Graph Learning"
@@ -11,26 +11,26 @@ tags:
   - "Multimodal/VLM"
   - "Compression"
   - "GNNs"
-  - "RAG"
-  - "LLM"
-  - "Reasoning"
+  - "Layout & Composition"
+  - "Adversarial Robustness"
+  - "Agents"
 item_list:
-  - u: "adaptive_learned_image_compression_with_graph_neural_networks/"
-    t: "Adaptive Learned Image Compression with Graph Neural Networks"
   - u: "graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs/"
     t: "Graph2Eval: Automatic Multimodal Task Generation for Agents via Knowledge Graphs"
-  - u: "m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/"
-    t: "M3KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation"
-  - u: "mario_multimodal_graph_reasoning_with_large_language_models/"
-    t: "Mario: Multimodal Graph Reasoning with Large Language Models"
-  - u: "mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/"
-    t: "Mixture-of-Experts based Feature Decoupling for Open Vocabulary Scene Graph Generation"
-  - u: "r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/"
-    t: "R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII"
+  - u: "adaptive_learned_image_compression_with_graph_neural_networks/"
+    t: "Adaptive Learned Image Compression with Graph Neural Networks"
   - u: "robo-sgg_exploiting_layout-oriented_normalization_and_restitution_can_improve_ro/"
     t: "Robo-SGG: Exploiting Layout-Oriented Normalization and Restitution Can Improve Robust Scene Graph Generation"
   - u: "viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla/"
     t: "ViterbiPlanNet: Injecting Procedural Knowledge via Differentiable Viterbi for Planning"
+  - u: "mario_multimodal_graph_reasoning_with_large_language_models/"
+    t: "Mario: Multimodal Graph Reasoning with Large Language Models"
+  - u: "r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii/"
+    t: "R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII"
+  - u: "m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera/"
+    t: "M3KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation"
+  - u: "mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene/"
+    t: "Mixture-of-Experts based Feature Decoupling for Open Vocabulary Scene Graph Generation"
 item_total: 8
 ---
 
@@ -43,29 +43,13 @@ item_total: 8
 
 🔥 **Top topics:** Multimodal/VLM ×3
 
-**[Adaptive Learned Image Compression with Graph Neural Networks](adaptive_learned_image_compression_with_graph_neural_networks.md)**
-
-:   GLIC transforms nonlinear transformations in learned image compression (LIC) from fixed convolutions or window attention into content-adaptive connections driven by Graph Neural Networks (GNNs). It employs dual-scale graphs to determine "where to connect" and a complexity-aware mechanism to decide "how much to connect" to better model local and long-range redundancy. It significantly outperforms traditional codecs and recent LIC baselines across three standard datasets.
-
 **[Graph2Eval: Automatic Multimodal Task Generation for Agents via Knowledge Graphs](graph2eval_automatic_multimodal_task_generation_for_agents_via_knowledge_graphs.md)**
 
 :   This paper introduces Graph2Eval, a knowledge-graph-driven framework for the automatic generation of agent evaluation tasks. By constructing structured knowledge graphs from documents/webpages, performing subgraph sampling, LLM conditional generation, and multi-stage filtering, it automatically produces multimodal agent tasks with significantly improved semantic consistency (+20%) and solvability (+17%), resulting in the Graph2Eval-Bench containing 1,319 tasks.
 
-**[M3KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation](m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera.md)**
+**[Adaptive Learned Image Compression with Graph Neural Networks](adaptive_learned_image_compression_with_graph_neural_networks.md)**
 
-:   M3KG-RAG is proposed, which constructs a Multi-hop Multimodal Knowledge Graph (M3KG) via a lightweight multi-agent pipeline and designs the GRASP mechanism for entity grounding and selective pruning. It retains only query-relevant and answer-assisting knowledge, significantly enhancing the audio-visual reasoning capabilities of MLLMs.
-
-**[Mario: Multimodal Graph Reasoning with Large Language Models](mario_multimodal_graph_reasoning_with_large_language_models.md)**
-
-:   Mario is proposed for LLM reasoning on Multi-Modal Graphs (MMGs). It achieves topology-aware cross-modal alignment via a Graph-conditioned Vision-Language Model (GVLM) and selects the optimal modality configuration for each node using a Modality-Adaptive Prompt Router (MAPR), reaching SOTA performance on node classification and link prediction.
-
-**[Mixture-of-Experts based Feature Decoupling for Open Vocabulary Scene Graph Generation](mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene.md)**
-
-:   Addressing the issues of "relying solely on off-the-shelf VLM features, lacking discriminative attributes, and semantic isolation between objects and relations" in Open Vocabulary Scene Graph Generation (OVSGG), this paper proposes MoE-FD. It adaptively decouples object/relation features into sub-attributes like shape, texture, and space using a Mixture-of-Experts (MoE) module, followed by iterative cross-attention for mutual refinement between nodes and edges. On the Visual Genome all-open vocabulary setting, it significantly improves R@100 for novel categories (e.g., +4.24% R@20 over ACC in the OvD+R novel relation setting).
-
-**[R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII](r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii.md)**
-
-:   Ours proposes R2G, the first standardized multi-view circuit graph benchmark suite, providing five stage-aware graph representations (with information equivalence) across 30 IP cores. Systematic research reveals that the choice of graph representation has a greater impact on performance than the choice of GNN model.
+:   GLIC transforms nonlinear transformations in learned image compression (LIC) from fixed convolutions or window attention into content-adaptive connections driven by Graph Neural Networks (GNNs). It employs dual-scale graphs to determine "where to connect" and a complexity-aware mechanism to decide "how much to connect" to better model local and long-range redundancy. It significantly outperforms traditional codecs and recent LIC baselines across three standard datasets.
 
 **[Robo-SGG: Exploiting Layout-Oriented Normalization and Restitution Can Improve Robust Scene Graph Generation](robo-sgg_exploiting_layout-oriented_normalization_and_restitution_can_improve_ro.md)**
 
@@ -74,3 +58,19 @@ item_total: 8
 **[ViterbiPlanNet: Injecting Procedural Knowledge via Differentiable Viterbi for Planning](viterbiplannet_injecting_procedural_knowledge_via_differentiable_viterbi_for_pla.md)**
 
 :   Ours embeds the Procedural Knowledge Graph (PKG) into a planning model end-to-end via a differentiable Viterbi layer, allowing the neural network to focus on learning emission probabilities rather than memorizing complete procedural structures. This achieves SOTA success rates on CrossTask/COIN/NIV with only 5-7M parameters (1-3 orders of magnitude fewer than Diffusion/LLM methods) and establishes a unified evaluation benchmark.
+
+**[Mario: Multimodal Graph Reasoning with Large Language Models](mario_multimodal_graph_reasoning_with_large_language_models.md)**
+
+:   Mario is proposed for LLM reasoning on Multi-Modal Graphs (MMGs). It achieves topology-aware cross-modal alignment via a Graph-conditioned Vision-Language Model (GVLM) and selects the optimal modality configuration for each node using a Modality-Adaptive Prompt Router (MAPR), reaching SOTA performance on node classification and link prediction.
+
+**[R2G: A Multi-View Circuit Graph Benchmark Suite from RTL to GDSII](r2g_multi_view_circuit_graph_benchmark_suite_from_rtl_to_gdsii.md)**
+
+:   Ours proposes R2G, the first standardized multi-view circuit graph benchmark suite, providing five stage-aware graph representations (with information equivalence) across 30 IP cores. Systematic research reveals that the choice of graph representation has a greater impact on performance than the choice of GNN model.
+
+**[M3KG-RAG: Multi-hop Multimodal Knowledge Graph-enhanced Retrieval-Augmented Generation](m3kg_rag_multi_hop_multimodal_knowledge_graph_enhanced_retrieval_augmented_genera.md)**
+
+:   M3KG-RAG is proposed, which constructs a Multi-hop Multimodal Knowledge Graph (M3KG) via a lightweight multi-agent pipeline and designs the GRASP mechanism for entity grounding and selective pruning. It retains only query-relevant and answer-assisting knowledge, significantly enhancing the audio-visual reasoning capabilities of MLLMs.
+
+**[Mixture-of-Experts based Feature Decoupling for Open Vocabulary Scene Graph Generation](mixture-of-experts_based_feature_decoupling_for_open_vocabulary_scene_graph_gene.md)**
+
+:   Addressing the issues of "relying solely on off-the-shelf VLM features, lacking discriminative attributes, and semantic isolation between objects and relations" in Open Vocabulary Scene Graph Generation (OVSGG), this paper proposes MoE-FD. It adaptively decouples object/relation features into sub-attributes like shape, texture, and space using a Mixture-of-Experts (MoE) module, followed by iterative cross-attention for mutual refinement between nodes and edges. On the Visual Genome all-open vocabulary setting, it significantly improves R@100 for novel categories (e.g., +4.24% R@20 over ACC in the OvD+R novel relation setting).

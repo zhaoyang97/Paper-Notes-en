@@ -31,7 +31,7 @@ item_total: 6
 
 **🔬 ICLR2027** · **6** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/audio_speech/index.md) · [🧠 NeurIPS2026 (56)](../../NeurIPS2026/audio_speech/index.md) · [💬 EMNLP2026 (48)](../../EMNLP2026/audio_speech/index.md) · [🎞️ ECCV2026 (24)](../../ECCV2026/audio_speech/index.md) · [📷 CVPR2026 (23)](../../CVPR2026/audio_speech/index.md) · [🔬 ICLR2026 (80)](../../ICLR2026/audio_speech/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/audio_speech/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/audio_speech/index.md) · [💬 EMNLP2026 (4)](../../EMNLP2026/audio_speech/index.md) · [📷 CVPR2026 (23)](../../CVPR2026/audio_speech/index.md) · [🔬 ICLR2026 (80)](../../ICLR2026/audio_speech/index.md) · [💬 ACL2026 (70)](../../ACL2026/audio_speech/index.md)
 
 🔥 **Top topics:** Speech & Audio ×6
 

@@ -2,25 +2,25 @@
 title: >-
   ICCV2025 Information Retrieval & RAG Papers · 5 Notes
 description: >-
-  5 ICCV2025 papers in the Information Retrieval & RAG area, covering Continual Learning, RAG and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  5 ICCV2025 papers in the Information Retrieval & RAG area, covering RAG, Continual Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICCV2025"
   - "Information Retrieval & RAG"
   - "AI paper notes"
   - "paper summaries"
-  - "Continual Learning"
   - "RAG"
+  - "Continual Learning"
 item_list:
-  - u: "aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/"
-    t: "Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation"
+  - u: "ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/"
+    t: "OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation"
   - u: "external_knowledge_injection_for_clip-based_class-incremental_learning/"
     t: "External Knowledge Injection for CLIP-Based Class-Incremental Learning"
+  - u: "aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe/"
+    t: "Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation"
   - u: "langbridge_interpreting_image_as_a_combination_of_language_embeddings/"
     t: "LangBridge: Interpreting Image as a Combination of Language Embeddings"
   - u: "monster_a_unified_model_for_motion_scene_text_retrieval/"
     t: "MonSTeR: a Unified Model for Motion, Scene, Text Retrieval"
-  - u: "ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge/"
-    t: "OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation"
 item_total: 5
 ---
 
@@ -31,13 +31,17 @@ item_total: 5
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (81)](../../ICLR2026/information_retrieval/index.md) · [💬 ACL2026 (73)](../../ACL2026/information_retrieval/index.md) · [🧪 ICML2026 (26)](../../ICML2026/information_retrieval/index.md) · [🤖 AAAI2026 (21)](../../AAAI2026/information_retrieval/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/information_retrieval/index.md) · [🧪 ICML2025 (6)](../../ICML2025/information_retrieval/index.md)
 
-**[Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation](aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe.md)**
+**[OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation](ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge.md)**
 
-:   This paper proposes D2S-VSE, a two-stage training framework (dense-text pretraining + dense-to-sparse feature distillation fine-tuning) that enhances information capacity in visual-semantic embeddings, addressing the core asymmetry in information density between image and text modalities for image-text matching.
+:   This paper presents OHRBench—the first benchmark for evaluating the cascading impact of OCR on RAG systems. It comprises 8,561 document images across 7 domains and 8,498 QA pairs, and systematically reveals the distinct impact patterns of OCR-induced Semantic Noise and Formatting Noise on both the retrieval and generation stages.
 
 **[External Knowledge Injection for CLIP-Based Class-Incremental Learning](external_knowledge_injection_for_clip-based_class-incremental_learning.md)**
 
 :   This paper proposes Engine (ExterNal knowledGe INjEction), a framework that employs dual-branch injection tuning (visual branch via data augmentation; text branch via GPT-4-generated discriminative descriptions) and post-tuning knowledge injection at inference (pairwise discriminative feature re-ranking), achieving 3–10% improvements over all CLIP-based class-incremental learning methods across 9 benchmark datasets without storing any historical samples.
+
+**[Aligning Information Capacity Between Vision and Language via Dense-to-Sparse Feature Distillation](aligning_information_capacity_between_vision_and_language_via_dense-to-sparse_fe.md)**
+
+:   This paper proposes D2S-VSE, a two-stage training framework (dense-text pretraining + dense-to-sparse feature distillation fine-tuning) that enhances information capacity in visual-semantic embeddings, addressing the core asymmetry in information density between image and text modalities for image-text matching.
 
 **[LangBridge: Interpreting Image as a Combination of Language Embeddings](langbridge_interpreting_image_as_a_combination_of_language_embeddings.md)**
 
@@ -46,7 +50,3 @@ item_total: 5
 **[MonSTeR: a Unified Model for Motion, Scene, Text Retrieval](monster_a_unified_model_for_motion_scene_text_retrieval.md)**
 
 :   This paper proposes **MonSTeR**—the first **tri-modal retrieval model for motion, scene, and text**—which constructs a unified latent space via higher-order relationship modeling inspired by topological deep learning. By capturing intrinsic dependencies among all three modalities, MonSTeR substantially outperforms baselines that rely solely on unimodal representations across multiple retrieval tasks, and can further serve as an evaluation tool for human-scene interaction models.
-
-**[OCR Hinders RAG: Evaluating the Cascading Impact of OCR on Retrieval-Augmented Generation](ocr_hinders_rag_evaluating_the_cascading_impact_of_ocr_on_retrieval-augmented_ge.md)**
-
-:   This paper presents OHRBench—the first benchmark for evaluating the cascading impact of OCR on RAG systems. It comprises 8,561 document images across 7 domains and 8,498 QA pairs, and systematically reveals the distinct impact patterns of OCR-induced Semantic Noise and Formatting Noise on both the retrieval and generation stages.

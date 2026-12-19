@@ -2,25 +2,21 @@
 title: >-
   ACL2025 Video Understanding Papers · 8 Notes
 description: >-
-  8 ACL2025 papers in the Video Understanding area, covering Object Tracking, Multimodal/VLM, Question Answering, Dialogue, Reasoning, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  8 ACL2025 papers in the Video Understanding area, covering Object Tracking, Question Answering, Dialogue, Reasoning, Adversarial Robustness, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ACL2025"
   - "Video Understanding"
   - "AI paper notes"
   - "paper summaries"
   - "Object Tracking"
-  - "Multimodal/VLM"
   - "Question Answering"
   - "Dialogue"
   - "Reasoning"
   - "Adversarial Robustness"
+  - "Multimodal/VLM"
 item_list:
-  - u: "a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/"
-    t: "A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence"
   - u: "addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest/"
     t: "Addressing Blind Guessing: Calibration of Selection Bias in Multiple-Choice Question Answering by Video Language Models"
-  - u: "attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/"
-    t: "Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction"
   - u: "from_teacher_to_student_tracking_memorization_through_model_distillation/"
     t: "From Teacher to Student: Tracking Memorization Through Model Distillation"
   - u: "generative_frame_sampler_for_long_video_understanding/"
@@ -31,6 +27,10 @@ item_list:
     t: "RAVEN: Robust Advertisement Video Violation Temporal Grounding via Reinforcement Reasoning"
   - u: "sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in/"
     t: "Sparse-to-Dense: A Free Lunch for Lossless Acceleration of Video Understanding in LLMs"
+  - u: "a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in/"
+    t: "A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence"
+  - u: "attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra/"
+    t: "Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction"
 item_total: 8
 ---
 
@@ -43,17 +43,9 @@ item_total: 8
 
 🔥 **Top topics:** Object Tracking ×3
 
-**[A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence](a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in.md)**
-
-:   This paper proposes a multimodal goal tracking framework that reasons about the implicit goals of participants in social situations by integrating visual and linguistic cues, thereby enhancing the model's understanding of social contexts (i.e., "grounded social intelligence").
-
 **[Addressing Blind Guessing: Calibration of Selection Bias in Multiple-Choice Question Answering by Video Language Models](addressing_blind_guessing_calibration_of_selection_bias_in_multiple-choice_quest.md)**
 
 :   This study presents the first systematic exploration of selection bias in multiple-choice question answering (MCQA) with Video Language Models (VLMs). By analyzing bias sources through task decomposition, it proposes BOLD, a post-processing calibration technique that reduces bias while simultaneously improving model performance.
-
-**[Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction](attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra.md)**
-
-:   This paper proposes Attention-Seeker, an unsupervised method that dynamically analyzes the attention score distribution in self-attention layers of Transformer models to extract the most representative key-frames from videos without any supervision signals. It outperforms existing unsupervised methods on multiple video summarization benchmarks.
 
 **[From Teacher to Student: Tracking Memorization Through Model Distillation](from_teacher_to_student_tracking_memorization_through_model_distillation.md)**
 
@@ -74,3 +66,11 @@ item_total: 8
 **[Sparse-to-Dense: A Free Lunch for Lossless Acceleration of Video Understanding in LLMs](sparse-to-dense_a_free_lunch_for_lossless_acceleration_of_video_understanding_in.md)**
 
 :   Based on the observation of attention score sparsity in Video-LLMs, this paper proposes the Sparse-to-Dense (StD) decoding strategy. It uses a top-K sparse attention model as a draft model to rapidly generate candidate tokens, which are then verified in parallel by a dense model, achieving up to a 1.94× lossless acceleration without requiring additional training or architectural modifications.
+
+**[A Thousand Words Paint a Picture: Multimodal Goal Tracking for Grounded Social Intelligence](a_thousand_words_paint_a_picture_multimodal_goal_tracking_for_grounded_social_in.md)**
+
+:   This paper proposes a multimodal goal tracking framework that reasons about the implicit goals of participants in social situations by integrating visual and linguistic cues, thereby enhancing the model's understanding of social contexts (i.e., "grounded social intelligence").
+
+**[Attention-Seeker: Dynamic Self-Attention Scoring for Unsupervised Key-Frame Extraction](attention-seeker_dynamic_self-attention_scoring_for_unsupervised_key-frame_extra.md)**
+
+:   This paper proposes Attention-Seeker, an unsupervised method that dynamically analyzes the attention score distribution in self-attention layers of Transformer models to extract the most representative key-frames from videos without any supervision signals. It outperforms existing unsupervised methods on multiple video summarization benchmarks.

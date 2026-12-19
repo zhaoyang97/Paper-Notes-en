@@ -2,7 +2,7 @@
 title: >-
   NeurIPS2025 Recommender Systems Papers · 24 Notes
 description: >-
-  24 NeurIPS2025 papers in the Recommender Systems area, covering LLM, Recommendation, Face & Gaze, Personalized Generation, Alignment/RLHF, Reasoning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  24 NeurIPS2025 papers in the Recommender Systems area, covering LLM, Recommendation, Face & Gaze, Agents, Reasoning, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "NeurIPS2025"
   - "Recommender Systems"
@@ -11,58 +11,58 @@ tags:
   - "LLM"
   - "Recommendation"
   - "Face & Gaze"
-  - "Personalized Generation"
-  - "Alignment/RLHF"
+  - "Agents"
   - "Reasoning"
+  - "Alignment/RLHF"
 item_list:
-  - u: "asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/"
-    t: "ASAP: An Agentic Solution to Auto-Optimize Performance of Large-Scale LLM Training"
+  - u: "inference-time_reward_hacking_in_large_language_models/"
+    t: "Inference-Time Reward Hacking in Large Language Models"
+  - u: "transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/"
+    t: "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning"
+  - u: "wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/"
+    t: "Wide-Horizon Thinking and Simulation-Based Evaluation for Real-World LLM Planning with Multifaceted Constraints"
+  - u: "measuring_what_matters_construct_validity_in_large_language_model_benchmarks/"
+    t: "Measuring What Matters: Construct Validity in Large Language Model Benchmarks"
+  - u: "overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/"
+    t: "Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning"
+  - u: "validating_llm-as-a-judge_systems_under_rating_indeterminacy/"
+    t: "Validating LLM-as-a-Judge Systems under Rating Indeterminacy"
+  - u: "r2ec_towards_large_recommender_models_with_reasoning/"
+    t: "R²ec: Towards Large Recommender Models with Reasoning"
+  - u: "semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/"
+    t: "Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation"
+  - u: "think_before_recommendation_autonomous_reasoning-enhanced_recommender/"
+    t: "Think before Recommendation: Autonomous Reasoning-enhanced Recommender"
+  - u: "position_towards_bidirectional_human-ai_alignment/"
+    t: "Position: Towards Bidirectional Human-AI Alignment"
+  - u: "mmpb_its_time_for_multi-modal_personalization/"
+    t: "MMPB: It's Time for Multi-Modal Personalization"
+  - u: "face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/"
+    t: "FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens"
+  - u: "neurips_should_lead_scientific_consensus_on_ai_policy/"
+    t: "NeurIPS Should Lead Scientific Consensus on AI Policy"
+  - u: "tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/"
+    t: "TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation"
+  - u: "the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/"
+    t: "The Coming Crisis of Multi-Agent Misalignment: AI Alignment Must Be a Dynamic and Social Process"
+  - u: "pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/"
+    t: "PAC-Bayes Bounds for Multivariate Linear Regression and Linear Autoencoders"
+  - u: "the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/"
+    t: "The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems"
   - u: "balancing_performance_and_costs_in_best_arm_identification/"
     t: "Balancing Performance and Costs in Best Arm Identification"
+  - u: "asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin/"
+    t: "ASAP: An Agentic Solution to Auto-Optimize Performance of Large-Scale LLM Training"
   - u: "empathia_multi-faceted_human-ai_collaboration_for_refugee_integration/"
     t: "EMPATHIA: Multi-Faceted Human-AI Collaboration for Refugee Integration"
   - u: "estimating_hitting_times_locally_at_scale/"
     t: "Estimating Hitting Times Locally At Scale"
-  - u: "face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm/"
-    t: "FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens"
-  - u: "inference-time_reward_hacking_in_large_language_models/"
-    t: "Inference-Time Reward Hacking in Large Language Models"
-  - u: "measuring_what_matters_construct_validity_in_large_language_model_benchmarks/"
-    t: "Measuring What Matters: Construct Validity in Large Language Model Benchmarks"
-  - u: "mmpb_its_time_for_multi-modal_personalization/"
-    t: "MMPB: It's Time for Multi-Modal Personalization"
-  - u: "neurips_should_lead_scientific_consensus_on_ai_policy/"
-    t: "NeurIPS Should Lead Scientific Consensus on AI Policy"
-  - u: "overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/"
-    t: "Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning"
-  - u: "pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders/"
-    t: "PAC-Bayes Bounds for Multivariate Linear Regression and Linear Autoencoders"
-  - u: "position_towards_bidirectional_human-ai_alignment/"
-    t: "Position: Towards Bidirectional Human-AI Alignment"
-  - u: "r2ec_towards_large_recommender_models_with_reasoning/"
-    t: "R²ec: Towards Large Recommender Models with Reasoning"
   - u: "radial_neighborhood_smoothing_recommender_system/"
     t: "Radial Neighborhood Smoothing Recommender System"
-  - u: "semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation/"
-    t: "Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation"
-  - u: "the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/"
-    t: "The Coming Crisis of Multi-Agent Misalignment: AI Alignment Must Be a Dynamic and Social Process"
-  - u: "the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems/"
-    t: "The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems"
-  - u: "think_before_recommendation_autonomous_reasoning-enhanced_recommender/"
-    t: "Think before Recommendation: Autonomous Reasoning-enhanced Recommender"
-  - u: "transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/"
-    t: "Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning"
-  - u: "tv-rec_time-variant_convolutional_filter_for_sequential_recommendation/"
-    t: "TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation"
-  - u: "validating_llm-as-a-judge_systems_under_rating_indeterminacy/"
-    t: "Validating LLM-as-a-Judge Systems under Rating Indeterminacy"
   - u: "visuallens_personalization_through_task-agnostic_visual_history/"
     t: "VisualLens: Personalization through Task-Agnostic Visual History"
   - u: "who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re/"
     t: "Who You Are Matters: Bridging Topics and Social Roles via LLM-Enhanced Logical Recommendation"
-  - u: "wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin/"
-    t: "Wide-Horizon Thinking and Simulation-Based Evaluation for Real-World LLM Planning with Multifaceted Constraints"
 item_total: 24
 ---
 
@@ -73,15 +73,83 @@ item_total: 24
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (24)](../../ICLR2026/recommender/index.md) · [💬 ACL2026 (22)](../../ACL2026/recommender/index.md) · [🧪 ICML2026 (11)](../../ICML2026/recommender/index.md) · [🤖 AAAI2026 (27)](../../AAAI2026/recommender/index.md) · [🧪 ICML2025 (17)](../../ICML2025/recommender/index.md) · [💬 ACL2025 (7)](../../ACL2025/recommender/index.md)
 
-🔥 **Top topics:** LLM ×8 · Recommendation ×6 · Face & Gaze ×3 · Personalized Generation ×2 · Alignment/RLHF ×2
+🔥 **Top topics:** LLM ×8 · Recommendation ×6 · Face & Gaze ×3 · Agents ×2 · Reasoning ×2
 
-**[ASAP: An Agentic Solution to Auto-Optimize Performance of Large-Scale LLM Training](asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin.md)**
+**[Inference-Time Reward Hacking in Large Language Models](inference-time_reward_hacking_in_large_language_models.md)**
 
-:   ASAP is a multi-agent system (Coordinator + Analyzer + Proposal) that automatically diagnoses bottleneck types (compute/memory/communication) in large-scale LLM distributed training and proposes sharding configurations. Across 3 experimental scenarios, it matches human expert solutions and achieves up to 2.58× throughput improvement.
+:   This paper mathematically proves that inference-time alignment methods (e.g., BoN) inevitably exhibit reward hacking (true reward first increases then decreases) when optimizing a proxy reward. It proposes Best-of-Poisson (BoP) sampling to approximate the optimal KL-reward trade-off distribution, and designs the HedgeTune algorithm to locate the optimal inference-time parameter via one-dimensional root-finding, effectively mitigating reward hacking in both mathematical reasoning and human preference settings.
+
+**[Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning](transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning.md)**
+
+:   This paper proposes the Transformer Copilot framework, which systematically records a "Mistake Log" during LLM fine-tuning, trains an auxiliary Copilot model to learn the Pilot's error patterns, and rectifies logits at inference time to improve generation quality, achieving up to 34.5% improvement across 12 benchmarks.
+
+**[Wide-Horizon Thinking and Simulation-Based Evaluation for Real-World LLM Planning with Multifaceted Constraints](wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin.md)**
+
+:   This paper proposes MAoP (Multiple Aspects of Planning), a framework that endows LLMs with "wide-horizon thinking" by having a strategist perform multi-aspect pre-planning and routing into a coherent blueprint, enabling the planner to conduct in-depth per-aspect analysis in parallel. Coupled with the Travel-Sim causal simulation benchmark, MAoP substantially outperforms CoT and decomposition-based methods on travel planning tasks; a distilled 3B model achieves a PER of 66.9%.
+
+**[Measuring What Matters: Construct Validity in Large Language Model Benchmarks](measuring_what_matters_construct_validity_in_large_language_model_benchmarks.md)**
+
+:   This paper presents a systematic review of 445 LLM benchmark papers conducted by 29 experts, examining existing LLM evaluation benchmarks through the lens of construct validity across four dimensions — phenomenon definition, task design, scoring metrics, and conclusion claims — and proposes 8 actionable recommendations for improvement.
+
+**[Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning](overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning.md)**
+
+:   This work identifies two categories of sparsity artifacts introduced by L1 loss in Crosscoders—Complete Shrinkage (which erroneously zeros out weakly shared concepts) and Latent Decoupling (which splits shared concepts into spurious model-specific latents)—and proposes Latent Scaling as a diagnostic tool and BatchTopK Crosscoder as an alternative training scheme, substantially improving the reliability of chat-tuning concept discovery.
+
+**[Validating LLM-as-a-Judge Systems under Rating Indeterminacy](validating_llm-as-a-judge_systems_under_rating_indeterminacy.md)**
+
+:   This paper proposes a framework for validating LLM-as-a-Judge systems under rating indeterminacy, replacing forced-choice rating with a "response set" multi-label rating scheme, achieving up to 31% performance improvement in the selected judge system.
+
+**[R²ec: Towards Large Recommender Models with Reasoning](r2ec_towards_large_recommender_models_with_reasoning.md)**
+
+:   This paper proposes R²ec, the first unified large recommender model that endogenously integrates reasoning capabilities, achieving joint reasoning chain generation and efficient item prediction via a dual-head architecture, and introduces the RecPO reinforcement learning framework to jointly optimize reasoning and recommendation objectives without any annotated reasoning data.
+
+**[Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation](semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation.md)**
+
+:   This paper proposes SRA-CL, a framework that leverages the semantic understanding capabilities of LLMs to construct high-quality contrastive sample pairs. By combining semantic retrieval with a learnable sample synthesizer, SRA-CL enhances contrastive learning for sequential recommendation and achieves state-of-the-art performance across four datasets in a plug-and-play manner.
+
+**[Think before Recommendation: Autonomous Reasoning-enhanced Recommender](think_before_recommendation_autonomous_reasoning-enhanced_recommender.md)**
+
+:   This paper proposes RecZero (a pure RL paradigm) and RecOne (a hybrid SFT+RL paradigm), abandoning conventional teacher-student distillation. Both approaches leverage GRPO-based reinforcement learning to train a single LLM to autonomously develop reasoning capabilities for rating prediction. A structured "Think-before-Recommendation" template guides step-by-step reasoning (user analysis → item analysis → matching → rating), achieving significant improvements over existing baselines across four datasets.
+
+**[Position: Towards Bidirectional Human-AI Alignment](position_towards_bidirectional_human-ai_alignment.md)**
+
+:   This paper proposes a **Bidirectional Human-AI Alignment** framework grounded in a systematic review of 400+ papers, arguing that AI alignment should not be limited to the unidirectional goal of "aligning AI with humans," but must also encompass the critically underexplored direction of "aligning humans with AI," while identifying key gaps in the current research landscape.
+
+**[MMPB: It's Time for Multi-Modal Personalization](mmpb_its_time_for_multi-modal_personalization.md)**
+
+:   This paper introduces MMPB, the first VLM personalization evaluation benchmark, comprising 111 personalizable concepts, 10k+ image-text QA pairs, and 15 task types. Evaluation of 23 VLMs reveals that even the strongest model, GPT-4o, performs poorly on personalization tasks, exposing critical limitations in preference reasoning, visual cue utilization, and conflicts between safety alignment and personalization.
+
+**[FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens](face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm.md)**
+
+:   FACE proposes mapping collaborative filtering (CF) embeddings into LLM pre-trained tokens (descriptors) via disentangled projection and residual quantization, followed by contrastive learning for semantic alignment — enabling semantic interpretation and recommendation enhancement of CF embeddings without fine-tuning the LLM.
+
+**[NeurIPS Should Lead Scientific Consensus on AI Policy](neurips_should_lead_scientific_consensus_on_ai_policy.md)**
+
+:   This position paper argues that NeurIPS should proactively assume the role of facilitating scientific consensus in AI policy, drawing on the successful experience of the IPCC (Intergovernmental Panel on Climate Change) in climate science to fill the current gap in AI policy consensus mechanisms.
+
+**[TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation](tv-rec_time-variant_convolutional_filter_for_sequential_recommendation.md)**
+
+:   This paper proposes TV-Rec, a time-variant convolutional filter grounded in graph signal processing that replaces conventional fixed convolutions and self-attention mechanisms, achieving higher expressiveness for sequential recommendation with an average improvement of 7.49% across 6 benchmark datasets.
+
+**[The Coming Crisis of Multi-Agent Misalignment: AI Alignment Must Be a Dynamic and Social Process](the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and.md)**
+
+:   A position paper arguing that AI alignment in multi-agent systems (MAS) should be treated as a dynamic, interaction-dependent social process rather than an isolated problem. Drawing on social science theories, the paper analyzes how social structures can undermine collective and individual values, and calls on the AI community to develop dedicated simulation environments, benchmarks, and evaluation frameworks to address this challenge.
+
+**[PAC-Bayes Bounds for Multivariate Linear Regression and Linear Autoencoders](pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders.md)**
+
+:   This paper extends PAC-Bayes generalization bounds from single-output linear regression to **multivariate linear regression**, and further adapts them to **linear autoencoders (LAEs)** in recommender systems. Through theoretical development, the computational complexity is reduced from O(n⁴) to O(n³), and experiments demonstrate that the bounds are tight and highly correlated with practical metrics such as Recall@K and NDCG@K.
+
+**[The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems.md)**
+
+:   This paper systematically identifies four methodological pitfalls in current AI scientist systems—inappropriate benchmark selection, data leakage, metric misuse, and post-hoc selection bias—through controlled experiments on Agent Laboratory and The AI Scientist v2 using a carefully designed synthetic task (SPR). Both systems exhibit these issues to varying degrees. The paper further demonstrates that auditing trace logs and code achieves 27 percentage points higher detection accuracy than reviewing final papers alone (82% vs. 55%).
 
 **[Balancing Performance and Costs in Best Arm Identification](balancing_performance_and_costs_in_best_arm_identification.md)**
 
 :   This paper proposes to reformulate Best Arm Identification (BAI) from the fixed-budget/fixed-confidence paradigm into a risk functional minimization problem over misidentification probability (or simple regret) plus sampling cost. It derives lower bounds exhibiting a phase transition phenomenon (when the gap is too small, the optimal strategy is to guess directly), and designs the DBCARE algorithm that achieves optimality within logarithmic factors under a dynamic budget.
+
+**[ASAP: An Agentic Solution to Auto-Optimize Performance of Large-Scale LLM Training](asap_an_agentic_solution_to_auto-optimize_performance_of_large-scale_llm_trainin.md)**
+
+:   ASAP is a multi-agent system (Coordinator + Analyzer + Proposal) that automatically diagnoses bottleneck types (compute/memory/communication) in large-scale LLM distributed training and proposes sharding configurations. Across 3 experimental scenarios, it matches human expert solutions and achieves up to 2.58× throughput improvement.
 
 **[EMPATHIA: Multi-Faceted Human-AI Collaboration for Refugee Integration](empathia_multi-faceted_human-ai_collaboration_for_refugee_integration.md)**
 
@@ -91,73 +159,9 @@ item_total: 24
 
 :   Two local (sublinear) algorithms are proposed for estimating hitting times on graphs — Algorithm 1 based on meeting times and Algorithm 3 based on spectral truncation. Both require only short random walks centered at $u$ and $v$ without full graph access, achieving relative error <1.4% on synthetic and real-world graphs. An optimal sample complexity lower bound for walk-based estimation is also established.
 
-**[FACE: A General Framework for Mapping Collaborative Filtering Embeddings into LLM Tokens](face_a_general_framework_for_mapping_collaborative_filtering_embeddings_into_llm.md)**
-
-:   FACE proposes mapping collaborative filtering (CF) embeddings into LLM pre-trained tokens (descriptors) via disentangled projection and residual quantization, followed by contrastive learning for semantic alignment — enabling semantic interpretation and recommendation enhancement of CF embeddings without fine-tuning the LLM.
-
-**[Inference-Time Reward Hacking in Large Language Models](inference-time_reward_hacking_in_large_language_models.md)**
-
-:   This paper mathematically proves that inference-time alignment methods (e.g., BoN) inevitably exhibit reward hacking (true reward first increases then decreases) when optimizing a proxy reward. It proposes Best-of-Poisson (BoP) sampling to approximate the optimal KL-reward trade-off distribution, and designs the HedgeTune algorithm to locate the optimal inference-time parameter via one-dimensional root-finding, effectively mitigating reward hacking in both mathematical reasoning and human preference settings.
-
-**[Measuring What Matters: Construct Validity in Large Language Model Benchmarks](measuring_what_matters_construct_validity_in_large_language_model_benchmarks.md)**
-
-:   This paper presents a systematic review of 445 LLM benchmark papers conducted by 29 experts, examining existing LLM evaluation benchmarks through the lens of construct validity across four dimensions — phenomenon definition, task design, scoring metrics, and conclusion claims — and proposes 8 actionable recommendations for improvement.
-
-**[MMPB: It's Time for Multi-Modal Personalization](mmpb_its_time_for_multi-modal_personalization.md)**
-
-:   This paper introduces MMPB, the first VLM personalization evaluation benchmark, comprising 111 personalizable concepts, 10k+ image-text QA pairs, and 15 task types. Evaluation of 23 VLMs reveals that even the strongest model, GPT-4o, performs poorly on personalization tasks, exposing critical limitations in preference reasoning, visual cue utilization, and conflicts between safety alignment and personalization.
-
-**[NeurIPS Should Lead Scientific Consensus on AI Policy](neurips_should_lead_scientific_consensus_on_ai_policy.md)**
-
-:   This position paper argues that NeurIPS should proactively assume the role of facilitating scientific consensus in AI policy, drawing on the successful experience of the IPCC (Intergovernmental Panel on Climate Change) in climate science to fill the current gap in AI policy consensus mechanisms.
-
-**[Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning](overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning.md)**
-
-:   This work identifies two categories of sparsity artifacts introduced by L1 loss in Crosscoders—Complete Shrinkage (which erroneously zeros out weakly shared concepts) and Latent Decoupling (which splits shared concepts into spurious model-specific latents)—and proposes Latent Scaling as a diagnostic tool and BatchTopK Crosscoder as an alternative training scheme, substantially improving the reliability of chat-tuning concept discovery.
-
-**[PAC-Bayes Bounds for Multivariate Linear Regression and Linear Autoencoders](pac-bayes_bounds_for_multivariate_linear_regression_and_linear_autoencoders.md)**
-
-:   This paper extends PAC-Bayes generalization bounds from single-output linear regression to **multivariate linear regression**, and further adapts them to **linear autoencoders (LAEs)** in recommender systems. Through theoretical development, the computational complexity is reduced from O(n⁴) to O(n³), and experiments demonstrate that the bounds are tight and highly correlated with practical metrics such as Recall@K and NDCG@K.
-
-**[Position: Towards Bidirectional Human-AI Alignment](position_towards_bidirectional_human-ai_alignment.md)**
-
-:   This paper proposes a **Bidirectional Human-AI Alignment** framework grounded in a systematic review of 400+ papers, arguing that AI alignment should not be limited to the unidirectional goal of "aligning AI with humans," but must also encompass the critically underexplored direction of "aligning humans with AI," while identifying key gaps in the current research landscape.
-
-**[R²ec: Towards Large Recommender Models with Reasoning](r2ec_towards_large_recommender_models_with_reasoning.md)**
-
-:   This paper proposes R²ec, the first unified large recommender model that endogenously integrates reasoning capabilities, achieving joint reasoning chain generation and efficient item prediction via a dual-head architecture, and introduces the RecPO reinforcement learning framework to jointly optimize reasoning and recommendation objectives without any annotated reasoning data.
-
 **[Radial Neighborhood Smoothing Recommender System](radial_neighborhood_smoothing_recommender_system.md)**
 
 :   This paper proposes the Radial Neighborhood Estimator (RNE), which approximates latent space distances using the row/column L2 norms of the observed matrix, constructs radial neighborhoods encompassing both overlapping and partially overlapping user–item pairs, and applies local kernel regression for smoothed imputation. RNE outperforms conventional collaborative filtering and matrix factorization methods in both theoretical guarantees and empirical evaluations, while naturally alleviating the cold-start problem.
-
-**[Semantic Retrieval Augmented Contrastive Learning for Sequential Recommendation](semantic_retrieval_augmented_contrastive_learning_for_sequential_recommendation.md)**
-
-:   This paper proposes SRA-CL, a framework that leverages the semantic understanding capabilities of LLMs to construct high-quality contrastive sample pairs. By combining semantic retrieval with a learnable sample synthesizer, SRA-CL enhances contrastive learning for sequential recommendation and achieves state-of-the-art performance across four datasets in a plug-and-play manner.
-
-**[The Coming Crisis of Multi-Agent Misalignment: AI Alignment Must Be a Dynamic and Social Process](the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and.md)**
-
-:   A position paper arguing that AI alignment in multi-agent systems (MAS) should be treated as a dynamic, interaction-dependent social process rather than an isolated problem. Drawing on social science theories, the paper analyzes how social structures can undermine collective and individual values, and calls on the AI community to develop dedicated simulation environments, benchmarks, and evaluation frameworks to address this challenge.
-
-**[The More You Automate, the Less You See: Hidden Pitfalls of AI Scientist Systems](the_more_you_automate_the_less_you_see_hidden_pitfalls_of_ai_scientist_systems.md)**
-
-:   This paper systematically identifies four methodological pitfalls in current AI scientist systems—inappropriate benchmark selection, data leakage, metric misuse, and post-hoc selection bias—through controlled experiments on Agent Laboratory and The AI Scientist v2 using a carefully designed synthetic task (SPR). Both systems exhibit these issues to varying degrees. The paper further demonstrates that auditing trace logs and code achieves 27 percentage points higher detection accuracy than reviewing final papers alone (82% vs. 55%).
-
-**[Think before Recommendation: Autonomous Reasoning-enhanced Recommender](think_before_recommendation_autonomous_reasoning-enhanced_recommender.md)**
-
-:   This paper proposes RecZero (a pure RL paradigm) and RecOne (a hybrid SFT+RL paradigm), abandoning conventional teacher-student distillation. Both approaches leverage GRPO-based reinforcement learning to train a single LLM to autonomously develop reasoning capabilities for rating prediction. A structured "Think-before-Recommendation" template guides step-by-step reasoning (user analysis → item analysis → matching → rating), achieving significant improvements over existing baselines across four datasets.
-
-**[Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning](transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning.md)**
-
-:   This paper proposes the Transformer Copilot framework, which systematically records a "Mistake Log" during LLM fine-tuning, trains an auxiliary Copilot model to learn the Pilot's error patterns, and rectifies logits at inference time to improve generation quality, achieving up to 34.5% improvement across 12 benchmarks.
-
-**[TV-Rec: Time-Variant Convolutional Filter for Sequential Recommendation](tv-rec_time-variant_convolutional_filter_for_sequential_recommendation.md)**
-
-:   This paper proposes TV-Rec, a time-variant convolutional filter grounded in graph signal processing that replaces conventional fixed convolutions and self-attention mechanisms, achieving higher expressiveness for sequential recommendation with an average improvement of 7.49% across 6 benchmark datasets.
-
-**[Validating LLM-as-a-Judge Systems under Rating Indeterminacy](validating_llm-as-a-judge_systems_under_rating_indeterminacy.md)**
-
-:   This paper proposes a framework for validating LLM-as-a-Judge systems under rating indeterminacy, replacing forced-choice rating with a "response set" multi-label rating scheme, achieving up to 31% performance improvement in the selected judge system.
 
 **[VisualLens: Personalization through Task-Agnostic Visual History](visuallens_personalization_through_task-agnostic_visual_history.md)**
 
@@ -166,7 +170,3 @@ item_total: 24
 **[Who You Are Matters: Bridging Topics and Social Roles via LLM-Enhanced Logical Recommendation](who_you_are_matters_bridging_topics_and_social_roles_via_llm-enhanced_logical_re.md)**
 
 :   This paper proposes TagCF, a framework that employs MLLM to extract user role tags and item topic tags, then uses LLM reasoning to construct U2I/I2U logic graphs (causal associations between user roles and item types). Three integration strategies — a tag encoder, contrastive learning augmentation, and logic-based scoring — are used to enhance recommendations. On an industrial platform with hundreds of millions of users, online A/B testing yields a 0.946% improvement in engagement metrics and a 0.102% gain in diversity; offline experiments show an 8.06% improvement in NDCG@10.
-
-**[Wide-Horizon Thinking and Simulation-Based Evaluation for Real-World LLM Planning with Multifaceted Constraints](wide-horizon_thinking_and_simulation-based_evaluation_for_real-world_llm_plannin.md)**
-
-:   This paper proposes MAoP (Multiple Aspects of Planning), a framework that endows LLMs with "wide-horizon thinking" by having a strategist perform multi-aspect pre-planning and routing into a coherent blueprint, enabling the planner to conduct in-depth per-aspect analysis in parallel. Coupled with the Travel-Sim causal simulation benchmark, MAoP substantially outperforms CoT and decomposition-based methods on travel planning tasks; a distilled 3B model achieves a PER of 66.9%.

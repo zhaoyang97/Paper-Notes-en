@@ -2,7 +2,7 @@
 title: >-
   ICLR2026 Video Understanding Papers · 48 Notes
 description: >-
-  48 ICLR2026 papers in the Video Understanding area, covering Object Tracking, LLM, Compression, Reasoning, Question Answering, Speech & Audio and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  48 ICLR2026 papers in the Video Understanding area, covering Object Tracking, LLM, Compression, Anomaly Detection, Reasoning, Question Answering and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Video Understanding"
@@ -11,14 +11,34 @@ tags:
   - "Object Tracking"
   - "LLM"
   - "Compression"
+  - "Anomaly Detection"
   - "Reasoning"
   - "Question Answering"
-  - "Speech & Audio"
 item_list:
-  - u: "a_training-free_framework_for_long_video_understanding_via_video-query-options_s/"
-    t: "A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity"
+  - u: "flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/"
+    t: "FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging"
+  - u: "language-guided_open-world_video_anomaly_detection_under_weak_supervision/"
+    t: "Language-guided Open-world Video Anomaly Detection under Weak Supervision"
+  - u: "videonsa_native_sparse_attention_scales_video_understanding/"
+    t: "VideoNSA: Native Sparse Attention Scales Video Understanding"
+  - u: "what_happens_next_anticipating_future_motion_by_generating_point_trajectories/"
+    t: "What Happens Next? Anticipating Future Motion by Generating Point Trajectories"
+  - u: "map_the_flow_revealing_hidden_pathways_of_information_in_videollms/"
+    t: "Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs"
+  - u: "video-ktr_reinforcing_video_reasoning_via_key_token_attribution/"
+    t: "Video-KTR: Reinforcing Video Reasoning via Key Token Attribution"
+  - u: "floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/"
+    t: "FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding"
+  - u: "from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/"
+    t: "From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning"
+  - u: "lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/"
+    t: "Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding"
+  - u: "steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/"
+    t: "Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection"
   - u: "air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu/"
     t: "A.I.R.: Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering"
+  - u: "a_training-free_framework_for_long_video_understanding_via_video-query-options_s/"
+    t: "A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity"
   - u: "arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p/"
     t: "ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting"
   - u: "avocado_an_audiovisual_video_captioner_driven_by_temporal_orchestration/"
@@ -39,14 +59,8 @@ item_list:
     t: "Exposing and Defending the Achilles' Heel of Video Mixture-of-Experts"
   - u: "fartrack_fast_autoregressive_visual_tracking_with_high_performance/"
     t: "FARTrack: Fast Autoregressive Visual Tracking with High Performance"
-  - u: "flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat/"
-    t: "FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging"
-  - u: "floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/"
-    t: "FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding"
   - u: "focus_efficient_keyframe_selection_for_long_video_understanding/"
     t: "FOCUS: Efficient Keyframe Selection for Long Video Understanding"
-  - u: "from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/"
-    t: "From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning"
   - u: "go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/"
     t: "Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments"
   - u: "hitea_hierarchical_temporal_alignment_for_training-free_long-video_temporal_grou/"
@@ -55,26 +69,12 @@ item_list:
     t: "IF-VidCap: Can Video Caption Models Follow Instructions?"
   - u: "invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/"
     t: "Invert4TVG: A Temporal Video Grounding Framework with Inversion Tasks Preserving Action Understanding Ability"
-  - u: "language-guided_open-world_video_anomaly_detection_under_weak_supervision/"
-    t: "Language-guided Open-world Video Anomaly Detection under Weak Supervision"
-  - u: "lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding/"
-    t: "Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding"
   - u: "llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_/"
     t: "LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding"
-  - u: "map_the_flow_revealing_hidden_pathways_of_information_in_videollms/"
-    t: "Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs"
   - u: "measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/"
     t: "Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs"
   - u: "memento_toward_an_all-day_proactive_assistant_for_ultra-long_streaming_video/"
     t: "Memento: Toward an All-Day Proactive Assistant for Ultra-Long Streaming Video"
-  - u: "omnicvr_a_benchmark_for_omni-composed_video_retrieval_with_vision_audio_and_text/"
-    t: "OmniCVR: A Benchmark for Omni-Composed Video Retrieval with Vision, Audio, and Text"
-  - u: "omnistvg_toward_spatio-temporal_omni-object_video_grounding/"
-    t: "OmniSTVG: Toward Spatio-Temporal Omni-Object Video Grounding"
-  - u: "point_prompting_counterfactual_tracking_with_video_diffusion_models/"
-    t: "Point Prompting: Counterfactual Tracking with Video Diffusion Models"
-  - u: "ppllava_varied_video_sequence_understanding_with_prompt_guidance/"
-    t: "PPLLaVA: Varied Video Sequence Understanding With Prompt Guidance"
 item_total: 48
 ---
 
@@ -85,15 +85,55 @@ item_total: 48
 
 📌 **Same area in other venues:** [📷 CVPR2026 (187)](../../CVPR2026/video_understanding/index.md) · [🧪 ICML2026 (17)](../../ICML2026/video_understanding/index.md) · [🤖 AAAI2026 (27)](../../AAAI2026/video_understanding/index.md) · [🧠 NeurIPS2025 (39)](../../NeurIPS2025/video_understanding/index.md) · [📹 ICCV2025 (56)](../../ICCV2025/video_understanding/index.md) · [🧪 ICML2025 (4)](../../ICML2025/video_understanding/index.md)
 
-🔥 **Top topics:** Object Tracking ×4 · LLM ×3 · Compression ×3 · Reasoning ×2 · Question Answering ×2
+🔥 **Top topics:** Object Tracking ×4 · LLM ×3 · Compression ×3 · Anomaly Detection ×2 · Reasoning ×2
 
-**[A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity](a_training-free_framework_for_long_video_understanding_via_video-query-options_s.md)**
+**[FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging](flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat.md)**
 
-:   Addressing the issue that hour-long videos cannot fit into the context window of Multi-modal Large Language Models (MLLMs), this paper proposes a **training-free** input-side framework. It utilizes a video-text retrieval model to score the relevance of video segments, followed by **Adaptive Frame Sampling** (AFS) and **Dynamic Resolution Allocation** (DRA). The relevance estimation is refined by incorporating candidate answers generated by the MLLM itself into the retrieval query (VQOS). This framework achieves an average improvement of 3~5 points for LLaVA-Video and Qwen2.5-VL across five long video benchmarks.
+:   FlashVID is proposed as a training-free inference acceleration framework for Video Large Language Models (VLLMs). By jointly modeling spatial and temporal redundancy through Tree-based Spatiotemporal Token Merging (TSTM), it maintains 99.1% of LLaVA-OneVision's performance while retaining only 10% of visual tokens. Furthermore, it enables a 10x increase in input frame capacity for Qwen2.5-VL.
+
+**[Language-guided Open-world Video Anomaly Detection under Weak Supervision](language-guided_open-world_video_anomaly_detection_under_weak_supervision.md)**
+
+:   Ours proposes LaGoVAD, a language-guided open-world video anomaly detection paradigm. By modeling the anomaly definition as a random variable input in natural language form, and combining it with dynamic video synthesis and contrastive learning regularization strategies, it achieves zero-shot SOTA performance across seven datasets.
+
+**[VideoNSA: Native Sparse Attention Scales Video Understanding](videonsa_native_sparse_attention_scales_video_understanding.md)**
+
+:   Ours proposes VideoNSA, which introduces Native Sparse Attention (NSA) into video-language models. Through a hybrid sparse attention mechanism with dynamic gating across three branches—compression, selection, and sliding window—it achieves 128K token video understanding using only 3.6% of the attention budget. It comprehensively outperforms token compression and training-free sparse attention baselines in long video understanding, temporal reasoning, and spatial understanding tasks.
+
+**[What Happens Next? Anticipating Future Motion by Generating Point Trajectories](what_happens_next_anticipating_future_motion_by_generating_point_trajectories.md)**
+
+:   This paper recasts the inherently ambiguous task of "predicting future motion from a single image" as a conditional generation task on a **dense grid of point trajectories**. By using a trajectory VAE to compress full-image point trajectories into a latent space and sampling diverse possible futures via rectified flow matching, the proposed method is both more accurate than regressive trajectory predictors and more physically plausible than large video models that generate RGB pixels before tracking.
+
+**[Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs](map_the_flow_revealing_hidden_pathways_of_information_in_videollms.md)**
+
+:   This work systematically reverse-engineers the temporal reasoning process of VideoLLMs for the first time using mechanistic interpretability tools (Attention Knockout + Logit Lens). It reveals a three-stage information flow blueprint ("cross-frame interaction in early-middle layers $\to$ video-language integration in middle layers $\to$ answer generation in middle-late layers") and demonstrates that retaining only 42% of attention edges maintains VideoQA performance with almost no loss.
+
+**[Video-KTR: Reinforcing Video Reasoning via Key Token Attribution](video-ktr_reinforcing_video_reasoning_via_key_token_attribution.md)**
+
+:   Ours proposes Video-KTR, a modality-aware policy shaping framework that identifies three types of key tokens—visual-aware, temporal-sensitive, and high-entropy—through counterfactual analysis. By performing selective reinforcement learning updates only on these tokens, the method achieves SOTA performance on multiple video reasoning benchmarks (42.7% on Video-Holmes, surpassing GPT-4o).
+
+**[FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding](floc_facility_location-based_efficient_visual_token_compression_for_long_video_u.md)**
+
+:   Ours proposes FLoC, a visual token compression framework based on the facility location function. By employing submodular optimization, it rapidly selects a subset of tokens that are both representative and diverse under a given budget. FLoC achieves training-free, model-agnostic, and query-independent token compression for long video understanding.
+
+**[From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning](from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv.md)**
+
+:   This work identifies a vicious cycle in slot-based object-centric learning between the encoder (producing sharp but noisy attention maps) and the decoder (producing spatially consistent but blurry reconstruction masks). It proposes synergistic contrastive learning objectives and a slot regularization warmup strategy to transform this into a virtuous cycle, significantly improving object discovery performance on MOVi and YouTube-VIS.
+
+**[Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding](lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding.md)**
+
+:   The paper proposes a new task called "Category Splitting," which discovers latent compositional structures within video classifier weights to split coarse-grained action categories into fine-grained sub-categories under zero-shot conditions, requiring no retraining or additional data.
+
+**[Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection](steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll.md)**
+
+:   The SteerVAD framework is proposed to identify "Latent Anomaly Expert" (LAE) attention heads within a completely frozen Multi-modal Large Language Model (MLLM) and dynamically steer their representation manifolds using a hierarchical meta-controller. It achieves SOTA performance in tuning-free video anomaly detection using only 1% of the training data.
 
 **[A.I.R.: Adaptive, Iterative, and Reasoning-based Frame Selection For Video Question Answering](air_enabling_adaptive_iterative_and_reasoning-based_frame_selection_for_video_qu.md)**
 
 :   Ours proposes A.I.R., a training-free adaptive-iterative-reasoning-driven frame selection framework. It addresses the dual dilemma of inaccurate similarity in lightweight models (CLIP) and explosive costs of VLM analysis in VideoQA through a two-stage strategy (GMM adaptive initial sampling + iterative VLM fine-grained analysis). Even in the worst-case scenario, it only requires analyzing 72 frames (vs. the 128-frame baseline) while significantly improving performance across multiple long-video benchmarks.
+
+**[A Training-Free Framework for Long Video Understanding via Video-Query-Options Similarity](a_training-free_framework_for_long_video_understanding_via_video-query-options_s.md)**
+
+:   Addressing the issue that hour-long videos cannot fit into the context window of Multi-modal Large Language Models (MLLMs), this paper proposes a **training-free** input-side framework. It utilizes a video-text retrieval model to score the relevance of video segments, followed by **Adaptive Frame Sampling** (AFS) and **Dynamic Resolution Allocation** (DRA). The relevance estimation is refined by incorporating candidate answers generated by the MLLM itself into the retrieval query (VQOS). This framework achieves an average improvement of 3~5 points for LLaVA-Video and Qwen2.5-VL across five long video benchmarks.
 
 **[ARFlow: Auto-regressive Optical Flow Estimation for Arbitrary-Length Videos via Progressive Next-Frame Forecasting](arflow_auto-regressive_optical_flow_estimation_for_arbitrary-length_videos_via_p.md)**
 
@@ -135,21 +175,9 @@ item_total: 48
 
 :   FARTrack "slims down" the autoregressive generative tracking framework of the ARTrack series. It utilizes **Task-Specific Self-Distillation** to compress model depth layer-by-layer and **Inter-frame Autoregressive Sparsification** to prune redundant background tokens in templates. Achieving 70.6% AO on GOT-10k while reaching speeds of 343 FPS on GPU and 121 FPS on CPU, it balances high performance with real-time efficiency.
 
-**[FlashVID: Efficient Video Large Language Models via Training-free Tree-Based Spatiotemporal Token Merging](flashvid_efficient_video_large_language_models_via_training-free_tree-based_spat.md)**
-
-:   FlashVID is proposed as a training-free inference acceleration framework for Video Large Language Models (VLLMs). By jointly modeling spatial and temporal redundancy through Tree-based Spatiotemporal Token Merging (TSTM), it maintains 99.1% of LLaVA-OneVision's performance while retaining only 10% of visual tokens. Furthermore, it enables a 10x increase in input frame capacity for Qwen2.5-VL.
-
-**[FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding](floc_facility_location-based_efficient_visual_token_compression_for_long_video_u.md)**
-
-:   Ours proposes FLoC, a visual token compression framework based on the facility location function. By employing submodular optimization, it rapidly selects a subset of tokens that are both representative and diverse under a given budget. FLoC achieves training-free, model-agnostic, and query-independent token compression for long video understanding.
-
 **[FOCUS: Efficient Keyframe Selection for Long Video Understanding](focus_efficient_keyframe_selection_for_long_video_understanding.md)**
 
 :   FOCUS reformulates the task of "selecting the most query-relevant video frames under a strict token budget" as a Combinatorial Pure Exploration (CPE) problem in multi-armed bandits. By treating short video segments as arms and adaptively allocating the scoring budget using empirical means and Bernstein confidence radii, it significantly improves long video QA accuracy while viewing less than 2% of total frames.
-
-**[From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning](from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv.md)**
-
-:   This work identifies a vicious cycle in slot-based object-centric learning between the encoder (producing sharp but noisy attention maps) and the decoder (producing spatially consistent but blurry reconstruction masks). It proposes synergistic contrastive learning objectives and a slot regularization warmup strategy to transform this into a virtuous cycle, significantly improving object discovery performance on MOVi and YouTube-VIS.
 
 **[Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments](go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme.md)**
 
@@ -167,21 +195,9 @@ item_total: 48
 
 :   To address the "action understanding degradation" caused by optimizing only for IoU in Temporal Video Grounding (TVG) models, this paper inverts the input and output of the TVG task to construct three Invert-TVG auxiliary tasks (Verb Completion / Action Recognition / Video Description) that share the same annotations. These tasks are trained alternately with low probability within the GRPO reinforcement learning framework, achieving SOTA localization accuracy while preserving action semantic understanding.
 
-**[Language-guided Open-world Video Anomaly Detection under Weak Supervision](language-guided_open-world_video_anomaly_detection_under_weak_supervision.md)**
-
-:   Ours proposes LaGoVAD, a language-guided open-world video anomaly detection paradigm. By modeling the anomaly definition as a random variable input in natural language form, and combining it with dynamic video synthesis and contrastive learning regularization strategies, it achieves zero-shot SOTA performance across seven datasets.
-
-**[Let's Split Up: Zero-Shot Classifier Edits for Fine-Grained Video Understanding](lets_split_up_zero-shot_classifier_edits_for_fine-grained_video_understanding.md)**
-
-:   The paper proposes a new task called "Category Splitting," which discovers latent compositional structures within video classifier weights to split coarse-grained action categories into fine-grained sub-categories under zero-shot conditions, requiring no retraining or additional data.
-
 **[LLaVAction: Evaluating and Training Multi-modal Large Language Models for Action Understanding](llavaction_evaluating_and_training_multi-modal_large_language_models_for_action_.md)**
 
 :   This paper reconstructs EPIC-KITCHENS-100 into a benchmark that rigorously tests fine-grained action discrimination (EPIC-KITCHENS-100-MQA) by using "expert action recognition models to select hard distractors." It proposes LLaVAction—which strengthens visual information utilization via action tokens and a two-stage structured output—enabling general video MLLMs to outperform GPT-4o by 21 points in egocentric action recognition and achieve multiple new SOTA results.
-
-**[Map the Flow: Revealing Hidden Pathways of Information in VideoLLMs](map_the_flow_revealing_hidden_pathways_of_information_in_videollms.md)**
-
-:   This work systematically reverse-engineers the temporal reasoning process of VideoLLMs for the first time using mechanistic interpretability tools (Attention Knockout + Logit Lens). It reveals a three-stage information flow blueprint ("cross-frame interaction in early-middle layers $\to$ video-language integration in middle layers $\to$ answer generation in middle-late layers") and demonstrates that retaining only 42% of attention edges maintains VideoQA performance with almost no loss.
 
 **[Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs](measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati.md)**
 
@@ -227,10 +243,6 @@ item_total: 48
 
 :   This paper quantifies unexpected moments in videos into an interpretable score using "Bayesian Surprise." By tracking the KL divergence of a Video-LLM's belief distribution regarding "what happens next" before and after seeing new frames, it locates surprise segments and allocates more frame budget to these key moments via surprise-weighted sampling. Furthermore, it employs GRPO (SPIKE-RL) to optimize belief hypotheses using video captioning quality as a reward, achieving consistent improvements across five downstream video understanding tasks.
 
-**[Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection](steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll.md)**
-
-:   The SteerVAD framework is proposed to identify "Latent Anomaly Expert" (LAE) attention heads within a completely frozen Multi-modal Large Language Model (MLLM) and dynamically steer their representation manifolds using a hierarchical meta-controller. It achieves SOTA performance in tuning-free video anomaly detection using only 1% of the training data.
-
 **[StPR: Space-Time Preserving and Routing for Exemplar-Free Video Class-Incremental Learning](stpr_spatiotemporal_preservation_and_routing_for_exemplar-free_video_class-incre.md)**
 
 :   StPR explicitly decomposes video features into two branches: "inter-frame shared semantics" and "temporal dynamics." It utilizes Frame-Shared Semantic Distillation (FSSD) to lock important semantic channels to prevent forgetting and a Temporal Decomposition-based Mixture of Experts (TD-MoE) to weight task-specific experts during inference based on temporal dynamics. Without storing any old exemplars, StPR performs video class-incremental learning and outperforms all previous methods (including those requiring exemplars) on UCF101, HMDB51, SSv2, and Kinetics400.
@@ -251,9 +263,9 @@ item_total: 48
 
 :   VidBridge-R1 discovers a conflict between convergent answering in Video QA and divergent description in video captioning during RL training. It bridges these through two intermediate proxy tasks, DarkEventInfer and MixVidQA, simultaneously enhancing QA, reasoning, and captioning capabilities within a Reason-Then-Respond video model.
 
-**[Video-KTR: Reinforcing Video Reasoning via Key Token Attribution](video-ktr_reinforcing_video_reasoning_via_key_token_attribution.md)**
+**[Video Scene Segmentation with Genre and Duration Signals](video_scene_segmentation_with_genre_and_duration_signals.md)**
 
-:   Ours proposes Video-KTR, a modality-aware policy shaping framework that identifies three types of key tokens—visual-aware, temporal-sensitive, and high-entropy—through counterfactual analysis. By performing selective reinforcement learning updates only on these tokens, the method achieves SOTA performance on multiple video reasoning benchmarks (42.7% on Video-Holmes, surpassing GPT-4o).
+:   This paper introduces "genre conventions" and "shot duration patterns" from professional filmmaking as metadata signals for video scene segmentation. It uses IMDb text definitions as soft semantic priors to enhance shot representations, employs inverse-duration-weighted sampling to generate diverse pseudo-boundaries during pre-training, and splits long shots during inference. This approach achieves SOTA performance on MovieNet-SSeg and BBC datasets and introduces the MovieChat-SSeg benchmark with scene boundary annotations.
 
 **[Video-LevelGauge: Investigating Contextual Positional Bias in Video Language Models](video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode.md)**
 
@@ -263,18 +275,6 @@ item_total: 48
 
 :   Video-STAR reformulates Open-Vocabulary Action Recognition (OVAR) as a sequential decision process of "selecting tools first, then decomposing sub-actions": during inference, a Multimodal Large Language Model (MLLM) calls domain-specific tools (e.g., pose estimation, human detection, online retrieval) to supplement visual evidence and decomposes holistic actions into discriminative sub-action primitives for scoring and matching; this is coupled with a hierarchical reward system (rewarding accuracy, tool efficiency, and sub-action relevance) to train the model via GRPO, shifting it from "relying on text priors" to "vision-grounded reasoning," significantly advancing the SOTA across five benchmarks: HMDB-51, UCF-101, K-400/600, and SSv2.
 
-**[Video Scene Segmentation with Genre and Duration Signals](video_scene_segmentation_with_genre_and_duration_signals.md)**
-
-:   This paper introduces "genre conventions" and "shot duration patterns" from professional filmmaking as metadata signals for video scene segmentation. It uses IMDb text definitions as soft semantic priors to enhance shot representations, employs inverse-duration-weighted sampling to generate diverse pseudo-boundaries during pre-training, and splits long shots during inference. This approach achieves SOTA performance on MovieNet-SSeg and BBC datasets and introduces the MovieChat-SSeg benchmark with scene boundary annotations.
-
-**[VideoNSA: Native Sparse Attention Scales Video Understanding](videonsa_native_sparse_attention_scales_video_understanding.md)**
-
-:   Ours proposes VideoNSA, which introduces Native Sparse Attention (NSA) into video-language models. Through a hybrid sparse attention mechanism with dynamic gating across three branches—compression, selection, and sliding window—it achieves 128K token video understanding using only 3.6% of the attention budget. It comprehensively outperforms token compression and training-free sparse attention baselines in long video understanding, temporal reasoning, and spatial understanding tasks.
-
 **[VUDG: A Dataset for Video Understanding Domain Generalization](vudg_a_dataset_for_video_understanding_domain_generalization.md)**
 
 :   VUDG constructs the first dataset specifically designed to evaluate domain generalization (DG) in video understanding. By utilizing 11 domains that share the same semantic space but vary only in visual style, viewpoint, or environmental conditions—coupled with a multi-expert cascaded automated annotation pipeline generating 36K QA pairs—the results demonstrate that nearly all models, including the strongest LVLMs, suffer significant performance degradation when encountering domain shifts.
-
-**[What Happens Next? Anticipating Future Motion by Generating Point Trajectories](what_happens_next_anticipating_future_motion_by_generating_point_trajectories.md)**
-
-:   This paper recasts the inherently ambiguous task of "predicting future motion from a single image" as a conditional generation task on a **dense grid of point trajectories**. By using a trajectory VAE to compress full-image point trajectories into a latent space and sampling diverse possible futures via rectified flow matching, the proposed method is both more accurate than regressive trajectory predictors and more physically plausible than large video models that generate RGB pixels before tracking.

@@ -83,7 +83,7 @@ item_total: 33
 
 **🔬 ICLR2027** · **33** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/learning_theory/index.md) · [🧠 NeurIPS2026 (290)](../../NeurIPS2026/learning_theory/index.md) · [🎞️ ECCV2026 (1)](../../ECCV2026/learning_theory/index.md) · [🔬 ICLR2026 (294)](../../ICLR2026/learning_theory/index.md) · [🧪 ICML2026 (45)](../../ICML2026/learning_theory/index.md) · [🤖 AAAI2026 (3)](../../AAAI2026/learning_theory/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (5)](../../AAAI2027/learning_theory/index.md) · [🧠 NeurIPS2026 (25)](../../NeurIPS2026/learning_theory/index.md) · [🔬 ICLR2026 (294)](../../ICLR2026/learning_theory/index.md) · [🧪 ICML2026 (45)](../../ICML2026/learning_theory/index.md) · [🤖 AAAI2026 (3)](../../AAAI2026/learning_theory/index.md) · [🧠 NeurIPS2025 (25)](../../NeurIPS2025/learning_theory/index.md)
 
 🔥 **Top topics:** Diffusion Models ×3 · Layout & Composition ×2
 

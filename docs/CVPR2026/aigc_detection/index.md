@@ -2,37 +2,37 @@
 title: >-
   CVPR2026 AIGC Detection Papers · 10 Notes
 description: >-
-  10 CVPR2026 papers in the AIGC Detection area, covering Image Inpainting, Multimodal/VLM, Self-Supervised Learning, Speech & Audio, Reasoning, Watermarking and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  10 CVPR2026 papers in the AIGC Detection area, covering Watermarking, Image Inpainting, Self-Supervised Learning, Speech & Audio, Reasoning, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2026"
   - "AIGC Detection"
   - "AI paper notes"
   - "paper summaries"
+  - "Watermarking"
   - "Image Inpainting"
-  - "Multimodal/VLM"
   - "Self-Supervised Learning"
   - "Speech & Audio"
   - "Reasoning"
-  - "Watermarking"
+  - "Multimodal/VLM"
 item_list:
-  - u: "common_inpainted_objects_in-n-out_of_context/"
-    t: "Common Inpainted Objects In-N-Out of Context"
-  - u: "enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/"
-    t: "Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection"
   - u: "fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela/"
     t: "Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks"
-  - u: "inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/"
-    t: "Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization"
+  - u: "nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/"
+    t: "NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization"
+  - u: "enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/"
+    t: "Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection"
+  - u: "common_inpainted_objects_in-n-out_of_context/"
+    t: "Common Inpainted Objects In-N-Out of Context"
   - u: "investigating_self-supervised_representations_for_audio-visual_deepfake_detectio/"
     t: "Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection"
-  - u: "learning_forgery-aware_lip_representations_without_forgery_priors/"
-    t: "Learning Forgery-Aware Lip Representations Without Forgery Priors"
   - u: "learning_where_to_look_and_how_to_judge_resolution-agnostic_image_quality_assess/"
     t: "Learning Where to Look and How to Judge: Resolution-agnostic Image Quality Assessment with Quality-aware Saliency"
   - u: "locate-then-examine_grounded_region_reasoning_improves_detection_of_ai-generated/"
     t: "Locate-Then-Examine: Grounded Region Reasoning Improves Detection of AI-Generated Images"
-  - u: "nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe/"
-    t: "NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization"
+  - u: "inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization/"
+    t: "Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization"
+  - u: "learning_forgery-aware_lip_representations_without_forgery_priors/"
+    t: "Learning Forgery-Aware Lip Representations Without Forgery Priors"
   - u: "ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/"
     t: "PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection"
 item_total: 10
@@ -45,29 +45,25 @@ item_total: 10
 
 📌 **Same area in other venues:** [🔬 ICLR2026 (30)](../../ICLR2026/aigc_detection/index.md) · [💬 ACL2026 (17)](../../ACL2026/aigc_detection/index.md) · [🧪 ICML2026 (11)](../../ICML2026/aigc_detection/index.md) · [🤖 AAAI2026 (2)](../../AAAI2026/aigc_detection/index.md) · [🧠 NeurIPS2025 (9)](../../NeurIPS2025/aigc_detection/index.md) · [💬 ACL2025 (15)](../../ACL2025/aigc_detection/index.md)
 
-**[Common Inpainted Objects In-N-Out of Context](common_inpainted_objects_in-n-out_of_context.md)**
+**[Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks](fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela.md)**
 
-:   The authors systematically replace objects in COCO images using Stable Diffusion inpainting to generate 97k "in-context / out-of-context" images of the exact same object. They then employ three 72B multimodal large models for consensus annotation of three-dimensional contextual labels ("location / size / co-occurrence"), building COinCO—the first inpainted forgery dataset with complete contextual annotations. Finally, they demonstrate three downstream tasks: fine-grained contextual classification, inferring objects from context, and training-free enhancement of SOTA forgery localization.
+:   This work defines the new task of "Fine-grained Image Aesthetic Assessment" and constructs the FGAesthetics benchmark containing 32,217 images across 10,028 series. It proposes the FGAesQ model, which learns discriminative aesthetic scores from relative ranks through Difference-Preserving Tokenization (DiffToken), Contrastive Text-aligned Alignment (CTAlign), and Rank-Aware Regression (RankReg). The model achieves an accuracy of 0.779 in fine-grained scenarios while maintaining a coarse-grained SRCC of 0.770.
+
+**[NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization](nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe.md)**
+
+:   A learnable phase mask is inserted at the camera aperture to encode the authentication signal into the **null-space** of the imaging operator (rendering it completely invisible during capture). A measurement-consistent Null-Space Network (NSN) is then utilized to reconstruct high-quality images and anchor this watermark. Tampering disrupts the statistical structure in the null-space projection, allowing the detector to localize the changes at the pixel level. Under AIGC editing, the F1 score exceeds EditGuard (0.993 vs 0.97), and the system is inherently unforgeable to unknown counterfeiters.
 
 **[Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection](enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat.md)**
 
 :   To address the deadlock where "generative traces in AI-generated images lack clean pairs and cannot be extracted via supervised learning," this paper uses a **randomly-structured image reconstructor** to artificially "create traces" on real images. The reconstruction residuals are treated as pseudo-labels to train a **generative signature (GenSign) extractor**, followed by a GenSign + RGB dual-stream classifier for detection, achieving SOTA cross-model generalization across four benchmarks.
 
-**[Fine-grained Image Aesthetic Assessment: Learning Discriminative Scores from Relative Ranks](fine-grained_image_aesthetic_assessment_learning_discriminative_scores_from_rela.md)**
+**[Common Inpainted Objects In-N-Out of Context](common_inpainted_objects_in-n-out_of_context.md)**
 
-:   This work defines the new task of "Fine-grained Image Aesthetic Assessment" and constructs the FGAesthetics benchmark containing 32,217 images across 10,028 series. It proposes the FGAesQ model, which learns discriminative aesthetic scores from relative ranks through Difference-Preserving Tokenization (DiffToken), Contrastive Text-aligned Alignment (CTAlign), and Rank-Aware Regression (RankReg). The model achieves an accuracy of 0.779 in fine-grained scenarios while maintaining a coarse-grained SRCC of 0.770.
-
-**[Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization](inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization.md)**
-
-:   IaMSB reformulates "temporal interval localization" of audio-visual deepfakes as a Schrödinger Bridge (SB) generation problem—directly reading cross-modal consistency scores from the bridge's transmission cost and asymmetrically allocating computation steps to the more suspicious modality, resulting in a 3-10% gain over existing methods on strict IoU (AP@0.95).
+:   The authors systematically replace objects in COCO images using Stable Diffusion inpainting to generate 97k "in-context / out-of-context" images of the exact same object. They then employ three 72B multimodal large models for consensus annotation of three-dimensional contextual labels ("location / size / co-occurrence"), building COinCO—the first inpainted forgery dataset with complete contextual annotations. Finally, they demonstrate three downstream tasks: fine-grained contextual classification, inferring objects from context, and training-free enhancement of SOTA forgery localization.
 
 **[Investigating Self-Supervised Representations for Audio-Visual Deepfake Detection](investigating_self-supervised_representations_for_audio-visual_deepfake_detectio.md)**
 
 :   This is a systematic "investigation" paper: the authors freeze 12 off-the-shelf self-supervised encoders (audio, visual, and audio-visual) and train only a single-layer linear probe on top of them. They evaluate their capability in audio-visual deepfake detection horizontally across three dimensions: "detection effectiveness, interpretability, and cross-modal complementarity". They find that "audio-driven" representations generalize best (with BRAVEn's visual encoder achieving SOTA), whereas the main difficulty in real-world data stems from the intrinsic complexity of the datasets themselves rather than features exploiting shallow shortcuts.
-
-**[Learning Forgery-Aware Lip Representations Without Forgery Priors](learning_forgery-aware_lip_representations_without_forgery_priors.md)**
-
-:   To address the vulnerability of speaker authentication systems to personalized Talking Face Generation (TFG) forgeries, this paper proposes a detector **trained solely on real videos without relying on any forgery samples**. By combining mixed-fake lip generation, asymmetric contrastive learning, and Gaussian regularization, the real lip motion features are compressed into a compact hypersphere. Anything outside the sphere (forgeries and impostors) is treated as an outlier, reducing the error rate by over 10% against 8 modern forgeries compared to 10 SOTA methods.
 
 **[Learning Where to Look and How to Judge: Resolution-agnostic Image Quality Assessment with Quality-aware Saliency](learning_where_to_look_and_how_to_judge_resolution-agnostic_image_quality_assess.md)**
 
@@ -77,9 +73,13 @@ item_total: 10
 
 :   LTE enables Vision-Language Models to first perform a "global scan to locate suspicious regions" and then "zoom in and crop to re-examine for the final verdict." It upgrades one-time classification into a two-stage region-grounded reasoning process. Accompanied by the TRACE dataset containing box-level annotations and forensic explanations, it achieves simultaneous improvements in accuracy, robustness, and interpretability.
 
-**[NOWA: Null-space Optical Watermark for Invisible Capture Fingerprinting and Tamper Localization](nowa_null-space_optical_watermark_for_invisible_capture_fingerprinting_and_tampe.md)**
+**[Inconsistency-aware Multimodal Schrodinger Bridge for Deepfake Localization](inconsistency-aware_multimodal_schrodinger_bridge_for_deepfake_localization.md)**
 
-:   A learnable phase mask is inserted at the camera aperture to encode the authentication signal into the **null-space** of the imaging operator (rendering it completely invisible during capture). A measurement-consistent Null-Space Network (NSN) is then utilized to reconstruct high-quality images and anchor this watermark. Tampering disrupts the statistical structure in the null-space projection, allowing the detector to localize the changes at the pixel level. Under AIGC editing, the F1 score exceeds EditGuard (0.993 vs 0.97), and the system is inherently unforgeable to unknown counterfeiters.
+:   IaMSB reformulates "temporal interval localization" of audio-visual deepfakes as a Schrödinger Bridge (SB) generation problem—directly reading cross-modal consistency scores from the bridge's transmission cost and asymmetrically allocating computation steps to the more suspicious modality, resulting in a 3-10% gain over existing methods on strict IoU (AP@0.95).
+
+**[Learning Forgery-Aware Lip Representations Without Forgery Priors](learning_forgery-aware_lip_representations_without_forgery_priors.md)**
+
+:   To address the vulnerability of speaker authentication systems to personalized Talking Face Generation (TFG) forgeries, this paper proposes a detector **trained solely on real videos without relying on any forgery samples**. By combining mixed-fake lip generation, asymmetric contrastive learning, and Gaussian regularization, the real lip motion features are compressed into a compact hypersphere. Anything outside the sphere (forgeries and impostors) is treated as an outlier, reducing the error rate by over 10% against 8 modern forgeries compared to 10 SOTA methods.
 
 **[PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection](ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete.md)**
 

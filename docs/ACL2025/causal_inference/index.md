@@ -13,26 +13,26 @@ tags:
   - "RAG"
   - "Sentiment Analysis"
 item_list:
-  - u: "causal_graph_based_event_reasoning_using_semantic_relation_experts/"
-    t: "Causal Graph based Event Reasoning using Semantic Relation Experts"
   - u: "causalrag_integrating_causal_graphs_into_retrieval-augmented_generation/"
     t: "CausalRAG: Integrating Causal Graphs into Retrieval-Augmented Generation"
-  - u: "coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/"
-    t: "CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs"
+  - u: "llm_causal_discovery_reliability/"
+    t: "On the Reliability of Large Language Models for Causal Discovery"
+  - u: "causal_graph_based_event_reasoning_using_semantic_relation_experts/"
+    t: "Causal Graph based Event Reasoning using Semantic Relation Experts"
   - u: "counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg/"
     t: "Counterfactual-Consistency Prompting for Relative Temporal Understanding in Large Language Models"
-  - u: "counterfactual_explanations_for_aspect-based_sentiment_analysis/"
-    t: "Counterfactual Explanations for Aspect-Based Sentiment Analysis"
   - u: "fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example/"
     t: "FitCF: A Framework for Automatic Feature Importance-guided Counterfactual Example Generation"
   - u: "iris_an_iterative_and_integrated_framework/"
     t: "IRIS: An Iterative and Integrated Framework for Verifiable Causal Discovery"
   - u: "leveraging_variation_theory_in_counterfactual_data_augmentation_for_optimized_ac/"
     t: "Leveraging Variation Theory in Counterfactual Data Augmentation for Optimized Active Learning"
-  - u: "llm_causal_discovery_reliability/"
-    t: "On the Reliability of Large Language Models for Causal Discovery"
   - u: "reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi/"
     t: "Reasoning is All You Need for Video Generalization: A Counterfactual Benchmark with Sub-question Evaluation"
+  - u: "coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l/"
+    t: "CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs"
+  - u: "counterfactual_explanations_for_aspect-based_sentiment_analysis/"
+    t: "Counterfactual Explanations for Aspect-Based Sentiment Analysis"
 item_total: 10
 ---
 
@@ -45,25 +45,21 @@ item_total: 10
 
 🔥 **Top topics:** Reasoning ×3 · LLM ×2
 
-**[Causal Graph based Event Reasoning using Semantic Relation Experts](causal_graph_based_event_reasoning_using_semantic_relation_experts.md)**
-
-:   A causal event graph generation framework involving multi-round collaborative discussion among four types of semantic relation experts (Temporal, Discourse, Conditional, Commonsense) is proposed. Under a zero-shot setting, it achieves competitive results compared to fine-tuned models on multiple downstream tasks, such as event prediction and event forecasting, while providing explainable causal event chains.
-
 **[CausalRAG: Integrating Causal Graphs into Retrieval-Augmented Generation](causalrag_integrating_causal_graphs_into_retrieval-augmented_generation.md)**
 
 :   Proposes CausalRAG, which integrates causal graphs into the retrieval process of RAG. It builds a text graph from documents and identifies causal relationships. During querying, it retrieves context through causal path discovery and causal summary generation, significantly improving context precision (92.86%) and retrieval recall in document question answering.
 
-**[CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs](coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l.md)**
+**[On the Reliability of Large Language Models for Causal Discovery](llm_causal_discovery_reliability.md)**
 
-:   This paper proposes the CoA-Reasoning framework to systematically evaluate and enhance the causal understanding of Large Vision-Language Models (LVLMs) in physical world reasoning by constructing counterfactual scenarios, revealing significant limitations of existing models in counterfactual physical reasoning.
+:   Using pre-training corpora accessible via open-source LLMs (OLMo, BLOOM), this study empirically validates the "Causal Parrot" hypothesis—that an LLM's ability to identify causal relationships is highly correlated with the frequency of that relationship in the pre-training data (Spearman $r=0.9$), and that the presence of erroneous causal relationships and changes in context significantly affect prediction reliability.
+
+**[Causal Graph based Event Reasoning using Semantic Relation Experts](causal_graph_based_event_reasoning_using_semantic_relation_experts.md)**
+
+:   A causal event graph generation framework involving multi-round collaborative discussion among four types of semantic relation experts (Temporal, Discourse, Conditional, Commonsense) is proposed. Under a zero-shot setting, it achieves competitive results compared to fine-tuned models on multiple downstream tasks, such as event prediction and event forecasting, while providing explainable causal event chains.
 
 **[Counterfactual-Consistency Prompting for Relative Temporal Understanding in Large Language Models](counterfactual-consistency_prompting_for_relative_temporal_understanding_in_larg.md)**
 
 :   This paper proposes Counterfactual-Consistency Prompting, a method that addresses the inconsistency in temporal reasoning of large language models (LLMs) by generating counterfactual questions and imposing collective constraints, achieving significant improvements across multiple temporal understanding datasets.
-
-**[Counterfactual Explanations for Aspect-Based Sentiment Analysis](counterfactual_explanations_for_aspect-based_sentiment_analysis.md)**
-
-:   This paper proposes a method for generating counterfactual explanations for aspect-based sentiment analysis (ABSA). By finding the minimal text edits that flip the sentiment polarity of a specific aspect, it provides intuitive causal explanations for ABSA model predictions.
 
 **[FitCF: A Framework for Automatic Feature Importance-guided Counterfactual Example Generation](fitcf_a_framework_for_automatic_feature_importance-guided_counterfactual_example.md)**
 
@@ -77,10 +73,14 @@ item_total: 10
 
 :   This paper introduces Variation Theory into the Counterfactual Data Augmentation (CDA) framework, generating counterfactual samples using LLMs while preserving neuro-symbolic patterns, and incorporating a three-stage filtering pipeline to select high-quality data. This approach optimizes few-shot text classification in active learning, achieving significant F1 improvements across multiple datasets.
 
-**[On the Reliability of Large Language Models for Causal Discovery](llm_causal_discovery_reliability.md)**
-
-:   Using pre-training corpora accessible via open-source LLMs (OLMo, BLOOM), this study empirically validates the "Causal Parrot" hypothesis—that an LLM's ability to identify causal relationships is highly correlated with the frequency of that relationship in the pre-training data (Spearman $r=0.9$), and that the presence of erroneous causal relationships and changes in context significantly affect prediction reliability.
-
 **[Reasoning is All You Need for Video Generalization: A Counterfactual Benchmark with Sub-question Evaluation](reasoning_is_all_you_need_for_video_generalization_a_counterfactual_benchmark_wi.md)**
 
 :   This paper proposes COVER (COunterfactual VidEo Reasoning), a multi-dimensional video counterfactual reasoning benchmark. It classifies evaluation tasks into four quadrants comprising 13 categories across two dimensions (abstract-concrete and perception-cognition). By decomposing complex questions into sub-questions (necessary conditions), the benchmark reveals that sub-question accuracy is strongly correlated with counterfactual reasoning ability, and enhancing reasoning capacity is the key to improving robustness in video understanding.
+
+**[CoA-Reasoning: Explorations on Counterfactual Analysis in Physical Reasoning of LVLMs](coa-reasoning_explorations_on_counterfactual_analysis_in_physical_reasoning_of_l.md)**
+
+:   This paper proposes the CoA-Reasoning framework to systematically evaluate and enhance the causal understanding of Large Vision-Language Models (LVLMs) in physical world reasoning by constructing counterfactual scenarios, revealing significant limitations of existing models in counterfactual physical reasoning.
+
+**[Counterfactual Explanations for Aspect-Based Sentiment Analysis](counterfactual_explanations_for_aspect-based_sentiment_analysis.md)**
+
+:   This paper proposes a method for generating counterfactual explanations for aspect-based sentiment analysis (ABSA). By finding the minimal text edits that flip the sentiment polarity of a specific aspect, it provides intuitive causal explanations for ABSA model predictions.

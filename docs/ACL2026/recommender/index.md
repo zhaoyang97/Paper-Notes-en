@@ -17,46 +17,46 @@ tags:
 item_list:
   - u: "bridging_language_and_items_for_retrieval_and_recommendation_benchmarking_llms_a/"
     t: "Bridging Language and Items for Retrieval and Recommendation: Benchmarking LLMs as Semantic Encoders"
-  - u: "clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/"
-    t: "ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation"
-  - u: "culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/"
-    t: "Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation"
-  - u: "decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/"
-    t: "Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents"
-  - u: "from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/"
-    t: "From Past To Path: Masked History Learning for Next-Item Prediction in Generative Recommendation"
   - u: "from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents/"
     t: "From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents"
-  - u: "graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/"
-    t: "GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation"
-  - u: "harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/"
-    t: "HARPO: Hierarchical Agentic Reasoning for User-Aligned Conversational Recommendation"
-  - u: "horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/"
-    t: "HORIZON: A Benchmark for in-the-wild User Behaviour Modeling"
-  - u: "hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/"
-    t: "HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment"
-  - u: "icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/"
-    t: "IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters"
-  - u: "intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/"
-    t: "Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation"
-  - u: "learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/"
-    t: "Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction"
   - u: "memrec_collaborative_memory-augmented_agentic_recommender_system/"
     t: "MemRec: Collaborative Memory-Augmented Agentic Recommender System"
   - u: "mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/"
     t: "Mirroring Users: Towards Building Preference-aligned User Simulator with User Feedback in Recommendation"
+  - u: "culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re/"
+    t: "Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation"
+  - u: "icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per/"
+    t: "IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters"
+  - u: "rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/"
+    t: "ReRec: Reasoning-Augmented LLM-based Recommendation Assistant via Reinforcement Fine-tuning"
+  - u: "from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative/"
+    t: "From Past To Path: Masked History Learning for Next-Item Prediction in Generative Recommendation"
+  - u: "harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat/"
+    t: "HARPO: Hierarchical Agentic Reasoning for User-Aligned Conversational Recommendation"
+  - u: "what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit/"
+    t: "What Makes LLMs Effective Sequential Recommenders? A Study on Preference Intensity and Temporal Context"
+  - u: "clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm/"
+    t: "ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation"
+  - u: "decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc/"
+    t: "Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents"
+  - u: "graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend/"
+    t: "GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation"
+  - u: "horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling/"
+    t: "HORIZON: A Benchmark for in-the-wild User Behaviour Modeling"
+  - u: "hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g/"
+    t: "HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment"
+  - u: "intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda/"
+    t: "Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation"
+  - u: "learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe/"
+    t: "Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction"
   - u: "personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram/"
     t: "Personalizing LLMs with Binary Feedback: A Preference-Corrected Optimization Framework"
   - u: "quality_over_clicks_intrinsic_quality-driven_iterative_reinforcement_learning_fo/"
     t: "Quality Over Clicks: Intrinsic Quality-Driven Iterative RL for Cold-Start E-Commerce Query Suggestion"
-  - u: "rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f/"
-    t: "ReRec: Reasoning-Augmented LLM-based Recommendation Assistant via Reinforcement Fine-tuning"
   - u: "sensejudge_human-centric_preference-driven_judgment_framework/"
     t: "SenseJudge: Human-Centric Preference-Driven Judgment Framework"
   - u: "what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi/"
     t: "What Makes an Ideal Quote? Recommending \"Unexpected yet Rational\" Quotations via Novelty"
-  - u: "what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit/"
-    t: "What Makes LLMs Effective Sequential Recommenders? A Study on Preference Intensity and Temporal Context"
   - u: "where_and_what_reasoning_dynamic_and_implicit_preferences_in_situated_conversati/"
     t: "Where and What: Reasoning Dynamic and Implicit Preferences in Situated Conversational Recommendation"
 item_total: 22
@@ -75,53 +75,9 @@ item_total: 22
 
 :   This paper introduces the Amazon Reviews 2023 large-scale dataset (570M reviews / 48M items) and constructs the BLaIR benchmark. Covering Sequential Recommendation, Collaborative Filtering, and Item Search (short and complex queries), the study benchmarks 11 top-tier LLMs as semantic encoders. It reveals that model rankings on BLaIR are almost uncorrelated with MTEB (Spearman -0.476), highlighting the unique requirements of recommendation scenarios for semantic encoders.
 
-**[ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation](clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm.md)**
-
-:   ClusterRAG introduces collaborative filtering into personalized RAG by constructing user representations from historical documents and clustering them with HDBSCAN. It hierarchically retrieves profile documents from both the target user and similar users to compose prompts, enabling the hybrid mode to outperform vanillaRAG, LaMP-IPA, ROPG, and CFRAG across the LaMP multi-task benchmark.
-
-**[Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation](culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re.md)**
-
-:   Authors observe that standard RAG "produces non-diverse outputs even when given diverse contexts" in creative tasks. They design CARRIAGE, a plug-and-play framework featuring query rewriting, diversity-aware MMR re-ranking, sliding-window dynamic context, and contrastive context injection. This framework effectively transfers "contextual diversity" to "output diversity," improving lexical/semantic/ingredient diversity and CultureScore in Spanish cross-national recipe adaptation, achieving Pareto efficiency compared to closed-book LLMs.
-
-**[Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents](decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc.md)**
-
-:   The DECISIVE interactive decision-making framework is proposed to extract objective option scoring matrices from unstructured documents. By combining Bayesian preference inference with adaptive pairwise comparison questions, the system efficiently learns the user's latent preference vector. This achieves transparent personalized recommendations while minimizing interaction burden, improving decision accuracy by up to 20% over strong baselines.
-
-**[From Past To Path: Masked History Learning for Next-Item Prediction in Generative Recommendation](from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative.md)**
-
-:   Proposes the Masked History Learning (MHL) training framework, which incorporates a masked history reconstruction auxiliary task into the autoregressive training of generative recommendation. Combined with an entropy-guided adaptive masking strategy and a curriculum learning scheduler, it shifts the model from merely predicting "what is next" to understanding "why this path was formed," significantly outperforming SOTA on three datasets.
-
 **[From Recall to Forgetting: Benchmarking Long-Term Memory for Personalized Agents](from_recall_to_forgetting_benchmarking_long-term_memory_for_personalized_agents.md)**
 
 :   This paper proposes the Memora benchmark and the FAMA metric, extending long-term memory evaluation from shallow factual retrieval to memory consolidation and mutation handling across weeks to months, revealing systemic failures of existing LLMs and memory agents in handling frequent knowledge updates.
-
-**[GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation](graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend.md)**
-
-:   Existing LLM recommenders either feed collaborative information into prompts or inject pre-trained static embeddings into LoRA weights, treating structure as a "one-read" static input. GraphLoRA embeds a trainable graph message passing network into the LoRA bottleneck (between down-projection $\mathbf{A}$ and up-projection $\mathbf{B}$), allowing collaborative topology to propagate dynamically within the parameter space and directly guide weight updates. With only ~1.67% additional parameters, it outperforms SOTAs like CoRA on ML-1M and Amazon-Book.
-
-**[HARPO: Hierarchical Agentic Reasoning for User-Aligned Conversational Recommendation](harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat.md)**
-
-:   Proposes the HARPO framework, which redefines conversational recommendation as a structured decision-making problem optimized for recommendation quality. Through four components—hierarchical preference learning, value-network-guided tree search reasoning, virtual tool operations, and multi-agent refinement—it significantly outperforms existing methods on the ReDial, INSPIRED, and MUSE benchmarks.
-
-**[HORIZON: A Benchmark for in-the-wild User Behaviour Modeling](horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling.md)**
-
-:   This paper proposes HORIZON, the first fully open-source large-scale cross-domain long-term recommendation benchmark. Based on merged Amazon Reviews, it constructs a unified interaction history containing 54M users and 35M items. It designs a four-quadrant evaluation protocol decoupled along the time axis and user dimension, revealing that models like BERT4Rec perform strongly in-distribution but significantly degrade in temporal extrapolation and unseen user scenarios. Furthermore, LLMs do not consistently outperform specialized architectures in user behavior modeling.
-
-**[HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment](hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g.md)**
-
-:   HSUGA decouples and enhances the two core stages of LLM-enhanced sequential recommendation. It adopts the HSU module, which uses "staged processing + four atomic edits (Add/Delete/Update/Retain)," to stabilize semantic extraction from long sequences. It also introduces GAA self-distillation alignment, which groups users by activity (top 20% active / 80% long-tail) to address under-supervision for long-tail users and over-alignment for active users. As a plug-and-play solution, it yields performance gains across Steam/Fashion/Beauty datasets using GRU4Rec/BERT4Rec/SASRec backbones.
-
-**[IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters](icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per.md)**
-
-:   This paper proposes IceBreaker, which addresses the "first-message barrier" for conversational agents through a two-step "handshake"—Resonance-aware Interest Distillation to capture trigger interests and Interaction-oriented Starter Generation coupled with Personalized Preference Alignment. In A/B testing on one of the world's largest conversational products, it increased active user days by +1.84‰ and click-through rate (CTR) by +94.25‰.
-
-**[Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation](intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda.md)**
-
-:   This paper proposes NewsRec-Chat, which inverts conversational news recommendation from a "retrieve-then-generate" paradigm to "generate SID then fuzzy match." By utilizing two-stage SID alignment and GPT-4 CoT distillation, a 7B model directly generates hierarchical Semantic ID prefixes and performs fuzzy matching against the daily news pool. It achieves an L1 of 12.4% (4× random) in a 152K open generation space on the Tencent News platform with 0% hallucinations, while its Profile-Aware Dual-Signal Reasoning enables cold-start users (zero history) to reach 18.0% L1 (where other baselines fail).
-
-**[Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction](learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe.md)**
-
-:   This paper proposes the ReCAP framework, which significantly improves personalized persuasiveness prediction by utilizing a trainable query generator and user profiler to retrieve persuasion-relevant information from user history and construct context-aware user profiles.
 
 **[MemRec: Collaborative Memory-Augmented Agentic Recommender System](memrec_collaborative_memory-augmented_agentic_recommender_system.md)**
 
@@ -131,6 +87,58 @@ item_total: 22
 
 :   The authors rewrite "user feedback logs" in recommendation systems into a unified simulation scenario of "User Memory + Exposure List" understandable by LLMs. They then generate explicit chain-of-thought decision processes as "clarifications" using the EKB consumer decision model. Through uncertainty decomposition and rejection sampling, 10K high-quality SFT/DPO data points are distilled, allowing a 3B Llama user simulator to outperform GPT-5 and Gemini-2.5-Flash in predicting real user behavior across 8 domains.
 
+**[Culinary Crossroads: A RAG Framework for Enhancing Diversity in Cross-Cultural Recipe Adaptation](culinary_crossroads_a_rag_framework_for_enhancing_diversity_in_cross-cultural_re.md)**
+
+:   Authors observe that standard RAG "produces non-diverse outputs even when given diverse contexts" in creative tasks. They design CARRIAGE, a plug-and-play framework featuring query rewriting, diversity-aware MMR re-ranking, sliding-window dynamic context, and contrastive context injection. This framework effectively transfers "contextual diversity" to "output diversity," improving lexical/semantic/ingredient diversity and CultureScore in Spanish cross-national recipe adaptation, achieving Pareto efficiency compared to closed-book LLMs.
+
+**[IceBreaker for Conversational Agents: Breaking the First-Message Barrier with Personalized Starters](icebreaker_for_conversational_agents_breaking_the_first-message_barrier_with_per.md)**
+
+:   This paper proposes IceBreaker, which addresses the "first-message barrier" for conversational agents through a two-step "handshake"—Resonance-aware Interest Distillation to capture trigger interests and Interaction-oriented Starter Generation coupled with Personalized Preference Alignment. In A/B testing on one of the world's largest conversational products, it increased active user days by +1.84‰ and click-through rate (CTR) by +94.25‰.
+
+**[ReRec: Reasoning-Augmented LLM-based Recommendation Assistant via Reinforcement Fine-tuning](rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f.md)**
+
+:   This paper proposes ReRec, a Reinforcement Fine-tuning (RFT) framework for recommendation assistants. It provides fine-grained reward signals through dual-graph augmented reward shaping, differentiated supervision of reasoning steps via Reasoning-Aware Advantage Estimation (RAAE), and dynamic adjustment of training difficulty via an online curriculum scheduler. ReRec enables LLMs to handle complex multi-step reasoning recommendation queries, significantly outperforming existing methods on the RecBench+ benchmark.
+
+**[From Past To Path: Masked History Learning for Next-Item Prediction in Generative Recommendation](from_past_to_path_masked_history_learning_for_next-item_prediction_in_generative.md)**
+
+:   Proposes the Masked History Learning (MHL) training framework, which incorporates a masked history reconstruction auxiliary task into the autoregressive training of generative recommendation. Combined with an entropy-guided adaptive masking strategy and a curriculum learning scheduler, it shifts the model from merely predicting "what is next" to understanding "why this path was formed," significantly outperforming SOTA on three datasets.
+
+**[HARPO: Hierarchical Agentic Reasoning for User-Aligned Conversational Recommendation](harpo_hierarchical_agentic_reasoning_for_user-aligned_conversational_recommendat.md)**
+
+:   Proposes the HARPO framework, which redefines conversational recommendation as a structured decision-making problem optimized for recommendation quality. Through four components—hierarchical preference learning, value-network-guided tree search reasoning, virtual tool operations, and multi-agent refinement—it significantly outperforms existing methods on the ReDial, INSPIRED, and MUSE benchmarks.
+
+**[What Makes LLMs Effective Sequential Recommenders? A Study on Preference Intensity and Temporal Context](what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit.md)**
+
+:   This paper reveals that existing LLM-based recommendation systems lose critical information—preference intensity and temporal context—due to binary preference modeling. It proposes the RecPO framework, which incorporates these two factors into preference optimization through an adaptive reward margin, significantly outperforming baselines like S-DPO across five datasets.
+
+**[ClusterRAG: Cluster-Based Collaborative Filtering for Personalized Retrieval-Augmented Generation](clusterrag_cluster-based_collaborative_filtering_for_personalized_retrieval-augm.md)**
+
+:   ClusterRAG introduces collaborative filtering into personalized RAG by constructing user representations from historical documents and clustering them with HDBSCAN. It hierarchically retrieves profile documents from both the target user and similar users to compose prompts, enabling the hybrid mode to outperform vanillaRAG, LaMP-IPA, ROPG, and CFRAG across the LaMP multi-task benchmark.
+
+**[Decisive: Guiding User Decisions with Optimal Preference Elicitation from Unstructured Documents](decisive_guiding_user_decisions_with_optimal_preference_elicitation_from_unstruc.md)**
+
+:   The DECISIVE interactive decision-making framework is proposed to extract objective option scoring matrices from unstructured documents. By combining Bayesian preference inference with adaptive pairwise comparison questions, the system efficiently learns the user's latent preference vector. This achieves transparent personalized recommendations while minimizing interaction burden, improving decision accuracy by up to 20% over strong baselines.
+
+**[GraphLoRA: Structure-Aware Low-Rank Adaptation for Large Language Model Recommendation](graphlora_structure-aware_low-rank_adaptation_for_large_language_model_recommend.md)**
+
+:   Existing LLM recommenders either feed collaborative information into prompts or inject pre-trained static embeddings into LoRA weights, treating structure as a "one-read" static input. GraphLoRA embeds a trainable graph message passing network into the LoRA bottleneck (between down-projection $\mathbf{A}$ and up-projection $\mathbf{B}$), allowing collaborative topology to propagate dynamically within the parameter space and directly guide weight updates. With only ~1.67% additional parameters, it outperforms SOTAs like CoRA on ML-1M and Amazon-Book.
+
+**[HORIZON: A Benchmark for in-the-wild User Behaviour Modeling](horizon_a_benchmark_for_in-the-wild_user_behaviour_modeling.md)**
+
+:   This paper proposes HORIZON, the first fully open-source large-scale cross-domain long-term recommendation benchmark. Based on merged Amazon Reviews, it constructs a unified interaction history containing 54M users and 35M items. It designs a four-quadrant evaluation protocol decoupled along the time axis and user dimension, revealing that models like BERT4Rec perform strongly in-distribution but significantly degrade in temporal extrapolation and unseen user scenarios. Furthermore, LLMs do not consistently outperform specialized architectures in user behavior modeling.
+
+**[HSUGA: LLM-Enhanced Recommendation with Hierarchical Semantic Understanding and Group-Aware Alignment](hsuga_llm-enhanced_recommendation_with_hierarchical_semantic_understanding_and_g.md)**
+
+:   HSUGA decouples and enhances the two core stages of LLM-enhanced sequential recommendation. It adopts the HSU module, which uses "staged processing + four atomic edits (Add/Delete/Update/Retain)," to stabilize semantic extraction from long sequences. It also introduces GAA self-distillation alignment, which groups users by activity (top 20% active / 80% long-tail) to address under-supervision for long-tail users and over-alignment for active users. As a plug-and-play solution, it yields performance gains across Steam/Fashion/Beauty datasets using GRU4Rec/BERT4Rec/SASRec backbones.
+
+**[Intent-Driven Semantic ID Generation for Grounded Conversational News Recommendation](intent-driven_semantic_id_generation_for_grounded_conversational_news_recommenda.md)**
+
+:   This paper proposes NewsRec-Chat, which inverts conversational news recommendation from a "retrieve-then-generate" paradigm to "generate SID then fuzzy match." By utilizing two-stage SID alignment and GPT-4 CoT distillation, a 7B model directly generates hierarchical Semantic ID prefixes and performs fuzzy matching against the daily news pool. It achieves an L1 of 12.4% (4× random) in a 152K open generation space on the Tencent News platform with 0% hallucinations, while its Profile-Aware Dual-Signal Reasoning enables cold-start users (zero history) to reach 18.0% L1 (where other baselines fail).
+
+**[Learning to Retrieve User History and Generate User Profiles for Personalized Persuasiveness Prediction](learning_to_retrieve_user_history_and_generate_user_profiles_for_personalized_pe.md)**
+
+:   This paper proposes the ReCAP framework, which significantly improves personalized persuasiveness prediction by utilizing a trainable query generator and user profiler to retrieve persuasion-relevant information from user history and construct context-aware user profiles.
+
 **[Personalizing LLMs with Binary Feedback: A Preference-Corrected Optimization Framework](personalizing_llms_with_binary_feedback_a_preference-corrected_optimization_fram.md)**
 
 :   This paper proposes C-BPO, which treats target user history as positive feedback and other users' history as noisy unlabeled negative feedback. It utilizes PU learning to correct the mis-penalization caused by "preference overlap," allowing the LLM to learn unique user preferences without suppressing general task capabilities.
@@ -139,10 +147,6 @@ item_total: 22
 
 :   Ours propose Cold-EQS, a query suggestion framework for cold-start e-commerce scenarios. It utilizes answerability, factual accuracy, and information gain as intrinsic quality rewards to continuously optimize query suggestion quality through iterative reinforcement learning, achieving a 6.81% Gain in online chatUV.
 
-**[ReRec: Reasoning-Augmented LLM-based Recommendation Assistant via Reinforcement Fine-tuning](rerec_reasoning-augmented_llm-based_recommendation_assistant_via_reinforcement_f.md)**
-
-:   This paper proposes ReRec, a Reinforcement Fine-tuning (RFT) framework for recommendation assistants. It provides fine-grained reward signals through dual-graph augmented reward shaping, differentiated supervision of reasoning steps via Reasoning-Aware Advantage Estimation (RAAE), and dynamic adjustment of training difficulty via an online curriculum scheduler. ReRec enables LLMs to handle complex multi-step reasoning recommendation queries, significantly outperforming existing methods on the RecBench+ benchmark.
-
 **[SenseJudge: Human-Centric Preference-Driven Judgment Framework](sensejudge_human-centric_preference-driven_judgment_framework.md)**
 
 :   This paper proposes SenseJudge, a customizable LLM judgment framework based on explicit human preferences, along with SenseBench, a real-world multi-turn conversation benchmark. In personalized judgment tasks, the framework achieves an average accuracy 16.08% higher than baselines, with model rankings consistent with real human rankings.
@@ -150,10 +154,6 @@ item_total: 22
 **[What Makes an Ideal Quote? Recommending "Unexpected yet Rational" Quotations via Novelty](what_makes_an_ideal_quote_recommending_34unexpected_yet_rational34_quotations_vi.md)**
 
 :   NOVELQR proposes a novelty-driven quote recommendation framework that constructs a deep semantic knowledge base via generative label proxies for rational retrieval, and utilizes a token-level novelty estimator to mitigate auto-regressive completion bias, significantly enhancing recommendation quality across bilingual benchmarks.
-
-**[What Makes LLMs Effective Sequential Recommenders? A Study on Preference Intensity and Temporal Context](what_makes_llms_effective_sequential_recommenders_a_study_on_preference_intensit.md)**
-
-:   This paper reveals that existing LLM-based recommendation systems lose critical information—preference intensity and temporal context—due to binary preference modeling. It proposes the RecPO framework, which incorporates these two factors into preference optimization through an adaptive reward margin, significantly outperforming baselines like S-DPO across five datasets.
 
 **[Where and What: Reasoning Dynamic and Implicit Preferences in Situated Conversational Recommendation](where_and_what_reasoning_dynamic_and_implicit_preferences_in_situated_conversati.md)**
 

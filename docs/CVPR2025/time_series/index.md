@@ -11,12 +11,12 @@ tags:
   - "Time-Series Forecasting"
   - "Compression"
 item_list:
-  - u: "competition-aware_cpc_forecasting_with_near-market_coverage/"
-    t: "Competition-Aware CPC Forecasting with Near-Market Coverage"
-  - u: "dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/"
-    t: "DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification"
   - u: "flavc_learned_video_compression_with_feature_level_attention/"
     t: "FLAVC: Learned Video Compression with Feature Level Attention"
+  - u: "dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification/"
+    t: "DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification"
+  - u: "competition-aware_cpc_forecasting_with_near-market_coverage/"
+    t: "Competition-Aware CPC Forecasting with Near-Market Coverage"
   - u: "l2gtx_from_local_to_global_time_series_explanations/"
     t: "L2GTX: From Local to Global Time Series Explanations"
   - u: "learning_extremely_high_density_crowds_as_active_matters/"
@@ -33,17 +33,17 @@ item_total: 5
 
 🔥 **Top topics:** Time-Series Forecasting ×2
 
-**[Competition-Aware CPC Forecasting with Near-Market Coverage](competition-aware_cpc_forecasting_with_near-market_coverage.md)**
+**[FLAVC: Learned Video Compression with Feature Level Attention](flavc_learned_video_compression_with_feature_level_attention.md)**
 
-:   This work reformulates paid search CPC forecasting as a "forecasting under partially observable competition" problem. It approximates unobservable competitive states using three types of competition proxies: semantic neighborhoods (via Transformer embeddings), behavioral neighborhoods (via DTW alignment), and geographic intent. Evaluations on Google Ads data covering 1,811 keywords over 127 weeks demonstrate that competition-aware enhancements significantly outperform univariate and weak-context baselines in medium- to long-term forecasting (6/12 weeks).
+:   This work proposes FLAVC, which introduces a Feature-level Attention (FLA) module into the learned video compression (LVC) framework. By converting high-level local patch embeddings into one-dimensional batch-wise vectors and replacing traditional attention weights with a global context matrix, FLA achieves full-frame-level global perception. Combined with a Dense Overlapping Patcher and a hybrid Transformer-CNN encoder, FLAVC achieves state-of-the-art rate-distortion performance across four video compression datasets.
 
 **[DejaVid: Encoder-Agnostic Learned Temporal Matching for Video Classification](dejavid_encoder-agnostic_learned_temporal_matching_for_video_classification.md)**
 
 :   This paper proposes DejaVid, an encoder-agnostic, lightweight approach for enhancing video classification. Instead of representing a video with a single embedding, DejaVid represents it as a variable-length Temporal Sequence of Embeddings (TSE). By learning importance weights for each time step and feature dimension, combined with an improved differentiable DTW algorithm for temporal alignment classification, it achieves SOTA results of 77.2% on SSV2 and 89.1% on K400 with an increase of only <1.8% parameters.
 
-**[FLAVC: Learned Video Compression with Feature Level Attention](flavc_learned_video_compression_with_feature_level_attention.md)**
+**[Competition-Aware CPC Forecasting with Near-Market Coverage](competition-aware_cpc_forecasting_with_near-market_coverage.md)**
 
-:   This work proposes FLAVC, which introduces a Feature-level Attention (FLA) module into the learned video compression (LVC) framework. By converting high-level local patch embeddings into one-dimensional batch-wise vectors and replacing traditional attention weights with a global context matrix, FLA achieves full-frame-level global perception. Combined with a Dense Overlapping Patcher and a hybrid Transformer-CNN encoder, FLAVC achieves state-of-the-art rate-distortion performance across four video compression datasets.
+:   This work reformulates paid search CPC forecasting as a "forecasting under partially observable competition" problem. It approximates unobservable competitive states using three types of competition proxies: semantic neighborhoods (via Transformer embeddings), behavioral neighborhoods (via DTW alignment), and geographic intent. Evaluations on Google Ads data covering 1,811 keywords over 127 weeks demonstrate that competition-aware enhancements significantly outperform univariate and weak-context baselines in medium- to long-term forecasting (6/12 weeks).
 
 **[L2GTX: From Local to Global Time Series Explanations](l2gtx_from_local_to_global_time_series_explanations.md)**
 

@@ -2,7 +2,7 @@
 title: >-
   ICML2025 Image Restoration Papers · 5 Notes
 description: >-
-  5 ICML2025 papers in the Image Restoration area, covering Diffusion Models, Image Restoration, Self-Supervised Learning, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  5 ICML2025 papers in the Image Restoration area, covering Diffusion Models, Self-Supervised Learning, Time-Series Forecasting, Image Restoration and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Image Restoration"
@@ -12,16 +12,16 @@ tags:
   - "Self-Supervised Learning"
   - "Time-Series Forecasting"
 item_list:
-  - u: "adaptive_estimation_and_learning_under_temporal_distribution_shift/"
-    t: "Adaptive Estimation and Learning under Temporal Distribution Shift"
+  - u: "timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/"
+    t: "TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation"
+  - u: "harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/"
+    t: "HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration"
   - u: "epsilon-vae_denoising_as_visual_decoding/"
     t: "ε-VAE: Denoising as Visual Decoding"
   - u: "evaluating_deepfake_detectors_in_the_wild/"
     t: "Evaluating Deepfake Detectors in the Wild"
-  - u: "harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu/"
-    t: "HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration"
-  - u: "timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_/"
-    t: "TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation"
+  - u: "adaptive_estimation_and_learning_under_temporal_distribution_shift/"
+    t: "Adaptive Estimation and Learning under Temporal Distribution Shift"
 item_total: 5
 ---
 
@@ -34,9 +34,13 @@ item_total: 5
 
 🔥 **Top topics:** Diffusion Models ×2
 
-**[Adaptive Estimation and Learning under Temporal Distribution Shift](adaptive_estimation_and_learning_under_temporal_distribution_shift.md)**
+**[TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation](timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_.md)**
 
-:   Proposes an estimation algorithm based on wavelet soft-thresholding that achieves optimal pointwise estimation error bounds under temporal distribution shift without prior knowledge. It establishes a connection between sequence non-stationarity and sparsity in the wavelet domain, applying it to binary classification and total variation denoising under distribution shift.
+:   TimeDART is proposed to unify autoregressive modeling and denoising diffusion processes within a self-supervised pre-training framework. It captures long-term dynamic evolution via a causal Transformer encoder and fine-grained local patterns through patch-level diffusion denoising, outperforming existing methods on both forecasting and classification tasks.
+
+**[HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration](harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu.md)**
+
+:   This work proposes the HarmoniCa framework, which addresses the misalignment between training and inference in existing learning-based feature caching methods through two core designs: Step-Wise Denoising Training (SDT) and Image Error Proxy-Guided Objective (IEPO). It achieves over a 40% reduction in latency (2.07× theoretical speedup) without compromising generation quality across 8 different models including PixArt-α.
 
 **[ε-VAE: Denoising as Visual Decoding](epsilon-vae_denoising_as_visual_decoding.md)**
 
@@ -46,10 +50,6 @@ item_total: 5
 
 :   A new dataset containing over 500k high-quality deepfake images is constructed. By introducing in-the-wild enhancements such as JPEG compression, resolution reduction, and image restoration, six open-source deepfake detectors are systematically evaluated, revealing that fewer than half achieved an AUC > 60%, with the lowest performance around 50% (random-guess level).
 
-**[HarmoniCa: Harmonizing Training and Inference for Better Feature Caching in Diffusion Transformer Acceleration](harmonica_harmonizing_training_and_inference_for_better_feature_caching_in_diffu.md)**
+**[Adaptive Estimation and Learning under Temporal Distribution Shift](adaptive_estimation_and_learning_under_temporal_distribution_shift.md)**
 
-:   This work proposes the HarmoniCa framework, which addresses the misalignment between training and inference in existing learning-based feature caching methods through two core designs: Step-Wise Denoising Training (SDT) and Image Error Proxy-Guided Objective (IEPO). It achieves over a 40% reduction in latency (2.07× theoretical speedup) without compromising generation quality across 8 different models including PixArt-α.
-
-**[TimeDART: A Diffusion Autoregressive Transformer for Self-Supervised Time Series Representation](timedart_a_diffusion_autoregressive_transformer_for_self-supervised_time_series_.md)**
-
-:   TimeDART is proposed to unify autoregressive modeling and denoising diffusion processes within a self-supervised pre-training framework. It captures long-term dynamic evolution via a causal Transformer encoder and fine-grained local patterns through patch-level diffusion denoising, outperforming existing methods on both forecasting and classification tasks.
+:   Proposes an estimation algorithm based on wavelet soft-thresholding that achieves optimal pointwise estimation error bounds under temporal distribution shift without prior knowledge. It establishes a connection between sequence non-stationarity and sparsity in the wavelet domain, applying it to binary classification and total variation denoising under distribution shift.

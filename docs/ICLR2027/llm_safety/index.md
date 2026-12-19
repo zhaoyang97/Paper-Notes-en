@@ -81,7 +81,7 @@ item_total: 38
 
 **🔬 ICLR2027** · **38** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (13)](../../AAAI2027/llm_safety/index.md) · [🧠 NeurIPS2026 (226)](../../NeurIPS2026/llm_safety/index.md) · [💬 EMNLP2026 (160)](../../EMNLP2026/llm_safety/index.md) · [🎞️ ECCV2026 (69)](../../ECCV2026/llm_safety/index.md) · [📷 CVPR2026 (162)](../../CVPR2026/llm_safety/index.md) · [🔬 ICLR2026 (329)](../../ICLR2026/llm_safety/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (14)](../../AAAI2027/llm_safety/index.md) · [🧠 NeurIPS2026 (49)](../../NeurIPS2026/llm_safety/index.md) · [💬 EMNLP2026 (21)](../../EMNLP2026/llm_safety/index.md) · [📷 CVPR2026 (166)](../../CVPR2026/llm_safety/index.md) · [🔬 ICLR2026 (332)](../../ICLR2026/llm_safety/index.md) · [💬 ACL2026 (121)](../../ACL2026/llm_safety/index.md)
 
 🔥 **Top topics:** LLM ×9 · Agents ×4 · Adversarial Robustness ×3 · Alignment/RLHF ×2
 

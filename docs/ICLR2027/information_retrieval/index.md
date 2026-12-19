@@ -22,7 +22,7 @@ item_total: 2
 
 **🔬 ICLR2027** · **2** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/information_retrieval/index.md) · [🧠 NeurIPS2026 (25)](../../NeurIPS2026/information_retrieval/index.md) · [💬 EMNLP2026 (87)](../../EMNLP2026/information_retrieval/index.md) · [🎞️ ECCV2026 (8)](../../ECCV2026/information_retrieval/index.md) · [🔬 ICLR2026 (81)](../../ICLR2026/information_retrieval/index.md) · [💬 ACL2026 (73)](../../ACL2026/information_retrieval/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (10)](../../AAAI2027/information_retrieval/index.md) · [🧠 NeurIPS2026 (5)](../../NeurIPS2026/information_retrieval/index.md) · [💬 EMNLP2026 (9)](../../EMNLP2026/information_retrieval/index.md) · [🔬 ICLR2026 (81)](../../ICLR2026/information_retrieval/index.md) · [💬 ACL2026 (76)](../../ACL2026/information_retrieval/index.md) · [🧪 ICML2026 (26)](../../ICML2026/information_retrieval/index.md)
 
 **[Lean Finder V2: Semantic Search for Mathlib That Disambiguates User Queries](lean_finder_v2_semantic_search_for_mathlib_that_disambiguates_user_queries.md)**
 

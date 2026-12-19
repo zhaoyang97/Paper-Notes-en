@@ -12,12 +12,12 @@ tags:
   - "Model Compression"
   - "LLM"
 item_list:
-  - u: "bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/"
-    t: "Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding"
   - u: "groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode/"
     t: "Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models"
   - u: "ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models/"
     t: "IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models"
+  - u: "bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_/"
+    t: "Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding"
   - u: "quantized_prompt_for_efficient_generalization_of_vision-language_models/"
     t: "Quantized Prompt for Efficient Generalization of Vision-Language Models"
 item_total: 4
@@ -32,10 +32,6 @@ item_total: 4
 
 🔥 **Top topics:** Multimodal/VLM ×3 · Model Compression ×2
 
-**[Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding](bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_.md)**
-
-:   This work proposes ClassAct/ActiveCLIP, which utilizes small, low-cost proxy models to compute "learnability" scores for data points to prioritize training data. This reduces training updates for large-scale visual classifiers and multimodal models by 46% and 51% respectively, achieves up to 25% total compute savings, and stands as the first active learning method to achieve net positive compute savings in large-scale pre-training.
-
 **[Groma: Localized Visual Tokenization for Grounding Multimodal Large Language Models](groma_localized_visual_tokenization_for_grounding_multimodal_large_language_mode.md)**
 
 :   Groma proposes a new paradigm that embeds localization capabilities directly into the visual tokenization process. By discovering regions of interest (ROIs) via a region proposer and encoding them into region tokens, Groma enables MLLMs to perform high-accuracy referring and grounding without relying on LLM-generated coordinates or external modules. It also leverages GPT-4V with visual prompting to construct Groma Instruct, the first grounded chat dataset featuring dual visual-textual prompts.
@@ -43,6 +39,10 @@ item_total: 4
 **[IVTP: Instruction-Guided Visual Token Pruning for Large Vision-Language Models](ivtp_instruction-guided_visual_token_pruning_for_large_vision-language_models.md)**
 
 :   IVTP proposes utilizing textual instruction information to dynamically assess the importance of each visual token and prune redundant tokens during the inference of Large Vision-Language Models (LVLMs). This achieves task-related adaptive visual info compression, significantly reducing computational overhead while maintaining or even improving model performance.
+
+**[Bad Students Make Great Teachers: Active Learning Accelerates Large-Scale Visual Understanding](bad_students_make_great_teachers_active_learning_accelerates_large-scale_visual_.md)**
+
+:   This work proposes ClassAct/ActiveCLIP, which utilizes small, low-cost proxy models to compute "learnability" scores for data points to prioritize training data. This reduces training updates for large-scale visual classifiers and multimodal models by 46% and 51% respectively, achieves up to 25% total compute savings, and stands as the first active learning method to achieve net positive compute savings in large-scale pre-training.
 
 **[Quantized Prompt for Efficient Generalization of Vision-Language Models](quantized_prompt_for_efficient_generalization_of_vision-language_models.md)**
 

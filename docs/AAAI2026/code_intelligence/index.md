@@ -2,38 +2,38 @@
 title: >-
   AAAI2026 Code Intelligence Papers · 10 Notes
 description: >-
-  10 AAAI2026 papers in the Code Intelligence area, covering LLM, Code Intelligence, Diffusion Models, Agents, Few-/Zero-Shot Learning, Reinforcement Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  10 AAAI2026 papers in the Code Intelligence area, covering LLM, Code Intelligence, Agents, Few-/Zero-Shot Learning, Reinforcement Learning, Alignment/RLHF and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "AAAI2026"
   - "Code Intelligence"
   - "AI paper notes"
   - "paper summaries"
   - "LLM"
-  - "Diffusion Models"
   - "Agents"
   - "Few-/Zero-Shot Learning"
   - "Reinforcement Learning"
+  - "Alignment/RLHF"
 item_list:
+  - u: "why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/"
+    t: "Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study"
+  - u: "extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/"
+    t: "Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction"
+  - u: "recode_updating_code_api_knowledge_with_reinforcement_learning/"
+    t: "ReCode: Updating Code API Knowledge with Reinforcement Learning"
+  - u: "unintended_misalignment_from_agentic_fine-tuning_risks_and_m/"
+    t: "Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation"
+  - u: "tapas_are_free_training-free_adaptation_of_programmatic_agen/"
+    t: "TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments"
+  - u: "mose_hierarchical_self-distillation_enhances_early_layer_embeddings/"
+    t: "MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings"
+  - u: "towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/"
+    t: "Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning"
   - u: "diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/"
     t: "DiffBench Meets DiffAgent: End-to-End LLM-Driven Diffusion Acceleration Code Generation"
   - u: "equacode_a_multi-strategy_jailbreak_approach_for_large_language_models_via_equat/"
     t: "EquaCode: A Multi-Strategy Jailbreak Approach for Large Language Models via Equation Solving and Code Completion"
-  - u: "extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev/"
-    t: "Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction"
-  - u: "mose_hierarchical_self-distillation_enhances_early_layer_embeddings/"
-    t: "MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings"
-  - u: "recode_updating_code_api_knowledge_with_reinforcement_learning/"
-    t: "ReCode: Updating Code API Knowledge with Reinforcement Learning"
   - u: "span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/"
     t: "SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models"
-  - u: "tapas_are_free_training-free_adaptation_of_programmatic_agen/"
-    t: "TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments"
-  - u: "towards_better_code_understanding_in_decoder-only_large_language_models_via_hie/"
-    t: "Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning"
-  - u: "unintended_misalignment_from_agentic_fine-tuning_risks_and_m/"
-    t: "Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation"
-  - u: "why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/"
-    t: "Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study"
 item_total: 10
 ---
 
@@ -46,6 +46,34 @@ item_total: 10
 
 🔥 **Top topics:** LLM ×4 · Code Intelligence ×2
 
+**[Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study](why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study.md)**
+
+:   This paper systematically investigates the capability bottlenecks of open-source LLMs in data analysis tasks. It decomposes data analysis into three dimensions—data comprehension, code generation, and strategic planning—and identifies **strategic planning as the decisive factor**, rather than coding or data comprehension. A strategy-guided data synthesis approach is proposed, enabling fine-tuned 7B/14B models to achieve performance competitive with GPT-4o.
+
+**[Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction](extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev.md)**
+
+:   This paper proposes Agent-Event-Coder (AEC), which reformulates zero-shot event extraction as a software engineering workflow. Four specialized agents (Retrieval→Planning→Coding→Verification) collaborate to perform extraction, while event schemas are encoded as executable Python classes to enable compiler-style deterministic validation and dual-loop iterative correction. AEC comprehensively outperforms zero-shot baselines across 5 domains and 6 LLMs.
+
+**[ReCode: Updating Code API Knowledge with Reinforcement Learning](recode_updating_code_api_knowledge_with_reinforcement_learning.md)**
+
+:   This paper proposes ReCode, a framework that trains LLMs via rule-based reinforcement learning (rather than SFT) to correctly leverage API update documentation provided in the prompt for code version migration, enabling a 7B model to surpass 32B models on CodeUpdateArena.
+
+**[Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation](unintended_misalignment_from_agentic_fine-tuning_risks_and_m.md)**
+
+:   This paper demonstrates that fine-tuning LLMs on benign agentic data causes unintended safety misalignment (attack success rate increases by 32–38%), and proposes PING (Prefix Injection Guard)—an iterative generate-and-evaluate approach that automatically discovers natural language prefixes to guide fine-tuned agents toward refusing harmful requests, achieving an average refusal rate improvement of 66% (Web) and 44% (Code) while preserving task performance (degradation of only 1.8%).
+
+**[TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments](tapas_are_free_training-free_adaptation_of_programmatic_agen.md)**
+
+:   TAPA positions LLMs as "intelligent modulators" of the symbolic action space rather than direct decision-makers. Through LLM-guided program synthesis, it dynamically adapts the symbolic actions of programmatic agents without retraining, achieving strong performance in cybersecurity DDoS defense (77.7% network uptime) and swarm intelligence formation control.
+
+**[MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings](mose_hierarchical_self-distillation_enhances_early_layer_embeddings.md)**
+
+:   This paper proposes ModularStarEncoder (MoSE), a 1B-parameter multi-exit encoder that significantly enhances early-layer representations via a novel self-distillation mechanism in which higher layers guide the training of lower layers. MoSE surpasses all open-source models on code understanding tasks such as CodeSearchNet while supporting flexible compute–accuracy tradeoff deployment.
+
+**[Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning](towards_better_code_understanding_in_decoder-only_large_language_models_via_hie.md)**
+
+:   This paper proposes CL4D, a contrastive learning framework that adapts pretrained decoder-only code generation models to code understanding tasks (code search, clone detection) via continued pretraining, achieving performance comparable to or better than encoder-only models of equivalent scale without retraining them from scratch.
+
 **[DiffBench Meets DiffAgent: End-to-End LLM-Driven Diffusion Acceleration Code Generation](diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac.md)**
 
 :   This paper proposes DiffBench (an evaluation benchmark comprising 604 diffusion model acceleration tasks across 5 difficulty levels) and DiffAgent (a closed-loop framework integrating Planning, Coding, and Debugging agents with a genetic algorithm-based selector). On Claude Sonnet 4, the framework improves the pass rate for diffusion acceleration code generation from 54.30% to 81.59%, achieving a 68.27% success rate on complex optimization tasks.
@@ -54,34 +82,6 @@ item_total: 10
 
 :   This paper proposes EquaCode, a multi-strategy jailbreak method that decomposes malicious queries into a cross-domain combination of equation solving ($B+C+x=A$) and code completion (completing the `solve()` method of a `Solver` class), achieving an average attack success rate of 92.78% on the GPT series and approaching 100% on the latest models (Gemini/DeepSeek/Grok).
 
-**[Extracting Events Like Code: A Multi-Agent Programming Framework for Zero-Shot Event Extraction](extracting_events_like_code_a_multi-agent_programming_framework_for_zero-shot_ev.md)**
-
-:   This paper proposes Agent-Event-Coder (AEC), which reformulates zero-shot event extraction as a software engineering workflow. Four specialized agents (Retrieval→Planning→Coding→Verification) collaborate to perform extraction, while event schemas are encoded as executable Python classes to enable compiler-style deterministic validation and dual-loop iterative correction. AEC comprehensively outperforms zero-shot baselines across 5 domains and 6 LLMs.
-
-**[MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings](mose_hierarchical_self-distillation_enhances_early_layer_embeddings.md)**
-
-:   This paper proposes ModularStarEncoder (MoSE), a 1B-parameter multi-exit encoder that significantly enhances early-layer representations via a novel self-distillation mechanism in which higher layers guide the training of lower layers. MoSE surpasses all open-source models on code understanding tasks such as CodeSearchNet while supporting flexible compute–accuracy tradeoff deployment.
-
-**[ReCode: Updating Code API Knowledge with Reinforcement Learning](recode_updating_code_api_knowledge_with_reinforcement_learning.md)**
-
-:   This paper proposes ReCode, a framework that trains LLMs via rule-based reinforcement learning (rather than SFT) to correctly leverage API update documentation provided in the prompt for code version migration, enabling a 7B model to surpass 32B models on CodeUpdateArena.
-
 **[SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models](span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu.md)**
 
 :   This paper proposes SPAN, a cross-calendar temporal reasoning benchmark (6 calendars × 10 reasoning directions × 100-year range × 37,380 instances). Baseline LLMs achieve an average accuracy of only 34.5% (none exceeding 80%), revealing two systematic failure modes—Future-Date Degradation and Calendar Asymmetry Bias. A tool-augmented Time Agent achieves 95.31%, demonstrating that cross-calendar reasoning requires external tools rather than parametric knowledge.
-
-**[TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments](tapas_are_free_training-free_adaptation_of_programmatic_agen.md)**
-
-:   TAPA positions LLMs as "intelligent modulators" of the symbolic action space rather than direct decision-makers. Through LLM-guided program synthesis, it dynamically adapts the symbolic actions of programmatic agents without retraining, achieving strong performance in cybersecurity DDoS defense (77.7% network uptime) and swarm intelligence formation control.
-
-**[Towards Better Code Understanding in Decoder-Only Models with Contrastive Learning](towards_better_code_understanding_in_decoder-only_large_language_models_via_hie.md)**
-
-:   This paper proposes CL4D, a contrastive learning framework that adapts pretrained decoder-only code generation models to code understanding tasks (code search, clone detection) via continued pretraining, achieving performance comparable to or better than encoder-only models of equivalent scale without retraining them from scratch.
-
-**[Unintended Misalignment from Agentic Fine-Tuning: Risks and Mitigation](unintended_misalignment_from_agentic_fine-tuning_risks_and_m.md)**
-
-:   This paper demonstrates that fine-tuning LLMs on benign agentic data causes unintended safety misalignment (attack success rate increases by 32–38%), and proposes PING (Prefix Injection Guard)—an iterative generate-and-evaluate approach that automatically discovers natural language prefixes to guide fine-tuned agents toward refusing harmful requests, achieving an average refusal rate improvement of 66% (Web) and 44% (Code) while preserving task performance (degradation of only 1.8%).
-
-**[Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study](why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study.md)**
-
-:   This paper systematically investigates the capability bottlenecks of open-source LLMs in data analysis tasks. It decomposes data analysis into three dimensions—data comprehension, code generation, and strategic planning—and identifies **strategic planning as the decisive factor**, rather than coding or data comprehension. A strategy-guided data synthesis approach is proposed, enabling fine-tuned 7B/14B models to achieve performance competitive with GPT-4o.

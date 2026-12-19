@@ -82,7 +82,7 @@ item_total: 35
 
 **🔬 ICLR2027** · **35** paper notes
 
-📌 **Same area in other venues:** [🤖 AAAI2027 (14)](../../AAAI2027/robotics/index.md) · [🧠 NeurIPS2026 (151)](../../NeurIPS2026/robotics/index.md) · [💬 EMNLP2026 (12)](../../EMNLP2026/robotics/index.md) · [🎞️ ECCV2026 (135)](../../ECCV2026/robotics/index.md) · [📷 CVPR2026 (163)](../../CVPR2026/robotics/index.md) · [🔬 ICLR2026 (166)](../../ICLR2026/robotics/index.md)
+📌 **Same area in other venues:** [🤖 AAAI2027 (14)](../../AAAI2027/robotics/index.md) · [🧠 NeurIPS2026 (59)](../../NeurIPS2026/robotics/index.md) · [💬 EMNLP2026 (1)](../../EMNLP2026/robotics/index.md) · [📷 CVPR2026 (163)](../../CVPR2026/robotics/index.md) · [🔬 ICLR2026 (166)](../../ICLR2026/robotics/index.md) · [💬 ACL2026 (11)](../../ACL2026/robotics/index.md)
 
 🔥 **Top topics:** Robotics ×10 · Navigation ×4 · Multimodal/VLM ×2 · LLM ×2 · Reinforcement Learning ×2
 

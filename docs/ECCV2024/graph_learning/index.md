@@ -2,23 +2,23 @@
 title: >-
   ECCV2024 Graph Learning Papers · 4 Notes
 description: >-
-  4 ECCV2024 papers in the Graph Learning area, covering Continual Learning, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  4 ECCV2024 papers in the Graph Learning area, covering Diffusion Models, Continual Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ECCV2024"
   - "Graph Learning"
   - "AI paper notes"
   - "paper summaries"
-  - "Continual Learning"
   - "Diffusion Models"
+  - "Continual Learning"
 item_list:
+  - u: "synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/"
+    t: "Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching"
   - u: "confidence_self-calibration_for_multi-label_class-incremental_learning/"
     t: "Confidence Self-Calibration for Multi-Label Class-Incremental Learning"
   - u: "gkgnet_group_k-nearest_neighbor_based_graph_convolutional_network_for_multi-labe/"
     t: "GKGNet: Group K-Nearest Neighbor Based Graph Convolutional Network for Multi-Label Image Recognition"
   - u: "senc_handling_self-collision_in_neural_cloth_simulation/"
     t: "SENC: Handling Self-collision in Neural Cloth Simulation"
-  - u: "synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching/"
-    t: "Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching"
 item_total: 4
 ---
 
@@ -28,6 +28,10 @@ item_total: 4
 **🎞️ ECCV2024** · **4** paper notes
 
 📌 **Same area in other venues:** [📷 CVPR2026 (8)](../../CVPR2026/graph_learning/index.md) · [🔬 ICLR2026 (118)](../../ICLR2026/graph_learning/index.md) · [💬 ACL2026 (24)](../../ACL2026/graph_learning/index.md) · [🧪 ICML2026 (35)](../../ICML2026/graph_learning/index.md) · [🤖 AAAI2026 (37)](../../AAAI2026/graph_learning/index.md) · [🧠 NeurIPS2025 (54)](../../NeurIPS2025/graph_learning/index.md)
+
+**[Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching](synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching.md)**
+
+:   A synchronous diffusion regularization method is proposed for unsupervised non-rigid 3D shape matching. The core idea is that "synchronously diffusing the same function on two shapes should yield consistent outputs." Through this simple yet efficient regularization, the matching smoothness of existing deep functional map methods is significantly improved, achieving SOTA performance on several datasets including FAUST, SCAPE, and TOPKIDS.
 
 **[Confidence Self-Calibration for Multi-Label Class-Incremental Learning](confidence_self-calibration_for_multi-label_class-incremental_learning.md)**
 
@@ -40,7 +44,3 @@ item_total: 4
 **[SENC: Handling Self-collision in Neural Cloth Simulation](senc_handling_self-collision_in_neural_cloth_simulation.md)**
 
 :   This paper proposes SENC, which effectively addresses the cloth self-collision problem in self-supervised neural cloth simulation for the first time, using a self-collision loss based on Global Intersection Analysis (GIA) and a self-collision-aware graph neural network.
-
-**[Synchronous Diffusion for Unsupervised Smooth Non-Rigid 3D Shape Matching](synchronous_diffusion_for_unsupervised_smooth_non-rigid_3d_shape_matching.md)**
-
-:   A synchronous diffusion regularization method is proposed for unsupervised non-rigid 3D shape matching. The core idea is that "synchronously diffusing the same function on two shapes should yield consistent outputs." Through this simple yet efficient regularization, the matching smoothness of existing deep functional map methods is significantly improved, achieving SOTA performance on several datasets including FAUST, SCAPE, and TOPKIDS.

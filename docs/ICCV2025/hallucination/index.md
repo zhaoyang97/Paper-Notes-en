@@ -12,14 +12,14 @@ tags:
 item_list:
   - u: "chartcap_mitigating_hallucination_of_dense_chart_captioning/"
     t: "ChartCap: Mitigating Hallucination of Dense Chart Captioning"
-  - u: "dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/"
-    t: "DASH: Detection and Assessment of Systematic Hallucinations of VLMs"
   - u: "mitigating_object_hallucinations_via_sentence-level_early_intervention/"
     t: "Mitigating Object Hallucinations via Sentence-Level Early Intervention"
-  - u: "only_onelayer_intervention_sufficiently_mitigates_hallucinat/"
-    t: "ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models"
+  - u: "dash_detection_and_assessment_of_systematic_hallucinations_of_vlms/"
+    t: "DASH: Detection and Assessment of Systematic Hallucinations of VLMs"
   - u: "why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/"
     t: "Why LVLMs Are More Prone to Hallucinations in Longer Responses: The Role of Context"
+  - u: "only_onelayer_intervention_sufficiently_mitigates_hallucinat/"
+    t: "ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models"
 item_total: 5
 ---
 
@@ -34,18 +34,18 @@ item_total: 5
 
 :   This work constructs ChartCap, a large-scale dataset of 565K real chart–caption pairs. By adopting type-specific caption schemas that exclude irrelevant information while emphasizing structure and key insights, and by introducing a reference-free Visual Consistency Score (VCS) evaluation metric, the paper effectively mitigates hallucination in VLM-based chart captioning.
 
-**[DASH: Detection and Assessment of Systematic Hallucinations of VLMs](dash_detection_and_assessment_of_systematic_hallucinations_of_vlms.md)**
-
-:   This paper proposes DASH, a fully automated pipeline that systematically discovers false-positive object hallucination clusters in VLMs via two complementary strategies: LLM-based text query generation (DASH-LLM) and diffusion model optimization-based image query generation (DASH-OPT). Applied to ReLAION-5B, DASH uncovers 19k+ clusters and 950k+ images, and constructs the more challenging DASH-B benchmark.
-
 **[Mitigating Object Hallucinations via Sentence-Level Early Intervention](mitigating_object_hallucinations_via_sentence-level_early_intervention.md)**
 
 :   This paper proposes SENTINEL, a framework grounded in the key observation that hallucinations emerge early in generation and propagate forward. By combining in-domain candidate bootstrapping with dual-detector cross-validation to construct sentence-level preference data, and employing Context-aware DPO (C-DPO) for early intervention, SENTINEL reduces hallucinations on Object HalBench by 92% while preserving general capabilities.
 
-**[ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models](only_onelayer_intervention_sufficiently_mitigates_hallucinat.md)**
+**[DASH: Detection and Assessment of Systematic Hallucinations of VLMs](dash_detection_and_assessment_of_systematic_hallucinations_of_vlms.md)**
 
-:   This paper proposes ONLY, a training-free single-layer intervention decoding method. It selects text-biased attention heads via the Text-to-Visual Entropy Ratio (TVER) to generate textually-enhanced logits, which are then used in adaptive contrastive or collaborative decoding against the original logits. With only 1.07× inference overhead, ONLY outperforms VCD/M3ID by 3.14% on POPE and reduces CHAIR_S by 6.2 points on CHAIR.
+:   This paper proposes DASH, a fully automated pipeline that systematically discovers false-positive object hallucination clusters in VLMs via two complementary strategies: LLM-based text query generation (DASH-LLM) and diffusion model optimization-based image query generation (DASH-OPT). Applied to ReLAION-5B, DASH uncovers 19k+ clusters and 950k+ images, and constructs the more challenging DASH-B benchmark.
 
 **[Why LVLMs Are More Prone to Hallucinations in Longer Responses: The Role of Context](why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte.md)**
 
 :   This work deeply investigates the root cause of frequent hallucinations in LVLM long-form generation—demonstrating that it is not the length itself but the demands of contextual coherence and completeness that drive the model to extrapolate and hallucinate. Based on this insight, the authors propose HalTrapper, an "induce-detect-suppress" three-stage framework.
+
+**[ONLY: One-Layer Intervention Sufficiently Mitigates Hallucinations in Large Vision-Language Models](only_onelayer_intervention_sufficiently_mitigates_hallucinat.md)**
+
+:   This paper proposes ONLY, a training-free single-layer intervention decoding method. It selects text-biased attention heads via the Text-to-Visual Entropy Ratio (TVER) to generate textually-enhanced logits, which are then used in adaptive contrastive or collaborative decoding against the original logits. With only 1.07× inference overhead, ONLY outperforms VCD/M3ID by 3.14% on POPE and reduces CHAIR_S by 6.2 points on CHAIR.

@@ -2,38 +2,38 @@
 title: >-
   AAAI2026 Video Generation Papers · 11 Notes
 description: >-
-  11 AAAI2026 papers in the Video Generation area, covering Video Generation, Diffusion Models, Dynamic Scenes, Layout & Composition, RAG, Adversarial Robustness and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  11 AAAI2026 papers in the Video Generation area, covering Video Generation, Diffusion Models, Layout & Composition, RAG, Adversarial Robustness, Dynamic Scenes and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "AAAI2026"
   - "Video Generation"
   - "AI paper notes"
   - "paper summaries"
   - "Diffusion Models"
-  - "Dynamic Scenes"
   - "Layout & Composition"
   - "RAG"
   - "Adversarial Robustness"
+  - "Dynamic Scenes"
 item_list:
-  - u: "3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/"
-    t: "3D4D: An Interactive Editable 4D World Model via 3D Video Generation"
-  - u: "dreamrunner_fine-grained_compositional_story-to-video_genera/"
-    t: "DreamRunner: Fine-Grained Compositional Story-to-Video Generation with Retrieval-Augmented Motion Adaptation"
-  - u: "filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/"
-    t: "FilmWeaver: Weaving Consistent Multi-Shot Videos with Cache-Guided Autoregressive Diffusion"
-  - u: "genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/"
-    t: "GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection"
-  - u: "mask2iv_interaction-centric_video_generation_via_mask_trajectories/"
-    t: "Mask2IV: Interaction-Centric Video Generation via Mask Trajectories"
-  - u: "mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/"
-    t: "MoFu: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation"
   - u: "motioncharacter_fine-grained_motion_controllable_human_video_generation/"
     t: "MotionCharacter: Fine-Grained Motion Controllable Human Video Generation"
   - u: "omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding/"
     t: "OmniVDiff: Omni Controllable Video Diffusion for Generation and Understanding"
+  - u: "genvidbench_a_6-million_benchmark_for_ai-generated_video_detection/"
+    t: "GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection"
+  - u: "mask2iv_interaction-centric_video_generation_via_mask_trajectories/"
+    t: "Mask2IV: Interaction-Centric Video Generation via Mask Trajectories"
+  - u: "filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/"
+    t: "FilmWeaver: Weaving Consistent Multi-Shot Videos with Cache-Guided Autoregressive Diffusion"
+  - u: "dreamrunner_fine-grained_compositional_story-to-video_genera/"
+    t: "DreamRunner: Fine-Grained Compositional Story-to-Video Generation with Retrieval-Augmented Motion Adaptation"
   - u: "phased_one-step_adversarial_equilibrium_for_video_diffusion_models/"
     t: "Phased One-Step Adversarial Equilibrium for Video Diffusion Models"
+  - u: "mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio/"
+    t: "MoFu: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation"
   - u: "seeing_the_unseen_zooming_in_the_dark_with_event_cameras/"
     t: "Seeing the Unseen: Zooming in the Dark with Event Cameras"
+  - u: "3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation/"
+    t: "3D4D: An Interactive Editable 4D World Model via 3D Video Generation"
   - u: "spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_/"
     t: "SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation"
 item_total: 11
@@ -48,17 +48,13 @@ item_total: 11
 
 🔥 **Top topics:** Video Generation ×6 · Diffusion Models ×3
 
-**[3D4D: An Interactive Editable 4D World Model via 3D Video Generation](3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation.md)**
+**[MotionCharacter: Fine-Grained Motion Controllable Human Video Generation](motioncharacter_fine-grained_motion_controllable_human_video_generation.md)**
 
-:   This paper proposes 3D4D, an interactive 4D visualization framework integrating WebGL and Supersplat rendering. A four-module backend pipeline converts static images and text prompts into editable 4D scenes, while a VLM-guided foveated rendering strategy enables 60fps real-time interaction, achieving state-of-the-art performance on both CLIP Consistency and CLIP Score.
+:   This paper proposes the MotionCharacter framework, which decouples motion into two independently controllable dimensions—action type and motion intensity—to achieve fine-grained motion control and identity consistency in high-fidelity human video generation.
 
-**[DreamRunner: Fine-Grained Compositional Story-to-Video Generation with Retrieval-Augmented Motion Adaptation](dreamrunner_fine-grained_compositional_story-to-video_genera.md)**
+**[OmniVDiff: Omni Controllable Video Diffusion for Generation and Understanding](omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding.md)**
 
-:   This paper proposes DreamRunner, a framework that achieves fine-grained controllable multi-character multi-event story video generation via LLM-based dual-level planning, retrieval-augmented motion prior learning, and a spatial-temporal region-based 3D attention injection module (SR3AI).
-
-**[FilmWeaver: Weaving Consistent Multi-Shot Videos with Cache-Guided Autoregressive Diffusion](filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive.md)**
-
-:   FilmWeaver is proposed as a framework that guides autoregressive diffusion models via a dual-level cache (Shot Cache + Temporal Cache), enabling multi-shot video generation of arbitrary length with cross-shot consistency.
+:   This paper proposes OmniVDiff, a unified controllable video diffusion framework that jointly models multiple visual modalities (RGB, depth, segmentation, Canny) in color space and introduces an Adaptive Modality Control Strategy (AMCS). Within a single diffusion model, OmniVDiff simultaneously supports three task types—text-conditioned generation, X-conditioned generation, and video understanding—achieving state-of-the-art performance on VBench.
 
 **[GenVidBench: A 6-Million Benchmark for AI-Generated Video Detection](genvidbench_a_6-million_benchmark_for_ai-generated_video_detection.md)**
 
@@ -68,25 +64,29 @@ item_total: 11
 
 :   This paper proposes Mask2IV, a two-stage decoupled framework that first predicts mask motion trajectories of the interactor and object, then generates video conditioned on these trajectories. The approach enables controllable, interaction-centric video generation without dense mask annotations, supporting both human-object interaction and robot manipulation scenarios.
 
-**[MoFu: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation](mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio.md)**
+**[FilmWeaver: Weaving Consistent Multi-Shot Videos with Cache-Guided Autoregressive Diffusion](filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive.md)**
 
-:   This paper proposes MoFu, which addresses two fundamental challenges in multi-subject video generation—**scale inconsistency** and **permutation sensitivity**—through two core modules: Scale-Aware Modulation (SMO, an LLM-guided scale-aware modulation mechanism) and Fourier Fusion (an FFT-based permutation-invariant feature fusion strategy). The work additionally introduces the MoFu-1M training dataset and the MoFu-Bench evaluation benchmark.
+:   FilmWeaver is proposed as a framework that guides autoregressive diffusion models via a dual-level cache (Shot Cache + Temporal Cache), enabling multi-shot video generation of arbitrary length with cross-shot consistency.
 
-**[MotionCharacter: Fine-Grained Motion Controllable Human Video Generation](motioncharacter_fine-grained_motion_controllable_human_video_generation.md)**
+**[DreamRunner: Fine-Grained Compositional Story-to-Video Generation with Retrieval-Augmented Motion Adaptation](dreamrunner_fine-grained_compositional_story-to-video_genera.md)**
 
-:   This paper proposes the MotionCharacter framework, which decouples motion into two independently controllable dimensions—action type and motion intensity—to achieve fine-grained motion control and identity consistency in high-fidelity human video generation.
-
-**[OmniVDiff: Omni Controllable Video Diffusion for Generation and Understanding](omnivdiff_omni_controllable_video_diffusion_for_generation_and_understanding.md)**
-
-:   This paper proposes OmniVDiff, a unified controllable video diffusion framework that jointly models multiple visual modalities (RGB, depth, segmentation, Canny) in color space and introduces an Adaptive Modality Control Strategy (AMCS). Within a single diffusion model, OmniVDiff simultaneously supports three task types—text-conditioned generation, X-conditioned generation, and video understanding—achieving state-of-the-art performance on VBench.
+:   This paper proposes DreamRunner, a framework that achieves fine-grained controllable multi-character multi-event story video generation via LLM-based dual-level planning, retrieval-augmented motion prior learning, and a spatial-temporal region-based 3D attention injection module (SR3AI).
 
 **[Phased One-Step Adversarial Equilibrium for Video Diffusion Models](phased_one-step_adversarial_equilibrium_for_video_diffusion_models.md)**
 
 :   This paper proposes V-PAE (Video Phased Adversarial Equilibrium), a two-phase distillation framework consisting of **stability priming followed by unified adversarial equilibrium**, which compresses large-scale video diffusion models (e.g., Wan2.1-I2V-14B) to single-step generation, achieving a 100× speedup and surpassing existing acceleration methods by 5.8% in average quality on VBench-I2V.
 
+**[MoFu: Scale-Aware Modulation and Fourier Fusion for Multi-Subject Video Generation](mofu_scale-aware_modulation_and_fourier_fusion_for_multi-subject_video_generatio.md)**
+
+:   This paper proposes MoFu, which addresses two fundamental challenges in multi-subject video generation—**scale inconsistency** and **permutation sensitivity**—through two core modules: Scale-Aware Modulation (SMO, an LLM-guided scale-aware modulation mechanism) and Fourier Fusion (an FFT-based permutation-invariant feature fusion strategy). The work additionally introduces the MoFu-1M training dataset and the MoFu-Bench evaluation benchmark.
+
 **[Seeing the Unseen: Zooming in the Dark with Event Cameras](seeing_the_unseen_zooming_in_the_dark_with_event_cameras.md)**
 
 :   This paper proposes RetinexEVSR, the first event-driven low-light video super-resolution (LVSR) framework. Through a Retinex-inspired bidirectional fusion strategy (RBF)—which first uses illumination maps to guide event feature denoising (IEE), then leverages enhanced event features to recover reflectance details (ERE)—the method achieves a 2.95 dB gain on the SDSD benchmark while reducing runtime by 65%.
+
+**[3D4D: An Interactive Editable 4D World Model via 3D Video Generation](3d4d_an_interactive_editable_4d_world_model_via_3d_video_generation.md)**
+
+:   This paper proposes 3D4D, an interactive 4D visualization framework integrating WebGL and Supersplat rendering. A four-module backend pipeline converts static images and text prompts into editable 4D scenes, while a VLM-guided foveated rendering strategy enables 60fps real-time interaction, achieving state-of-the-art performance on both CLIP Consistency and CLIP Score.
 
 **[SphereDiff: Tuning-free Omnidirectional Panoramic Image and Video Generation via Spherical Latent Representation](spherediff_tuning-free_360_static_and_dynamic_panorama_generation_via_spherical_.md)**
 

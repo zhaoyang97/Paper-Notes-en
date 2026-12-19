@@ -2,66 +2,66 @@
 title: >-
   NeurIPS2025 Learning Theory Papers · 25 Notes
 description: >-
-  25 NeurIPS2025 papers in the Learning Theory area, covering Domain Adaptation, Diffusion Models, Compression and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  25 NeurIPS2025 papers in the Learning Theory area, covering Domain Adaptation, Compression, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "NeurIPS2025"
   - "Learning Theory"
   - "AI paper notes"
   - "paper summaries"
   - "Domain Adaptation"
-  - "Diffusion Models"
   - "Compression"
+  - "Diffusion Models"
 item_list:
-  - u: "a_highdimensional_statistical_method_for_optimizing_transfer/"
-    t: "A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning"
-  - u: "adaptive_data_analysis_for_growing_data/"
-    t: "Adaptive Data Analysis for Growing Data"
-  - u: "computable_universal_online_learning/"
-    t: "Computable Universal Online Learning"
-  - u: "conformal_online_learning_of_deep_koopman_linear_embeddings/"
-    t: "Conformal Online Learning of Deep Koopman Linear Embeddings"
-  - u: "diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/"
-    t: "Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification"
-  - u: "efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/"
-    t: "Efficient Kernelized Learning in Polyhedral Games Beyond Full-Information: From Colonel Blotto to Congestion Games"
-  - u: "finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/"
-    t: "Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds"
-  - u: "how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/"
-    t: "How Many Domains Suffice for Domain Generalization? A Tight Characterization via the Domain Shattering Dimension"
-  - u: "improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/"
-    t: "Improved Approximation Algorithms for Chromatic and Pseudometric-Weighted Correlation Clustering"
-  - u: "infrequent_exploration_in_linear_bandits/"
-    t: "Infrequent Exploration in Linear Bandits"
-  - u: "keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/"
-    t: "Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised Learning"
-  - u: "kernel_conditional_tests_from_learning-theoretic_bounds/"
-    t: "Kernel Conditional Tests from Learning-Theoretic Bounds"
-  - u: "learning-augmented_online_bipartite_fractional_matching/"
-    t: "Learning-Augmented Online Bipartite Fractional Matching"
-  - u: "learning-augmented_streaming_algorithms_for_correlation_clustering/"
-    t: "Learning-Augmented Streaming Algorithms for Correlation Clustering"
   - u: "non-clairvoyant_scheduling_with_progress_bars/"
     t: "Non-Clairvoyant Scheduling with Progress Bars"
   - u: "on_agnostic_pac_learning_in_the_small_error_regime/"
     t: "On Agnostic PAC Learning in the Small Error Regime"
-  - u: "optimism_without_regularization_constant_regret_in_zero-sum_games/"
-    t: "Optimism Without Regularization: Constant Regret in Zero-Sum Games"
-  - u: "prediction-powered_semi-supervised_learning_with_online_power_tuning/"
-    t: "Prediction-Powered Semi-Supervised Learning with Online Power Tuning"
   - u: "product_distribution_learning_with_imperfect_advice/"
     t: "Product Distribution Learning with Imperfect Advice"
-  - u: "reliably_detecting_model_failures_in_deployment_without_labels/"
-    t: "Reliably Detecting Model Failures in Deployment Without Labels"
-  - u: "revisiting_agnostic_boosting/"
-    t: "Revisiting Agnostic Boosting"
-  - u: "sample-adaptivity_tradeoff_in_on-demand_sampling/"
-    t: "Sample-Adaptivity Tradeoff in On-Demand Sampling"
-  - u: "the_parameterized_complexity_of_computing_the_vc-dimension/"
-    t: "The Parameterized Complexity of Computing the VC-Dimension"
-  - u: "the_structural_complexity_of_matrix-vector_multiplication/"
-    t: "The Structural Complexity of Matrix-Vector Multiplication"
   - u: "transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/"
     t: "Transfer Learning for Benign Overfitting in High-Dimensional Linear Regression"
+  - u: "sample-adaptivity_tradeoff_in_on-demand_sampling/"
+    t: "Sample-Adaptivity Tradeoff in On-Demand Sampling"
+  - u: "the_structural_complexity_of_matrix-vector_multiplication/"
+    t: "The Structural Complexity of Matrix-Vector Multiplication"
+  - u: "optimism_without_regularization_constant_regret_in_zero-sum_games/"
+    t: "Optimism Without Regularization: Constant Regret in Zero-Sum Games"
+  - u: "improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl/"
+    t: "Improved Approximation Algorithms for Chromatic and Pseudometric-Weighted Correlation Clustering"
+  - u: "prediction-powered_semi-supervised_learning_with_online_power_tuning/"
+    t: "Prediction-Powered Semi-Supervised Learning with Online Power Tuning"
+  - u: "finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema/"
+    t: "Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds"
+  - u: "keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t/"
+    t: "Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised Learning"
+  - u: "conformal_online_learning_of_deep_koopman_linear_embeddings/"
+    t: "Conformal Online Learning of Deep Koopman Linear Embeddings"
+  - u: "how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_/"
+    t: "How Many Domains Suffice for Domain Generalization? A Tight Characterization via the Domain Shattering Dimension"
+  - u: "reliably_detecting_model_failures_in_deployment_without_labels/"
+    t: "Reliably Detecting Model Failures in Deployment Without Labels"
+  - u: "adaptive_data_analysis_for_growing_data/"
+    t: "Adaptive Data Analysis for Growing Data"
+  - u: "efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c/"
+    t: "Efficient Kernelized Learning in Polyhedral Games Beyond Full-Information: From Colonel Blotto to Congestion Games"
+  - u: "revisiting_agnostic_boosting/"
+    t: "Revisiting Agnostic Boosting"
+  - u: "the_parameterized_complexity_of_computing_the_vc-dimension/"
+    t: "The Parameterized Complexity of Computing the VC-Dimension"
+  - u: "computable_universal_online_learning/"
+    t: "Computable Universal Online Learning"
+  - u: "kernel_conditional_tests_from_learning-theoretic_bounds/"
+    t: "Kernel Conditional Tests from Learning-Theoretic Bounds"
+  - u: "learning-augmented_streaming_algorithms_for_correlation_clustering/"
+    t: "Learning-Augmented Streaming Algorithms for Correlation Clustering"
+  - u: "a_highdimensional_statistical_method_for_optimizing_transfer/"
+    t: "A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning"
+  - u: "diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua/"
+    t: "Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification"
+  - u: "infrequent_exploration_in_linear_bandits/"
+    t: "Infrequent Exploration in Linear Bandits"
+  - u: "learning-augmented_online_bipartite_fractional_matching/"
+    t: "Learning-Augmented Online Bipartite Fractional Matching"
 item_total: 25
 ---
 
@@ -74,62 +74,6 @@ item_total: 25
 
 🔥 **Top topics:** Domain Adaptation ×3
 
-**[A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning](a_highdimensional_statistical_method_for_optimizing_transfer.md)**
-
-:   This paper proposes a theoretical framework based on K-L divergence and high-dimensional statistical analysis to determine the optimal number of samples to transfer from each source task in multi-source transfer learning. The framework avoids the negative transfer caused by naively using all source data, and the resulting algorithm OTQMS surpasses the state of the art by 1.0–1.5% on DomainNet and Office-Home while reducing sample usage by 47.85% and training time by 35.19%.
-
-**[Adaptive Data Analysis for Growing Data](adaptive_data_analysis_for_growing_data.md)**
-
-:   This paper establishes the first generalization bounds for adaptive analysis over dynamically growing data, permitting analysts to schedule queries adaptively based on current dataset size, and achieving increasingly tight guarantees as data accumulates via time-varying empirical accuracy bounds and differential privacy mechanisms.
-
-**[Computable Universal Online Learning](computable_universal_online_learning.md)**
-
-:   This paper introduces computability constraints into the universal online learning framework, proving that "mathematically learnable" does not imply "learnable by a computer program," and provides precise characterizations of computable learning under both agnostic and proper variants.
-
-**[Conformal Online Learning of Deep Koopman Linear Embeddings](conformal_online_learning_of_deep_koopman_linear_embeddings.md)**
-
-:   This paper proposes the COLoKe framework, which reinterprets conformal prediction as a model consistency diagnostic tool. Parameter updates are triggered only when the Koopman model's prediction error exceeds a dynamically calibrated threshold, enabling efficient online Koopman linear embedding learning for nonlinear dynamical systems.
-
-**[Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification](diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua.md)**
-
-:   This paper analyzes the sample complexity and uncertainty quantification performance of conditional diffusion Transformers (DiT) for time series imputation from a statistical learning perspective, and proposes a mixed-masking training strategy to improve imputation quality.
-
-**[Efficient Kernelized Learning in Polyhedral Games Beyond Full-Information: From Colonel Blotto to Congestion Games](efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c.md)**
-
-:   This paper proposes a kernelization-based framework for designing computationally efficient no-regret learning algorithms for polyhedral games (Colonel Blotto, graphic matroid congestion games, and network congestion games) under partial-information feedback, significantly improving the runtime complexity for learning coarse correlated equilibria (CCE).
-
-**[Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds](finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema.md)**
-
-:   This paper proposes the Riemannian Online to NonConvex (RO2NC) algorithm and its zeroth-order variant ZO-RO2NC, establishing for the first time a finite-time sample complexity guarantee of $O(\delta^{-1}\epsilon^{-3})$ for fully nonsmooth nonconvex stochastic optimization on Riemannian manifolds, matching the optimal result in Euclidean space.
-
-**[How Many Domains Suffice for Domain Generalization? A Tight Characterization via the Domain Shattering Dimension](how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_.md)**
-
-:   This paper introduces the *Domain Shattering Dimension* (Gdim), a novel combinatorial measure that tightly characterizes the number of domains required for domain generalization (i.e., the domain sample complexity), and establishes its relationship to the classical VC dimension as $\Theta(d \log(1/\alpha))$.
-
-**[Improved Approximation Algorithms for Chromatic and Pseudometric-Weighted Correlation Clustering](improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl.md)**
-
-:   For two important generalizations of Correlation Clustering—Chromatic CC and pseudometric-weighted CC—this paper achieves a 2.15-approximation and a tight 10/3-approximation, respectively, via LP relaxation and carefully designed rounding functions, significantly improving upon the previous best results of 2.5 and 6.
-
-**[Infrequent Exploration in Linear Bandits](infrequent_exploration_in_linear_bandits.md)**
-
-:   This paper proposes the INFEX framework, which executes a baseline algorithm (e.g., LinUCB/LinTS) at designated exploration steps according to a given schedule and selects arms greedily at all other time steps. It is proven that as long as the number of exploration steps exceeds $\omega(\log T)$, INFEX achieves the same poly-logarithmic regret as full-time exploration while substantially reducing computational overhead (80%–99% of time steps are greedy).
-
-**[Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised Learning](keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t.md)**
-
-:   This paper proposes Controllable Pseudo-label Generation (CPG), a framework that progressively incorporates reliable pseudo-labels into the labeled set via a controllable self-reinforcing optimization cycle. By training a Bayes-optimal classifier on a distribution of known composition, CPG achieves accuracy gains of up to 15.97% in the Realistic LTSSL setting where the unlabeled data distribution is entirely unknown.
-
-**[Kernel Conditional Tests from Learning-Theoretic Bounds](kernel_conditional_tests_from_learning-theoretic_bounds.md)**
-
-:   A unified framework is proposed for converting confidence bounds of learning algorithms into conditional hypothesis tests. Built upon kernel ridge regression, the framework yields conditional two-sample tests with finite-sample guarantees and, for the first time, supports non-i.i.d. data and online sampling scenarios.
-
-**[Learning-Augmented Online Bipartite Fractional Matching](learning-augmented_online_bipartite_fractional_matching.md)**
-
-:   This paper proposes two learning-augmented algorithms (LAB and PAW) for online bipartite fractional matching. Given a potentially inaccurate advice matching, both algorithms Pareto-dominate the naïve CoinFlip strategy across the entire robustness spectrum for the first time.
-
-**[Learning-Augmented Streaming Algorithms for Correlation Clustering](learning-augmented_streaming_algorithms_for_correlation_clustering.md)**
-
-:   This paper proposes the first learning-augmented streaming algorithms for Correlation Clustering. By leveraging pairwise distance predictions, the proposed methods achieve a better-than-3 approximation ratio on complete graphs ($\tilde{O}(n)$ space) and an $O(\log|E^-|)$ approximation ratio on general graphs ($\tilde{O}(n)$ space), significantly improving the space–approximation tradeoff over existing prediction-free algorithms.
-
 **[Non-Clairvoyant Scheduling with Progress Bars](non-clairvoyant_scheduling_with_progress_bars.md)**
 
 :   This paper introduces a "progress bar" information model as an interpolation framework between clairvoyant and non-clairvoyant scheduling. It designs scheduling algorithms with optimal consistency–robustness tradeoffs for both adversarial and stochastic progress bars, while advancing the theoretical frontier of learning-augmented scheduling.
@@ -138,38 +82,94 @@ item_total: 25
 
 :   In the small error regime of agnostic PAC learning ($\tau \approx d/m$), this paper constructs a computationally efficient learner based on ERM aggregation that achieves an error upper bound of $c \cdot \tau + O(\sqrt{\tau d/m} + d/m)$ with $c \leq 2.1$, matching known lower bounds and advancing the precise complexity characterization of agnostic learning.
 
-**[Optimism Without Regularization: Constant Regret in Zero-Sum Games](optimism_without_regularization_constant_regret_in_zero-sum_games.md)**
-
-:   This paper provides the first proof that Optimistic Fictitious Play without regularization achieves $O(1)$ constant regret in $2\times2$ zero-sum games, matching the optimal rate of regularized Optimistic FTRL. It further establishes an $\Omega(\sqrt{T})$ regret lower bound for Alternating Fictitious Play, separating the capabilities of optimism and alternation in the unregularized setting.
-
-**[Prediction-Powered Semi-Supervised Learning with Online Power Tuning](prediction-powered_semi-supervised_learning_with_online_power_tuning.md)**
-
-:   This paper extends the Prediction-Powered Inference (PPI) framework to the training phase of semi-supervised learning. It proposes an unbiased gradient estimator and designs an online AdaGrad algorithm to dynamically tune the interpolation parameter $\lambda$ between pseudo-labels and true labels, achieving convergence rates matching the optimal fixed $\lambda$ while maintaining unbiasedness.
-
 **[Product Distribution Learning with Imperfect Advice](product_distribution_learning_with_imperfect_advice.md)**
 
 :   This paper studies the problem of learning product distributions over the Boolean hypercube given an imperfect advice distribution, and proposes an efficient algorithm that achieves sub-linear dependence on dimension $d$ in sample complexity when the advice is of sufficient quality.
 
-**[Reliably Detecting Model Failures in Deployment Without Labels](reliably_detecting_model_failures_in_deployment_without_labels.md)**
+**[Transfer Learning for Benign Overfitting in High-Dimensional Linear Regression](transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression.md)**
 
-:   This paper proposes D3M (Disagreement-Driven Deterioration Monitoring), a three-stage model monitoring algorithm based on variational Bayesian posterior sampling, which reliably detects model performance degradation in label-free, training-data-free deployment settings while maintaining low false positive rates under non-degrading distribution shifts.
-
-**[Revisiting Agnostic Boosting](revisiting_agnostic_boosting.md)**
-
-:   This paper proposes a new agnostic boosting algorithm that substantially improves the sample complexity of prior work under very general assumptions, and establishes nearly matching lower bounds, thereby resolving the sample complexity of agnostic boosting up to logarithmic factors.
+:   This paper proposes a two-step Transfer MNI (TM) method that enhances generalization of benign overfitting in overparameterized high-dimensional linear regression via a "preserve target signal + transfer source knowledge in the null space" mechanism. Non-asymptotic excess risk bounds are derived under both model shift and covariate shift, and a "free lunch" covariate shift regime is identified.
 
 **[Sample-Adaptivity Tradeoff in On-Demand Sampling](sample-adaptivity_tradeoff_in_on-demand_sampling.md)**
 
 :   This paper systematically studies the tradeoff between sample complexity and adaptive rounds in on-demand sampling. In the realizable setting, it proves that the optimal sample complexity of $r$-round algorithms is $dk^{\Theta(1/r)}/\varepsilon$. In the agnostic setting, it proposes the LazyHedge algorithm that achieves near-optimal sample complexity in only $\widetilde{O}(\sqrt{k})$ rounds, and introduces the OODS abstract framework to establish nearly tight round complexity lower bounds.
 
-**[The Parameterized Complexity of Computing the VC-Dimension](the_parameterized_complexity_of_computing_the_vc-dimension.md)**
-
-:   This paper systematically investigates the parameterized complexity of computing the VC dimension, establishing that the naive exhaustive algorithm is asymptotically optimal under ETH, presenting an FPT 1-additive approximation algorithm parameterized by maximum degree, an exact $2^{O(\text{tw} \cdot \log \text{tw})} \cdot |V|$ algorithm parameterized by treewidth, and a complete characterization of the tractability landscape across all standard structural parameters.
-
 **[The Structural Complexity of Matrix-Vector Multiplication](the_structural_complexity_of_matrix-vector_multiplication.md)**
 
 :   This paper proves that for Boolean matrices $\mathbf{M} \in \{0,1\}^{m \times n}$ with corrupted VC-dimension $d$, matrix-vector multiplication can be performed in $\widetilde{O}(nm^{1-1/d}+m)$ time. This is the first truly sub-quadratic upper bound for structured matrices, refuting the applicability of the OMv conjecture on structured inputs, and yields the first high-accuracy sub-quadratic algorithms for dynamic Laplacian solving, effective resistance, triangle detection, and related problems.
 
-**[Transfer Learning for Benign Overfitting in High-Dimensional Linear Regression](transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression.md)**
+**[Optimism Without Regularization: Constant Regret in Zero-Sum Games](optimism_without_regularization_constant_regret_in_zero-sum_games.md)**
 
-:   This paper proposes a two-step Transfer MNI (TM) method that enhances generalization of benign overfitting in overparameterized high-dimensional linear regression via a "preserve target signal + transfer source knowledge in the null space" mechanism. Non-asymptotic excess risk bounds are derived under both model shift and covariate shift, and a "free lunch" covariate shift regime is identified.
+:   This paper provides the first proof that Optimistic Fictitious Play without regularization achieves $O(1)$ constant regret in $2\times2$ zero-sum games, matching the optimal rate of regularized Optimistic FTRL. It further establishes an $\Omega(\sqrt{T})$ regret lower bound for Alternating Fictitious Play, separating the capabilities of optimism and alternation in the unregularized setting.
+
+**[Improved Approximation Algorithms for Chromatic and Pseudometric-Weighted Correlation Clustering](improved_approximation_algorithms_for_chromatic_and_pseudometric-weighted_correl.md)**
+
+:   For two important generalizations of Correlation Clustering—Chromatic CC and pseudometric-weighted CC—this paper achieves a 2.15-approximation and a tight 10/3-approximation, respectively, via LP relaxation and carefully designed rounding functions, significantly improving upon the previous best results of 2.5 and 6.
+
+**[Prediction-Powered Semi-Supervised Learning with Online Power Tuning](prediction-powered_semi-supervised_learning_with_online_power_tuning.md)**
+
+:   This paper extends the Prediction-Powered Inference (PPI) framework to the training phase of semi-supervised learning. It proposes an unbiased gradient estimator and designs an online AdaGrad algorithm to dynamically tune the interpolation parameter $\lambda$ between pseudo-labels and true labels, achieving convergence rates matching the optimal fixed $\lambda$ while maintaining unbiasedness.
+
+**[Finite-Time Analysis of Stochastic Nonconvex Nonsmooth Optimization on the Riemannian Manifolds](finite-time_analysis_of_stochastic_nonconvex_nonsmooth_optimization_on_the_riema.md)**
+
+:   This paper proposes the Riemannian Online to NonConvex (RO2NC) algorithm and its zeroth-order variant ZO-RO2NC, establishing for the first time a finite-time sample complexity guarantee of $O(\delta^{-1}\epsilon^{-3})$ for fully nonsmooth nonconvex stochastic optimization on Riemannian manifolds, matching the optimal result in Euclidean space.
+
+**[Keep It on a Leash: Controllable Pseudo-label Generation Towards Realistic Long-Tailed Semi-Supervised Learning](keep_it_on_a_leash_controllable_pseudo-label_generation_towards_realistic_long-t.md)**
+
+:   This paper proposes Controllable Pseudo-label Generation (CPG), a framework that progressively incorporates reliable pseudo-labels into the labeled set via a controllable self-reinforcing optimization cycle. By training a Bayes-optimal classifier on a distribution of known composition, CPG achieves accuracy gains of up to 15.97% in the Realistic LTSSL setting where the unlabeled data distribution is entirely unknown.
+
+**[Conformal Online Learning of Deep Koopman Linear Embeddings](conformal_online_learning_of_deep_koopman_linear_embeddings.md)**
+
+:   This paper proposes the COLoKe framework, which reinterprets conformal prediction as a model consistency diagnostic tool. Parameter updates are triggered only when the Koopman model's prediction error exceeds a dynamically calibrated threshold, enabling efficient online Koopman linear embedding learning for nonlinear dynamical systems.
+
+**[How Many Domains Suffice for Domain Generalization? A Tight Characterization via the Domain Shattering Dimension](how_many_domains_suffice_for_domain_generalization_a_tight_characterization_via_.md)**
+
+:   This paper introduces the *Domain Shattering Dimension* (Gdim), a novel combinatorial measure that tightly characterizes the number of domains required for domain generalization (i.e., the domain sample complexity), and establishes its relationship to the classical VC dimension as $\Theta(d \log(1/\alpha))$.
+
+**[Reliably Detecting Model Failures in Deployment Without Labels](reliably_detecting_model_failures_in_deployment_without_labels.md)**
+
+:   This paper proposes D3M (Disagreement-Driven Deterioration Monitoring), a three-stage model monitoring algorithm based on variational Bayesian posterior sampling, which reliably detects model performance degradation in label-free, training-data-free deployment settings while maintaining low false positive rates under non-degrading distribution shifts.
+
+**[Adaptive Data Analysis for Growing Data](adaptive_data_analysis_for_growing_data.md)**
+
+:   This paper establishes the first generalization bounds for adaptive analysis over dynamically growing data, permitting analysts to schedule queries adaptively based on current dataset size, and achieving increasingly tight guarantees as data accumulates via time-varying empirical accuracy bounds and differential privacy mechanisms.
+
+**[Efficient Kernelized Learning in Polyhedral Games Beyond Full-Information: From Colonel Blotto to Congestion Games](efficient_kernelized_learning_in_polyhedral_games_beyond_full-information_from_c.md)**
+
+:   This paper proposes a kernelization-based framework for designing computationally efficient no-regret learning algorithms for polyhedral games (Colonel Blotto, graphic matroid congestion games, and network congestion games) under partial-information feedback, significantly improving the runtime complexity for learning coarse correlated equilibria (CCE).
+
+**[Revisiting Agnostic Boosting](revisiting_agnostic_boosting.md)**
+
+:   This paper proposes a new agnostic boosting algorithm that substantially improves the sample complexity of prior work under very general assumptions, and establishes nearly matching lower bounds, thereby resolving the sample complexity of agnostic boosting up to logarithmic factors.
+
+**[The Parameterized Complexity of Computing the VC-Dimension](the_parameterized_complexity_of_computing_the_vc-dimension.md)**
+
+:   This paper systematically investigates the parameterized complexity of computing the VC dimension, establishing that the naive exhaustive algorithm is asymptotically optimal under ETH, presenting an FPT 1-additive approximation algorithm parameterized by maximum degree, an exact $2^{O(\text{tw} \cdot \log \text{tw})} \cdot |V|$ algorithm parameterized by treewidth, and a complete characterization of the tractability landscape across all standard structural parameters.
+
+**[Computable Universal Online Learning](computable_universal_online_learning.md)**
+
+:   This paper introduces computability constraints into the universal online learning framework, proving that "mathematically learnable" does not imply "learnable by a computer program," and provides precise characterizations of computable learning under both agnostic and proper variants.
+
+**[Kernel Conditional Tests from Learning-Theoretic Bounds](kernel_conditional_tests_from_learning-theoretic_bounds.md)**
+
+:   A unified framework is proposed for converting confidence bounds of learning algorithms into conditional hypothesis tests. Built upon kernel ridge regression, the framework yields conditional two-sample tests with finite-sample guarantees and, for the first time, supports non-i.i.d. data and online sampling scenarios.
+
+**[Learning-Augmented Streaming Algorithms for Correlation Clustering](learning-augmented_streaming_algorithms_for_correlation_clustering.md)**
+
+:   This paper proposes the first learning-augmented streaming algorithms for Correlation Clustering. By leveraging pairwise distance predictions, the proposed methods achieve a better-than-3 approximation ratio on complete graphs ($\tilde{O}(n)$ space) and an $O(\log|E^-|)$ approximation ratio on general graphs ($\tilde{O}(n)$ space), significantly improving the space–approximation tradeoff over existing prediction-free algorithms.
+
+**[A High-Dimensional Statistical Method for Optimizing Transfer Quantities in Multi-Source Transfer Learning](a_highdimensional_statistical_method_for_optimizing_transfer.md)**
+
+:   This paper proposes a theoretical framework based on K-L divergence and high-dimensional statistical analysis to determine the optimal number of samples to transfer from each source task in multi-source transfer learning. The framework avoids the negative transfer caused by naively using all source data, and the resulting algorithm OTQMS surpasses the state of the art by 1.0–1.5% on DomainNet and Office-Home while reducing sample usage by 47.85% and training time by 35.19%.
+
+**[Diffusion Transformers for Imputation: Statistical Efficiency and Uncertainty Quantification](diffusion_transformers_for_imputation_statistical_efficiency_and_uncertainty_qua.md)**
+
+:   This paper analyzes the sample complexity and uncertainty quantification performance of conditional diffusion Transformers (DiT) for time series imputation from a statistical learning perspective, and proposes a mixed-masking training strategy to improve imputation quality.
+
+**[Infrequent Exploration in Linear Bandits](infrequent_exploration_in_linear_bandits.md)**
+
+:   This paper proposes the INFEX framework, which executes a baseline algorithm (e.g., LinUCB/LinTS) at designated exploration steps according to a given schedule and selects arms greedily at all other time steps. It is proven that as long as the number of exploration steps exceeds $\omega(\log T)$, INFEX achieves the same poly-logarithmic regret as full-time exploration while substantially reducing computational overhead (80%–99% of time steps are greedy).
+
+**[Learning-Augmented Online Bipartite Fractional Matching](learning-augmented_online_bipartite_fractional_matching.md)**
+
+:   This paper proposes two learning-augmented algorithms (LAB and PAW) for online bipartite fractional matching. Given a potentially inaccurate advice matching, both algorithms Pareto-dominate the naïve CoinFlip strategy across the entire robustness spectrum for the first time.

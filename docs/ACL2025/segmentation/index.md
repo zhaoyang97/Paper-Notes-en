@@ -11,12 +11,12 @@ tags:
   - "Reasoning"
   - "Dialogue"
 item_list:
+  - u: "instructpart_task-oriented_part_segmentation_with_instruction_reasoning/"
+    t: "InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning"
   - u: "bert-like_models_for_slavic_morpheme_segmentation/"
     t: "BERT-like Models for Slavic Morpheme Segmentation"
   - u: "def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/"
     t: "DEF-DTS: Deductive Reasoning for Open-domain Dialogue Topic Segmentation"
-  - u: "instructpart_task-oriented_part_segmentation_with_instruction_reasoning/"
-    t: "InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning"
   - u: "pixel-level_reasoning_segmentation_via_multi-turn_conversations/"
     t: "Pixel-Level Reasoning Segmentation via Multi-turn Conversations"
 item_total: 4
@@ -31,6 +31,10 @@ item_total: 4
 
 🔥 **Top topics:** Segmentation ×4 · Reasoning ×3 · Dialogue ×2
 
+**[InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning](instructpart_task-oriented_part_segmentation_with_instruction_reasoning.md)**
+
+:   This work proposes InstructPart, the first real-world benchmark that combines task-oriented instructions with part-level segmentation, comprising 2,400 images, 48 object categories, 44 part categories, and 9,600 human-annotated task instructions. Evaluation shows that current VLMs are severely inadequate in instruction-driven part segmentation, while a baseline fine-tuned on LISA+DINOv2 achieves an approximate 100% performance gain.
+
 **[BERT-like Models for Slavic Morpheme Segmentation](bert-like_models_for_slavic_morpheme_segmentation.md)**
 
 :   This paper explores the use of BERT-like pretrained language models for morpheme segmentation tasks in Slavic languages. By modeling morpheme segmentation as a sequence labeling problem, the approach achieves results superior to traditional methods across multiple Slavic languages.
@@ -38,10 +42,6 @@ item_total: 4
 **[DEF-DTS: Deductive Reasoning for Open-domain Dialogue Topic Segmentation](def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation.md)**
 
 :   Proposed DEF-DTS, a dialogue topic segmentation method based on LLM multi-step deductive reasoning. Through a three-step pipeline of bidirectional context summarization $\rightarrow$ utterance intent classification (5 classes) $\rightarrow$ deductive topic shift judgment, it achieves unsupervised/prompt-based SOTA on three datasets: TIAGE, SuperDialseg, and Dialseg711, outperforming supervised methods on Dialseg711.
-
-**[InstructPart: Task-Oriented Part Segmentation with Instruction Reasoning](instructpart_task-oriented_part_segmentation_with_instruction_reasoning.md)**
-
-:   This work proposes InstructPart, the first real-world benchmark that combines task-oriented instructions with part-level segmentation, comprising 2,400 images, 48 object categories, 44 part categories, and 9,600 human-annotated task instructions. Evaluation shows that current VLMs are severely inadequate in instruction-driven part segmentation, while a baseline fine-tuned on LISA+DINOv2 achieves an approximate 100% performance gain.
 
 **[Pixel-Level Reasoning Segmentation via Multi-turn Conversations](pixel-level_reasoning_segmentation_via_multi-turn_conversations.md)**
 

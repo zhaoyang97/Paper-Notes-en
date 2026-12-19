@@ -12,12 +12,12 @@ tags:
   - "Information Extraction"
   - "Few-/Zero-Shot Learning"
 item_list:
+  - u: "prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/"
+    t: "PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy"
   - u: "a_self-denoising_model_for_robust_few-shot_relation_extraction/"
     t: "A Self-Denoising Model for Robust Few-Shot Relation Extraction"
   - u: "diffusedef_adversarial_defense/"
     t: "DiffuseDef: Improved Robustness to Adversarial Attacks via Iterative Denoising"
-  - u: "prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc/"
-    t: "PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy"
 item_total: 3
 ---
 
@@ -30,6 +30,10 @@ item_total: 3
 
 🔥 **Top topics:** Image Restoration ×3 · Adversarial Robustness ×2
 
+**[PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy](prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc.md)**
+
+:   Proposes the PreP-OCR two-stage pipeline: first restoring historical document images using a ResShift model trained on synthetically degraded data (employing multi-directional patch extraction and median fusion), and then applying ByT5 for semantic post-OCR error correction. It reduces CER by 63.9-70.3% across 13,831 pages of real-world historical documents.
+
 **[A Self-Denoising Model for Robust Few-Shot Relation Extraction](a_self-denoising_model_for_robust_few-shot_relation_extraction.md)**
 
 :   This paper proposes a Self-Denoising Model (SDM) to address the issue of support set label noise in few-shot relation extraction. Through the co-training of a label correction module and a relation classification module, SDM automatically corrects noisy labels and achieves more robust relation prediction, significantly outperforming baselines even in noise-free scenarios.
@@ -37,7 +41,3 @@ item_total: 3
 **[DiffuseDef: Improved Robustness to Adversarial Attacks via Iterative Denoising](diffusedef_adversarial_defense.md)**
 
 :   DiffuseDef inserts a diffusion denoiser layer between the encoder and the classifier. During training, it learns to predict noise in hidden states. During inference, it adds noise to the hidden representations, iteratively denoises them, and performs ensemble averaging. This plug-and-play approach significantly enhances the robustness of text classification models under both black-box and white-box adversarial attacks.
-
-**[PreP-OCR: A Complete Pipeline for Document Image Restoration and Enhanced OCR Accuracy](prep-ocr_a_complete_pipeline_for_document_image_restoration_and_enhanced_ocr_acc.md)**
-
-:   Proposes the PreP-OCR two-stage pipeline: first restoring historical document images using a ResShift model trained on synthetically degraded data (employing multi-directional patch extraction and median fusion), and then applying ByT5 for semantic post-OCR error correction. It reduces CER by 63.9-70.3% across 13,831 pages of real-world historical documents.

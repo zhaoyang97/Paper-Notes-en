@@ -11,14 +11,14 @@ tags:
   - "Layout & Composition"
   - "Few-/Zero-Shot Learning"
 item_list:
-  - u: "gradient_extrapolation_for_debiased_representation_learning/"
-    t: "Gradient Extrapolation for Debiased Representation Learning"
-  - u: "learning_visual_proxy_for_compositional_zero-shot_learning/"
-    t: "Learning Visual Proxy for Compositional Zero-Shot Learning"
-  - u: "no_more_sibling_rivalry_debiasing_human-object_interaction_detection/"
-    t: "No More Sibling Rivalry: Debiasing Human-Object Interaction Detection"
   - u: "propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri/"
     t: "PropVG: End-to-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination"
+  - u: "gradient_extrapolation_for_debiased_representation_learning/"
+    t: "Gradient Extrapolation for Debiased Representation Learning"
+  - u: "no_more_sibling_rivalry_debiasing_human-object_interaction_detection/"
+    t: "No More Sibling Rivalry: Debiasing Human-Object Interaction Detection"
+  - u: "learning_visual_proxy_for_compositional_zero-shot_learning/"
+    t: "Learning Visual Proxy for Compositional Zero-Shot Learning"
 item_total: 4
 ---
 
@@ -29,18 +29,18 @@ item_total: 4
 
 📌 **Same area in other venues:** [📷 CVPR2026 (3)](../../CVPR2026/social_computing/index.md) · [🔬 ICLR2026 (17)](../../ICLR2026/social_computing/index.md) · [💬 ACL2026 (45)](../../ACL2026/social_computing/index.md) · [🧪 ICML2026 (9)](../../ICML2026/social_computing/index.md) · [🤖 AAAI2026 (10)](../../AAAI2026/social_computing/index.md) · [🧠 NeurIPS2025 (20)](../../NeurIPS2025/social_computing/index.md)
 
+**[PropVG: End-to-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination](propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri.md)**
+
+:   This paper proposes PropVG, the first end-to-end proposal-based visual grounding framework that eliminates the need for pretrained detectors. It decomposes visual grounding into two stages — foreground proposal generation and contrastive learning-based referring scoring — and introduces a Multi-granularity Target Discrimination (MTD) module that integrates object-level and semantic-level information to determine target existence. PropVG achieves state-of-the-art performance on 10 datasets while running 4× faster than traditional proposal-based methods.
+
 **[Gradient Extrapolation for Debiased Representation Learning](gradient_extrapolation_for_debiased_representation_learning.md)**
 
 :   This paper proposes GERNE, a method that constructs two batches with different degrees of spurious correlation and performs linear extrapolation on their gradients to guide the model toward learning debiased representations, outperforming state-of-the-art methods under both known and unknown attribute settings.
-
-**[Learning Visual Proxy for Compositional Zero-Shot Learning](learning_visual_proxy_for_compositional_zero-shot_learning.md)**
-
-:   This paper proposes the concept of Visual Proxy — text-guided visual class centers introduced into CZSL for the first time — and jointly optimizes textual prototypes and visual proxies via Cross-Modal Joint Learning (CMJL), achieving closed-world SOTA on four CZSL benchmarks.
 
 **[No More Sibling Rivalry: Debiasing Human-Object Interaction Detection](no_more_sibling_rivalry_debiasing_human-object_interaction_detection.md)**
 
 :   This paper identifies and systematically analyzes the "Toxic Siblings Bias" in HOI detection—highly similar HOI triplets that mutually interfere and compete at both the input and output levels. Two debiasing learning objectives are proposed: Contrastive-then-Calibration (C2C) and Merge-then-Split (M2S), achieving +9.18% mAP over the baseline and +3.59% over the previous state-of-the-art on HICO-DET.
 
-**[PropVG: End-to-End Proposal-Driven Visual Grounding with Multi-Granularity Discrimination](propvg_end-to-end_proposal-driven_visual_grounding_with_multi-granularity_discri.md)**
+**[Learning Visual Proxy for Compositional Zero-Shot Learning](learning_visual_proxy_for_compositional_zero-shot_learning.md)**
 
-:   This paper proposes PropVG, the first end-to-end proposal-based visual grounding framework that eliminates the need for pretrained detectors. It decomposes visual grounding into two stages — foreground proposal generation and contrastive learning-based referring scoring — and introduces a Multi-granularity Target Discrimination (MTD) module that integrates object-level and semantic-level information to determine target existence. PropVG achieves state-of-the-art performance on 10 datasets while running 4× faster than traditional proposal-based methods.
+:   This paper proposes the concept of Visual Proxy — text-guided visual class centers introduced into CZSL for the first time — and jointly optimizes textual prototypes and visual proxies via Cross-Modal Joint Learning (CMJL), achieving closed-world SOTA on four CZSL benchmarks.

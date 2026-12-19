@@ -2,17 +2,25 @@
 title: >-
   ICML2025 Object Detection Papers · 12 Notes
 description: >-
-  12 ICML2025 papers in the Object Detection area, covering Anomaly Detection, Time-Series Forecasting, Alignment/RLHF, Multimodal/VLM and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  12 ICML2025 papers in the Object Detection area, covering Anomaly Detection, Multimodal/VLM, Alignment/RLHF, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICML2025"
   - "Object Detection"
   - "AI paper notes"
   - "paper summaries"
   - "Anomaly Detection"
-  - "Time-Series Forecasting"
-  - "Alignment/RLHF"
   - "Multimodal/VLM"
+  - "Alignment/RLHF"
+  - "Time-Series Forecasting"
 item_list:
+  - u: "outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/"
+    t: "Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models"
+  - u: "when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/"
+    t: "When Every Millisecond Counts: Real-Time Anomaly Detection via the Multimodal Asynchronous Hybrid Network"
+  - u: "fg-clip_fine-grained_visual_and_textual_alignment/"
+    t: "FG-CLIP: Fine-Grained Visual and Textual Alignment"
+  - u: "kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/"
+    t: "KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks"
   - u: "blueglass_a_framework_for_composite_ai_safety/"
     t: "BlueGlass: A Framework for Composite AI Safety"
   - u: "causality-aware_contrastive_learning_for_robust_multivariate_time-series_anomaly/"
@@ -21,22 +29,14 @@ item_list:
     t: "CostFilter-AD: Enhancing Anomaly Detection through Matching Cost Filtering"
   - u: "few-shot_learner_generalizes_across_ai-generated_image_detection/"
     t: "Few-Shot Learner Generalizes Across AI-Generated Image Detection"
-  - u: "fg-clip_fine-grained_visual_and_textual_alignment/"
-    t: "FG-CLIP: Fine-Grained Visual and Textual Alignment"
-  - u: "kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks/"
-    t: "KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks"
   - u: "open-det_an_efficient_learning_framework_for_open-ended_detection/"
     t: "Open-Det: An Efficient Learning Framework for Open-Ended Detection"
-  - u: "outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f/"
-    t: "Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models"
   - u: "self-organizing_visual_prototypes_for_non-parametric_representation_learning/"
     t: "Self-Organizing Visual Prototypes for Non-Parametric Representation Learning"
   - u: "ui-vision_a_desktop-centric_gui_benchmark_for_visual_perception_and_interaction/"
     t: "UI-Vision: A Desktop-centric GUI Benchmark for Visual Perception and Interaction"
   - u: "understanding_the_emergence_of_multimodal_representation_alignment/"
     t: "Understanding the Emergence of Multimodal Representation Alignment"
-  - u: "when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/"
-    t: "When Every Millisecond Counts: Real-Time Anomaly Detection via the Multimodal Asynchronous Hybrid Network"
 item_total: 12
 ---
 
@@ -47,7 +47,23 @@ item_total: 12
 
 📌 **Same area in other venues:** [📷 CVPR2026 (99)](../../CVPR2026/object_detection/index.md) · [🔬 ICLR2026 (31)](../../ICLR2026/object_detection/index.md) · [🧪 ICML2026 (6)](../../ICML2026/object_detection/index.md) · [🤖 AAAI2026 (29)](../../AAAI2026/object_detection/index.md) · [🧠 NeurIPS2025 (27)](../../NeurIPS2025/object_detection/index.md) · [📹 ICCV2025 (28)](../../ICCV2025/object_detection/index.md)
 
-🔥 **Top topics:** Anomaly Detection ×4 · Time-Series Forecasting ×2 · Alignment/RLHF ×2 · Multimodal/VLM ×2
+🔥 **Top topics:** Anomaly Detection ×4 · Multimodal/VLM ×2 · Alignment/RLHF ×2 · Time-Series Forecasting ×2
+
+**[Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models](outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f.md)**
+
+:   Outlier Gradient Analysis (OGA) is proposed to reformulate the identification of detrimental training samples in influence functions as an outlier detection problem in the gradient space. This sidesteps the high computational overhead of Hessian matrix inversion while outperforming traditional influence function methods on tasks such as noisy label correction, NLP data filtering, and LLM influence data identification.
+
+**[When Every Millisecond Counts: Real-Time Anomaly Detection via the Multimodal Asynchronous Hybrid Network](when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy.md)**
+
+:   A multimodal asynchronous hybrid network is proposed, which combines the high temporal resolution of event cameras (processed via asynchronous GNN) with the rich spatial features of RGB cameras (processed via CNN). This achieves an inference speed of 579 FPS and an average response time of 1.17s in traffic anomaly detection, introducing event streams to the field of autonomous driving anomaly detection for the first time.
+
+**[FG-CLIP: Fine-Grained Visual and Textual Alignment](fg-clip_fine-grained_visual_and_textual_alignment.md)**
+
+:   FG-CLIP systematically addresses the three major bottlenecks of fine-grained understanding in CLIP: capturing global semantic details with 1.6B long-description-image pairs, achieving precise regional alignment with 12M images and 40M region annotations, and training models to distinguish subtle semantic differences with 10M hard negatives, achieving comprehensive leading performance in fine-grained understanding, open-vocabulary detection, and image-text retrieval.
+
+**[KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks](kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks.md)**
+
+:   KAN-AD reformulates time series anomaly detection as approximating sequences using smooth univariate functions. By replacing B-splines in KAN with truncated Fourier expansion to avoid local perturbation sensitivity, it improves detection accuracy by an average of 15% across four benchmarks with fewer than 1000 parameters.
 
 **[BlueGlass: A Framework for Composite AI Safety](blueglass_a_framework_for_composite_ai_safety.md)**
 
@@ -65,21 +81,9 @@ item_total: 12
 
 :   This paper is the first to redefine AI-generated image detection as a few-shot classification task. It proposes FSD (Few-Shot Detector) based on prototypical networks to learn a metric space. Using only 10 samples from unseen generative models, it achieves an average accuracy of 84.1% on the GenImage dataset, outperforming the previous SOTA (LARE2) by +11.6%.
 
-**[FG-CLIP: Fine-Grained Visual and Textual Alignment](fg-clip_fine-grained_visual_and_textual_alignment.md)**
-
-:   FG-CLIP systematically addresses the three major bottlenecks of fine-grained understanding in CLIP: capturing global semantic details with 1.6B long-description-image pairs, achieving precise regional alignment with 12M images and 40M region annotations, and training models to distinguish subtle semantic differences with 10M hard negatives, achieving comprehensive leading performance in fine-grained understanding, open-vocabulary detection, and image-text retrieval.
-
-**[KAN-AD: Time Series Anomaly Detection with Kolmogorov-Arnold Networks](kan-ad_time_series_anomaly_detection_with_kolmogorov-arnold_networks.md)**
-
-:   KAN-AD reformulates time series anomaly detection as approximating sequences using smooth univariate functions. By replacing B-splines in KAN with truncated Fourier expansion to avoid local perturbation sensitivity, it improves detection accuracy by an average of 15% across four benchmarks with fewer than 1000 parameters.
-
 **[Open-Det: An Efficient Learning Framework for Open-Ended Detection](open-det_an_efficient_learning_framework_for_open-ended_detection.md)**
 
 :   Open-Det proposes an efficient open-ended detection (OED) framework. By reconstructing the object detector (decoupling one-to-many/one-to-one matching), introducing a VL-prompts distillation module to bridge the vision-language semantic gap, utilizing a LoRa Head + Text Denoising to accelerate LLM training, and applying a Masked Alignment Loss to eliminate contradictory supervision, Open-Det achieves superior detection performance (APr +1.0%) using only 1.5% of the training data and 20.8% of the training epochs compared to GenerateU.
-
-**[Outlier Gradient Analysis: Efficiently Identifying Detrimental Training Samples for Deep Learning Models](outlier_gradient_analysis_efficiently_identifying_detrimental_training_samples_f.md)**
-
-:   Outlier Gradient Analysis (OGA) is proposed to reformulate the identification of detrimental training samples in influence functions as an outlier detection problem in the gradient space. This sidesteps the high computational overhead of Hessian matrix inversion while outperforming traditional influence function methods on tasks such as noisy label correction, NLP data filtering, and LLM influence data identification.
 
 **[Self-Organizing Visual Prototypes for Non-Parametric Representation Learning](self-organizing_visual_prototypes_for_non-parametric_representation_learning.md)**
 
@@ -92,7 +96,3 @@ item_total: 12
 **[Understanding the Emergence of Multimodal Representation Alignment](understanding_the_emergence_of_multimodal_representation_alignment.md)**
 
 :   This work systematically investigates the emergence mechanism of multimodal representation alignment. It reveals that the occurrence of implicit alignment and its relationship with performance depend on the ratio of redundant to unique information in the data and modal heterogeneity, challenging the common assumption of "larger models $\rightarrow$ better alignment $\rightarrow$ better performance."
-
-**[When Every Millisecond Counts: Real-Time Anomaly Detection via the Multimodal Asynchronous Hybrid Network](when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy.md)**
-
-:   A multimodal asynchronous hybrid network is proposed, which combines the high temporal resolution of event cameras (processed via asynchronous GNN) with the rich spatial features of RGB cameras (processed via CNN). This achieves an inference speed of 579 FPS and an average response time of 1.17s in traffic anomaly detection, introducing event streams to the field of autonomous driving anomaly detection for the first time.

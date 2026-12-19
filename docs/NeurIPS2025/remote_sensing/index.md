@@ -1,71 +1,80 @@
 ---
 title: >-
-  NeurIPS2025 Remote Sensing Papers · 12 Notes
+  NeurIPS2025 Remote Sensing Papers · 16 Notes
 description: >-
-  12 NeurIPS2025 papers in the Remote Sensing area, covering Remote Sensing, Time-Series Forecasting, Reinforcement Learning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  16 NeurIPS2025 papers in the Remote Sensing area, covering Remote Sensing, Reinforcement Learning, Time-Series Forecasting, Reasoning and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "NeurIPS2025"
   - "Remote Sensing"
   - "AI paper notes"
   - "paper summaries"
-  - "Time-Series Forecasting"
   - "Reinforcement Learning"
+  - "Time-Series Forecasting"
+  - "Reasoning"
 item_list:
-  - u: "c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/"
-    t: "C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction"
-  - u: "chamaevit_unifying_channelaware_masked_autoencoders_and_mult/"
-    t: "ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning"
   - u: "cloud4d_estimating_cloud_properties_at_a_high_spatial_and_temporal_resolution/"
     t: "Cloud4D: Estimating Cloud Properties at a High Spatial and Temporal Resolution"
-  - u: "connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/"
-    t: "Connecting the Dots: A Machine Learning Dataset for Ionospheric Prediction"
-  - u: "ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/"
-    t: "EcoCast: A Spatio-Temporal Model for Continual Biodiversity and Climate Risk Forecasting"
+  - u: "rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/"
+    t: "RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events"
+  - u: "ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/"
+    t: "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata"
+  - u: "chamaevit_unifying_channelaware_masked_autoencoders_and_mult/"
+    t: "ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning"
+  - u: "scaling_image_geo-localization_to_continent_level/"
+    t: "Scaling Image Geo-Localization to Continent Level"
   - u: "geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data/"
     t: "GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data"
   - u: "greenhyperspectra_a_multi-source_hyperspectral_dataset_for_global_vegetation_tra/"
     t: "GreenHyperSpectra: A Multi-Source Hyperspectral Dataset for Global Vegetation Trait Prediction"
-  - u: "mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/"
-    t: "Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields"
   - u: "orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning/"
     t: "OrbitZoo: Real Orbital Systems Challenges for Reinforcement Learning"
-  - u: "ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata/"
-    t: "OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata"
-  - u: "rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events/"
-    t: "RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events"
-  - u: "scaling_image_geo-localization_to_continent_level/"
-    t: "Scaling Image Geo-Localization to Continent Level"
-item_total: 12
+  - u: "c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction/"
+    t: "C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction"
+  - u: "ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/"
+    t: "EcoCast: A Spatio-Temporal Model for Continual Biodiversity and Climate Risk Forecasting"
+  - u: "mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v/"
+    t: "Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields"
+  - u: "adaptive_online_emulation_for_accelerating_complex_physical_simulations/"
+    t: "Adaptive Online Emulation for Accelerating Complex Physical Simulations"
+  - u: "connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting/"
+    t: "Connecting the Dots: A Machine Learning Dataset for Ionospheric Prediction"
+  - u: "controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada/"
+    t: "ControlFusion: A Controllable Image Fusion Framework with Language-Vision Degradation Prompts"
+  - u: "predicting_public_health_impacts_of_electricity_usage/"
+    t: "Predicting Public Health Impacts of Electricity Usage"
+  - u: "reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/"
+    t: "Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning"
+item_total: 16
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🛰️ Remote Sensing
 
-**🧠 NeurIPS2025** · **12** paper notes
+**🧠 NeurIPS2025** · **16** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (63)](../../CVPR2026/remote_sensing/index.md) · [🔬 ICLR2026 (11)](../../ICLR2026/remote_sensing/index.md) · [🧪 ICML2026 (3)](../../ICML2026/remote_sensing/index.md) · [🤖 AAAI2026 (7)](../../AAAI2026/remote_sensing/index.md) · [📹 ICCV2025 (11)](../../ICCV2025/remote_sensing/index.md) · [🧪 ICML2025 (7)](../../ICML2025/remote_sensing/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (3)](../../ICLR2027/remote_sensing/index.md) · [🤖 AAAI2027 (6)](../../AAAI2027/remote_sensing/index.md) · [🧠 NeurIPS2026 (2)](../../NeurIPS2026/remote_sensing/index.md) · [📷 CVPR2026 (65)](../../CVPR2026/remote_sensing/index.md) · [🔬 ICLR2026 (13)](../../ICLR2026/remote_sensing/index.md) · [🧪 ICML2026 (3)](../../ICML2026/remote_sensing/index.md)
 
 🔥 **Top topics:** Remote Sensing ×2
-
-**[C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction](c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction.md)**
-
-:   This paper introduces the C3 dataset comprising 90K ground photo–floor plan pairs (597 scenes, 153M pixel-level correspondences, and 85K camera poses), exposes the limitations of existing correspondence models under cross-view cross-modality settings (e.g., ground photos vs. floor plans), and demonstrates that training on this dataset reduces the RMSE of the best-performing baseline by 34%.
-
-**[ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning](chamaevit_unifying_channelaware_masked_autoencoders_and_mult.md)**
-
-:   This paper proposes ChA-MAEViT, which enhances cross-channel feature learning for multi-channel images (MCI) through four key components: dynamic channel-patch joint masking, memory tokens, hybrid token fusion, and a channel-aware decoder. The method outperforms the state of the art by an average of 3.0–21.5% across three satellite and microscopy datasets.
 
 **[Cloud4D: Estimating Cloud Properties at a High Spatial and Temporal Resolution](cloud4d_estimating_cloud_properties_at_a_high_spatial_and_temporal_resolution.md)**
 
 :   The first learning framework based on ground-level multi-view cameras that reconstructs four-dimensional (3D spatial + temporal) cloud liquid water content distributions via a homography-guided 2D-to-3D Transformer. The method achieves less than 10% error relative to radar at 25 m spatial and 5 s temporal resolution, improving spatiotemporal resolution by an order of magnitude over satellite observations.
 
-**[Connecting the Dots: A Machine Learning Dataset for Ionospheric Prediction](connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting.md)**
+**[RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events](rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events.md)**
 
-:   This paper constructs an open, ML-ready ionospheric prediction dataset that integrates 8 heterogeneous data sources (solar observations, geomagnetic indices, TEC maps, etc.) spanning approximately 14 years (2010–2024). Three spatiotemporal baseline models—LSTM, SFNO, and GraphCast—are trained on this dataset, achieving TEC forecasts with lead times up to 12 hours.
+:   This work introduces RSCC — the first large-scale disaster-aware remote sensing change captioning dataset comprising 62,351 pre/post-disaster image pairs with detailed change descriptions, covering 31 global disaster events including earthquakes, floods, and wildfires. High-quality annotations are generated using the QvQ-Max visual reasoning model, and a comprehensive benchmark evaluation framework is established.
 
-**[EcoCast: A Spatio-Temporal Model for Continual Biodiversity and Climate Risk Forecasting](ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore.md)**
+**[OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata](ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata.md)**
 
-:   This paper proposes EcoCast, a Transformer-based spatio-temporal sequence model that integrates satellite remote sensing (Sentinel-2), climate reanalysis (ERA5), and citizen science observations (GBIF). The model predicts next-month species occurrence probabilities from 12-month environmental feature sequences. On a five-species African bird distribution prediction task, the macro-average F1 score improves from 0.31 (Random Forest) to 0.65. An EWC-based continual learning framework is also designed to accommodate data updates.
+:   OrthoLoC establishes the first large-scale UAV 6-DoF localization benchmark dataset based on orthographic geodata (DOP+DSM), comprising 16,425 real UAV images across 47 regions in Germany and the United States. It further introduces AdHoP (Adaptive Homography Preprocessing), a matching enhancement technique that improves matching performance by 95% and reduces translation error by 63% without modifying the underlying feature matcher.
+
+**[ChA-MAEViT: Unifying Channel-Aware Masked Autoencoders and Multi-Channel Vision Transformers for Improved Cross-Channel Learning](chamaevit_unifying_channelaware_masked_autoencoders_and_mult.md)**
+
+:   This paper proposes ChA-MAEViT, which enhances cross-channel feature learning for multi-channel images (MCI) through four key components: dynamic channel-patch joint masking, memory tokens, hybrid token fusion, and a channel-aware decoder. The method outperforms the state of the art by an average of 3.0–21.5% across three satellite and microscopy datasets.
+
+**[Scaling Image Geo-Localization to Continent Level](scaling_image_geo-localization_to_continent_level.md)**
+
+:   A hybrid approach combining classification-learned prototypes with aerial image embeddings achieves 68%+ recall@1 within 200 m and 59.2% within 100 m across 433,000 km² of Western Europe — the first system to attain such precision at continental scale.
 
 **[GeoLink: Empowering Remote Sensing Foundation Model with OpenStreetMap Data](geolink_empowering_remote_sensing_foundation_model_with_openstreetmap_data.md)**
 
@@ -75,22 +84,38 @@ item_total: 12
 
 :   GreenHyperSpectra constructs a pretraining dataset of 140,000+ multi-source hyperspectral vegetation samples spanning proximal, airborne, and satellite platforms. Label-efficient regression models trained via semi-supervised and self-supervised methods (MAE, GAN, RTM-AE) comprehensively outperform fully supervised baselines on 7 plant trait prediction tasks, with particularly pronounced advantages under label-scarce and out-of-distribution scenarios.
 
-**[Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields](mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v.md)**
-
-:   This paper proposes a divergence-free neural network (dfNN) that architecturally enforces exact mass conservation (divergence identically zero) via the symplectic gradient of a stream function, and combines it with a directional guidance learning strategy. The approach significantly outperforms soft-constraint PINNs and unconstrained NNs on ice flux interpolation over Antarctica's Byrd Glacier.
-
 **[OrbitZoo: Real Orbital Systems Challenges for Reinforcement Learning](orbitzoo_real_orbital_systems_challenges_for_reinforcement_learning.md)**
 
 :   This paper presents OrbitZoo, a multi-agent RL environment built on the industrial-grade astrodynamics library Orekit. It integrates high-fidelity orbital dynamics (including atmospheric drag, solar radiation pressure, and third-body effects), a PettingZoo multi-agent interface, and real-time 3D visualization. Validation against real Starlink ephemerides yields a mean MAPE of only 0.16%.
 
-**[OrthoLoC: UAV 6-DoF Localization and Calibration Using Orthographic Geodata](ortholoc_uav_6-dof_localization_and_calibration_using_orthographic_geodata.md)**
+**[C3PO: Cross-View Cross-Modality Correspondence by Pointmap Prediction](c3po_cross-view_cross-modality_correspondence_by_pointmap_prediction.md)**
 
-:   OrthoLoC establishes the first large-scale UAV 6-DoF localization benchmark dataset based on orthographic geodata (DOP+DSM), comprising 16,425 real UAV images across 47 regions in Germany and the United States. It further introduces AdHoP (Adaptive Homography Preprocessing), a matching enhancement technique that improves matching performance by 95% and reduces translation error by 63% without modifying the underlying feature matcher.
+:   This paper introduces the C3 dataset comprising 90K ground photo–floor plan pairs (597 scenes, 153M pixel-level correspondences, and 85K camera poses), exposes the limitations of existing correspondence models under cross-view cross-modality settings (e.g., ground photos vs. floor plans), and demonstrates that training on this dataset reduces the RMSE of the best-performing baseline by 34%.
 
-**[RSCC: A Large-Scale Remote Sensing Change Caption Dataset for Disaster Events](rscc_a_large-scale_remote_sensing_change_caption_dataset_for_disaster_events.md)**
+**[EcoCast: A Spatio-Temporal Model for Continual Biodiversity and Climate Risk Forecasting](ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore.md)**
 
-:   This work introduces RSCC — the first large-scale disaster-aware remote sensing change captioning dataset comprising 62,351 pre/post-disaster image pairs with detailed change descriptions, covering 31 global disaster events including earthquakes, floods, and wildfires. High-quality annotations are generated using the QvQ-Max visual reasoning model, and a comprehensive benchmark evaluation framework is established.
+:   This paper proposes EcoCast, a Transformer-based spatio-temporal sequence model that integrates satellite remote sensing (Sentinel-2), climate reanalysis (ERA5), and citizen science observations (GBIF). The model predicts next-month species occurrence probabilities from 12-month environmental feature sequences. On a five-species African bird distribution prediction task, the macro-average F1 score improves from 0.31 (Random Forest) to 0.65. An EWC-based continual learning framework is also designed to accommodate data updates.
 
-**[Scaling Image Geo-Localization to Continent Level](scaling_image_geo-localization_to_continent_level.md)**
+**[Mass Conservation on Rails – Rethinking Physics-Informed Learning of Ice Flow Vector Fields](mass_conservation_on_rails_--_rethinking_physics-informed_learning_of_ice_flow_v.md)**
 
-:   A hybrid approach combining classification-learned prototypes with aerial image embeddings achieves 68%+ recall@1 within 200 m and 59.2% within 100 m across 433,000 km² of Western Europe — the first system to attain such precision at continental scale.
+:   This paper proposes a divergence-free neural network (dfNN) that architecturally enforces exact mass conservation (divergence identically zero) via the symplectic gradient of a stream function, and combines it with a directional guidance learning strategy. The approach significantly outperforms soft-constraint PINNs and unconstrained NNs on ice flux interpolation over Antarctica's Byrd Glacier.
+
+**[Adaptive Online Emulation for Accelerating Complex Physical Simulations](adaptive_online_emulation_for_accelerating_complex_physical_simulations.md)**
+
+:   This paper proposes Adaptive Online Emulation (AOE), a framework that dynamically trains an ELM-based neural network surrogate model during physical simulation execution to replace expensive computational components, requiring no offline pretraining. On an exoplanetary atmospheric simulation, AOE achieves an 11.1× speedup (91% time savings) with only ~0.01% accuracy loss.
+
+**[Connecting the Dots: A Machine Learning Dataset for Ionospheric Prediction](connecting_the_dots_a_machine_learning_ready_dataset_for_ionospheric_forecasting.md)**
+
+:   This paper constructs an open, ML-ready ionospheric prediction dataset that integrates 8 heterogeneous data sources (solar observations, geomagnetic indices, TEC maps, etc.) spanning approximately 14 years (2010–2024). Three spatiotemporal baseline models—LSTM, SFNO, and GraphCast—are trained on this dataset, achieving TEC forecasts with lead times up to 12 hours.
+
+**[ControlFusion: A Controllable Image Fusion Framework with Language-Vision Degradation Prompts](controlfusion_a_controllable_image_fusion_framework_with_language-vision_degrada.md)**
+
+:   This paper proposes ControlFusion, a controllable infrared-visible image fusion framework based on language-vision degradation prompts. It employs a physics-driven degradation imaging model to simulate compound degradations, and uses a prompt-modulated network to perform dynamic restoration and fusion, achieving comprehensive state-of-the-art performance under both real-world and compound degradation scenarios.
+
+**[Predicting Public Health Impacts of Electricity Usage](predicting_public_health_impacts_of_electricity_usage.md)**
+
+:   This paper proposes HealthPredictor, an AI pipeline that maps electricity consumption end-to-end to public health damages (measured in $/MWh), comprising three modules: fuel mix prediction, air quality conversion, and health impact assessment. Health-driven optimization significantly reduces health impact prediction error compared to fuel-mix-driven baselines, and achieves a 24–42% reduction in health damages in an EV charging scheduling case study.
+
+**[Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning](reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi.md)**
+
+:   This paper introduces Reasoning With a Star (RWS), a 158-question scientific reasoning benchmark derived from NASA heliophysics summer school problem sets, spanning three answer types (numeric/symbolic/textual). Paired with a unit-aware grader, it evaluates four multi-agent coordination paradigms (HMAW/PACE/PHASE/SCHEMA) and finds that no single paradigm dominates across all tasks — the systems-engineering-inspired SCHEMA achieves the strongest performance on tasks requiring rigorous constraint validation.

@@ -1,8 +1,8 @@
 ---
 title: >-
-  ICLR2026 Self-Supervised Learning Papers · 81 Notes
+  ICLR2026 Self-Supervised Learning Papers · 82 Notes
 description: >-
-  81 ICLR2026 papers in the Self-Supervised Learning area, covering Self-Supervised Learning, Alignment/RLHF, Continual Learning, Adversarial Robustness, Multimodal/VLM, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  82 ICLR2026 papers in the Self-Supervised Learning area, covering Self-Supervised Learning, Alignment/RLHF, Continual Learning, Adversarial Robustness, Multimodal/VLM, Time-Series Forecasting and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "ICLR2026"
   - "Self-Supervised Learning"
@@ -14,12 +14,46 @@ tags:
   - "Multimodal/VLM"
   - "Time-Series Forecasting"
 item_list:
+  - u: "infonce_induces_gaussian_distribution/"
+    t: "InfoNCE Induces Gaussian Distribution"
+  - u: "difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/"
+    t: "Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective"
+  - u: "plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m/"
+    t: "Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models"
+  - u: "uncover_underlying_correspondence_for_robust_multi-view_clustering/"
+    t: "Uncover Underlying Correspondence for Robust Multi-view Clustering"
+  - u: "ponderlm_pretraining_language_models_to_ponder_in_continuous_space/"
+    t: "PonderLM: Pretraining Language Models to Ponder in Continuous Space"
+  - u: "fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/"
+    t: "Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning"
+  - u: "regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/"
+    t: "Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models"
+  - u: "snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i/"
+    t: "SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty"
+  - u: "maximizing_asynchronicity_in_event-based_neural_networks/"
+    t: "Maximizing Asynchronicity in Event-based Neural Networks"
+  - u: "why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic/"
+    t: "Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning"
+  - u: "chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/"
+    t: "Chart Deep Research in LVLMs via Parallel Relative Policy Optimization"
+  - u: "exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c/"
+    t: "Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification"
+  - u: "maximizing_incremental_information_entropy_for_contrastive_learning/"
+    t: "Maximizing Incremental Information Entropy for Contrastive Learning"
+  - u: "soft_equivariance_regularization_for_invariant_self-supervised_learning/"
+    t: "Soft Equivariance Regularization for Invariant Self-Supervised Learning"
+  - u: "splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d/"
+    t: "Splat and Distill: Augmenting Teachers with Feed-Forward 3D Reconstruction for 3D-Aware Distillation"
+  - u: "temporal_slowness_in_central_vision_drives_semantic_object_learning/"
+    t: "Temporal Slowness in Central Vision Drives Semantic Object Learning"
+  - u: "test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/"
+    t: "Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting"
+  - u: "adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/"
+    t: "Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts"
   - u: "a_bayesian_nonparametric_framework_for_learning_disentangled_representations/"
     t: "A Bayesian Nonparametric Framework for Learning Disentangled Representations"
   - u: "adaptive_gaussian_expansion_for_on-the-fly_category_discovery/"
     t: "Adaptive Gaussian Expansion for On-the-fly Category Discovery"
-  - u: "adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat/"
-    t: "Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts"
   - u: "adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary/"
     t: "Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning"
   - u: "architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/"
@@ -40,51 +74,89 @@ item_list:
     t: "Bures-Isotropy Alignment: Manifold Learning of Generalized Category Discovery"
   - u: "carl_camera-agnostic_representation_learning_for_spectral_image_analysis/"
     t: "CARL: Camera-Agnostic Representation Learning for Spectral Image Analysis"
-  - u: "chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization/"
-    t: "Chart Deep Research in LVLMs via Parallel Relative Policy Optimization"
-  - u: "cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning/"
-    t: "CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning"
-  - u: "contrastive_predictive_coding_done_right_for_mutual_information_estimation/"
-    t: "Contrastive Predictive Coding Done Right for Mutual Information Estimation"
-  - u: "csrv2_unlocking_ultra-sparse_embeddings/"
-    t: "CSRv2: Unlocking Ultra-Sparse Embeddings"
-  - u: "debiased_and_denoised_representation_learning_for_incomplete_multi-view_clusteri/"
-    t: "Debiased and Denoised Representation Learning for Incomplete Multi-view Clustering"
-  - u: "detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning/"
-    t: "Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning"
-  - u: "difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect/"
-    t: "Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective"
-  - u: "disentangled_representation_learning_through_unsupervised_symmetry_group_discove/"
-    t: "Disentangled representation learning through unsupervised symmetry group discovery"
-  - u: "disentanglement_of_variations_with_multimodal_generative_modeling/"
-    t: "Disentanglement of Variations with Multimodal Generative Modeling"
-  - u: "disentangling_the_factors_of_convergence_between_brains_and_dinov3/"
-    t: "Disentangling the Factors of Convergence between Brains and DINOv3"
-  - u: "diveq_differentiable_vector_quantization_using_the_reparameterization_trick/"
-    t: "DiVeQ: Differentiable Vector Quantization Using the Reparameterization Trick"
-  - u: "diverse_dictionary_learning/"
-    t: "Diverse Dictionary Learning"
-  - u: "dual_perspectives_on_non-contrastive_self-supervised_learning/"
-    t: "Dual Perspectives on Non-Contrastive Self-Supervised Learning"
-  - u: "equivariant_splitting_self-supervised_learning_from_incomplete_data/"
-    t: "Equivariant Splitting: Self-supervised learning from incomplete data"
-  - u: "exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c/"
-    t: "Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification"
-  - u: "fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments/"
-    t: "FedOpenMatch: Towards Semi-Supervised Federated Learning in Open-Set Environments"
-  - u: "fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce/"
-    t: "Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning"
-item_total: 81
+item_total: 82
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🔄 Self-Supervised Learning
 
-**🔬 ICLR2026** · **81** paper notes
+**🔬 ICLR2026** · **82** paper notes
 
-📌 **Same area in other venues:** [📷 CVPR2026 (92)](../../CVPR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/self_supervised/index.md) · [🧠 NeurIPS2025 (35)](../../NeurIPS2025/self_supervised/index.md) · [📹 ICCV2025 (13)](../../ICCV2025/self_supervised/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (7)](../../ICLR2027/self_supervised/index.md) · [🧠 NeurIPS2026 (9)](../../NeurIPS2026/self_supervised/index.md) · [📷 CVPR2026 (98)](../../CVPR2026/self_supervised/index.md) · [💬 ACL2026 (1)](../../ACL2026/self_supervised/index.md) · [🧪 ICML2026 (28)](../../ICML2026/self_supervised/index.md) · [🤖 AAAI2026 (16)](../../AAAI2026/self_supervised/index.md)
 
 🔥 **Top topics:** Self-Supervised Learning ×14 · Alignment/RLHF ×7 · Continual Learning ×5 · Adversarial Robustness ×4 · Multimodal/VLM ×3
+
+**[InfoNCE Induces Gaussian Distribution](infonce_induces_gaussian_distribution.md)**
+
+:   This paper theoretically demonstrates that the InfoNCE loss induces representations to converge toward a Gaussian distribution through two complementary mechanisms: an empirical idealization path (alignment + spherical uniformity → Gaussian) and a regularized path (vanishing regularization → isotropic Gaussian). These findings are validated using synthetic data and CIFAR-10.
+
+**[Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective](difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect.md)**
+
+:   This work rigorously proves through similarity graph model theory that "difficult examples" (cross-class high-similarity sample pairs) damage unsupervised contrastive learning performance. It shows that difficult examples strictly deteriorate the generalization error bound and proposes three theory-guided mitigation strategies: deleting difficult examples, adjusting margin, and temperature scaling, leading to up to 10.42% linear probing accuracy improvement on TinyImageNet. This finding is counter-intuitive: while "more data is better" is common in deep learning, meticulously removing difficult examples in contrastive learning is beneficial.
+
+**[Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models](plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m.md)**
+
+:   CompSLOT utilizes Slot Attention to unsupervisedly extract image concept slots from frozen ViT backbones. It then selects class-related "primitives" and distills the pairwise similarities of these primitives into the logits of arbitrary continual learners. This "plug-and-play" mechanism consistently improves performance and alleviates catastrophic forgetting across various foundation-model-based continual learning methods.
+
+**[Uncover Underlying Correspondence for Robust Multi-view Clustering](uncover_underlying_correspondence_for_robust_multi-view_clustering.md)**
+
+:   This paper treats cross-view correspondences in noisy multi-view clustering as latent variables and proposes CorreGen. Using an EM framework, it generates soft correspondence distributions in the embedding space while simultaneously handling category-level mismatch, mismatched samples, and unalignable samples through GMM marginal estimation and a virtual sample mechanism, significantly enhancing clustering robustness in noisy correspondence scenarios.
+
+**[PonderLM: Pretraining Language Models to Ponder in Continuous Space](ponderlm_pretraining_language_models_to_ponder_in_continuous_space.md)**
+
+:   PonderLM is proposed, which introduces a "pondering" mechanism during the pre-training phase. It transforms predicted probability distributions into continuous embeddings via weighted sums and performs repeated forward passes. Without requiring annotated data or reinforcement learning, a 2.8B model outperforms a 6.9B model across 9 downstream tasks.
+
+**[Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning](fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce.md)**
+
+:   Inspired by the fruit fly olfactory circuit, this work proposes the Fly-CL framework. It achieves SOTA performance in pre-trained model-based continual learning while significantly reducing training time through a three-stage progressive decorrelation process involving sparse random projection, top-k operation, and streaming ridge classification.
+
+**[Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models](regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found.md)**
+
+:   The paper proposes Regularized Latent Dynamics Prediction (RLDP), which maintains feature diversity by adding simple orthogonal regularization to a self-supervised latent next-state prediction objective. RLDP matches or exceeds complex SOTA representation learning methods in zero-shot RL, demonstrating significant advantages particularly in low-coverage scenarios.
+
+**[SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty](snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i.md)**
+
+:   SNAP-UQ proposes a single-pass uncertainty estimation method tailored for TinyML scenarios: it attaches tiny int8 prediction heads to selected layers of the backbone network to predict next-layer activation statistics in a self-supervised manner. The deviation between actual activations and predictions ("surprisal") is aggregated into an uncertainty score. This approach requires no additional forward passes, temporal buffering, or ensembles, enabling reliable out-of-distribution (OOD) and failure detection on microcontrollers with only a few dozen KB of additional flash memory.
+
+**[Maximizing Asynchronicity in Event-based Neural Networks](maximizing_asynchronicity_in_event-based_neural_networks.md)**
+
+:   The EVA framework is proposed, treating events as language tokens and utilizing a RWKV-6 based linear attention asynchronous encoder for event-by-event feature updates. Combined with Multi-Representation Prediction (MRP) and Next-Representation Prediction (NRP) self-supervised learning, it acquires generalizable features, successfully achieving high-difficulty object detection tasks in the Asynchronous-to-Synchronous (A2S) paradigm for the first time (0.477 mAP on Gen1 dataset).
+
+**[Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning](why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic.md)**
+
+:   This work diagnoses the root cause of partial prototype collapse in prototypical self-supervised learning (SSL) as shortcut learning induced by the joint optimization of the encoder and prototypes. It proposes a fully decoupled training strategy—using an online GMM to independently estimate prototypes—to eliminate collapse and improve downstream performance.
+
+**[Chart Deep Research in LVLMs via Parallel Relative Policy Optimization](chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization.md)**
+
+:   Proposes PRPO (Parallel Relative Policy Optimization) to resolve training bottlenecks in GRPO caused by multi-dimensional reward signal interference and heterogeneous data gradient conflicts through parallel decoupling at both reward and data levels. Simultaneously, constructs MCDR-Bench to transform subjective generation evaluation into objective error identification based on the "Principle of Error Uniqueness," enabling quantitative assessment of chart deep research capabilities.
+
+**[Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification](exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c.md)**
+
+:   This paper discovers that features from Pathology Foundation Models (PFMs) possess a low-dimensional manifold geometry (with an effective rank of only 29.7 out of 512 dimensions). Standard linear layers tend to destroy this structure, leading to few-shot overfitting. The authors propose the plug-and-play MR Block, which utilizes a frozen random matrix as a geometric anchor and a low-rank residual path for task adaptation, achieving SOTA performance in few-shot WSI classification.
+
+**[Maximizing Incremental Information Entropy for Contrastive Learning](maximizing_incremental_information_entropy_for_contrastive_learning.md)**
+
+:   The IE-CL (Incremental-Entropy Contrastive Learning) framework is proposed to explicitly optimize the entropy gain between augmented views (rather than just maximizing mutual information). By treating the encoder as an information bottleneck and jointly optimizing learnable transformations (entropy generation) with encoder regularizers (entropy preservation), it consistently improves contrastive learning performance on CIFAR-10/100, STL-10, and ImageNet under small-batch settings. The core modules can be integrated into existing frameworks as plug-and-play components.
+
+**[Soft Equivariance Regularization for Invariant Self-Supervised Learning](soft_equivariance_regularization_for_invariant_self-supervised_learning.md)**
+
+:   Proposes SER (Soft Equivariance Regularization), a layer-decoupling design that applies soft equivariance regularization to intermediate layers of ViT while maintaining the invariance objective at the final layer. It consistently improves classification accuracy and robustness for invariant SSL methods (MoCo-v3, DINO, Barlow Twins) without introducing additional modules.
+
+**[Splat and Distill: Augmenting Teachers with Feed-Forward 3D Reconstruction for 3D-Aware Distillation](splat_and_distill_augmenting_teachers_with_feed-forward_3d_reconstruction_for_3d.md)**
+
+:   In a student-teacher distillation framework, the teacher is augmented with a pre-trained feed-forward 3D reconstruction model (MVSplat). By lifting 2D features to a 3D Gaussian representation and rendering them to novel views, the student learns geometrically consistent 3D-aware 2D features. This approach comprehensively outperforms existing methods across downstream tasks including depth estimation, normal estimation, semantic segmentation, and multi-view correspondence.
+
+**[Temporal Slowness in Central Vision Drives Semantic Object Learning](temporal_slowness_in_central_vision_drives_semantic_object_learning.md)**
+
+:   By simulating human central vision (fixation-based cropping) and the temporal slowness principle (temporal contrastive learning), this work trains an SSL model on Ego4D data. The findings suggest that the combination of these two effectively enhances semantic object representations—central vision strengthens foreground extraction, while temporal slowness distills semantic information during fixations.
+
+**[Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting](test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting.md)**
+
+:   Chroma is proposed as a framework for small pretrained time series model portfolios. By producing frequency/domain experts from a generalist model through post-training (achieving 10× training acceleration) and combining them via test-time model selection or greedy ensemble, a portfolio with 4M parameters matches the performance of large monolithic models with 205M-500M parameters on Chronos Benchmark II, while maintaining inference computation far below that of test-time fine-tuning.
+
+**[Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts](adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat.md)**
+
+:   The AdaTTT framework is proposed, achieving robust test-time adaptation on multi-center ICU EHR data through dynamic feature-aware self-supervised learning (adaptive masking strategy) and prototype-guided partial optimal transport alignment, utilized for predicting invasive mechanical ventilation (IMV) needs 24 hours in advance.
 
 **[A Bayesian Nonparametric Framework for Learning Disentangled Representations](a_bayesian_nonparametric_framework_for_learning_disentangled_representations.md)**
 
@@ -93,10 +165,6 @@ item_total: 81
 **[Adaptive Gaussian Expansion for On-the-fly Category Discovery](adaptive_gaussian_expansion_for_on-the-fly_category_discovery.md)**
 
 :   This paper demonstrates that the "On-the-fly Category Discovery" (OCD) task possesses a performance lower bound overlooked by existing hashing methods. It subsequently decomposes OCD into two sub-tasks: "Open-Set Recognition + Real-time New Category Discovery." By employing soft thresholds to categorize known classes directly and utilizing Adaptive Gaussian Expansion (AGE)—based on multivariate Gaussian density—for online incremental clustering of new classes, the authors improve overall accuracy by approximately 10% across multiple datasets.
-
-**[Adaptive Test-Time Training for Predicting Need for Invasive Mechanical Ventilation in Multi-Center Cohorts](adaptive_test-time_training_for_predicting_need_for_invasive_mechanical_ventilat.md)**
-
-:   The AdaTTT framework is proposed, achieving robust test-time adaptation on multi-center ICU EHR data through dynamic feature-aware self-supervised learning (adaptive masking strategy) and prototype-guided partial optimal transport alignment, utilized for predicting invasive mechanical ventilation (IMV) needs 24 hours in advance.
 
 **[Adversarial Encoding Perturbation and Synthesis for Set Representation Auxiliary Learning](adversarial_encoding_perturbation_and_synthesis_for_set_representation_auxiliary.md)**
 
@@ -138,10 +206,6 @@ item_total: 81
 
 :   CARL uses "wavelength position encoding + self-attention-cross-attention spectral encoder" to distill spectral images with arbitrary channel counts (RGB/MSI/HSI) into camera-agnostic feature representations. Combined with a feature-level spatio-spectral self-supervised strategy (CARL-SSL), it achieves cross-camera spatio-spectral joint representation learning for the first time, outperforming camera-specific and channel-independent baselines in medical, autonomous driving, and satellite domains.
 
-**[Chart Deep Research in LVLMs via Parallel Relative Policy Optimization](chart_deep_research_in_lvlms_via_parallel_relative_policy_optimization.md)**
-
-:   Proposes PRPO (Parallel Relative Policy Optimization) to resolve training bottlenecks in GRPO caused by multi-dimensional reward signal interference and heterogeneous data gradient conflicts through parallel decoupling at both reward and data levels. Simultaneously, constructs MCDR-Bench to transform subjective generation evaluation into objective error identification based on the "Principle of Error Uniqueness," enabling quantitative assessment of chart deep research capabilities.
-
 **[CoLA: Co-Calibrated Logit Adjustment for Long-Tailed Semi-Supervised Learning](cola_co-calibrated_logit_adjustment_for_long-tailed_semi-supervised_learning.md)**
 
 :   To address two weaknesses of Logit Adjustment in long-tailed semi-supervised learning—"over-suppression of head classes caused by frequency counting" and "the global adjustment intensity $\tau$ being a fixed hyperparameter decoupled from class-level adjustment"—CoLA introduces De-duplicated Distribution Estimation (DDDE) using effective rank and learns the optimal $\tau$ (LMC) via meta-learning on a proxy validation set mirroring the estimated distribution, achieving SOTA results across four long-tailed benchmarks.
@@ -161,10 +225,6 @@ item_total: 81
 **[Detect, Decide, Unlearn: A Transfer-Aware Framework for Continual Learning](detect_decide_unlearn_a_transfer-aware_framework_for_continual_learning.md)**
 
 :   To address the negative transfer issue in continual learning where "remembering outdated knowledge hinders new tasks," this paper proposes the DEDUCE framework. It **detects** negative transfer using transferability bounds or gradient conflict analysis, **decides** whether to trigger unlearning, and finally **selectively erases interfering old knowledge** using batch-level Local Unlearning (LUM) and network-level Global Unlearning (GUM). As a plug-and-play enhancement, it can be integrated into 9 CL baselines, achieving a maximum average performance gain of 4.55%.
-
-**[Difficult Examples Hurt Unsupervised Contrastive Learning: A Theoretical Perspective](difficult_examples_hurt_unsupervised_contrastive_learning_a_theoretical_perspect.md)**
-
-:   This work rigorously proves through similarity graph model theory that "difficult examples" (cross-class high-similarity sample pairs) damage unsupervised contrastive learning performance. It shows that difficult examples strictly deteriorate the generalization error bound and proposes three theory-guided mitigation strategies: deleting difficult examples, adjusting margin, and temperature scaling, leading to up to 10.42% linear probing accuracy improvement on TinyImageNet. This finding is counter-intuitive: while "more data is better" is common in deep learning, meticulously removing difficult examples in contrastive learning is beneficial.
 
 **[Disentangled representation learning through unsupervised symmetry group discovery](disentangled_representation_learning_through_unsupervised_symmetry_group_discove.md)**
 
@@ -194,17 +254,9 @@ item_total: 81
 
 :   By combining the invariance prior of "Equivariant Imaging (EI)" with the efficient unbiased properties of "measurement splitting," this paper proposes the Equivariant Splitting (ES) loss. This allows training a reconstructor that approximates the MMSE using only a **single highly under-sampled forward operator**, without requiring multiple forward evaluations as in EI.
 
-**[Exploiting Low-Dimensional Manifold of Features for Few-Shot Whole Slide Image Classification](exploiting_low-dimensional_manifold_of_features_for_few-shot_whole_slide_image_c.md)**
-
-:   This paper discovers that features from Pathology Foundation Models (PFMs) possess a low-dimensional manifold geometry (with an effective rank of only 29.7 out of 512 dimensions). Standard linear layers tend to destroy this structure, leading to few-shot overfitting. The authors propose the plug-and-play MR Block, which utilizes a frozen random matrix as a geometric anchor and a low-rank residual path for task adaptation, achieving SOTA performance in few-shot WSI classification.
-
 **[FedOpenMatch: Towards Semi-Supervised Federated Learning in Open-Set Environments](fedopenmatch_towards_semi-supervised_federated_learning_in_open-set_environments.md)**
 
 :   This paper formally introduces the "Open-Set Semi-Supervised Federated Learning" (OSSFL) problem, where unlabeled data at clients contains unknown category samples outside the label space. It proposes FedOpenMatch, the first framework for this task, which employs a one-vs-all (OVA) outlier detector reinforced by "gradient stop + logit adjustment" combined with logit consistency regularization, improving open-set accuracy by up to 14.33% under heterogeneous federated data.
-
-**[Fly-CL: A Fly-Inspired Framework for Enhancing Efficient Decorrelation and Reduced Training Time in Pre-trained Model-based Continual Representation Learning](fly-cl_a_fly-inspired_framework_for_enhancing_efficient_decorrelation_and_reduce.md)**
-
-:   Inspired by the fruit fly olfactory circuit, this work proposes the Fly-CL framework. It achieves SOTA performance in pre-trained model-based continual learning while significantly reducing training time through a three-stage progressive decorrelation process involving sparse random projection, top-k operation, and streaming ridge classification.
 
 **[GUIDE: Gated Uncertainty-Informed Disentangled Experts for Long-tailed Recognition](guide_gated_uncertainty-informed_disentangled_experts_for_long-tailed_recognitio.md)**
 
@@ -222,10 +274,6 @@ item_total: 81
 
 :   Addressing the "dual-missing" scenario where both views and labels are absent, SCSD utilizes a cross-view shared discrete codebook to quantize and align various views into a consistent representation. It further achieves robust multi-view multi-label classification through weighted fusion based on label correlation and self-distillation using "fused predictions as teachers."
 
-**[InfoNCE Induces Gaussian Distribution](infonce_induces_gaussian_distribution.md)**
-
-:   This paper theoretically demonstrates that the InfoNCE loss induces representations to converge toward a Gaussian distribution through two complementary mechanisms: an empirical idealization path (alignment + spherical uniformity → Gaussian) and a regularized path (vanishing regularization → isotropic Gaussian). These findings are validated using synthetic data and CIFAR-10.
-
 **[Learning Dynamics of Logits Debiasing for Long-Tailed Semi-Supervised Learning](learning_dynamics_of_logits_debiasing_for_long-tailed_semi-supervised_learning.md)**
 
 :   This paper provides a unified explanation of various debiasing methods in Long-Tailed Semi-Supervised Learning (LTSSL) from the perspective of "learning dynamics"—demonstrating that they all essentially reshape gradient flows. Based on this, it proposes DyTrim, a training-efficient dynamic pruning framework that performs class-aware hard pruning for labeled data and confidence-based soft pruning for unlabeled data to reallocate the gradient budget toward samples that actually rectify bias.
@@ -233,14 +281,6 @@ item_total: 81
 **[MaskCO: Masked Generation Drives Effective Representation Learning and Exploiting for Combinatorial Optimization](maskco_masked_generation_drives_effective_representation_learning_and_exploiting.md)**
 
 :   MaskCO redefines "learning to solve combinatorial optimization" as "masked self-supervision on optimal solutions"—masking a part of the optimal solution for the model to complete. This fissions a single (instance, solution) pair into exponential local learning signals and utilizes a "mask-reconstruct" loop during inference to iteratively refine solutions. It reduces the optimality gap by 99%+ on TSP/CVRP/MIS and achieves approximately 10x speedup.
-
-**[Maximizing Asynchronicity in Event-based Neural Networks](maximizing_asynchronicity_in_event-based_neural_networks.md)**
-
-:   The EVA framework is proposed, treating events as language tokens and utilizing a RWKV-6 based linear attention asynchronous encoder for event-by-event feature updates. Combined with Multi-Representation Prediction (MRP) and Next-Representation Prediction (NRP) self-supervised learning, it acquires generalizable features, successfully achieving high-difficulty object detection tasks in the Asynchronous-to-Synchronous (A2S) paradigm for the first time (0.477 mAP on Gen1 dataset).
-
-**[Maximizing Incremental Information Entropy for Contrastive Learning](maximizing_incremental_information_entropy_for_contrastive_learning.md)**
-
-:   The IE-CL (Incremental-Entropy Contrastive Learning) framework is proposed to explicitly optimize the entropy gain between augmented views (rather than just maximizing mutual information). By treating the encoder as an information bottleneck and jointly optimizing learnable transformations (entropy generation) with encoder regularizers (entropy preservation), it consistently improves contrastive learning performance on CIFAR-10/100, STL-10, and ImageNet under small-batch settings. The core modules can be integrated into existing frameworks as plug-and-play components.
 
 **[Mechanistic Independence: A Principle for Identifiable Disentangled Representations](mechanistic_independence_a_principle_for_identifiable_disentangled_representatio.md)**
 
@@ -282,14 +322,6 @@ item_total: 81
 
 :   This paper proposes **PAS (Potential Adaptability Score)**—an asymmetric score computed **before actual domain adaptation training** using only pre-trained model embeddings. It measures the transferability of a source domain and a pre-trained model to an unlabeled target task by evaluating the "relative margin between the nearest and second-nearest distances" from target samples to source class centroids. This allows for selecting the optimal "source domain + pre-trained model" combination that yields the highest post-adaptation target accuracy, avoiding the heavy overhead of exhaustive training.
 
-**[Plug-and-Play Compositionality for Boosting Continual Learning with Foundation Models](plug-and-play_compositionality_for_boosting_continual_learning_with_foundation_m.md)**
-
-:   CompSLOT utilizes Slot Attention to unsupervisedly extract image concept slots from frozen ViT backbones. It then selects class-related "primitives" and distills the pairwise similarities of these primitives into the logits of arbitrary continual learners. This "plug-and-play" mechanism consistently improves performance and alleviates catastrophic forgetting across various foundation-model-based continual learning methods.
-
-**[PonderLM: Pretraining Language Models to Ponder in Continuous Space](ponderlm_pretraining_language_models_to_ponder_in_continuous_space.md)**
-
-:   PonderLM is proposed, which introduces a "pondering" mechanism during the pre-training phase. It transforms predicted probability distributions into continuous embeddings via weighted sums and performs repeated forward passes. Without requiring annotated data or reinforcement learning, a 2.8B model outperforms a 6.9B model across 9 downstream tasks.
-
 **[PredNext: Explicit Cross-View Temporal Prediction for Unsupervised Learning in Spiking Neural Networks](prednext_explicit_cross-view_temporal_prediction_for_unsupervised_learning_in_sp.md)**
 
 :   PredNext introduces a plug-and-play "cross-view future prediction" module for self-supervised video learning in Spiking Neural Networks (SNNs). By simultaneously predicting features of the next time step and the next clip within the same video, it enhances temporal feature consistency without imposing rigid constraints. This allows deep SNNs to learn unsupervised representations on large-scale video datasets like UCF101 that approach the performance of ImageNet supervised pre-training.
@@ -301,10 +333,6 @@ item_total: 81
 **[PromptHub: Enhancing Multi-Prompt Visual In-Context Learning with Locality-Aware Fusion, Concentration and Alignment](prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_.md)**
 
 :   PromptHub upgrades Multi-Prompt Visual In-Context Learning (VICL) fusion from "patch-wise concatenation" to "locality-enhanced fusion in embedding space." Coupled with a triple loss loop (prediction/alignment/utilization) and VICL-specific data augmentation, it ensures the backbone backbone truly trusts and utilizes the fused prompts, consistently outperforming the predecessor CONDENSER in segmentation, detection, and colorization tasks.
-
-**[Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models](regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found.md)**
-
-:   The paper proposes Regularized Latent Dynamics Prediction (RLDP), which maintains feature diversity by adding simple orthogonal regularization to a self-supervised latent next-state prediction objective. RLDP matches or exceeds complex SOTA representation learning methods in zero-shot RL, demonstrating significant advantages particularly in low-coverage scenarios.
 
 **[Relationship Alignment for View-aware Multi-view Clustering](relationship_alignment_for_view-aware_multi-view_clustering.md)**
 
@@ -334,17 +362,9 @@ item_total: 81
 
 :   Addressing the combinatorial generalization deficit in Goal-Conditioned Behavioral Cloning (GCBC), which fails to "stitch" novel state-goal pairs, this paper proposes BYOL-$\gamma$: a self-predictive representation learning objective that samples future states using a geometric distribution to approximate the successor measure. As an auxiliary loss for BC, it requires neither TD learning nor negative samples, achieving average success rates across OGBench stitching tasks that surpass all baseline methods.
 
-**[SNAP-UQ: Self-supervised Next-Activation Prediction for Single-Pass Uncertainty](snap-uq_self-supervised_next-activation_prediction_for_single-pass_uncertainty_i.md)**
-
-:   SNAP-UQ proposes a single-pass uncertainty estimation method tailored for TinyML scenarios: it attaches tiny int8 prediction heads to selected layers of the backbone network to predict next-layer activation statistics in a self-supervised manner. The deviation between actual activations and predictions ("surprisal") is aggregated into an uncertainty score. This approach requires no additional forward passes, temporal buffering, or ensembles, enabling reliable out-of-distribution (OOD) and failure detection on microcontrollers with only a few dozen KB of additional flash memory.
-
 **[SnaPhArd Contrast Learning](snaphard_contrast_learning.md)**
 
 :   Starting from optimality conditions, this paper theoretically proves that "easy samples" in contrastive learning act as fixation points for the optimal solution and induce representation collapse. It proposes SPACL: using dynamic anchors + farthest point iteration to select hard positives, adversarial generators to create hard negatives, and relative thresholds to filter trivial negatives. It consistently outperforms or matches SOTA across image classification, knowledge graph link prediction, and out-of-distribution intent detection tasks.
-
-**[Soft Equivariance Regularization for Invariant Self-Supervised Learning](soft_equivariance_regularization_for_invariant_self-supervised_learning.md)**
-
-:   Proposes SER (Soft Equivariance Regularization), a layer-decoupling design that applies soft equivariance regularization to intermediate layers of ViT while maintaining the invariance objective at the final layer. It consistently improves classification accuracy and robustness for invariant SSL methods (MoCo-v3, DINO, Barlow Twins) without introducing additional modules.
 
 **[Spatial Structure and Selective Text Jointly Facilitate Image Clustering](spatial_structure_and_selective_text_jointly_facilitate_image_clustering.md)**
 
@@ -362,14 +382,6 @@ item_total: 81
 
 :   This paper proposes CartanFM, which constrains the latent representation space to a symmetric space. By utilizing Cartan decomposition and geodesic symmetry consistency, the model extrapolates symmetries from observed combinations to unobserved ones. It significantly outperforms VAEs and existing symmetry learning methods on combinatorial generalization benchmarks such as dSprites, 3D Shapes, and MPI3D.
 
-**[Temporal Slowness in Central Vision Drives Semantic Object Learning](temporal_slowness_in_central_vision_drives_semantic_object_learning.md)**
-
-:   By simulating human central vision (fixation-based cropping) and the temporal slowness principle (temporal contrastive learning), this work trains an SSL model on Ego4D data. The findings suggest that the combination of these two effectively enhances semantic object representations—central vision strengthens foreground extraction, while temporal slowness distills semantic information during fixations.
-
-**[Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting](test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting.md)**
-
-:   Chroma is proposed as a framework for small pretrained time series model portfolios. By producing frequency/domain experts from a generalist model through post-training (achieving 10× training acceleration) and combining them via test-time model selection or greedy ensemble, a portfolio with 4M parameters matches the performance of large monolithic models with 205M-500M parameters on Chronos Benchmark II, while maintaining inference computation far below that of test-time fine-tuning.
-
 **[TrainRef: Curating Data with Label Distributions and Minimal Reference Samples for Accurate Prediction and Reliable Confidence](trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat.md)**
 
 :   TrainRef utilizes a minimal (one sample per class is sufficient) trusted reference set $D_\text{ref}$ as "extrinsic normality" to select clean samples. It rewrites labels from "one-hot classes" into "label distributions." Through a three-phase process—MIM pre-training, influence function filtering, and curation-training co-evolution—it achieves new SOTA performance in both accuracy and Expected Calibration Error (ECE) on CIFAR-100, Animal-10N, and WebVision.
@@ -377,10 +389,6 @@ item_total: 81
 **[Two-Way is Better Than One: Bidirectional Alignment with Cycle Consistency for Exemplar-Free Class-Incremental Learning](two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex.md)**
 
 :   Addressing the challenge of "old class prototype drift caused by backbone updates" in Exemplar-Free Class-Incremental Learning, this paper proposes BiCyc: simultaneously learning an "old $\to$ new" adapter $A$ and a "new $\to$ old" distiller $D$ during the training phase. It enforces both as mutual inverse mappings using stop-gradient gating and cycle consistency loss, thereby accurately transporting old class Gaussian prototypes to the new feature space. It minimizes forgetting and outperforms state-of-the-art methods like AdaGauss and DPCR on from-scratch benchmarks including CIFAR-100 and TinyImageNet.
-
-**[Uncover Underlying Correspondence for Robust Multi-view Clustering](uncover_underlying_correspondence_for_robust_multi-view_clustering.md)**
-
-:   This paper treats cross-view correspondences in noisy multi-view clustering as latent variables and proposes CorreGen. Using an EM framework, it generates soft correspondence distributions in the embedding space while simultaneously handling category-level mismatch, mismatched samples, and unalignable samples through GMM marginal estimation and a virtual sample mechanism, significantly enhancing clustering robustness in noisy correspondence scenarios.
 
 **[Understanding the Learning Phases in Self-Supervised Learning via Critical Periods](understanding_the_learning_phases_in_self-supervised_learning_via_critical_perio.md)**
 
@@ -397,10 +405,6 @@ item_total: 81
 **[Unsupervised Representation Learning - An Invariant Risk Minimization Perspective](unsupervised_representation_learning_-_an_invariant_risk_minimization_perspectiv.md)**
 
 :   This paper generalizes Invariant Risk Minimization (IRM), which originally depends on labels, to unlabeled scenarios. It redefines "invariance" as "feature distribution alignment across environments" and proposes two methods: PICA for linear Gaussian cases and VIAE for deep generative models. The approach achieves label-independent invariant structure extraction and cross-environment generalization on synthetic data, modified MNIST, and CelebA.
-
-**[Why Prototypes Collapse: Diagnosing and Preventing Partial Collapse in Prototypical Self-Supervised Learning](why_prototypes_collapse_diagnosing_and_preventing_partial_collapse_in_prototypic.md)**
-
-:   This work diagnoses the root cause of partial prototype collapse in prototypical self-supervised learning (SSL) as shortcut learning induced by the joint optimization of the encoder and prototypes. It proposes a fully decoupled training strategy—using an online GMM to independently estimate prototypes—to eliminate collapse and improve downstream performance.
 
 **[XIL: Cross-Expanding Incremental Learning](xil_cross-expanding_incremental_learning.md)**
 

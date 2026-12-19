@@ -1,8 +1,8 @@
 ---
 title: >-
-  CVPR2026 Audio & Speech Papers · 22 Notes
+  CVPR2026 Audio & Speech Papers · 23 Notes
 description: >-
-  22 CVPR2026 papers in the Audio & Speech area, covering Speech & Audio, Multimodal/VLM, Alignment/RLHF, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
+  23 CVPR2026 papers in the Audio & Speech area, covering Speech & Audio, Multimodal/VLM, Alignment/RLHF, Diffusion Models and more. Each note has TL;DR, motivation, method, experiments, highlights, and limitations — 5-minute reads of core ideas.
 tags:
   - "CVPR2026"
   - "Audio & Speech"
@@ -13,65 +13,107 @@ tags:
   - "Alignment/RLHF"
   - "Diffusion Models"
 item_list:
+  - u: "pavas_physics-aware_video-to-audio_synthesis/"
+    t: "PAVAS: Physics-Aware Video-to-Audio Synthesis"
+  - u: "foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s/"
+    t: "FoleyDirector: Fine-Grained Temporal Steering for Video-to-Audio Generation via Structured Scripts"
+  - u: "cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/"
+    t: "Cleaning the Pool: Progressive Filtering of Unlabeled Pools in Deep Active Learning"
+  - u: "how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/"
+    t: "How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?"
+  - u: "pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/"
+    t: "Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning"
+  - u: "unim_a_unified_any-to-any_interleaved_multimodal_benchmark/"
+    t: "UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark"
+  - u: "sonoworld_from_one_image_to_a_3d_audio-visual_scene/"
+    t: "SonoWorld: From One Image to a 3D Audio-Visual Scene"
+  - u: "omni-mmsi_toward_identity-attributed_social_interaction_understanding/"
+    t: "Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding"
+  - u: "tri-subspaces_disentanglement_for_multimodal_sentiment_analysis/"
+    t: "Tri-Subspaces Disentanglement for Multimodal Sentiment Analysis"
   - u: "amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u/"
     t: "AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding"
+  - u: "echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/"
+    t: "EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation"
   - u: "audiostory_generating_long-form_narrative_audio_with_large_language_models/"
     t: "AudioStory: Generating Long-Form Narrative Audio with Large Language Models"
   - u: "babyvlm-v2_toward_developmentally_grounded_pretraining_and_benchmarking_of_visio/"
     t: "BabyVLM-V2: Toward Developmentally Grounded Pretraining and Benchmarking of Vision Foundation Models"
-  - u: "cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni/"
-    t: "Cleaning the Pool: Progressive Filtering of Unlabeled Pools in Deep Active Learning"
+  - u: "hierarchical_codec_diffusion_for_video-to-speech_generation/"
+    t: "Hierarchical Codec Diffusion for Video-to-Speech Generation"
+  - u: "omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/"
+    t: "OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text"
   - u: "echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/"
     t: "Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models"
-  - u: "echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g/"
-    t: "EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation"
-  - u: "foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s/"
-    t: "FoleyDirector: Fine-Grained Temporal Steering for Video-to-Audio Generation via Structured Scripts"
+  - u: "omniret_efficient_and_high-fidelity_omni_modality_retrieval/"
+    t: "OmniRet: Efficient and High-Fidelity Omni Modality Retrieval"
+  - u: "save_speech-aware_video_representation_learning_for_video-text_retrieval/"
+    t: "SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval"
+  - u: "unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/"
+    t: "Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods"
   - u: "gem-tfl_bridging_weak_and_full_supervision_for_forgery_localization_through_em-g/"
     t: "GEM-TFL: Bridging Weak and Full Supervision for Forgery Localization"
   - u: "hear_what_you_see_video-to-audio_generation_with_diffusion_transformer_and_seman/"
     t: "Hear What You See: Video-to-Audio Generation with Diffusion Transformer and Semantic-Temporal Alignment-Ranked Direct Preference Optimization"
-  - u: "hierarchical_codec_diffusion_for_video-to-speech_generation/"
-    t: "Hierarchical Codec Diffusion for Video-to-Speech Generation"
-  - u: "how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization/"
-    t: "How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?"
   - u: "infinityhuman_towards_long-term_audio-driven_human_animation/"
     t: "InfinityHuman: Towards Long-Term Audio-Driven Human Animation"
-  - u: "omni-mmsi_toward_identity-attributed_social_interaction_understanding/"
-    t: "Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding"
-  - u: "omniret_efficient_and_high-fidelity_omni_modality_retrieval/"
-    t: "OmniRet: Efficient and High-Fidelity Omni Modality Retrieval"
-  - u: "omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text/"
-    t: "OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text"
-  - u: "pavas_physics-aware_video-to-audio_synthesis/"
-    t: "PAVAS: Physics-Aware Video-to-Audio Synthesis"
-  - u: "pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre/"
-    t: "Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning"
-  - u: "save_speech-aware_video_representation_learning_for_video-text_retrieval/"
-    t: "SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval"
   - u: "tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh/"
     t: "TAPE: Task-Adaptive Prototype Evolution in Audio-Language Models for Fully Few-shot Class-incremental Audio Classification"
-  - u: "tri-subspaces_disentanglement_for_multimodal_sentiment_analysis/"
-    t: "Tri-Subspaces Disentanglement for Multimodal Sentiment Analysis"
-  - u: "unim_a_unified_any-to-any_interleaved_multimodal_benchmark/"
-    t: "UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark"
-  - u: "unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t/"
-    t: "Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods"
-item_total: 22
+item_total: 23
 ---
 
 <!-- Auto-generated by src/gen_blog_index.py --lang en -->
 # 🎵 Audio & Speech
 
-**📷 CVPR2026** · **22** paper notes
+**📷 CVPR2026** · **23** paper notes
 
-📌 **Same area in other venues:** [🔬 ICLR2026 (80)](../../ICLR2026/audio_speech/index.md) · [💬 ACL2026 (72)](../../ACL2026/audio_speech/index.md) · [🧪 ICML2026 (36)](../../ICML2026/audio_speech/index.md) · [🤖 AAAI2026 (30)](../../AAAI2026/audio_speech/index.md) · [🧠 NeurIPS2025 (47)](../../NeurIPS2025/audio_speech/index.md) · [📹 ICCV2025 (11)](../../ICCV2025/audio_speech/index.md)
+📌 **Same area in other venues:** [🔬 ICLR2027 (6)](../../ICLR2027/audio_speech/index.md) · [🤖 AAAI2027 (10)](../../AAAI2027/audio_speech/index.md) · [🧠 NeurIPS2026 (15)](../../NeurIPS2026/audio_speech/index.md) · [💬 EMNLP2026 (4)](../../EMNLP2026/audio_speech/index.md) · [🔬 ICLR2026 (80)](../../ICLR2026/audio_speech/index.md) · [💬 ACL2026 (70)](../../ACL2026/audio_speech/index.md)
 
-🔥 **Top topics:** Speech & Audio ×14 · Multimodal/VLM ×3 · Alignment/RLHF ×2 · Diffusion Models ×2
+🔥 **Top topics:** Speech & Audio ×15 · Multimodal/VLM ×3 · Alignment/RLHF ×2 · Diffusion Models ×2
+
+**[PAVAS: Physics-Aware Video-to-Audio Synthesis](pavas_physics-aware_video-to-audio_synthesis.md)**
+
+:   PAVAS explicitly injects two physical quantities, "object-level mass + velocity," into a latent diffusion Video-to-Audio (V2A) framework. It utilizes a VLM to estimate mass and combines segmentation with dynamic 3D reconstruction to estimate velocity. These physical cues are fed into a Diffusion Transformer via a Phy-Adapter with zero-initialized residuals, ensuring that generated sound intensity and decay align with physical dynamics. On the self-constructed VGG-Impact benchmark, it reduces the physics consistency metric (APCC-∆) from over 0.5 to 0.378.
+
+**[FoleyDirector: Fine-Grained Temporal Steering for Video-to-Audio Generation via Structured Scripts](foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s.md)**
+
+:   FoleyDirector attaches a pluggable adapter to a pre-trained DiT-based V2A generator (MMAudio), utilizing "director's script"-style per-second Structured Temporal Scripts (STS) to supplement visual cues and realize precise temporal control over sound occurrence. By employing dual-stream parallel rendering for on-screen/off-screen sounds, it raises the control F1 score on DirectorBench from 0.2451 to 0.4819 with almost no degradation in original audio quality.
+
+**[Cleaning the Pool: Progressive Filtering of Unlabeled Pools in Deep Active Learning](cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni.md)**
+
+:   The authors propose Refine, an ensemble active learning method that consistently outperforms individual AL strategies and existing ensemble methods. It employs a two-stage strategy: progressive filtering (iterative refinement of the unlabeled pool using multiple strategies) followed by coverage selection (selecting high-value diverse samples from the refined pool) without requiring prior knowledge of the optimal strategy.
+
+**[How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?](how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization.md)**
+
+:   This paper proposes the first scalable framework to generate data in bulk using text-to-X generative models for training Sound Source Localization (SSL) models. It demonstrates that purely synthetic data can match the performance of real data, and replacing noisy real "intermediate frames" with synthetic images can "purify" the training set. Hybrid training involving real and synthetic data achieves new SOTA results across three tasks: single-source localization, audio-visual segmentation, and interactive localization.
+
+**[Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning](pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre.md)**
+
+:   PEAV (Perception Encoder Audiovisual) is a family of unified "audio-visual-text" contrastive encoders proposed by Meta. It utilizes a two-stage synthetic caption data engine to generate high-quality captions across three categories (audio, visual, audiovisual) for O(100M) audiovisual pairs. By employing up to ten sets of cross-modal contrastive losses to align audio, video, and text into a single space, it sets new SOTA benchmarks across four zero-shot categories: sound, music, speech, and video (e.g., AudioCaps T→A R@1 improved from 35.4 to 45.8, VGGSound classification from 36.0 to 47.1). Furthermore, it enables "speech→transcript" retrieval to work effectively for the first time, jumping from near 0 to 85.6.
+
+**[UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark](unim_a_unified_any-to-any_interleaved_multimodal_benchmark.md)**
+
+:   This paper introduces UniM, the first unified any-to-any interleaved multimodal benchmark (31K samples, 7 modalities, 30 domains), along with a three-dimensional evaluation suite and an agentic baseline UniMA based on traceable reasoning. The study reveals significant deficiencies in existing MLLMs under the interleaved multimodal paradigm.
+
+**[SonoWorld: From One Image to a 3D Audio-Visual Scene](sonoworld_from_one_image_to_a_3d_audio-visual_scene.md)**
+
+:   SonoWorld is proposed, a training-free framework that generates explorable 3D audio-visual scenes from a single image. It first expands a single image into a 360° panorama and reconstructs it as a 3D Gaussian scene. Then, it utilizes VLM-driven semantic localization to place sound source anchors, and finally renders spatial audio using Ambisonics encoding to achieve both geometric and semantic alignment between visual and auditory domains.
+
+**[Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding](omni-mmsi_toward_identity-attributed_social_interaction_understanding.md)**
+
+:   Ours proposes the Omni-MMSI task—understanding multi-person social interactions from raw audio-visual inputs rather than pre-processed oracle social cues. It designs the Omni-MMSI-R reference-guided pipeline, achieving accurate social interaction understanding through tool-generated identity-attributed social cues combined with Chain-of-Thought (CoT) reasoning.
+
+**[Tri-Subspaces Disentanglement for Multimodal Sentiment Analysis](tri-subspaces_disentanglement_for_multimodal_sentiment_analysis.md)**
+
+:   The TSD framework is proposed to explicitly decompose multimodal features into three complementary subspaces: global shared, pairwise shared, and modality-private. A subspace-aware cross-attention fusion module adaptively integrates these three layers of information, achieving state-of-the-art (SOTA) performance on CMU-MOSI and CMU-MOSEI datasets.
 
 **[AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding](amuse_audio-visual_benchmark_and_alignment_framework_for_agentic_multi-speaker_u.md)**
 
 :   This paper introduces AMUSE—an audio-visual benchmark for "multi-speaker, dialogue-dense" scenarios (6 agentic tasks × Zero-shot/Guided/Agentic evaluation modes), revealing systematic weaknesses in mainstream MLLMs like GPT-4o and Qwen3-Omni regarding "who is speaking, when, and cross-scene causality." It also proposes the RAFT alignment framework (Reflective Reward + Selective Reasoning Adaptation), which improves the accuracy of open-source models on this benchmark by up to 39.52% (relative) using minimal annotations.
+
+**[EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation](echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g.md)**
+
+:   Addressing the issues of "visual dominance, inability to understand text instructions, and lack of fine-grained editing" in existing video-to-audio models, this paper proposes the EchoFoley task (using symbolic "sound event" representations + three levels of control granularity) along with a densely annotated benchmark of 6k samples. It designs EchoVidia, a training-free agentic framework (using slow-fast thinking + an action pool), which improves controllability by approximately 40.7% and perceptual quality by 12.5% over the strongest baseline.
 
 **[AudioStory: Generating Long-Form Narrative Audio with Large Language Models](audiostory_generating_long-form_narrative_audio_with_large_language_models.md)**
 
@@ -81,21 +123,29 @@ item_total: 22
 
 :   The BabyVLM-V2 framework is proposed, which constructs three formats of pretraining data (768K image pairs + 181K video pairs + 63K interleaved sequences) from the SAYCam longitudinal corpus from an infant's first-person perspective. It designs the DevCV Toolbox (10 developmental cognitive tasks) based on the NIH Baby Toolbox®. A compact model trained from scratch surpasses GPT-4o on certain mathematical tasks, marking the first systematic exploration of Artificial Developmental Intelligence (ADI).
 
-**[Cleaning the Pool: Progressive Filtering of Unlabeled Pools in Deep Active Learning](cleaning_the_pool_progressive_filtering_of_unlabeled_pools_in_deep_active_learni.md)**
+**[Hierarchical Codec Diffusion for Video-to-Speech Generation](hierarchical_codec_diffusion_for_video-to-speech_generation.md)**
 
-:   The authors propose Refine, an ensemble active learning method that consistently outperforms individual AL strategies and existing ensemble methods. It employs a two-stage strategy: progressive filtering (iterative refinement of the unlabeled pool using multiple strategies) followed by coverage selection (selecting high-value diverse samples from the refined pool) without requiring prior knowledge of the optimal strategy.
+:   HiCoDiT reframes "silent video to speech" generation as a masked diffusion task that proceeds **layer-by-layer along the RVQ discrete token hierarchy**. Lower-level tokens handle content and timbre under lip-motion and identity guidance, while higher-level tokens manage prosody via dual-scale AdaLN modulation of expressions. This approach achieves leading performance in naturalness, intelligibility, and lip-sync on LRS2/LRS3 through zero-shot cross-dataset evaluation.
+
+**[OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text](omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text.md)**
+
+:   This paper proposes the Universal Holistic Audio Generation (UniHAGen) task and the OmniSonic framework. Utilizing a TriAttn-DiT architecture with tri-way cross-attention and a MoE gating mechanism, it achieves the unified synthesis of on-screen/off-screen ambient sounds and human speech for the first time, significantly outperforming SOTA models on the newly constructed UniHAGen-Bench.
 
 **[Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models](echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo.md)**
 
 :   Ours proposes MMHNet, a multi-modal hierarchical network based on a hierarchical architecture and non-causal Mamba-2. It achieves length generalization capabilities—training on short segments (8s) while generating high-quality aligned audio for long videos (5+ minutes)—significantly outperforming existing methods on UnAV100 and LongVale benchmarks.
 
-**[EchoFoley: Event-Centric Hierarchical Control for Video Grounded Creative Sound Generation](echofoley_event-centric_hierarchical_control_for_video_grounded_creative_sound_g.md)**
+**[OmniRet: Efficient and High-Fidelity Omni Modality Retrieval](omniret_efficient_and_high-fidelity_omni_modality_retrieval.md)**
 
-:   Addressing the issues of "visual dominance, inability to understand text instructions, and lack of fine-grained editing" in existing video-to-audio models, this paper proposes the EchoFoley task (using symbolic "sound event" representations + three levels of control granularity) along with a densely annotated benchmark of 6k samples. It designs EchoVidia, a training-free agentic framework (using slow-fast thinking + an action pool), which improves controllability by approximately 40.7% and perceptual quality by 12.5% over the strongest baseline.
+:   Ours proposes OmniRet, the first unified retrieval model supporting text-vision-audio tri-modal composed queries. It enhances computational efficiency via a Shared Media Resampler and introduces Attention Sliced Wasserstein Pooling (ASWP) to preserve fine-grained information, achieving leading results on 12 out of 13 retrieval tasks.
 
-**[FoleyDirector: Fine-Grained Temporal Steering for Video-to-Audio Generation via Structured Scripts](foleydirector_fine-grained_temporal_steering_for_video-to-audio_generation_via_s.md)**
+**[SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval](save_speech-aware_video_representation_learning_for_video-text_retrieval.md)**
 
-:   FoleyDirector attaches a pluggable adapter to a pre-trained DiT-based V2A generator (MMAudio), utilizing "director's script"-style per-second Structured Temporal Scripts (STS) to supplement visual cues and realize precise temporal control over sound occurrence. By employing dual-stream parallel rendering for on-screen/off-screen sounds, it raises the control F1 score on DirectorBench from 0.2451 to 0.4819 with almost no degradation in original audio quality.
+:   Ours proposes the SAVE method, which achieves speech-aware video representation learning by adding a dedicated speech branch (Whisper ASR + CLIP text encoder) and a soft-ALBEF vision-audio early alignment strategy, significantly outperforming the SOTA on five video-text retrieval benchmarks.
+
+**[Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods](unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t.md)**
+
+:   This paper demonstrates through systematic data-centric experiments that audio pre-training performance is primarily driven by label/supervision quality rather than model design. It proposes the Unified Tag System (UTS) to unify speech, music, and environmental sounds into a fine-grained vocabulary of 800-3k labels. Models trained with UTS achieve performance surpassing AudioSet baselines on out-of-domain tasks like speech (VoxCeleb2) and music (MusicCaps) using 5 times less data.
 
 **[GEM-TFL: Bridging Weak and Full Supervision for Forgery Localization](gem-tfl_bridging_weak_and_full_supervision_for_forgery_localization_through_em-g.md)**
 
@@ -105,54 +155,10 @@ item_total: 22
 
 :   VisioSonic utilizes a dual-stream condition of "CLIP low-frame-rate semantics + Synchformer high-frame-rate temporal" fed into a video-text-audio co-attention Diffusion Transformer for rectified flow matching to generate dubbing for silent videos. It further maximizes semantic and temporal alignment using STAR-DPO, a fully automated preference optimization requiring no human annotation. With only 151M trainable parameters (the fewest among similar works), it achieves the strongest distribution matching and audio-visual synchronization on VGGSound.
 
-**[Hierarchical Codec Diffusion for Video-to-Speech Generation](hierarchical_codec_diffusion_for_video-to-speech_generation.md)**
-
-:   HiCoDiT reframes "silent video to speech" generation as a masked diffusion task that proceeds **layer-by-layer along the RVQ discrete token hierarchy**. Lower-level tokens handle content and timbre under lip-motion and identity guidance, while higher-level tokens manage prosody via dual-scale AdaLN modulation of expressions. This approach achieves leading performance in naturalness, intelligibility, and lip-sync on LRS2/LRS3 through zero-shot cross-dataset evaluation.
-
-**[How Far Can We Go With Synthetic Data for Audio-Visual Sound Source Localization?](how_far_can_we_go_with_synthetic_data_for_audio-visual_sound_source_localization.md)**
-
-:   This paper proposes the first scalable framework to generate data in bulk using text-to-X generative models for training Sound Source Localization (SSL) models. It demonstrates that purely synthetic data can match the performance of real data, and replacing noisy real "intermediate frames" with synthetic images can "purify" the training set. Hybrid training involving real and synthetic data achieves new SOTA results across three tasks: single-source localization, audio-visual segmentation, and interactive localization.
-
 **[InfinityHuman: Towards Long-Term Audio-Driven Human Animation](infinityhuman_towards_long-term_audio-driven_human_animation.md)**
 
 :   InfinityHuman proposes a coarse-to-fine framework that "generates motion at low resolution first, then refines via pose guidance." By utilizing pose sequences—which are decoupled from appearance and naturally resistant to temporal degradation—alongside a first-frame visual anchor, the method combats identity drift and color shifts in long videos. It further introduces hand-specific reward feedback learning to correct hand distortions. The model achieves SOTA performance on EMTD/HDTF datasets in terms of image quality, identity preservation, hand accuracy, and lip-sync for long-term audio-driven full-body animation.
 
-**[Omni-MMSI: Toward Identity-Attributed Social Interaction Understanding](omni-mmsi_toward_identity-attributed_social_interaction_understanding.md)**
-
-:   Ours proposes the Omni-MMSI task—understanding multi-person social interactions from raw audio-visual inputs rather than pre-processed oracle social cues. It designs the Omni-MMSI-R reference-guided pipeline, achieving accurate social interaction understanding through tool-generated identity-attributed social cues combined with Chain-of-Thought (CoT) reasoning.
-
-**[OmniRet: Efficient and High-Fidelity Omni Modality Retrieval](omniret_efficient_and_high-fidelity_omni_modality_retrieval.md)**
-
-:   Ours proposes OmniRet, the first unified retrieval model supporting text-vision-audio tri-modal composed queries. It enhances computational efficiency via a Shared Media Resampler and introduces Attention Sliced Wasserstein Pooling (ASWP) to preserve fine-grained information, achieving leading results on 12 out of 13 retrieval tasks.
-
-**[OmniSonic: Towards Universal and Holistic Audio Generation from Video and Text](omnisonic_towards_universal_and_holistic_audio_generation_from_video_and_text.md)**
-
-:   This paper proposes the Universal Holistic Audio Generation (UniHAGen) task and the OmniSonic framework. Utilizing a TriAttn-DiT architecture with tri-way cross-attention and a MoE gating mechanism, it achieves the unified synthesis of on-screen/off-screen ambient sounds and human speech for the first time, significantly outperforming SOTA models on the newly constructed UniHAGen-Bench.
-
-**[PAVAS: Physics-Aware Video-to-Audio Synthesis](pavas_physics-aware_video-to-audio_synthesis.md)**
-
-:   PAVAS explicitly injects two physical quantities, "object-level mass + velocity," into a latent diffusion Video-to-Audio (V2A) framework. It utilizes a VLM to estimate mass and combines segmentation with dynamic 3D reconstruction to estimate velocity. These physical cues are fed into a Diffusion Transformer via a Phy-Adapter with zero-initialized residuals, ensuring that generated sound intensity and decay align with physical dynamics. On the self-constructed VGG-Impact benchmark, it reduces the physics consistency metric (APCC-∆) from over 0.5 to 0.378.
-
-**[Pushing the Frontier of Audiovisual Perception with Large-Scale Multimodal Correspondence Learning](pushing_the_frontier_of_audiovisual_perception_with_large-scale_multimodal_corre.md)**
-
-:   PEAV (Perception Encoder Audiovisual) is a family of unified "audio-visual-text" contrastive encoders proposed by Meta. It utilizes a two-stage synthetic caption data engine to generate high-quality captions across three categories (audio, visual, audiovisual) for O(100M) audiovisual pairs. By employing up to ten sets of cross-modal contrastive losses to align audio, video, and text into a single space, it sets new SOTA benchmarks across four zero-shot categories: sound, music, speech, and video (e.g., AudioCaps T→A R@1 improved from 35.4 to 45.8, VGGSound classification from 36.0 to 47.1). Furthermore, it enables "speech→transcript" retrieval to work effectively for the first time, jumping from near 0 to 85.6.
-
-**[SAVE: Speech-Aware Video Representation Learning for Video-Text Retrieval](save_speech-aware_video_representation_learning_for_video-text_retrieval.md)**
-
-:   Ours proposes the SAVE method, which achieves speech-aware video representation learning by adding a dedicated speech branch (Whisper ASR + CLIP text encoder) and a soft-ALBEF vision-audio early alignment strategy, significantly outperforming the SOTA on five video-text retrieval benchmarks.
-
 **[TAPE: Task-Adaptive Prototype Evolution in Audio-Language Models for Fully Few-shot Class-incremental Audio Classification](tape_task-adaptive_prototype_evolution_in_audio-language_models_for_fully_few-sh.md)**
 
 :   Addressing the "Fully Few-shot Class-incremental Audio Classification" (FFCAC) task where both base and incremental stages have extremely few samples, TAPE avoids fine-tuning the text branch of CLAP. Instead, it freezes the audio encoder and learns a linear Task-Adapter to project audio into an orthogonal reference point space to resist forgetting. During inference, it dynamically updates class prototypes using low-entropy query samples to combat overfitting. The method improves average accuracy from 54.93% to 82.76% across three datasets.
-
-**[Tri-Subspaces Disentanglement for Multimodal Sentiment Analysis](tri-subspaces_disentanglement_for_multimodal_sentiment_analysis.md)**
-
-:   The TSD framework is proposed to explicitly decompose multimodal features into three complementary subspaces: global shared, pairwise shared, and modality-private. A subspace-aware cross-attention fusion module adaptively integrates these three layers of information, achieving state-of-the-art (SOTA) performance on CMU-MOSI and CMU-MOSEI datasets.
-
-**[UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark](unim_a_unified_any-to-any_interleaved_multimodal_benchmark.md)**
-
-:   This paper introduces UniM, the first unified any-to-any interleaved multimodal benchmark (31K samples, 7 modalities, 30 domains), along with a three-dimensional evaluation suite and an agentic baseline UniMA based on traceable reasoning. The study reveals significant deficiencies in existing MLLMs under the interleaved multimodal paradigm.
-
-**[Unlocking Strong Supervision: A Data-Centric Study of General-Purpose Audio Pre-Training Methods](unlocking_strong_supervision_a_data-centric_study_of_general-purpose_audio_pre-t.md)**
-
-:   This paper demonstrates through systematic data-centric experiments that audio pre-training performance is primarily driven by label/supervision quality rather than model design. It proposes the Unified Tag System (UTS) to unify speech, music, and environmental sounds into a fine-grained vocabulary of 800-3k labels. Models trained with UTS achieve performance surpassing AudioSet baselines on out-of-domain tasks like speech (VoxCeleb2) and music (MusicCaps) using 5 times less data.

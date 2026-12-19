@@ -1,6 +1,6 @@
 ---
-title: "AI Conference Paper Notes | 23000+ In-Depth Summaries"
-description: "23000+ AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas. Covers ACL, CVPR, ICLR, AAAI, NeurIPS, ICCV, ICML, ECCV across 12 venues and 55 research areas. Each note includes a TL;DR, motivation, method, experiments, highlights, and limitations."
+title: "AI Conference Paper Notes | 25000+ In-Depth Summaries"
+description: "25000+ AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas. Covers ACL, CVPR, ICLR, AAAI, NeurIPS, ICCV, ICML, ECCV across 15 venues and 48 research areas. Each note includes a TL;DR, motivation, method, experiments, highlights, and limitations."
 tags:
   - "AI paper notes"
   - "LLM"
@@ -25,14 +25,33 @@ hide:
 <p class="hero-subtitle">AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas.<br>Covers ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV<br>Continuously updated</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">24425</span><span class="stat-label">Notes</span></div>
-<div class="stat"><span class="stat-number">13</span><span class="stat-label">Conferences</span></div>
-<div class="stat"><span class="stat-number">55</span><span class="stat-label">Areas</span></div>
+<div class="stat"><span class="stat-number">25601</span><span class="stat-label">Notes</span></div>
+<div class="stat"><span class="stat-number">15</span><span class="stat-label">Conferences</span></div>
+<a class="stat stat--link" href="topics/" title="Browse Cross-Conference Top 100 by Topic"><span class="stat-number">48</span><span class="stat-label">Areas →</span></a>
 </div>
 
 </div>
 
 ---
+
+<section class="pn-home-topics" aria-label="Curated Top 100 Reading Lists">
+<div class="pn-home-topics__head">
+<h2>Curated Top 100 Reading Lists</h2>
+<a class="pn-home-topics__all" href="topics/">Browse all 70 topics →</a>
+</div>
+<div class="pn-home-topics__pills">
+<a class="area-tag" href="topics/llm_reasoning/">LLM Reasoning</a>
+<a class="area-tag" href="topics/llm_agent/">LLM Agent</a>
+<a class="area-tag" href="topics/multimodal_vlm/">Multimodal VLM</a>
+<a class="area-tag" href="topics/llm_efficiency/">LLM Efficiency</a>
+<a class="area-tag" href="topics/llm_safety/">LLM Safety</a>
+<a class="area-tag" href="topics/llm_alignment/">LLM Alignment</a>
+<a class="area-tag" href="topics/image_generation/">Image Generation</a>
+<a class="area-tag" href="topics/video_generation/">Video Generation</a>
+<a class="area-tag" href="topics/3d_reconstruction/">3D Reconstruction</a>
+<a class="area-tag" href="topics/robotics/">Robotics</a>
+</div>
+</section>
 
 <div class="conf-grid" markdown>
 
@@ -42,7 +61,7 @@ hide:
 
 ### 🔬 [ICLR2027](ICLR2027/index.md)
 
-<div class="conf-count">665 notes · 46 areas</div>
+<div class="conf-count">665 notes · 43 areas</div>
 
 <div class="area-tags">
 <a class="area-tag" href="ICLR2027/optimization/">Optimization & Theory 61</a>
@@ -53,107 +72,69 @@ hide:
 <a class="area-tag" href="ICLR2027/image_generation/">Image Generation 34</a>
 <a class="area-tag" href="ICLR2027/learning_theory/">Learning Theory 33</a>
 <a class="area-tag" href="ICLR2027/interpretability/">Interpretability 30</a>
-<a class="area-tag area-tag--more" href="ICLR2027/">All 46 areas →</a>
+<a class="area-tag area-tag--more" href="ICLR2027/">All 43 areas →</a>
 </div>
 
 </div>
 
 <div class="conf-card" markdown>
 
-
 <div class="conf-new-badge" title="Newly added">NEW</div>
 
 ### 🤖 [AAAI2027](AAAI2027/index.md)
 
-<div class="conf-count">271 notes · 46 areas</div>
+<div class="conf-count">271 notes · 43 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="AAAI2027/llm_reasoning/">LLM Reasoning 4</a>
-<a class="area-tag" href="AAAI2027/llm_agent/">LLM Agent 13</a>
-<a class="area-tag" href="AAAI2027/llm_safety/">Safety 13</a>
-<a class="area-tag" href="AAAI2027/llm_evaluation/">LLM Evaluation 4</a>
-<a class="area-tag" href="AAAI2027/llm_efficiency/">LLM Efficiency 7</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">LLM Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2027/nlp_generation/">Text Generation 2</a>
-<a class="area-tag" href="AAAI2027/dialogue/">Dialogue Systems 1</a>
-<a class="area-tag" href="AAAI2027/multilingual_mt/">Multilingual & Translation 1</a>
-<a class="area-tag" href="AAAI2027/information_retrieval/">Information Retrieval & RAG 10</a>
-<a class="area-tag" href="AAAI2027/code_intelligence/">Code Intelligence 4</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2027/image_generation/">Image Generation 9</a>
-<a class="area-tag" href="AAAI2027/video_generation/">Video Generation 5</a>
-<a class="area-tag" href="AAAI2027/multimodal_vlm/">Multimodal VLM 12</a>
-<a class="area-tag" href="AAAI2027/vlm_reasoning/">VLM Reasoning 7</a>
-<a class="area-tag" href="AAAI2027/vlm_efficiency/">VLM Efficiency 8</a>
-<a class="area-tag" href="AAAI2027/audio_speech/">Audio & Speech 10</a>
-<a class="area-tag" href="AAAI2027/aigc_detection/">AIGC Detection 3</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2027/3d_reconstruction/">3D Reconstruction & Rendering 5</a>
-<a class="area-tag" href="AAAI2027/3d_generation/">3D Generation & Editing 2</a>
-<a class="area-tag" href="AAAI2027/3d_understanding/">3D Representation & Scene Understanding 5</a>
-<a class="area-tag" href="AAAI2027/localization_slam/">Geometric Matching & Localization 3</a>
-<a class="area-tag" href="AAAI2027/object_detection/">Object Detection 2</a>
-<a class="area-tag" href="AAAI2027/segmentation/">Segmentation 4</a>
-<a class="area-tag" href="AAAI2027/image_restoration/">Image Restoration 5</a>
-<a class="area-tag" href="AAAI2027/remote_sensing/">Remote Sensing 6</a>
-<a class="area-tag" href="AAAI2027/anomaly_detection/">Anomaly Detection 7</a>
-<a class="area-tag" href="AAAI2027/human_understanding/">Human Understanding 3</a>
-<a class="area-tag" href="AAAI2027/video_understanding/">Video Understanding 6</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2027/autonomous_driving/">Autonomous Driving 3</a>
+<a class="area-tag" href="AAAI2027/optimization/">Optimization & Theory 20</a>
+<a class="area-tag" href="AAAI2027/llm_safety/">Safety 14</a>
 <a class="area-tag" href="AAAI2027/robotics/">Robotics & Embodied AI 14</a>
-<a class="area-tag" href="AAAI2027/reinforcement_learning/">Reinforcement Learning 10</a>
-<a class="area-tag" href="AAAI2027/recommender/">Recommender Systems 6</a>
+<a class="area-tag" href="AAAI2027/time_series/">Time Series 14</a>
+<a class="area-tag" href="AAAI2027/llm_agent/">LLM Agent 13</a>
+<a class="area-tag" href="AAAI2027/multimodal_vlm/">Multimodal VLM 12</a>
+<a class="area-tag" href="AAAI2027/audio_speech/">Audio & Speech 10</a>
+<a class="area-tag" href="AAAI2027/information_retrieval/">Information Retrieval & RAG 10</a>
+<a class="area-tag area-tag--more" href="AAAI2027/">All 43 areas →</a>
 </div>
+
 </div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
+
+<div class="conf-card" markdown>
+
+### 🧠 [NeurIPS2026](NeurIPS2026/index.md)
+
+<div class="conf-count">944 notes · 46 areas</div>
+
 <div class="area-tags">
-<a class="area-tag" href="AAAI2027/optimization/">Optimization & Theory 18</a>
-<a class="area-tag" href="AAAI2027/learning_theory/">Learning Theory 5</a>
-<a class="area-tag" href="AAAI2027/causal_inference/">Causal Inference 1</a>
-<a class="area-tag" href="AAAI2027/interpretability/">Interpretability 4</a>
-<a class="area-tag" href="AAAI2027/model_compression/">Model Compression 10</a>
-<a class="area-tag" href="AAAI2027/graph_learning/">Graph Learning 6</a>
-<a class="area-tag" href="AAAI2027/federated_learning/">Federated Learning 2</a>
-<a class="area-tag" href="AAAI2027/time_series/">Time Series 11</a>
+<a class="area-tag" href="NeurIPS2026/llm_agent/">LLM Agent 156</a>
+<a class="area-tag" href="NeurIPS2026/image_generation/">Image Generation 59</a>
+<a class="area-tag" href="NeurIPS2026/robotics/">Robotics & Embodied AI 59</a>
+<a class="area-tag" href="NeurIPS2026/llm_safety/">Safety 49</a>
+<a class="area-tag" href="NeurIPS2026/multimodal_vlm/">Multimodal VLM 47</a>
+<a class="area-tag" href="NeurIPS2026/model_compression/">Model Compression 44</a>
+<a class="area-tag" href="NeurIPS2026/llm_nlp/">LLM (Other) 40</a>
+<a class="area-tag" href="NeurIPS2026/llm_evaluation/">LLM Evaluation 36</a>
+<a class="area-tag area-tag--more" href="NeurIPS2026/">All 46 areas →</a>
 </div>
+
 </div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
+
+<div class="conf-card" markdown>
+
+### 💬 [EMNLP2026](EMNLP2026/index.md)
+
+<div class="conf-count">255 notes · 23 areas</div>
+
 <div class="area-tags">
-<a class="area-tag" href="AAAI2027/medical_imaging/">Medical Imaging 5</a>
-<a class="area-tag" href="AAAI2027/medical_nlp/">Medical LLM 1</a>
-<a class="area-tag" href="AAAI2027/computational_biology/">Computational Biology 5</a>
-<a class="area-tag" href="AAAI2027/physics/">Physics & Scientific Computing 4</a>
-<a class="area-tag" href="AAAI2027/social_computing/">Social Computing 1</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2027/others/">Others 4</a>
-</div>
-</div>
+<a class="area-tag" href="EMNLP2026/llm_reasoning/">LLM Reasoning 85</a>
+<a class="area-tag" href="EMNLP2026/llm_agent/">LLM Agent 34</a>
+<a class="area-tag" href="EMNLP2026/multimodal_vlm/">Multimodal VLM 24</a>
+<a class="area-tag" href="EMNLP2026/llm_safety/">Safety 21</a>
+<a class="area-tag" href="EMNLP2026/llm_nlp/">LLM (Other) 17</a>
+<a class="area-tag" href="EMNLP2026/model_compression/">Model Compression 11</a>
+<a class="area-tag" href="EMNLP2026/llm_evaluation/">LLM Evaluation 10</a>
+<a class="area-tag" href="EMNLP2026/medical_nlp/">Medical LLM 10</a>
+<a class="area-tag area-tag--more" href="EMNLP2026/">All 23 areas →</a>
 </div>
 
 </div>
@@ -162,90 +143,18 @@ hide:
 
 ### 📷 [CVPR2026](CVPR2026/index.md)
 
-<div class="conf-count">4067 notes · 46 areas</div>
+<div class="conf-count">4064 notes · 42 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="CVPR2026/llm_reasoning/">LLM Reasoning 16</a>
-<a class="area-tag" href="CVPR2026/llm_agent/">LLM Agent 42</a>
-<a class="area-tag" href="CVPR2026/multi_agent/">Multi-Agent 2</a>
-<a class="area-tag" href="CVPR2026/llm_alignment/">Alignment & RLHF 12</a>
-<a class="area-tag" href="CVPR2026/llm_safety/">LLM Safety 12</a>
-<a class="area-tag" href="CVPR2026/hallucination/">Hallucination Detection 33</a>
-<a class="area-tag" href="CVPR2026/llm_efficiency/">LLM Efficiency 8</a>
-<a class="area-tag" href="CVPR2026/llm_pretraining/">Pretraining 5</a>
-<a class="area-tag" href="CVPR2026/knowledge_editing/">Knowledge Editing 2</a>
-<a class="area-tag" href="CVPR2026/llm_nlp/">LLM (Other) 3</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2026/image_generation/">Image Generation 492</a>
-<a class="area-tag" href="CVPR2026/video_generation/">Video Generation 182</a>
-<a class="area-tag" href="CVPR2026/multimodal_vlm/">Multimodal VLM 420</a>
-<a class="area-tag" href="CVPR2026/vlm_reasoning/">VLM Reasoning 150</a>
-<a class="area-tag" href="CVPR2026/vlm_efficiency/">VLM Efficiency 63</a>
-<a class="area-tag" href="CVPR2026/audio_speech/">Audio & Speech 22</a>
-<a class="area-tag" href="CVPR2026/aigc_detection/">AIGC Detection 10</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2026/3d_vision/">3D Vision 751</a>
-<a class="area-tag" href="CVPR2026/object_detection/">Object Detection 99</a>
-<a class="area-tag" href="CVPR2026/segmentation/">Segmentation 122</a>
-<a class="area-tag" href="CVPR2026/image_restoration/">Image Restoration 135</a>
-<a class="area-tag" href="CVPR2026/remote_sensing/">Remote Sensing 63</a>
-<a class="area-tag" href="CVPR2026/anomaly_detection/">Anomaly Detection 7</a>
-<a class="area-tag" href="CVPR2026/human_understanding/">Human Understanding 151</a>
-<a class="area-tag" href="CVPR2026/video_understanding/">Video Understanding 187</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2026/autonomous_driving/">Autonomous Driving 157</a>
-<a class="area-tag" href="CVPR2026/robotics/">Robotics & Embodied AI 146</a>
-<a class="area-tag" href="CVPR2026/reinforcement_learning/">Reinforcement Learning 25</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2026/self_supervised/">Self-Supervised Learning 92</a>
-<a class="area-tag" href="CVPR2026/optimization/">Optimization & Theory 22</a>
-<a class="area-tag" href="CVPR2026/causal_inference/">Causal Inference 4</a>
-<a class="area-tag" href="CVPR2026/interpretability/">Interpretability 34</a>
-<a class="area-tag" href="CVPR2026/model_compression/">Model Compression 108</a>
-<a class="area-tag" href="CVPR2026/graph_learning/">Graph Learning 8</a>
-<a class="area-tag" href="CVPR2026/federated_learning/">Federated Learning 19</a>
-<a class="area-tag" href="CVPR2026/time_series/">Time Series 7</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2026/medical_imaging/">Medical Imaging 172</a>
-<a class="area-tag" href="CVPR2026/medical_nlp/">Medical LLM 1</a>
-<a class="area-tag" href="CVPR2026/computational_biology/">Computational Biology 21</a>
-<a class="area-tag" href="CVPR2026/physics/">Physics & Scientific Computing 2</a>
-<a class="area-tag" href="CVPR2026/scientific_computing/">Scientific Computing 3</a>
-<a class="area-tag" href="CVPR2026/earth_science/">Earth Science 2</a>
-<a class="area-tag" href="CVPR2026/signal_comm/">Signal & Communications 2</a>
-<a class="area-tag" href="CVPR2026/social_computing/">Social Computing 3</a>
-<a class="area-tag" href="CVPR2026/ai_safety/">AI Safety 145</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2026/others/">Others 105</a>
-</div>
-</div>
+<a class="area-tag" href="CVPR2026/image_generation/">Image Generation 495</a>
+<a class="area-tag" href="CVPR2026/multimodal_vlm/">Multimodal VLM 428</a>
+<a class="area-tag" href="CVPR2026/3d_reconstruction/">3D Reconstruction & Rendering 221</a>
+<a class="area-tag" href="CVPR2026/human_understanding/">Human Understanding 218</a>
+<a class="area-tag" href="CVPR2026/video_understanding/">Video Understanding 190</a>
+<a class="area-tag" href="CVPR2026/video_generation/">Video Generation 188</a>
+<a class="area-tag" href="CVPR2026/medical_imaging/">Medical Imaging 181</a>
+<a class="area-tag" href="CVPR2026/autonomous_driving/">Autonomous Driving 176</a>
+<a class="area-tag area-tag--more" href="CVPR2026/">All 42 areas →</a>
 </div>
 
 </div>
@@ -254,102 +163,18 @@ hide:
 
 ### 🔬 [ICLR2026](ICLR2026/index.md)
 
-<div class="conf-count">5331 notes · 53 areas</div>
+<div class="conf-count">5322 notes · 48 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
+<a class="area-tag" href="ICLR2026/reinforcement_learning/">Reinforcement Learning 401</a>
+<a class="area-tag" href="ICLR2026/image_generation/">Image Generation 355</a>
+<a class="area-tag" href="ICLR2026/llm_safety/">Safety 332</a>
+<a class="area-tag" href="ICLR2026/learning_theory/">Learning Theory 294</a>
+<a class="area-tag" href="ICLR2026/model_compression/">Model Compression 243</a>
 <a class="area-tag" href="ICLR2026/llm_reasoning/">LLM Reasoning 241</a>
-<a class="area-tag" href="ICLR2026/llm_agent/">LLM Agent 162</a>
-<a class="area-tag" href="ICLR2026/multi_agent/">Multi-Agent 47</a>
-<a class="area-tag" href="ICLR2026/llm_alignment/">Alignment & RLHF 102</a>
-<a class="area-tag" href="ICLR2026/llm_safety/">LLM Safety 185</a>
-<a class="area-tag" href="ICLR2026/hallucination/">Hallucination Detection 40</a>
-<a class="area-tag" href="ICLR2026/llm_evaluation/">LLM Evaluation 131</a>
-<a class="area-tag" href="ICLR2026/llm_efficiency/">LLM Efficiency 171</a>
-<a class="area-tag" href="ICLR2026/llm_pretraining/">Pretraining 79</a>
-<a class="area-tag" href="ICLR2026/knowledge_editing/">Knowledge Editing 15</a>
-<a class="area-tag" href="ICLR2026/llm_nlp/">LLM (Other) 56</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/nlp_understanding/">NLP Understanding 2</a>
-<a class="area-tag" href="ICLR2026/nlp_generation/">Text Generation 12</a>
-<a class="area-tag" href="ICLR2026/dialogue/">Dialogue Systems 10</a>
-<a class="area-tag" href="ICLR2026/multilingual_mt/">Multilingual & Translation 8</a>
-<a class="area-tag" href="ICLR2026/information_retrieval/">Information Retrieval & RAG 81</a>
-<a class="area-tag" href="ICLR2026/code_intelligence/">Code Intelligence 59</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/image_generation/">Image Generation 353</a>
-<a class="area-tag" href="ICLR2026/video_generation/">Video Generation 98</a>
-<a class="area-tag" href="ICLR2026/multimodal_vlm/">Multimodal VLM 211</a>
-<a class="area-tag" href="ICLR2026/vlm_reasoning/">VLM Reasoning 112</a>
-<a class="area-tag" href="ICLR2026/vlm_efficiency/">VLM Efficiency 18</a>
-<a class="area-tag" href="ICLR2026/audio_speech/">Audio & Speech 80</a>
-<a class="area-tag" href="ICLR2026/aigc_detection/">AIGC Detection 30</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/3d_vision/">3D Vision 197</a>
-<a class="area-tag" href="ICLR2026/object_detection/">Object Detection 31</a>
-<a class="area-tag" href="ICLR2026/segmentation/">Segmentation 32</a>
-<a class="area-tag" href="ICLR2026/image_restoration/">Image Restoration 61</a>
-<a class="area-tag" href="ICLR2026/remote_sensing/">Remote Sensing 11</a>
-<a class="area-tag" href="ICLR2026/anomaly_detection/">Anomaly Detection 10</a>
-<a class="area-tag" href="ICLR2026/human_understanding/">Human Understanding 45</a>
-<a class="area-tag" href="ICLR2026/video_understanding/">Video Understanding 48</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/autonomous_driving/">Autonomous Driving 50</a>
-<a class="area-tag" href="ICLR2026/robotics/">Robotics & Embodied AI 162</a>
-<a class="area-tag" href="ICLR2026/reinforcement_learning/">Reinforcement Learning 400</a>
-<a class="area-tag" href="ICLR2026/recommender/">Recommender Systems 24</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/self_supervised/">Self-Supervised Learning 81</a>
-<a class="area-tag" href="ICLR2026/optimization/">Optimization & Theory 222</a>
-<a class="area-tag" href="ICLR2026/learning_theory/">Learning Theory 293</a>
-<a class="area-tag" href="ICLR2026/causal_inference/">Causal Inference 64</a>
-<a class="area-tag" href="ICLR2026/interpretability/">Interpretability 196</a>
-<a class="area-tag" href="ICLR2026/model_compression/">Model Compression 240</a>
-<a class="area-tag" href="ICLR2026/graph_learning/">Graph Learning 118</a>
-<a class="area-tag" href="ICLR2026/time_series/">Time Series 121</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/medical_imaging/">Medical Imaging 88</a>
-<a class="area-tag" href="ICLR2026/medical_nlp/">Medical LLM 20</a>
-<a class="area-tag" href="ICLR2026/computational_biology/">Computational Biology 156</a>
-<a class="area-tag" href="ICLR2026/physics/">Physics & Scientific Computing 69</a>
-<a class="area-tag" href="ICLR2026/earth_science/">Earth Science 7</a>
-<a class="area-tag" href="ICLR2026/signal_comm/">Signal & Communications 8</a>
-<a class="area-tag" href="ICLR2026/social_computing/">Social Computing 17</a>
-<a class="area-tag" href="ICLR2026/ai_safety/">AI Safety 141</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="ICLR2026/others/">Others 116</a>
-</div>
-</div>
+<a class="area-tag" href="ICLR2026/optimization/">Optimization & Theory 225</a>
+<a class="area-tag" href="ICLR2026/multimodal_vlm/">Multimodal VLM 214</a>
+<a class="area-tag area-tag--more" href="ICLR2026/">All 48 areas →</a>
 </div>
 
 </div>
@@ -358,82 +183,18 @@ hide:
 
 ### 💬 [ACL2026](ACL2026/index.md)
 
-<div class="conf-count">1419 notes · 38 areas</div>
+<div class="conf-count">1409 notes · 32 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="ACL2026/llm_reasoning/">LLM Reasoning 82</a>
-<a class="area-tag" href="ACL2026/llm_agent/">LLM Agent 82</a>
-<a class="area-tag" href="ACL2026/multi_agent/">Multi-Agent 40</a>
-<a class="area-tag" href="ACL2026/llm_alignment/">Alignment & RLHF 38</a>
-<a class="area-tag" href="ACL2026/llm_safety/">LLM Safety 115</a>
-<a class="area-tag" href="ACL2026/hallucination/">Hallucination Detection 28</a>
-<a class="area-tag" href="ACL2026/llm_evaluation/">LLM Evaluation 97</a>
-<a class="area-tag" href="ACL2026/llm_efficiency/">LLM Efficiency 23</a>
-<a class="area-tag" href="ACL2026/llm_pretraining/">Pretraining 12</a>
-<a class="area-tag" href="ACL2026/knowledge_editing/">Knowledge Editing 10</a>
-<a class="area-tag" href="ACL2026/llm_nlp/">LLM (Other) 62</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2026/nlp_understanding/">NLP Understanding 34</a>
-<a class="area-tag" href="ACL2026/nlp_generation/">Text Generation 17</a>
-<a class="area-tag" href="ACL2026/dialogue/">Dialogue Systems 26</a>
-<a class="area-tag" href="ACL2026/multilingual_mt/">Multilingual & Translation 64</a>
-<a class="area-tag" href="ACL2026/information_retrieval/">Information Retrieval & RAG 73</a>
-<a class="area-tag" href="ACL2026/code_intelligence/">Code Intelligence 50</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2026/image_generation/">Image Generation 5</a>
-<a class="area-tag" href="ACL2026/video_generation/">Video Generation 4</a>
-<a class="area-tag" href="ACL2026/multimodal_vlm/">Multimodal VLM 83</a>
-<a class="area-tag" href="ACL2026/vlm_reasoning/">VLM Reasoning 32</a>
-<a class="area-tag" href="ACL2026/vlm_efficiency/">VLM Efficiency 6</a>
-<a class="area-tag" href="ACL2026/audio_speech/">Audio & Speech 72</a>
-<a class="area-tag" href="ACL2026/aigc_detection/">AIGC Detection 17</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2026/robotics/">Robotics & Embodied AI 11</a>
-<a class="area-tag" href="ACL2026/reinforcement_learning/">Reinforcement Learning 46</a>
-<a class="area-tag" href="ACL2026/recommender/">Recommender Systems 22</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2026/self_supervised/">Self-Supervised Learning 1</a>
-<a class="area-tag" href="ACL2026/causal_inference/">Causal Inference 7</a>
-<a class="area-tag" href="ACL2026/interpretability/">Interpretability 63</a>
-<a class="area-tag" href="ACL2026/model_compression/">Model Compression 59</a>
-<a class="area-tag" href="ACL2026/graph_learning/">Graph Learning 24</a>
-<a class="area-tag" href="ACL2026/time_series/">Time Series 8</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2026/medical_nlp/">Medical LLM 47</a>
-<a class="area-tag" href="ACL2026/computational_biology/">Computational Biology 5</a>
-<a class="area-tag" href="ACL2026/social_computing/">Social Computing 45</a>
-<a class="area-tag" href="ACL2026/ai_safety/">AI Safety 5</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2026/others/">Others 4</a>
-</div>
-</div>
+<a class="area-tag" href="ACL2026/llm_agent/">LLM Agent 125</a>
+<a class="area-tag" href="ACL2026/llm_nlp/">LLM (Other) 124</a>
+<a class="area-tag" href="ACL2026/llm_safety/">Safety 121</a>
+<a class="area-tag" href="ACL2026/llm_evaluation/">LLM Evaluation 100</a>
+<a class="area-tag" href="ACL2026/llm_reasoning/">LLM Reasoning 88</a>
+<a class="area-tag" href="ACL2026/multimodal_vlm/">Multimodal VLM 82</a>
+<a class="area-tag" href="ACL2026/information_retrieval/">Information Retrieval & RAG 76</a>
+<a class="area-tag" href="ACL2026/audio_speech/">Audio & Speech 70</a>
+<a class="area-tag area-tag--more" href="ACL2026/">All 32 areas →</a>
 </div>
 
 </div>
@@ -442,100 +203,18 @@ hide:
 
 ### 🧪 [ICML2026](ICML2026/index.md)
 
-<div class="conf-count">1846 notes · 51 areas</div>
+<div class="conf-count">1845 notes · 47 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/llm_reasoning/">LLM Reasoning 78</a>
-<a class="area-tag" href="ICML2026/llm_agent/">LLM Agent 59</a>
-<a class="area-tag" href="ICML2026/multi_agent/">Multi-Agent 24</a>
-<a class="area-tag" href="ICML2026/llm_alignment/">Alignment & RLHF 37</a>
-<a class="area-tag" href="ICML2026/hallucination/">Hallucination Detection 21</a>
-<a class="area-tag" href="ICML2026/llm_evaluation/">LLM Evaluation 40</a>
-<a class="area-tag" href="ICML2026/llm_efficiency/">LLM Efficiency 48</a>
-<a class="area-tag" href="ICML2026/llm_pretraining/">Pretraining 27</a>
-<a class="area-tag" href="ICML2026/knowledge_editing/">Knowledge Editing 8</a>
-<a class="area-tag" href="ICML2026/llm_nlp/">LLM (Other) 39</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/nlp_understanding/">NLP Understanding 2</a>
-<a class="area-tag" href="ICML2026/nlp_generation/">Text Generation 2</a>
-<a class="area-tag" href="ICML2026/dialogue/">Dialogue Systems 5</a>
-<a class="area-tag" href="ICML2026/multilingual_mt/">Multilingual & Translation 3</a>
-<a class="area-tag" href="ICML2026/information_retrieval/">Information Retrieval & RAG 26</a>
-<a class="area-tag" href="ICML2026/code_intelligence/">Code Intelligence 22</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
 <div class="area-tags">
 <a class="area-tag" href="ICML2026/image_generation/">Image Generation 141</a>
-<a class="area-tag" href="ICML2026/video_generation/">Video Generation 32</a>
-<a class="area-tag" href="ICML2026/multimodal_vlm/">Multimodal VLM 89</a>
-<a class="area-tag" href="ICML2026/vlm_reasoning/">VLM Reasoning 31</a>
-<a class="area-tag" href="ICML2026/vlm_efficiency/">VLM Efficiency 4</a>
-<a class="area-tag" href="ICML2026/audio_speech/">Audio & Speech 36</a>
-<a class="area-tag" href="ICML2026/aigc_detection/">AIGC Detection 11</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/3d_vision/">3D Vision 30</a>
-<a class="area-tag" href="ICML2026/object_detection/">Object Detection 6</a>
-<a class="area-tag" href="ICML2026/segmentation/">Segmentation 14</a>
-<a class="area-tag" href="ICML2026/image_restoration/">Image Restoration 21</a>
-<a class="area-tag" href="ICML2026/remote_sensing/">Remote Sensing 3</a>
-<a class="area-tag" href="ICML2026/human_understanding/">Human Understanding 5</a>
-<a class="area-tag" href="ICML2026/video_understanding/">Video Understanding 17</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/autonomous_driving/">Autonomous Driving 8</a>
-<a class="area-tag" href="ICML2026/robotics/">Robotics & Embodied AI 53</a>
-<a class="area-tag" href="ICML2026/reinforcement_learning/">Reinforcement Learning 110</a>
-<a class="area-tag" href="ICML2026/recommender/">Recommender Systems 11</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/self_supervised/">Self-Supervised Learning 28</a>
-<a class="area-tag" href="ICML2026/optimization/">Optimization & Theory 88</a>
-<a class="area-tag" href="ICML2026/learning_theory/">Learning Theory 45</a>
-<a class="area-tag" href="ICML2026/causal_inference/">Causal Inference 19</a>
-<a class="area-tag" href="ICML2026/interpretability/">Interpretability 92</a>
 <a class="area-tag" href="ICML2026/model_compression/">Model Compression 117</a>
-<a class="area-tag" href="ICML2026/graph_learning/">Graph Learning 35</a>
-<a class="area-tag" href="ICML2026/time_series/">Time Series 45</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/medical_imaging/">Medical Imaging 28</a>
-<a class="area-tag" href="ICML2026/medical_nlp/">Medical LLM 4</a>
-<a class="area-tag" href="ICML2026/computational_biology/">Computational Biology 52</a>
-<a class="area-tag" href="ICML2026/physics/">Physics & Scientific Computing 33</a>
-<a class="area-tag" href="ICML2026/earth_science/">Earth Science 2</a>
-<a class="area-tag" href="ICML2026/signal_comm/">Signal & Communications 2</a>
-<a class="area-tag" href="ICML2026/social_computing/">Social Computing 9</a>
-<a class="area-tag" href="ICML2026/ai_safety/">AI Safety 114</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2026/others/">Others 70</a>
-</div>
-</div>
+<a class="area-tag" href="ICML2026/llm_safety/">Safety 114</a>
+<a class="area-tag" href="ICML2026/reinforcement_learning/">Reinforcement Learning 110</a>
+<a class="area-tag" href="ICML2026/interpretability/">Interpretability 92</a>
+<a class="area-tag" href="ICML2026/multimodal_vlm/">Multimodal VLM 91</a>
+<a class="area-tag" href="ICML2026/optimization/">Optimization & Theory 91</a>
+<a class="area-tag" href="ICML2026/llm_agent/">LLM Agent 84</a>
+<a class="area-tag area-tag--more" href="ICML2026/">All 47 areas →</a>
 </div>
 
 </div>
@@ -544,101 +223,18 @@ hide:
 
 ### 🤖 [AAAI2026](AAAI2026/index.md)
 
-<div class="conf-count">1380 notes · 52 areas</div>
+<div class="conf-count">1380 notes · 48 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="AAAI2026/llm_reasoning/">LLM Reasoning 37</a>
-<a class="area-tag" href="AAAI2026/llm_agent/">LLM Agent 33</a>
-<a class="area-tag" href="AAAI2026/multi_agent/">Multi-Agent 26</a>
-<a class="area-tag" href="AAAI2026/llm_alignment/">Alignment & RLHF 17</a>
-<a class="area-tag" href="AAAI2026/llm_safety/">LLM Safety 41</a>
-<a class="area-tag" href="AAAI2026/hallucination/">Hallucination Detection 15</a>
-<a class="area-tag" href="AAAI2026/llm_evaluation/">LLM Evaluation 16</a>
-<a class="area-tag" href="AAAI2026/llm_efficiency/">LLM Efficiency 9</a>
-<a class="area-tag" href="AAAI2026/llm_pretraining/">Pretraining 9</a>
-<a class="area-tag" href="AAAI2026/knowledge_editing/">Knowledge Editing 4</a>
-<a class="area-tag" href="AAAI2026/llm_nlp/">LLM (Other) 29</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/nlp_understanding/">NLP Understanding 1</a>
-<a class="area-tag" href="AAAI2026/nlp_generation/">Text Generation 3</a>
-<a class="area-tag" href="AAAI2026/dialogue/">Dialogue Systems 5</a>
-<a class="area-tag" href="AAAI2026/multilingual_mt/">Multilingual & Translation 9</a>
-<a class="area-tag" href="AAAI2026/information_retrieval/">Information Retrieval & RAG 21</a>
-<a class="area-tag" href="AAAI2026/code_intelligence/">Code Intelligence 10</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/image_generation/">Image Generation 79</a>
-<a class="area-tag" href="AAAI2026/video_generation/">Video Generation 11</a>
+<a class="area-tag" href="AAAI2026/others/">Others 121</a>
+<a class="area-tag" href="AAAI2026/llm_safety/">Safety 88</a>
+<a class="area-tag" href="AAAI2026/image_generation/">Image Generation 80</a>
+<a class="area-tag" href="AAAI2026/medical_imaging/">Medical Imaging 77</a>
 <a class="area-tag" href="AAAI2026/multimodal_vlm/">Multimodal VLM 75</a>
-<a class="area-tag" href="AAAI2026/vlm_reasoning/">VLM Reasoning 10</a>
-<a class="area-tag" href="AAAI2026/vlm_efficiency/">VLM Efficiency 5</a>
-<a class="area-tag" href="AAAI2026/audio_speech/">Audio & Speech 30</a>
-<a class="area-tag" href="AAAI2026/aigc_detection/">AIGC Detection 2</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/3d_vision/">3D Vision 79</a>
-<a class="area-tag" href="AAAI2026/object_detection/">Object Detection 29</a>
-<a class="area-tag" href="AAAI2026/segmentation/">Segmentation 29</a>
-<a class="area-tag" href="AAAI2026/image_restoration/">Image Restoration 10</a>
-<a class="area-tag" href="AAAI2026/remote_sensing/">Remote Sensing 7</a>
-<a class="area-tag" href="AAAI2026/human_understanding/">Human Understanding 20</a>
-<a class="area-tag" href="AAAI2026/video_understanding/">Video Understanding 27</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/autonomous_driving/">Autonomous Driving 56</a>
-<a class="area-tag" href="AAAI2026/robotics/">Robotics & Embodied AI 30</a>
-<a class="area-tag" href="AAAI2026/reinforcement_learning/">Reinforcement Learning 58</a>
-<a class="area-tag" href="AAAI2026/recommender/">Recommender Systems 27</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/self_supervised/">Self-Supervised Learning 16</a>
-<a class="area-tag" href="AAAI2026/optimization/">Optimization & Theory 21</a>
-<a class="area-tag" href="AAAI2026/learning_theory/">Learning Theory 3</a>
-<a class="area-tag" href="AAAI2026/causal_inference/">Causal Inference 7</a>
-<a class="area-tag" href="AAAI2026/interpretability/">Interpretability 37</a>
-<a class="area-tag" href="AAAI2026/model_compression/">Model Compression 60</a>
-<a class="area-tag" href="AAAI2026/graph_learning/">Graph Learning 37</a>
-<a class="area-tag" href="AAAI2026/time_series/">Time Series 31</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/medical_imaging/">Medical Imaging 75</a>
-<a class="area-tag" href="AAAI2026/medical_nlp/">Medical LLM 12</a>
-<a class="area-tag" href="AAAI2026/computational_biology/">Computational Biology 20</a>
-<a class="area-tag" href="AAAI2026/physics/">Physics & Scientific Computing 15</a>
-<a class="area-tag" href="AAAI2026/earth_science/">Earth Science 2</a>
-<a class="area-tag" href="AAAI2026/signal_comm/">Signal & Communications 3</a>
-<a class="area-tag" href="AAAI2026/social_computing/">Social Computing 10</a>
-<a class="area-tag" href="AAAI2026/ai_safety/">AI Safety 45</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="AAAI2026/others/">Others 117</a>
-</div>
-</div>
+<a class="area-tag" href="AAAI2026/autonomous_driving/">Autonomous Driving 63</a>
+<a class="area-tag" href="AAAI2026/model_compression/">Model Compression 61</a>
+<a class="area-tag" href="AAAI2026/llm_agent/">LLM Agent 59</a>
+<a class="area-tag area-tag--more" href="AAAI2026/">All 48 areas →</a>
 </div>
 
 </div>
@@ -647,100 +243,18 @@ hide:
 
 ### 🧠 [NeurIPS2025](NeurIPS2025/index.md)
 
-<div class="conf-count">2530 notes · 51 areas</div>
+<div class="conf-count">2530 notes · 48 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/llm_reasoning/">LLM Reasoning 82</a>
-<a class="area-tag" href="NeurIPS2025/llm_agent/">LLM Agent 39</a>
-<a class="area-tag" href="NeurIPS2025/multi_agent/">Multi-Agent 17</a>
-<a class="area-tag" href="NeurIPS2025/llm_alignment/">Alignment & RLHF 36</a>
-<a class="area-tag" href="NeurIPS2025/llm_safety/">LLM Safety 81</a>
-<a class="area-tag" href="NeurIPS2025/hallucination/">Hallucination Detection 17</a>
-<a class="area-tag" href="NeurIPS2025/llm_evaluation/">LLM Evaluation 38</a>
-<a class="area-tag" href="NeurIPS2025/llm_efficiency/">LLM Efficiency 34</a>
-<a class="area-tag" href="NeurIPS2025/llm_pretraining/">Pretraining 51</a>
-<a class="area-tag" href="NeurIPS2025/knowledge_editing/">Knowledge Editing 6</a>
-<a class="area-tag" href="NeurIPS2025/llm_nlp/">LLM (Other) 54</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/nlp_understanding/">NLP Understanding 3</a>
-<a class="area-tag" href="NeurIPS2025/dialogue/">Dialogue Systems 8</a>
-<a class="area-tag" href="NeurIPS2025/multilingual_mt/">Multilingual & Translation 11</a>
-<a class="area-tag" href="NeurIPS2025/information_retrieval/">Information Retrieval & RAG 25</a>
-<a class="area-tag" href="NeurIPS2025/code_intelligence/">Code Intelligence 19</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/image_generation/">Image Generation 221</a>
-<a class="area-tag" href="NeurIPS2025/video_generation/">Video Generation 23</a>
-<a class="area-tag" href="NeurIPS2025/multimodal_vlm/">Multimodal VLM 107</a>
-<a class="area-tag" href="NeurIPS2025/vlm_reasoning/">VLM Reasoning 30</a>
-<a class="area-tag" href="NeurIPS2025/vlm_efficiency/">VLM Efficiency 8</a>
-<a class="area-tag" href="NeurIPS2025/audio_speech/">Audio & Speech 47</a>
-<a class="area-tag" href="NeurIPS2025/aigc_detection/">AIGC Detection 9</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/3d_vision/">3D Vision 116</a>
-<a class="area-tag" href="NeurIPS2025/object_detection/">Object Detection 27</a>
-<a class="area-tag" href="NeurIPS2025/segmentation/">Segmentation 45</a>
-<a class="area-tag" href="NeurIPS2025/image_restoration/">Image Restoration 26</a>
-<a class="area-tag" href="NeurIPS2025/remote_sensing/">Remote Sensing 12</a>
-<a class="area-tag" href="NeurIPS2025/human_understanding/">Human Understanding 21</a>
-<a class="area-tag" href="NeurIPS2025/video_understanding/">Video Understanding 39</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/autonomous_driving/">Autonomous Driving 47</a>
-<a class="area-tag" href="NeurIPS2025/robotics/">Robotics & Embodied AI 75</a>
+<a class="area-tag" href="NeurIPS2025/image_generation/">Image Generation 222</a>
+<a class="area-tag" href="NeurIPS2025/llm_safety/">Safety 156</a>
+<a class="area-tag" href="NeurIPS2025/model_compression/">Model Compression 146</a>
 <a class="area-tag" href="NeurIPS2025/reinforcement_learning/">Reinforcement Learning 143</a>
-<a class="area-tag" href="NeurIPS2025/recommender/">Recommender Systems 24</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/self_supervised/">Self-Supervised Learning 35</a>
-<a class="area-tag" href="NeurIPS2025/optimization/">Optimization & Theory 126</a>
-<a class="area-tag" href="NeurIPS2025/learning_theory/">Learning Theory 25</a>
-<a class="area-tag" href="NeurIPS2025/causal_inference/">Causal Inference 20</a>
-<a class="area-tag" href="NeurIPS2025/interpretability/">Interpretability 80</a>
-<a class="area-tag" href="NeurIPS2025/model_compression/">Model Compression 143</a>
-<a class="area-tag" href="NeurIPS2025/graph_learning/">Graph Learning 54</a>
-<a class="area-tag" href="NeurIPS2025/time_series/">Time Series 54</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/medical_imaging/">Medical Imaging 77</a>
-<a class="area-tag" href="NeurIPS2025/medical_nlp/">Medical LLM 17</a>
-<a class="area-tag" href="NeurIPS2025/computational_biology/">Computational Biology 76</a>
-<a class="area-tag" href="NeurIPS2025/physics/">Physics & Scientific Computing 57</a>
-<a class="area-tag" href="NeurIPS2025/earth_science/">Earth Science 6</a>
-<a class="area-tag" href="NeurIPS2025/signal_comm/">Signal & Communications 5</a>
-<a class="area-tag" href="NeurIPS2025/social_computing/">Social Computing 20</a>
-<a class="area-tag" href="NeurIPS2025/ai_safety/">AI Safety 73</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="NeurIPS2025/others/">Others 121</a>
-</div>
-</div>
+<a class="area-tag" href="NeurIPS2025/optimization/">Optimization & Theory 127</a>
+<a class="area-tag" href="NeurIPS2025/others/">Others 123</a>
+<a class="area-tag" href="NeurIPS2025/multimodal_vlm/">Multimodal VLM 108</a>
+<a class="area-tag" href="NeurIPS2025/interpretability/">Interpretability 83</a>
+<a class="area-tag area-tag--more" href="NeurIPS2025/">All 48 areas →</a>
 </div>
 
 </div>
@@ -751,91 +265,16 @@ hide:
 
 <div class="conf-count">1315 notes · 44 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="ICCV2025/llm_reasoning/">LLM Reasoning 3</a>
-<a class="area-tag" href="ICCV2025/llm_agent/">LLM Agent 4</a>
-<a class="area-tag" href="ICCV2025/llm_alignment/">Alignment & RLHF 2</a>
-<a class="area-tag" href="ICCV2025/llm_safety/">LLM Safety 10</a>
-<a class="area-tag" href="ICCV2025/hallucination/">Hallucination Detection 5</a>
-<a class="area-tag" href="ICCV2025/llm_evaluation/">LLM Evaluation 27</a>
-<a class="area-tag" href="ICCV2025/llm_efficiency/">LLM Efficiency 1</a>
-<a class="area-tag" href="ICCV2025/llm_pretraining/">Pretraining 9</a>
-<a class="area-tag" href="ICCV2025/llm_nlp/">LLM (Other) 6</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/nlp_understanding/">NLP Understanding 1</a>
-<a class="area-tag" href="ICCV2025/nlp_generation/">Text Generation 1</a>
-<a class="area-tag" href="ICCV2025/multilingual_mt/">Multilingual & Translation 1</a>
-<a class="area-tag" href="ICCV2025/information_retrieval/">Information Retrieval & RAG 5</a>
-<a class="area-tag" href="ICCV2025/code_intelligence/">Code Intelligence 1</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/image_generation/">Image Generation 213</a>
-<a class="area-tag" href="ICCV2025/video_generation/">Video Generation 49</a>
-<a class="area-tag" href="ICCV2025/multimodal_vlm/">Multimodal VLM 119</a>
-<a class="area-tag" href="ICCV2025/vlm_reasoning/">VLM Reasoning 15</a>
-<a class="area-tag" href="ICCV2025/vlm_efficiency/">VLM Efficiency 11</a>
-<a class="area-tag" href="ICCV2025/audio_speech/">Audio & Speech 11</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/3d_vision/">3D Vision 267</a>
-<a class="area-tag" href="ICCV2025/object_detection/">Object Detection 28</a>
-<a class="area-tag" href="ICCV2025/segmentation/">Segmentation 73</a>
-<a class="area-tag" href="ICCV2025/image_restoration/">Image Restoration 31</a>
-<a class="area-tag" href="ICCV2025/remote_sensing/">Remote Sensing 11</a>
-<a class="area-tag" href="ICCV2025/human_understanding/">Human Understanding 41</a>
-<a class="area-tag" href="ICCV2025/video_understanding/">Video Understanding 56</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/autonomous_driving/">Autonomous Driving 91</a>
-<a class="area-tag" href="ICCV2025/robotics/">Robotics & Embodied AI 26</a>
-<a class="area-tag" href="ICCV2025/reinforcement_learning/">Reinforcement Learning 7</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/self_supervised/">Self-Supervised Learning 13</a>
-<a class="area-tag" href="ICCV2025/optimization/">Optimization & Theory 7</a>
-<a class="area-tag" href="ICCV2025/causal_inference/">Causal Inference 2</a>
-<a class="area-tag" href="ICCV2025/interpretability/">Interpretability 10</a>
+<a class="area-tag" href="ICCV2025/image_generation/">Image Generation 219</a>
+<a class="area-tag" href="ICCV2025/multimodal_vlm/">Multimodal VLM 122</a>
+<a class="area-tag" href="ICCV2025/autonomous_driving/">Autonomous Driving 96</a>
+<a class="area-tag" href="ICCV2025/segmentation/">Segmentation 75</a>
+<a class="area-tag" href="ICCV2025/human_understanding/">Human Understanding 74</a>
+<a class="area-tag" href="ICCV2025/3d_reconstruction/">3D Reconstruction & Rendering 65</a>
+<a class="area-tag" href="ICCV2025/video_understanding/">Video Understanding 59</a>
 <a class="area-tag" href="ICCV2025/model_compression/">Model Compression 52</a>
-<a class="area-tag" href="ICCV2025/graph_learning/">Graph Learning 1</a>
-<a class="area-tag" href="ICCV2025/time_series/">Time Series 4</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/medical_imaging/">Medical Imaging 31</a>
-<a class="area-tag" href="ICCV2025/computational_biology/">Computational Biology 4</a>
-<a class="area-tag" href="ICCV2025/physics/">Physics & Scientific Computing 2</a>
-<a class="area-tag" href="ICCV2025/signal_comm/">Signal & Communications 3</a>
-<a class="area-tag" href="ICCV2025/social_computing/">Social Computing 4</a>
-<a class="area-tag" href="ICCV2025/ai_safety/">AI Safety 24</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="ICCV2025/others/">Others 33</a>
-</div>
-</div>
+<a class="area-tag area-tag--more" href="ICCV2025/">All 44 areas →</a>
 </div>
 
 </div>
@@ -844,99 +283,18 @@ hide:
 
 ### 🧪 [ICML2025](ICML2025/index.md)
 
-<div class="conf-count">1060 notes · 50 areas</div>
+<div class="conf-count">1060 notes · 46 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="ICML2025/llm_reasoning/">LLM Reasoning 19</a>
-<a class="area-tag" href="ICML2025/llm_agent/">LLM Agent 11</a>
-<a class="area-tag" href="ICML2025/multi_agent/">Multi-Agent 7</a>
-<a class="area-tag" href="ICML2025/llm_alignment/">Alignment & RLHF 16</a>
-<a class="area-tag" href="ICML2025/llm_safety/">LLM Safety 41</a>
-<a class="area-tag" href="ICML2025/hallucination/">Hallucination Detection 3</a>
-<a class="area-tag" href="ICML2025/llm_evaluation/">LLM Evaluation 22</a>
-<a class="area-tag" href="ICML2025/llm_efficiency/">LLM Efficiency 12</a>
-<a class="area-tag" href="ICML2025/llm_pretraining/">Pretraining 31</a>
-<a class="area-tag" href="ICML2025/knowledge_editing/">Knowledge Editing 2</a>
-<a class="area-tag" href="ICML2025/llm_nlp/">LLM (Other) 28</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/nlp_understanding/">NLP Understanding 1</a>
-<a class="area-tag" href="ICML2025/nlp_generation/">Text Generation 1</a>
-<a class="area-tag" href="ICML2025/dialogue/">Dialogue Systems 2</a>
-<a class="area-tag" href="ICML2025/multilingual_mt/">Multilingual & Translation 1</a>
-<a class="area-tag" href="ICML2025/information_retrieval/">Information Retrieval & RAG 6</a>
-<a class="area-tag" href="ICML2025/code_intelligence/">Code Intelligence 9</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/image_generation/">Image Generation 92</a>
-<a class="area-tag" href="ICML2025/video_generation/">Video Generation 7</a>
-<a class="area-tag" href="ICML2025/multimodal_vlm/">Multimodal VLM 42</a>
-<a class="area-tag" href="ICML2025/vlm_reasoning/">VLM Reasoning 5</a>
-<a class="area-tag" href="ICML2025/vlm_efficiency/">VLM Efficiency 3</a>
-<a class="area-tag" href="ICML2025/audio_speech/">Audio & Speech 15</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/3d_vision/">3D Vision 17</a>
-<a class="area-tag" href="ICML2025/object_detection/">Object Detection 12</a>
-<a class="area-tag" href="ICML2025/segmentation/">Segmentation 18</a>
-<a class="area-tag" href="ICML2025/image_restoration/">Image Restoration 5</a>
-<a class="area-tag" href="ICML2025/remote_sensing/">Remote Sensing 7</a>
-<a class="area-tag" href="ICML2025/human_understanding/">Human Understanding 3</a>
-<a class="area-tag" href="ICML2025/video_understanding/">Video Understanding 4</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/autonomous_driving/">Autonomous Driving 10</a>
-<a class="area-tag" href="ICML2025/robotics/">Robotics & Embodied AI 20</a>
-<a class="area-tag" href="ICML2025/reinforcement_learning/">Reinforcement Learning 69</a>
-<a class="area-tag" href="ICML2025/recommender/">Recommender Systems 17</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/self_supervised/">Self-Supervised Learning 22</a>
-<a class="area-tag" href="ICML2025/optimization/">Optimization & Theory 61</a>
-<a class="area-tag" href="ICML2025/learning_theory/">Learning Theory 16</a>
-<a class="area-tag" href="ICML2025/causal_inference/">Causal Inference 17</a>
-<a class="area-tag" href="ICML2025/interpretability/">Interpretability 31</a>
+<a class="area-tag" href="ICML2025/image_generation/">Image Generation 94</a>
+<a class="area-tag" href="ICML2025/others/">Others 91</a>
+<a class="area-tag" href="ICML2025/llm_safety/">Safety 78</a>
 <a class="area-tag" href="ICML2025/model_compression/">Model Compression 74</a>
-<a class="area-tag" href="ICML2025/graph_learning/">Graph Learning 31</a>
-<a class="area-tag" href="ICML2025/time_series/">Time Series 21</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/medical_imaging/">Medical Imaging 21</a>
-<a class="area-tag" href="ICML2025/medical_nlp/">Medical LLM 4</a>
+<a class="area-tag" href="ICML2025/reinforcement_learning/">Reinforcement Learning 70</a>
+<a class="area-tag" href="ICML2025/optimization/">Optimization & Theory 61</a>
 <a class="area-tag" href="ICML2025/computational_biology/">Computational Biology 48</a>
-<a class="area-tag" href="ICML2025/physics/">Physics & Scientific Computing 20</a>
-<a class="area-tag" href="ICML2025/signal_comm/">Signal & Communications 3</a>
-<a class="area-tag" href="ICML2025/social_computing/">Social Computing 6</a>
-<a class="area-tag" href="ICML2025/ai_safety/">AI Safety 37</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="ICML2025/others/">Others 90</a>
-</div>
-</div>
+<a class="area-tag" href="ICML2025/multimodal_vlm/">Multimodal VLM 42</a>
+<a class="area-tag area-tag--more" href="ICML2025/">All 46 areas →</a>
 </div>
 
 </div>
@@ -945,96 +303,18 @@ hide:
 
 ### 💬 [ACL2025](ACL2025/index.md)
 
-<div class="conf-count">1853 notes · 47 areas</div>
+<div class="conf-count">1853 notes · 40 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="ACL2025/llm_reasoning/">LLM Reasoning 54</a>
-<a class="area-tag" href="ACL2025/llm_agent/">LLM Agent 55</a>
-<a class="area-tag" href="ACL2025/multi_agent/">Multi-Agent 8</a>
-<a class="area-tag" href="ACL2025/llm_alignment/">Alignment & RLHF 82</a>
-<a class="area-tag" href="ACL2025/llm_safety/">LLM Safety 55</a>
-<a class="area-tag" href="ACL2025/hallucination/">Hallucination Detection 27</a>
-<a class="area-tag" href="ACL2025/llm_evaluation/">LLM Evaluation 89</a>
-<a class="area-tag" href="ACL2025/llm_efficiency/">LLM Efficiency 42</a>
-<a class="area-tag" href="ACL2025/llm_pretraining/">Pretraining 40</a>
-<a class="area-tag" href="ACL2025/knowledge_editing/">Knowledge Editing 19</a>
-<a class="area-tag" href="ACL2025/llm_nlp/">LLM (Other) 442</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2025/nlp_understanding/">NLP Understanding 30</a>
-<a class="area-tag" href="ACL2025/nlp_generation/">Text Generation 27</a>
-<a class="area-tag" href="ACL2025/dialogue/">Dialogue Systems 18</a>
-<a class="area-tag" href="ACL2025/multilingual_mt/">Multilingual & Translation 86</a>
-<a class="area-tag" href="ACL2025/information_retrieval/">Information Retrieval & RAG 84</a>
-<a class="area-tag" href="ACL2025/code_intelligence/">Code Intelligence 28</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2025/image_generation/">Image Generation 9</a>
-<a class="area-tag" href="ACL2025/video_generation/">Video Generation 2</a>
-<a class="area-tag" href="ACL2025/multimodal_vlm/">Multimodal VLM 111</a>
-<a class="area-tag" href="ACL2025/vlm_reasoning/">VLM Reasoning 18</a>
-<a class="area-tag" href="ACL2025/vlm_efficiency/">VLM Efficiency 8</a>
-<a class="area-tag" href="ACL2025/audio_speech/">Audio & Speech 46</a>
-<a class="area-tag" href="ACL2025/aigc_detection/">AIGC Detection 15</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2025/3d_vision/">3D Vision 1</a>
-<a class="area-tag" href="ACL2025/object_detection/">Object Detection 2</a>
-<a class="area-tag" href="ACL2025/segmentation/">Segmentation 4</a>
-<a class="area-tag" href="ACL2025/image_restoration/">Image Restoration 3</a>
-<a class="area-tag" href="ACL2025/human_understanding/">Human Understanding 2</a>
-<a class="area-tag" href="ACL2025/video_understanding/">Video Understanding 8</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2025/autonomous_driving/">Autonomous Driving 1</a>
-<a class="area-tag" href="ACL2025/robotics/">Robotics & Embodied AI 7</a>
-<a class="area-tag" href="ACL2025/reinforcement_learning/">Reinforcement Learning 8</a>
-<a class="area-tag" href="ACL2025/recommender/">Recommender Systems 7</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2025/self_supervised/">Self-Supervised Learning 7</a>
-<a class="area-tag" href="ACL2025/optimization/">Optimization & Theory 3</a>
-<a class="area-tag" href="ACL2025/causal_inference/">Causal Inference 10</a>
-<a class="area-tag" href="ACL2025/interpretability/">Interpretability 22</a>
-<a class="area-tag" href="ACL2025/model_compression/">Model Compression 78</a>
-<a class="area-tag" href="ACL2025/graph_learning/">Graph Learning 24</a>
-<a class="area-tag" href="ACL2025/time_series/">Time Series 7</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ACL2025/medical_nlp/">Medical LLM 31</a>
-<a class="area-tag" href="ACL2025/computational_biology/">Computational Biology 6</a>
-<a class="area-tag" href="ACL2025/signal_comm/">Signal & Communications 1</a>
-<a class="area-tag" href="ACL2025/social_computing/">Social Computing 28</a>
-<a class="area-tag" href="ACL2025/ai_safety/">AI Safety 14</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
+<a class="area-tag" href="ACL2025/llm_nlp/">LLM (Other) 521</a>
 <a class="area-tag" href="ACL2025/others/">Others 184</a>
-</div>
-</div>
+<a class="area-tag" href="ACL2025/multimodal_vlm/">Multimodal VLM 111</a>
+<a class="area-tag" href="ACL2025/llm_evaluation/">LLM Evaluation 93</a>
+<a class="area-tag" href="ACL2025/information_retrieval/">Information Retrieval & RAG 86</a>
+<a class="area-tag" href="ACL2025/multilingual_mt/">Multilingual & Translation 86</a>
+<a class="area-tag" href="ACL2025/llm_alignment/">Alignment & Post-Training 82</a>
+<a class="area-tag" href="ACL2025/model_compression/">Model Compression 78</a>
+<a class="area-tag area-tag--more" href="ACL2025/">All 40 areas →</a>
 </div>
 
 </div>
@@ -1043,96 +323,18 @@ hide:
 
 ### 📷 [CVPR2025](CVPR2025/index.md)
 
-<div class="conf-count">1819 notes · 47 areas</div>
+<div class="conf-count">1819 notes · 45 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="CVPR2025/llm_reasoning/">LLM Reasoning 7</a>
-<a class="area-tag" href="CVPR2025/llm_agent/">LLM Agent 9</a>
-<a class="area-tag" href="CVPR2025/multi_agent/">Multi-Agent 3</a>
-<a class="area-tag" href="CVPR2025/llm_alignment/">Alignment & RLHF 5</a>
-<a class="area-tag" href="CVPR2025/llm_safety/">LLM Safety 14</a>
-<a class="area-tag" href="CVPR2025/hallucination/">Hallucination Detection 9</a>
-<a class="area-tag" href="CVPR2025/llm_evaluation/">LLM Evaluation 4</a>
-<a class="area-tag" href="CVPR2025/llm_efficiency/">LLM Efficiency 5</a>
-<a class="area-tag" href="CVPR2025/llm_pretraining/">Pretraining 15</a>
-<a class="area-tag" href="CVPR2025/knowledge_editing/">Knowledge Editing 1</a>
-<a class="area-tag" href="CVPR2025/llm_nlp/">LLM (Other) 15</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/nlp_generation/">Text Generation 2</a>
-<a class="area-tag" href="CVPR2025/multilingual_mt/">Multilingual & Translation 1</a>
-<a class="area-tag" href="CVPR2025/information_retrieval/">Information Retrieval & RAG 12</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/image_generation/">Image Generation 305</a>
-<a class="area-tag" href="CVPR2025/video_generation/">Video Generation 85</a>
-<a class="area-tag" href="CVPR2025/multimodal_vlm/">Multimodal VLM 136</a>
-<a class="area-tag" href="CVPR2025/vlm_reasoning/">VLM Reasoning 13</a>
-<a class="area-tag" href="CVPR2025/vlm_efficiency/">VLM Efficiency 3</a>
-<a class="area-tag" href="CVPR2025/audio_speech/">Audio & Speech 19</a>
-<a class="area-tag" href="CVPR2025/aigc_detection/">AIGC Detection 3</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/3d_vision/">3D Vision 364</a>
-<a class="area-tag" href="CVPR2025/object_detection/">Object Detection 38</a>
-<a class="area-tag" href="CVPR2025/segmentation/">Segmentation 94</a>
-<a class="area-tag" href="CVPR2025/image_restoration/">Image Restoration 41</a>
-<a class="area-tag" href="CVPR2025/remote_sensing/">Remote Sensing 11</a>
-<a class="area-tag" href="CVPR2025/human_understanding/">Human Understanding 73</a>
-<a class="area-tag" href="CVPR2025/video_understanding/">Video Understanding 69</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/autonomous_driving/">Autonomous Driving 89</a>
-<a class="area-tag" href="CVPR2025/robotics/">Robotics & Embodied AI 40</a>
-<a class="area-tag" href="CVPR2025/reinforcement_learning/">Reinforcement Learning 4</a>
-<a class="area-tag" href="CVPR2025/recommender/">Recommender Systems 1</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/self_supervised/">Self-Supervised Learning 26</a>
-<a class="area-tag" href="CVPR2025/optimization/">Optimization & Theory 11</a>
-<a class="area-tag" href="CVPR2025/causal_inference/">Causal Inference 4</a>
-<a class="area-tag" href="CVPR2025/interpretability/">Interpretability 21</a>
-<a class="area-tag" href="CVPR2025/model_compression/">Model Compression 66</a>
-<a class="area-tag" href="CVPR2025/graph_learning/">Graph Learning 7</a>
-<a class="area-tag" href="CVPR2025/time_series/">Time Series 5</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/medical_imaging/">Medical Imaging 78</a>
-<a class="area-tag" href="CVPR2025/computational_biology/">Computational Biology 7</a>
-<a class="area-tag" href="CVPR2025/physics/">Physics & Scientific Computing 7</a>
-<a class="area-tag" href="CVPR2025/earth_science/">Earth Science 1</a>
-<a class="area-tag" href="CVPR2025/signal_comm/">Signal & Communications 5</a>
-<a class="area-tag" href="CVPR2025/social_computing/">Social Computing 6</a>
-<a class="area-tag" href="CVPR2025/ai_safety/">AI Safety 27</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="CVPR2025/others/">Others 58</a>
-</div>
-</div>
+<a class="area-tag" href="CVPR2025/image_generation/">Image Generation 313</a>
+<a class="area-tag" href="CVPR2025/multimodal_vlm/">Multimodal VLM 137</a>
+<a class="area-tag" href="CVPR2025/3d_reconstruction/">3D Reconstruction & Rendering 121</a>
+<a class="area-tag" href="CVPR2025/human_understanding/">Human Understanding 109</a>
+<a class="area-tag" href="CVPR2025/segmentation/">Segmentation 96</a>
+<a class="area-tag" href="CVPR2025/autonomous_driving/">Autonomous Driving 93</a>
+<a class="area-tag" href="CVPR2025/video_generation/">Video Generation 89</a>
+<a class="area-tag" href="CVPR2025/medical_imaging/">Medical Imaging 82</a>
+<a class="area-tag area-tag--more" href="CVPR2025/">All 45 areas →</a>
 </div>
 
 </div>
@@ -1143,89 +345,16 @@ hide:
 
 <div class="conf-count">869 notes · 42 areas</div>
 
-<div class="area-groups">
-<div class="area-group">
-<div class="area-group-label">LLM</div>
 <div class="area-tags">
-<a class="area-tag" href="ECCV2024/llm_reasoning/">LLM Reasoning 1</a>
-<a class="area-tag" href="ECCV2024/llm_agent/">LLM Agent 3</a>
-<a class="area-tag" href="ECCV2024/llm_safety/">LLM Safety 1</a>
-<a class="area-tag" href="ECCV2024/hallucination/">Hallucination Detection 2</a>
-<a class="area-tag" href="ECCV2024/llm_evaluation/">LLM Evaluation 19</a>
-<a class="area-tag" href="ECCV2024/llm_pretraining/">Pretraining 8</a>
-<a class="area-tag" href="ECCV2024/llm_nlp/">LLM (Other) 11</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">NLP Applications</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/nlp_understanding/">NLP Understanding 1</a>
-<a class="area-tag" href="ECCV2024/dialogue/">Dialogue Systems 1</a>
-<a class="area-tag" href="ECCV2024/information_retrieval/">Information Retrieval & RAG 3</a>
-<a class="area-tag" href="ECCV2024/code_intelligence/">Code Intelligence 1</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Generation & Multimodal</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/image_generation/">Image Generation 117</a>
-<a class="area-tag" href="ECCV2024/video_generation/">Video Generation 14</a>
-<a class="area-tag" href="ECCV2024/multimodal_vlm/">Multimodal VLM 44</a>
-<a class="area-tag" href="ECCV2024/vlm_reasoning/">VLM Reasoning 1</a>
-<a class="area-tag" href="ECCV2024/vlm_efficiency/">VLM Efficiency 4</a>
-<a class="area-tag" href="ECCV2024/audio_speech/">Audio & Speech 8</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Visual Perception</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/3d_vision/">3D Vision 181</a>
-<a class="area-tag" href="ECCV2024/object_detection/">Object Detection 31</a>
+<a class="area-tag" href="ECCV2024/image_generation/">Image Generation 119</a>
+<a class="area-tag" href="ECCV2024/human_understanding/">Human Understanding 70</a>
+<a class="area-tag" href="ECCV2024/3d_reconstruction/">3D Reconstruction & Rendering 61</a>
+<a class="area-tag" href="ECCV2024/autonomous_driving/">Autonomous Driving 61</a>
 <a class="area-tag" href="ECCV2024/segmentation/">Segmentation 54</a>
-<a class="area-tag" href="ECCV2024/image_restoration/">Image Restoration 32</a>
-<a class="area-tag" href="ECCV2024/remote_sensing/">Remote Sensing 6</a>
-<a class="area-tag" href="ECCV2024/human_understanding/">Human Understanding 54</a>
 <a class="area-tag" href="ECCV2024/video_understanding/">Video Understanding 51</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Decision & Embodied</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/autonomous_driving/">Autonomous Driving 53</a>
-<a class="area-tag" href="ECCV2024/robotics/">Robotics & Embodied AI 13</a>
-<a class="area-tag" href="ECCV2024/reinforcement_learning/">Reinforcement Learning 3</a>
-<a class="area-tag" href="ECCV2024/recommender/">Recommender Systems 1</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Foundations & Theory</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/self_supervised/">Self-Supervised Learning 16</a>
-<a class="area-tag" href="ECCV2024/optimization/">Optimization & Theory 2</a>
-<a class="area-tag" href="ECCV2024/causal_inference/">Causal Inference 4</a>
-<a class="area-tag" href="ECCV2024/interpretability/">Interpretability 5</a>
-<a class="area-tag" href="ECCV2024/model_compression/">Model Compression 24</a>
-<a class="area-tag" href="ECCV2024/graph_learning/">Graph Learning 4</a>
-<a class="area-tag" href="ECCV2024/time_series/">Time Series 3</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Science & Cross-Disciplinary</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/medical_imaging/">Medical Imaging 28</a>
-<a class="area-tag" href="ECCV2024/physics/">Physics & Scientific Computing 1</a>
-<a class="area-tag" href="ECCV2024/earth_science/">Earth Science 1</a>
-<a class="area-tag" href="ECCV2024/signal_comm/">Signal & Communications 6</a>
-<a class="area-tag" href="ECCV2024/social_computing/">Social Computing 2</a>
-<a class="area-tag" href="ECCV2024/ai_safety/">AI Safety 13</a>
-</div>
-</div>
-<div class="area-group">
-<div class="area-group-label">Others</div>
-<div class="area-tags">
-<a class="area-tag" href="ECCV2024/others/">Others 42</a>
-</div>
-</div>
+<a class="area-tag" href="ECCV2024/multimodal_vlm/">Multimodal VLM 46</a>
+<a class="area-tag" href="ECCV2024/others/">Others 46</a>
+<a class="area-tag area-tag--more" href="ECCV2024/">All 42 areas →</a>
 </div>
 
 </div>

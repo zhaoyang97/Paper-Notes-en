@@ -10,16 +10,16 @@ tags:
   - "paper summaries"
   - "Compression"
 item_list:
+  - u: "spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/"
+    t: "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
   - u: "associative_transformer/"
     t: "Associative Transformer"
   - u: "efficient_data_driven_mixture-of-expert_extraction_from_trained_networks/"
     t: "Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks"
-  - u: "locore_image_re-ranking_with_long-context_sequence_modeling/"
-    t: "LOCORE: Image Re-ranking with Long-Context Sequence Modeling"
   - u: "moee_mixture_expert_extraction/"
     t: "Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks"
-  - u: "spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training/"
-    t: "Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training"
+  - u: "locore_image_re-ranking_with_long-context_sequence_modeling/"
+    t: "LOCORE: Image Re-ranking with Long-Context Sequence Modeling"
 item_total: 5
 ---
 
@@ -30,6 +30,10 @@ item_total: 5
 
 📌 **Same area in other venues:** [📷 CVPR2026 (8)](../../CVPR2026/llm_efficiency/index.md) · [🔬 ICLR2026 (171)](../../ICLR2026/llm_efficiency/index.md) · [💬 ACL2026 (23)](../../ACL2026/llm_efficiency/index.md) · [🧪 ICML2026 (48)](../../ICML2026/llm_efficiency/index.md) · [🤖 AAAI2026 (9)](../../AAAI2026/llm_efficiency/index.md) · [🧠 NeurIPS2025 (34)](../../NeurIPS2025/llm_efficiency/index.md)
 
+**[Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training](spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training.md)**
+
+:   This paper proposes Spatial-TTT, which leverages the Test-Time Training (TTT) mechanism to utilize a subset of model parameters (fast weights) as compact non-linear memory. Combined with a hybrid architecture and a spatial prediction mechanism, the model continuously accumulates and organizes 3D spatial evidence from unbounded video streams, achieving SOTA on video spatial understanding benchmarks.
+
 **[Associative Transformer](associative_transformer.md)**
 
 :   The Associative Transformer (AiT) is proposed, which integrates a learnable explicit memory module and a Hopfield network for token reconstruction within the Transformer architecture, achieving classification and relational reasoning performance superior to ViT with fewer parameters.
@@ -38,14 +42,10 @@ item_total: 5
 
 :   A method is proposed to automatically extract MoE (Mixture-of-Experts) variants from pre-trained ViTs. By first clustering the output activation patterns of MLP layers and then extracting corresponding subnetworks as experts, this approach avoids training MoEs from scratch. It recovers 98% of the original performance on ImageNet-1k with only minimal fine-tuning, while reducing FLOPs and model size by 36% and 32%, respectively.
 
-**[LOCORE: Image Re-ranking with Long-Context Sequence Modeling](locore_image_re-ranking_with_long-context_sequence_modeling.md)**
-
-:   This paper proposes LoCoRe (Long-Context Re-ranker), achieving list-wise image re-ranking based on local descriptors for the first time. By leveraging the Longformer long-context sequence model to process the local descriptors of both the query image and the entire candidate list simultaneously, LoCoRe significantly improves re-ranking performance by capturing transitive relations among candidate images.
-
 **[Efficient Data Driven Mixture-of-Expert Extraction from Trained Networks](moee_mixture_expert_extraction.md)**
 
 :   A post-training method is proposed to extract MoE variants from pre-trained ViTs. By automatically discovering expert structures using HDBSCAN to cluster MLP hidden layer activation patterns, it reduces MACs by 36% and parameters by 32% on ImageNet-1k while preserving 98% of the original accuracy without retraining.
 
-**[Spatial-TTT: Streaming Visual-based Spatial Intelligence with Test-Time Training](spatial-ttt_streaming_visual-based_spatial_intelligence_with_test-time_training.md)**
+**[LOCORE: Image Re-ranking with Long-Context Sequence Modeling](locore_image_re-ranking_with_long-context_sequence_modeling.md)**
 
-:   This paper proposes Spatial-TTT, which leverages the Test-Time Training (TTT) mechanism to utilize a subset of model parameters (fast weights) as compact non-linear memory. Combined with a hybrid architecture and a spatial prediction mechanism, the model continuously accumulates and organizes 3D spatial evidence from unbounded video streams, achieving SOTA on video spatial understanding benchmarks.
+:   This paper proposes LoCoRe (Long-Context Re-ranker), achieving list-wise image re-ranking based on local descriptors for the first time. By leveraging the Longformer long-context sequence model to process the local descriptors of both the query image and the entire candidate list simultaneously, LoCoRe significantly improves re-ranking performance by capturing transitive relations among candidate images.

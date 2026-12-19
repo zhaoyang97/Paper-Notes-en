@@ -14,18 +14,18 @@ tags:
   - "Translation"
   - "Reasoning"
 item_list:
-  - u: "asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/"
-    t: "ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text"
-  - u: "can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/"
-    t: "Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content"
   - u: "classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar/"
     t: "Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code"
+  - u: "can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con/"
+    t: "Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content"
+  - u: "jutters/"
+    t: "\"Jutters\""
+  - u: "asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te/"
+    t: "ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text"
   - u: "clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_/"
     t: "CLAWS: Creativity Detection for LLM-Generated Solutions Using Attention Window of Sections"
   - u: "duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_/"
     t: "DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code"
-  - u: "jutters/"
-    t: "\"Jutters\""
   - u: "qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/"
     t: "QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code"
   - u: "reasoning_compiler_llm-guided_optimizations_for_efficient_model_serving/"
@@ -44,17 +44,21 @@ item_total: 9
 
 🔥 **Top topics:** LLM ×4 · Agents ×2
 
-**[ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text](asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te.md)**
+**[Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code](classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar.md)**
 
-:   This paper introduces ASCIIBench, the first publicly available benchmark for ASCII art understanding and generation (5,315 images, 752 categories). Systematic evaluation reveals that the visual modality substantially outperforms the text modality, multimodal fusion yields no benefit, and CLIP exhibits a fundamental bottleneck in representing ASCII structure—only categories with high intra-class consistency can be effectively distinguished.
+:   This paper proposes having LLMs **generate Python code for domain-dependent heuristic functions** (rather than directly generating plans). Candidate heuristics are obtained via $n$ samples and the best is selected on a training set, then injected into the Python planner Pyperplan for use with GBFS. The approach surpasses all C++ Fast Downward traditional heuristics on 8 IPC 2023 benchmark domains using pure Python, matches the SOTA learned planner $h^{\mathrm{WLF}}_{\mathrm{GPR}}$, and guarantees 100% correctness for all plans found.
 
 **[Can LLMs Write Faithfully? An Agent-Based Evaluation of LLM-generated Islamic Content](can_llms_write_faithfully_an_agent-based_evaluation_of_llm-generated_islamic_con.md)**
 
 :   This paper proposes a dual-agent (quantitative + qualitative) evaluation framework that systematically assesses the faithfulness of GPT-4o, Ansari AI, and Fanar on Islamic content generation tasks across three dimensions—theological accuracy, citation integrity, and stylistic appropriateness—finding that even the best-performing model exhibits significant deficiencies in citation reliability.
 
-**[Classical Planning with LLM-Generated Heuristics: Challenging the State of the Art with Python Code](classical_planning_with_llm-generated_heuristics_challenging_the_state_of_the_ar.md)**
+**["Jutters"](jutters.md)**
 
-:   This paper proposes having LLMs **generate Python code for domain-dependent heuristic functions** (rather than directly generating plans). Candidate heuristics are obtained via $n$ samples and the best is selected on a training set, then injected into the Python planner Pyperplan for use with GBFS. The approach surpasses all C++ Fast Downward traditional heuristics on 8 IPC 2023 benchmark domains using pure Python, matches the SOTA learned planner $h^{\mathrm{WLF}}_{\mathrm{GPR}}$, and guarantees 100% correctness for all plans found.
+:   Through the metaphor of the Dutch tradition of *jutters* (beachcombers), this work constructs an immersive installation art piece that integrates real beach debris with AI-generated images and videos, guiding visitors to adopt a beachcomber's mindset in reflecting on how to engage with AI-generated content.
+
+**[ASCIIBench: Evaluating Language-Model-Based Understanding of Visually-Oriented Text](asciibench_evaluating_language-model-based_understanding_of_visually-oriented_te.md)**
+
+:   This paper introduces ASCIIBench, the first publicly available benchmark for ASCII art understanding and generation (5,315 images, 752 categories). Systematic evaluation reveals that the visual modality substantially outperforms the text modality, multimodal fusion yields no benefit, and CLIP exhibits a fundamental bottleneck in representing ASCII structure—only categories with high intra-class consistency can be effectively distinguished.
 
 **[CLAWS: Creativity Detection for LLM-Generated Solutions Using Attention Window of Sections](clawscreativity_detection_for_llm-generated_solutions_using_attention_window_of_.md)**
 
@@ -63,10 +67,6 @@ item_total: 9
 **[DuoLens: A Framework for Robust Detection of Machine-Generated Multilingual Text and Code](duolens_a_framework_for_robust_detection_of_machine-generated_multilingual_text_.md)**
 
 :   DuoLens is proposed — an AI-generated content detection framework based on dual-encoder fusion of CodeBERT and CodeBERTa — achieving AUROC of 0.97–0.99 on multilingual text (8 languages) and source code (7 programming languages) at significantly reduced computational cost (8–12× lower latency, 3–5× lower VRAM), substantially outperforming large models such as GPT-4o.
-
-**["Jutters"](jutters.md)**
-
-:   Through the metaphor of the Dutch tradition of *jutters* (beachcombers), this work constructs an immersive installation art piece that integrates real beach debris with AI-generated images and videos, guiding visitors to adopt a beachcomber's mindset in reflecting on how to engage with AI-generated content.
 
 **[QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code](qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code.md)**
 

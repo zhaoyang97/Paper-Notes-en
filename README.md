@@ -36,6 +36,7 @@ We welcome feedback on the website and its content. If you would like us to add 
 
 ## 🎉 Releases
 
+- **v1.11.0** (2026-12-19): Added ICLR 2027 paper notes
 - **v1.10.0** (2026-12-12): Added [Top 100 paper notes for each research area](https://en.papernotes.org/topics/) across conferences
 - **v1.9.0** (2026-12-12): Added AAAI 2027 paper notes
 - **v1.8.0** (2026-11-21): Added EMNLP 2026 paper notes

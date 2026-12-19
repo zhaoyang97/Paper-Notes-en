@@ -156,7 +156,10 @@ Linear probe $R^2$ (ridge regression across 5 episode-grouped splits) on held-ou
 
 - [\[CVPR 2025\] CheXWorld: Image World Modeling for Radiograph Representation Learning](../../CVPR2025/self_supervised/chexworld_exploring_image_world_modeling_for_radiograph_representation_learning.md)
 - [\[ICLR 2027\] Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection](predictive_closure_a_set-level_characterization_of_jepas_feature_selection.md)
+- [\[CVPR 2026\] Spectral Mixture-of-Experts for Continual Learning](../../CVPR2026/self_supervised/spectral_mixture-of-experts_for_continual_learning.md)
 - [\[ICML 2025\] AdaWorld: Learning Adaptable World Models with Latent Actions](../../ICML2025/self_supervised/adaworld_learning_adaptable_world_models_with_latent_actions.md)
+- [\[ICLR 2026\] Disentanglement of Variations with Multimodal Generative Modeling](../../ICLR2026/self_supervised/disentanglement_of_variations_with_multimodal_generative_modeling.md)
 
 </div>
+
 <!-- RELATED:END -->

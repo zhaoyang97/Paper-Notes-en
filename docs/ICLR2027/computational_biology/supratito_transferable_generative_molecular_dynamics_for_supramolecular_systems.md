@@ -138,8 +138,10 @@ Additional experiments probe training-sequence coverage, out-of-distribution con
 
 - [\[ICLR 2027\] KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots](koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d.md)
 - [\[ICLR 2026\] MarS-FM: Generative Modeling of Molecular Dynamics via Markov State Models](../../ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models.md)
-- [\[ICLR 2027\] SIGMA: Semantic Identifier Grouping for Molecular Autoregression](sigma_semantic_identifier_grouping_for_molecular_autoregression.md)
 - [\[ICLR 2027\] Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference](finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_.md)
+- [\[ICLR 2027\] SIGMA: Semantic Identifier Grouping for Molecular Autoregression](sigma_semantic_identifier_grouping_for_molecular_autoregression.md)
+- [\[ICLR 2027\] CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction](calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper.md)
 
 </div>
+
 <!-- RELATED:END -->

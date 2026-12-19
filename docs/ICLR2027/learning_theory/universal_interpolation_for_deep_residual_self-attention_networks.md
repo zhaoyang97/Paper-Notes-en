@@ -141,4 +141,5 @@ To probe higher-dimensional scaling and numerical conditioning at the boundary $
 - [\[ICLR 2026\] On Universality of Deep Equivariant Networks](../../ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks.md)
 
 </div>
+
 <!-- RELATED:END -->

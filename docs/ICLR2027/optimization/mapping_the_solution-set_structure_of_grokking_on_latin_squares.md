@@ -140,6 +140,8 @@ In the designated-factor sweep at nominal $30\%$ coverage, replacing $C_{32}$ wi
 - [\[ICLR 2027\] Traversing the solution space of neural networks with Hessian Null Space Continuation](traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu.md)
 - [\[CVPR 2026\] Mapping Networks](../../CVPR2026/optimization/mapping_networks.md)
 - [\[ICLR 2027\] Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation](moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation.md)
+- [\[ICLR 2027\] Steering Diffusion Models to Rare Events with Sequential Monte Carlo](steering_diffusion_models_to_rare_events_with_sequential_monte_carlo.md)
 
 </div>
+
 <!-- RELATED:END -->

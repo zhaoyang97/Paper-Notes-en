@@ -163,4 +163,5 @@ Systematic ablations of the small-scale scaling-law recipe (fitted on 4M–34M, 
 - [\[ICLR 2027\] Hierarchical Residuals: A Minimalist Decoupling of Residual Width from Compute Width](hierarchical_residuals_a_minimalist_decoupling_of_residual_width_from_compute_wi.md)
 
 </div>
+
 <!-- RELATED:END -->

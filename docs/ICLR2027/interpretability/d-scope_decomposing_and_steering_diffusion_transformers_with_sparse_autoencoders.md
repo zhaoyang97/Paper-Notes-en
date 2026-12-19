@@ -163,6 +163,8 @@ Appendices E–G further test the same frozen dictionaries on two additional int
 - [\[ICLR 2027\] STR: Supervised Transcoder Replacement for Reducing Steering Side Effects](str_supervised_transcoder_replacement_for_reducing_steering_side_effects.md)
 - [\[ICLR 2027\] CANS: Capability-Preserving Neuron Steering for Large Language Models](cans_capability-preserving_neuron_steering_for_large_language_models.md)
 - [\[ICLR 2027\] Bilinear autoencoders find interpretable manifolds](bilinear_autoencoders_find_interpretable_manifolds.md)
+- [\[ICML 2026\] Ensembling Sparse Autoencoders](../../ICML2026/interpretability/ensembling_sparse_autoencoders.md)
 
 </div>
+
 <!-- RELATED:END -->

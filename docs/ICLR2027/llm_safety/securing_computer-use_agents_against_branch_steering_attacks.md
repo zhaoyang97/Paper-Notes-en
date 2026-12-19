@@ -150,6 +150,9 @@ Supporting module analyses show that P-LLM constraint generation passes all prob
 - [\[ICLR 2027\] Towards Safe Autonomy for Computer Use](towards_safe_autonomy_for_computer_use.md)
 - [\[ICLR 2027\] Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
 - [\[ICLR 2027\] PrivacyAlign: Contextual Privacy Alignment for LLM Agents](privacyalign_contextual_privacy_alignment_for_llm_agents.md)
+- [\[ACL 2026\] ProxyPrompt: Securing System Prompts against Prompt Extraction Attacks](../../ACL2026/llm_safety/proxyprompt_securing_system_prompts_against_prompt_extraction_attacks.md)
+- [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

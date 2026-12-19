@@ -131,6 +131,8 @@ To isolate whether CPLM gains arise from the specific pointer formulation or fro
 - [\[ICLR 2027\] CORTEX: Learning to Share and Specialize in Dense Language Models](cortex_learning_to_share_and_specialize_in_dense_language_models.md)
 - [\[ICLR 2027\] Matryoshka Language Model Suites](matryoshka_language_model_suites.md)
 - [\[ICLR 2027\] Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
+- [\[ICLR 2027\] Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md)
 
 </div>
+
 <!-- RELATED:END -->

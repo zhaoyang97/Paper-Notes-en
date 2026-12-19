@@ -152,6 +152,8 @@ Component and hyperparameter ablations on $\text{LD-RSVIS}_{\text{Tst}}$:
 - [\[ICLR 2027\] Structure as State, Not Skip: Bridging Semantic Representation and Structural Detail for 3D Medical Image Segmentation](structure_as_state_not_skip_bridging_semantic_representation_and_structural_deta.md)
 - [\[ICLR 2027\] SCOPE-4D: Endoscopic 4D Geometry Foundation Models](scope-4d_endoscopic_4d_geometry_foundation_models.md)
 - [\[ICLR 2027\] A Common Measure of Communication for Speech Brain-Computer Interfaces](a_common_measure_of_communication_for_speech_brain-computer_interfaces.md)
+- [\[ICCV 2025\] GEMeX: A Large-Scale, Groundable, and Explainable Medical VQA Benchmark for Chest X-ray Diagnosis](../../ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x.md)
 
 </div>
+
 <!-- RELATED:END -->

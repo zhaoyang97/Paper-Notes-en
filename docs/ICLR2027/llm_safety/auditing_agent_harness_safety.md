@@ -142,7 +142,8 @@ Controlled comparison between the single-agent baseline (`sasp_bench`) and multi
 - [\[ICLR 2027\] Shutdown Sabotage Propensities in Multi-Agent Systems](shutdown_sabotage_propensities_in_multi-agent_systems.md)
 - [\[ICLR 2027\] DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md)
 - [\[ICLR 2027\] DARWIN: Evolving Jailbreak Adversary and Guardrail for LLM Safety Evaluation and Protection](darwin_evolving_jailbreak_adversary_and_guardrail_for_llm_safety_evaluation_and_.md)
-- [\[ICLR 2027\] Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models](safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo.md)
+- [\[ICLR 2027\] Shift-Aware Score Transport for Privacy Auditing Without Retraining](shift-aware_score_transport_for_privacy_auditing_without_retraining.md)
 
 </div>
+
 <!-- RELATED:END -->

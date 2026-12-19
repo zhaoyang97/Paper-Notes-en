@@ -146,8 +146,9 @@ Appendices D and E provide extensive ablations on spurious correlation strength,
 - [\[ICLR 2027\] Muon is Not That Special: Random or Inverted Spectra Work Just as Well](muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well.md)
 - [\[ICLR 2027\] The Road Taken: The Role of Optimizers at the Edge of Stability](the_road_taken_the_role_of_optimizers_at_the_edge_of_stability.md)
 - [\[ICLR 2027\] Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization](muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md)
+- [\[NeurIPS 2026\] Muon Does Not Converge on Convex Lipschitz Functions](../../NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions.md)
 - [\[ICLR 2026\] Saddle-to-Saddle Dynamics Explains A Simplicity Bias Across Neural Network Architectures](../../ICLR2026/optimization/saddle-to-saddle_dynamics_explains_a_simplicity_bias_across_neural_network_archi.md)
-- [\[NeurIPS 2026\] Phases of Muon: When Muon Eclipses SignSGD](../../NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -164,6 +164,8 @@ Ablations on T2Traj evaluate the Fast/Slow branches, Fast sampling density, and 
 - [\[ICCV 2025\] DeSPITE: Exploring Contrastive Deep Skeleton-PointCloud-IMU-Text Embeddings for Action Recognition](../../ICCV2025/video_understanding/despite_exploring_contrastive_deep_skeleton-pointcloud-imu-text_embeddings_for_a.md)
 - [\[ECCV 2024\] Text-Guided Video Masked Autoencoder](../../ECCV2024/video_understanding/text-guided_video_masked_autoencoder.md)
 - [\[ICLR 2027\] SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking](sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking.md)
+- [\[ICCV 2025\] Aligning Effective Tokens with Video Anomaly in Large Language Models](../../ICCV2025/video_understanding/aligning_effective_tokens_with_video_anomaly_in_large_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

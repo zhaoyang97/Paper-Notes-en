@@ -150,7 +150,8 @@ The table summarizes component ablations on FineWeb-Edu at 8.2M tokens (widths 1
 - [\[NeurIPS 2025\] On Minimax Estimation of Parameters in Softmax-Contaminated Mixture of Experts](../../NeurIPS2025/optimization/on_minimax_estimation_of_parameters_in_softmax-contaminated_mixture_of_experts.md)
 - [\[ICLR 2027\] On the Stability and Convergence of Flow Map Training](on_the_stability_and_convergence_of_flow_map_training.md)
 - [\[ICLR 2027\] To Use or not to Use Muon: How Simplicity Bias in Optimizers Matters](to_use_or_not_to_use_muon_how_simplicity_bias_in_optimizers_matters.md)
-- [\[ICML 2026\] Flatland: The Adventures of Gradient Descent with Large Step Sizes](../../ICML2026/optimization/flatland_the_adventures_of_gradient_descent_with_large_step_sizes.md)
+- [\[ICLR 2026\] Predictive Differential Training Guided by Training Dynamics](../../ICLR2026/optimization/predictive_differential_training_guided_by_training_dynamics.md)
 
 </div>
+
 <!-- RELATED:END -->

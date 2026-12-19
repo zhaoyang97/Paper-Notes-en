@@ -156,6 +156,9 @@ GeoWAM contains 1.9B parameters—substantially fewer than DriveVLA-W0 and Epona
 - [\[ECCV 2024\] Neural Volumetric World Models for Autonomous Driving](../../ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving.md)
 - [\[ICLR 2027\] Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving](drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving.md)
 - [\[NeurIPS 2026\] DriveDreamer-Policy: A Geometry-Grounded World–Action Model for Unified Generation and Planning](../../NeurIPS2026/autonomous_driving/drivedreamer_policy_a_geometry_grounded_world_action_model_for_unified_generatio.md)
+- [\[ICLR 2026\] Discrete Diffusion for Reflective Vision-Language-Action Models in Autonomous Driving](../../ICLR2026/autonomous_driving/discrete_diffusion_for_reflective_vision-language-action_models_in_autonomous_dr.md)
+- [\[NeurIPS 2026\] DriveFuture: Future-Aware Latent World Models for Autonomous Driving](../../NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving.md)
 
 </div>
+
 <!-- RELATED:END -->

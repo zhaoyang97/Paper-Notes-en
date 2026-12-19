@@ -170,6 +170,8 @@ Ablations on training objectives (Table 10), layer-wise adapter skipping (Tables
 - [\[CVPR 2026\] VQRAE: Representation Quantization Autoencoders for Multimodal Understanding, Generation and Reconstruction](../../CVPR2026/vlm_efficiency/vqrae_representation_quantization_autoencoders_for_multimodal_understanding_gene.md)
 - [\[ICCV 2025\] ShortV: Efficient Multimodal Large Language Models by Freezing Visual Tokens in Ineffective Layers](../../ICCV2025/vlm_efficiency/shortv_efficient_multimodal_large_language_models_by_freezing_visual_tokens_in_i.md)
 - [\[CVPR 2026\] Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization](../../CVPR2026/vlm_efficiency/quant_experts_token_aware_vlm_quantization.md)
+- [\[ICLR 2027\] VisionWeave: Weaving Elastic Visual Representations as a Native Capability of MLLMs](visionweave_weaving_elastic_visual_representations_as_a_native_capability_of_mll.md)
 
 </div>
+
 <!-- RELATED:END -->

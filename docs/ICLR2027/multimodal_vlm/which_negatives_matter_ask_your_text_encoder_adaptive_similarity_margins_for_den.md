@@ -144,6 +144,8 @@ Controlled ablations under an identical training recipe isolating the loss compo
 - [\[ICLR 2027\] Preserve-and-Compose Training for Composed Image Retrieval](preserve-and-compose_training_for_composed_image_retrieval.md)
 - [\[ICLR 2027\] PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles](polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles.md)
 - [\[NeurIPS 2026\] The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric](../../NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric.md)
+- [\[ACL 2025\] Teaching Vision-Language Models to Ask: Resolving Ambiguity in Visual Questions](../../ACL2025/multimodal_vlm/teaching_vlm_ask_ambiguity.md)
 
 </div>
+
 <!-- RELATED:END -->

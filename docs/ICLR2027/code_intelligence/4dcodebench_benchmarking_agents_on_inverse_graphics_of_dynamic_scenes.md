@@ -147,6 +147,9 @@ The paper analyzes test-time reasoning scaling within GPT-6 Astra (Low / High / 
 - [\[ICLR 2027\] Knowing When to Stop: The Evidence–Action Gap in Coding Agents](knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents.md)
 - [\[NeurIPS 2026\] SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution](../../NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution.md)
 - [\[NeurIPS 2026\] SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks](../../NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative.md)
+- [\[NeurIPS 2026\] SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades](../../NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades.md)
+- [\[ICLR 2026\] InnoGym: Benchmarking the Innovation Potential of AI Agents](../../ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

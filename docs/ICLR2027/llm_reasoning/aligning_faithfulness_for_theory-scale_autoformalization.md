@@ -135,6 +135,9 @@ To isolate whether low scores stem from wrong labels, coarse alignment granulari
 - [\[ICLR 2027\] Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale](multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult.md)
 - [\[ICLR 2026\] Divide and Abstract: Autoformalization via Decomposition and Abstraction Learning](../../ICLR2026/llm_reasoning/divide_and_abstract_autoformalization_via_decomposition_and_abstraction_learning.md)
 - [\[ICLR 2026\] LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction](../../ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative.md)
+- [\[ICLR 2026\] ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization](../../ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization.md)
+- [\[ICLR 2026\] ReForm: Reflective Autoformalization with Prospective Bounded Sequence Optimization](../../ICLR2026/llm_reasoning/reform_reflective_autoformalization_with_prospective_bounded_sequence_optimizati.md)
 
 </div>
+
 <!-- RELATED:END -->

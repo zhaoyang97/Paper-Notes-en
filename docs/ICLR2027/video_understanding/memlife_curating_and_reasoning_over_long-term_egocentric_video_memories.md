@@ -178,9 +178,12 @@ Component ablations of MemLife itself (Table 6) show that progressively adding e
 
 ## Related Papers
 
-- [\[ICLR 2027\] CogniRoute: Learning to Route Social Evidence in Omni-Modal Models](cogniroute_learning_to_route_social_evidence_in_omni-modal_models.md)
-- [\[ICML 2026\] Video-MTR: Reinforced Multi-Turn Reasoning for Long Video Understanding](../../ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding.md)
 - [\[CVPR 2026\] Long-RVOS: A Comprehensive Benchmark for Long-term Referring Video Object Segmentation](../../CVPR2026/video_understanding/long-rvos_a_comprehensive_benchmark_for_long-term_referring_video_object_segment.md)
+- [\[ICML 2026\] Video-MTR: Reinforced Multi-Turn Reasoning for Long Video Understanding](../../ICML2026/video_understanding/video-mtr_reinforced_multi-turn_reasoning_for_long_video_understanding.md)
+- [\[CVPR 2025\] Holmes-VAU: Towards Long-term Video Anomaly Understanding at Any Granularity](../../CVPR2025/video_understanding/holmes-vau_towards_long-term_video_anomaly_understanding_at_any_granularity.md)
+- [\[CVPR 2026\] Question-guided Visual Compression with Memory Feedback for Long-Term Video Understanding](../../CVPR2026/video_understanding/question-guided_visual_compression_with_memory_feedback_for_long-term_video_unde.md)
+- [\[CVPR 2026\] Progressive Cross-Modal Causal Intervention for Long-Term Action Recognition](../../CVPR2026/video_understanding/progressive_cross-modal_causal_intervention_for_long-term_action_recognition.md)
 
 </div>
+
 <!-- RELATED:END -->

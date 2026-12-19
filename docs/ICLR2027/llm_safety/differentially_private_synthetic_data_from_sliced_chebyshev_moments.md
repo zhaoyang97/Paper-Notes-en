@@ -157,10 +157,11 @@ Appendices F.1 and G break down downstream utility across all four learners (Tab
 ## Related Papers
 
 - [\[ICLR 2027\] Tight End-to-End Accounting for Differentially Private Synthetic Data](tight_end-to-end_accounting_for_differentially_private_synthetic_data.md)
-- [\[ACL 2026\] Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)](../../ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat.md)
 - [\[ICLR 2027\] Differentially Private Mixing of Public Datasets Improves Private Learning](differentially_private_mixing_of_public_datasets_improves_private_learning.md)
+- [\[ACL 2026\] Differentially Private Synthetic Text Generation for Retrieval-Augmented Generation (RAG)](../../ACL2026/llm_safety/differentially_private_synthetic_text_generation_for_retrieval-augmented_generat.md)
 - [\[ICML 2025\] POPri: Private Federated Learning using Preference-Optimized Synthetic Data](../../ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data.md)
 - [\[ICLR 2026\] Secret-Protected Evolution for Differentially Private Synthetic Text Generation](../../ICLR2026/llm_safety/secret-protected_evolution_for_differentially_private_synthetic_text_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

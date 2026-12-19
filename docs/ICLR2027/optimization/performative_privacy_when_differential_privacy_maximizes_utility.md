@@ -136,6 +136,8 @@ Appendices A and C examine sensitivity to the leakage threshold $\tau$, populati
 - [\[AAAI 2027\] When Does SGD Learn a Single Neuron beyond Gaussian Inputs?](../../AAAI2027/optimization/when_does_sgd_learn_a_single_neuron_beyond_gaussian_inputs.md)
 - [\[NeurIPS 2026\] Phases of Muon: When Muon Eclipses SignSGD](../../NeurIPS2026/optimization/phases_of_muon_when_muon_eclipses_signsgd.md)
 - [\[ICML 2026\] Utility-Diversity Aware Online Batch Selection for LLM Supervised Fine-tuning](../../ICML2026/optimization/utility-diversity_aware_online_batch_selection_for_llm_supervised_fine-tuning.md)
+- [\[NeurIPS 2026\] When and Why SignSGD Outperforms SGD: A Theoretical Study Based on $\ell_1$-norm Lower Bounds](../../NeurIPS2026/optimization/when_and_why_signsgd_outperforms_sgd_a_theoretical_study_based_on_ell_1-norm_low.md)
 
 </div>
+
 <!-- RELATED:END -->

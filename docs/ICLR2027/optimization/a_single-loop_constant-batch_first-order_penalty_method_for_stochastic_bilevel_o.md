@@ -156,4 +156,5 @@ An ablation on the Mushroom regularization selection task compares SICO against 
 - [\[ICLR 2026\] Single-Loop Byzantine-Resilient Federated Bilevel Optimization](../../ICLR2026/optimization/single-loop_byzantine-resilient_federated_bilevel_optimization.md)
 
 </div>
+
 <!-- RELATED:END -->

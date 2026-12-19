@@ -159,7 +159,10 @@ Component ablations and correspondence-perturbation stress tests on DL3DV-Evalua
 
 - [\[ICLR 2027\] MeRoPE: Metric Rotary Position Embedding for Camera-Controlled Video Generation](merope_metric_rotary_position_embedding_for_camera-controlled_video_generation.md)
 - [\[ICLR 2027\] The Missing Temporal Link: Temporal Context Routing for Script-Driven Audio-Video Generation](the_missing_temporal_link_temporal_context_routing_for_script-driven_audio-video.md)
+- [\[ICML 2026\] MotiMotion: Motion-Controlled Video Generation with Visual Reasoning](../../ICML2026/video_generation/motimotion_motion-controlled_video_generation_with_visual_reasoning.md)
 - [\[ICLR 2027\] Memento: Reconstruct to Remember for Consistent Long Video Generation](memento_reconstruct_to_remember_for_consistent_long_video_generation.md)
+- [\[NeurIPS 2025\] VORTA: Efficient Video Diffusion via Routing Sparse Attention](../../NeurIPS2025/video_generation/vorta_efficient_video_diffusion_via_routing_sparse_attention.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -151,9 +151,10 @@ To isolate the drivers of RAL, the authors vary judge size while holding the gen
 
 - [\[ICLR 2027\] When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain](when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i.md)
 - [\[ICLR 2027\] Explore Broadly, Reason Sharply: Push Small Models Toward the Frontier via Sampling](explore_broadly_reason_sharply_push_small_models_toward_the_frontier_via_samplin.md)
-- [\[ICLR 2027\] LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning](ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md)
 - [\[ICLR 2026\] Generative Adversarial Reasoner: Enhancing LLM Reasoning with Adversarial Reinforcement Learning](../../ICLR2026/llm_reasoning/generative_adversarial_reasoner_enhancing_llm_reasoning_with_adversarial_reinfor.md)
+- [\[ICLR 2027\] LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning](ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md)
 - [\[ICLR 2027\] Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning](train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg.md)
 
 </div>
+
 <!-- RELATED:END -->

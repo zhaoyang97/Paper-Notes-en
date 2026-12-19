@@ -152,4 +152,5 @@ Component-wise ablations on ImageNet 256×256 with $\text{DiT}^{\text{DH}}\text{
 - [\[ICLR 2027\] Registers Matter for Pixel-Space Diffusion Transformers](registers_matter_for_pixel-space_diffusion_transformers.md)
 
 </div>
+
 <!-- RELATED:END -->

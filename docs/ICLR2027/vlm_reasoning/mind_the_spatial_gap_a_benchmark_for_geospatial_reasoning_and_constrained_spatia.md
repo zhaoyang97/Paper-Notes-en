@@ -126,6 +126,8 @@ To dissect how input modality and relation family govern failure modes, the tabl
 - [\[ICLR 2026\] Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models](../../ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang.md)
 - [\[ICLR 2026\] OmniSpatial: Towards Comprehensive Spatial Reasoning Benchmark for Vision Language Models](../../ICLR2026/vlm_reasoning/omnispatial_towards_comprehensive_spatial_reasoning_benchmark_for_vision_languag.md)
 - [\[CVPR 2025\] ESPIRE: A Diagnostic Benchmark for Embodied Spatial Reasoning of Vision-Language Models](../../CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_.md)
+- [\[AAAI 2027\] Think, Then Look: Active Spatial Reasoning for House-Scale 3D Scene Understanding](../../AAAI2027/vlm_reasoning/think_then_look_active_spatial_reasoning_for_house-scale_3d_scene_understanding.md)
 
 </div>
+
 <!-- RELATED:END -->

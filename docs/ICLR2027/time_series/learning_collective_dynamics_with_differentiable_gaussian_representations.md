@@ -162,4 +162,5 @@ The tables below summarize representation ablations under standard recommendatio
 - [\[NeurIPS 2025\] Learning Time-Scale Invariant Population-Level Neural Representations](../../NeurIPS2025/time_series/learning_time-scale_invariant_population-level_neural_representations.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -157,6 +157,8 @@ The table below aggregates phase-level costs, learning share, learning speed, ex
 - [\[ICLR 2027\] MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling](metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en.md)
 - [\[ICLR 2027\] EvoHarnessBench: Can Your Agents Keep Pace with an Evolving Harness?](evoharnessbench_can_your_agents_keep_pace_with_an_evolving_harness.md)
 - [\[ICLR 2027\] AgentTime: Can Agents Estimate and Control Their Own Runtime?](agenttime_can_agents_estimate_and_control_their_own_runtime.md)
+- [\[ICLR 2027\] The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators](the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators.md)
 
 </div>
+
 <!-- RELATED:END -->

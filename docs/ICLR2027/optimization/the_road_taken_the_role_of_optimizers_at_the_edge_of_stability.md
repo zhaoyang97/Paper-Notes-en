@@ -179,4 +179,5 @@ Two additional analyses isolate higher-order geometry and window statistics. Com
 - [\[ICML 2026\] Conflicting Biases at the Edge of Stability: Norm versus Sharpness Regularization](../../ICML2026/optimization/conflicting_biases_at_the_edge_of_stability_norm_versus_sharpness_regularization.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -162,9 +162,11 @@ Removing either media blinding (`- Blinding`, keeping detection/selection but pa
 ## Related Papers
 
 - [\[ACL 2026\] What's Missing in Screen-to-Action? Towards a UI-in-the-Loop Paradigm for Multimodal GUI Reasoning](../../ACL2026/vlm_reasoning/what39s_missing_in_screen-to-action_towards_a_ui-in-the-loop_paradigm_for_multim.md)
-- [\[ICLR 2027\] Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models](lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu.md)
 - [\[ACL 2026\] TableVista: Benchmarking Multimodal Table Reasoning under Visual and Structural Complexity](../../ACL2026/vlm_reasoning/tablevista_benchmarking_multimodal_table_reasoning_under_visual_and_structural_c.md)
+- [\[ICLR 2027\] Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models](lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu.md)
 - [\[NeurIPS 2025\] Video-R1: Reinforcing Video Reasoning in MLLMs](../../NeurIPS2025/vlm_reasoning/video-r1_reinforcing_video_reasoning_in_mllms.md)
+- [\[ICML 2026\] LIMSSR: LLM-Driven Sequence-to-Score Reasoning under Training-Time Incomplete Multimodal Observations](../../ICML2026/vlm_reasoning/limssr_llm-driven_sequence-to-score_reasoning_under_training-time_incomplete_mul.md)
 
 </div>
+
 <!-- RELATED:END -->

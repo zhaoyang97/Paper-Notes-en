@@ -168,4 +168,5 @@ Rather than a single-model ablation, SPBench evaluates ranking stability using K
 - [\[CVPR 2025\] GeoChemAD: Benchmarking Unsupervised Geochemical Anomaly Detection for Mineral Exploration](../../CVPR2025/earth_science/geochemad_benchmarking_unsupervised_geochemical_anomaly_detection_for_mineral_ex.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -153,6 +153,8 @@ The table below consolidates the structural pool ablation, causal-direction brea
 - [\[ICLR 2027\] Spectra: Exact Component Transport for Test-Time Prior Adaptation in Simulation-Based Inference](spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b.md)
 - [\[ICLR 2027\] Bridging the Gap Between Homogeneous and Heterogeneous Asynchronous Optimization Is Surprisingly Difficult](bridging_the_gap_between_homogeneous_and_heterogeneous_asynchronous_optimization.md)
 - [\[ICLR 2027\] Weight Decay and Neuron Condensation: A Three-Stage Analysis of Two-Layer ReLU Networks](weight_decay_and_neuron_condensation_a_three-stage_analysis_of_two-layer_relu_ne.md)
+- [\[ICLR 2027\] Traversing the solution space of neural networks with Hessian Null Space Continuation](traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -155,7 +155,10 @@ Functional relevance of high- vs. low-gridness dorsal bases ($k=9$) via subspace
 
 - [\[ICLR 2027\] Emergent World Models in Grid Walkers: An Exactly Solvable Case Study](emergent_world_models_in_grid_walkers_an_exactly_solvable_case_study.md)
 - [\[NeurIPS 2025\] Additive Models Explained: A Computational Complexity Approach](../../NeurIPS2025/interpretability/additive_models_explained_a_computational_complexity_approach.md)
+- [\[ICLR 2026\] Persona Features Control Emergent Misalignment](../../ICLR2026/interpretability/persona_features_control_emergent_misalignment.md)
+- [\[ICML 2025\] What Makes an Ensemble (Un)interpretable?](../../ICML2025/interpretability/what_makes_an_ensemble_un_interpretable.md)
 - [\[ACL 2025\] A Dual-Perspective NLG Meta-Evaluation Framework with Automatic Benchmark and Better Interpretability](../../ACL2025/interpretability/a_dual-perspective_nlg_meta-evaluation_framework_with_automatic_benchmark_and_be.md)
 
 </div>
+
 <!-- RELATED:END -->

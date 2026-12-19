@@ -156,4 +156,5 @@ Three diagnostic studies isolate why episodes fail: (1) fitting the true structu
 - [\[AAAI 2027\] On Evaluating and Improving LLM-generated Scientific Concept Explanations](../../AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations.md)
 
 </div>
+
 <!-- RELATED:END -->

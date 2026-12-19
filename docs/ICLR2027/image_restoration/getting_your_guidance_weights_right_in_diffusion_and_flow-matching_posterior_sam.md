@@ -161,6 +161,8 @@ Effect of calibration set size $N$ on FFHQ (with per-timestep compute time):
 - [\[ICML 2026\] Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules](../../ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz.md)
 - [\[ICLR 2027\] Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate](super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate.md)
 - [\[ICLR 2026\] A Statistical Benchmark for Diffusion-Posterior-Sampling Algorithms](../../ICLR2026/image_restoration/a_statistical_benchmark_for_diffusion-posterior-sampling_algorithms.md)
+- [\[ICLR 2027\] Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data](reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da.md)
 
 </div>
+
 <!-- RELATED:END -->

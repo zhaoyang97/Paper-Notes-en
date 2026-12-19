@@ -171,7 +171,8 @@ On a dual-arm AgileX PIPER real robot, CogWAM achieves 94/120 (78.3%) success ac
 - [\[ICLR 2027\] Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning](do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con.md)
 - [\[ICLR 2027\] FlowWAM: Optical Flow as a Unified Action Representation for World Action Models](flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md)
 - [\[ICLR 2027\] Long-WAM: Scaling the Context of World-Action Models](long-wam_scaling_the_context_of_world-action_models.md)
-- [\[ICLR 2026\] ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction](../../ICLR2026/robotics/enact_evaluating_embodied_cognition_with_world_modeling_of_egocentric_interactio.md)
+- [\[ICLR 2027\] OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining](openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai.md)
 
 </div>
+
 <!-- RELATED:END -->

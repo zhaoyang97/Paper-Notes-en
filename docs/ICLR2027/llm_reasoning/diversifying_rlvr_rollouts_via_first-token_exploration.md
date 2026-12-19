@@ -156,7 +156,11 @@ Under a strictly matched setup (Qwen2.5-3B-Instruct, GSM8K, GRPO, $G=8$), the au
 ## Related Papers
 
 - [\[ICLR 2027\] Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale](multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult.md)
-- [\[ICLR 2027\] The Missing Primitive: Diagnosing and Repairing Mathematical Reasoning in Large Language Models](the_missing_primitive_diagnosing_and_repairing_mathematical_reasoning_in_large_l.md)
+- [\[ICLR 2026\] HiPO: Self-Hint Policy Optimization for RLVR](../../ICLR2026/llm_reasoning/hipo_self-hint_policy_optimization_for_rlvr.md)
+- [\[ICLR 2026\] Quantile Advantage Estimation: Stabilizing RLVR for LLM Reasoning](../../ICLR2026/llm_reasoning/quantile_advantage_estimation_stabilizing_rlvr_for_llm_reasoning.md)
+- [\[EMNLP 2026\] SimLens: Two-Token Continuation for Early Exit in Single-Token Decision Tasks](../../EMNLP2026/llm_reasoning/simlens_two_token_continuation_for_early_exit_in_single_token_decision_tasks_1568.md)
+- [\[ICLR 2026\] Beyond Magnitude: Leveraging Direction of RLVR Updates for LLM Reasoning](../../ICLR2026/llm_reasoning/beyond_magnitude_leveraging_direction_of_rlvr_updates_for_llm_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

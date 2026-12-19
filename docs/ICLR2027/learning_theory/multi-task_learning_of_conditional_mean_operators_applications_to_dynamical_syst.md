@@ -181,9 +181,11 @@ The authors evaluate transfer sensitivity to source sample size $n$ and task cou
 ## Related Papers
 
 - [\[ICLR 2027\] Consistent Learning-to-Defer with Expert-Conditional Advice](consistent_learning-to-defer_with_expert-conditional_advice.md)
-- [\[ICLR 2026\] Neural Collapse in Multi-Task Learning](../../ICLR2026/learning_theory/neural_collapse_in_multi-task_learning.md)
 - [\[ICLR 2026\] On learning linear dynamical systems in context with attention layers](../../ICLR2026/learning_theory/on_learning_linear_dynamical_systems_in_context_with_attention_layers.md)
+- [\[ICLR 2026\] Neural Collapse in Multi-Task Learning](../../ICLR2026/learning_theory/neural_collapse_in_multi-task_learning.md)
+- [\[ICLR 2026\] Epistemic Uncertainty Quantification To Improve Decisions From Black-Box Models](../../ICLR2026/learning_theory/epistemic_uncertainty_quantification_to_improve_decisions_from_black-box_models.md)
 - [\[ICLR 2026\] A New Approach to Controlling Linear Dynamical Systems](../../ICLR2026/learning_theory/a_new_approach_to_controlling_linear_dynamical_systems.md)
 
 </div>
+
 <!-- RELATED:END -->

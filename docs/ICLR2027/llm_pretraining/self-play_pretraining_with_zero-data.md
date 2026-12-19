@@ -158,6 +158,8 @@ Single-factor reward ablations on 1M-parameter learners (4-seed ensemble validat
 - [\[ICLR 2027\] Pretraining Latent Information Feedback Transformers with Teacher Supervision](pretraining_latent_information_feedback_transformers_with_teacher_supervision.md)
 - [\[ICLR 2027\] Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior.md)
 - [\[ICLR 2027\] Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
+- [\[ICLR 2027\] LinMix: Data Mixing as Linear Domain Attribution](linmix_data_mixing_as_linear_domain_attribution.md)
 
 </div>
+
 <!-- RELATED:END -->

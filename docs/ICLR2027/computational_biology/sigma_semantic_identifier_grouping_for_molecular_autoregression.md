@@ -165,10 +165,11 @@ Table 3 isolates the effect of chemically correct hidden-state correspondence fr
 ## Related Papers
 
 - [\[ICML 2026\] SIGMA: Structure-Invariant Generative Molecular Alignment for Chemical Language Models via Autoregressive Contrastive Learning](../../ICML2026/computational_biology/sigma_structure-invariant_generative_molecular_alignment_for_chemical_language_m.md)
-- [\[NeurIPS 2025\] ConfRover: Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression](../../NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg.md)
 - [\[ICLR 2027\] SupraTITO: Transferable Generative Molecular Dynamics for Supramolecular Systems](supratito_transferable_generative_molecular_dynamics_for_supramolecular_systems.md)
+- [\[NeurIPS 2025\] ConfRover: Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression](../../NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg.md)
 - [\[ICLR 2027\] CalibHyper: Chance-Corrected Relational Hypergraphs for Few-Shot Molecular Property Prediction](calibhyper_chance-corrected_relational_hypergraphs_for_few-shot_molecular_proper.md)
 - [\[ICLR 2027\] GEMS: MOLECULAR STRUCTURE ELUCIDATION AS LEARNED SEARCH OVER ISOMER GRAPHS](gems_molecular_structure_elucidation_as_learned_search_over_isomer_graphs.md)
 
 </div>
+
 <!-- RELATED:END -->

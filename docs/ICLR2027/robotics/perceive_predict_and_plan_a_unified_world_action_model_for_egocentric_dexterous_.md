@@ -163,7 +163,8 @@ The model is trained on EgoDex, EgoLive, and ARCTIC clips (81 frames at 16 fps, 
 - [\[ICLR 2027\] FlowWAM: Optical Flow as a Unified Action Representation for World Action Models](flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md)
 - [\[ICLR 2027\] World Action Modeling with Progressive Visual Planning](world_action_modeling_with_progressive_visual_planning.md)
 - [\[ICLR 2027\] EgoMatrix: Physically Faithful Dexterous Robot Demonstrations from Egocentric Human Videos](egomatrix_physically_faithful_dexterous_robot_demonstrations_from_egocentric_hum.md)
-- [\[ICLR 2027\] Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
+- [\[ICLR 2027\] OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining](openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai.md)
 
 </div>
+
 <!-- RELATED:END -->

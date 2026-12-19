@@ -157,4 +157,5 @@ Beyond measuring latent world-model gains in simulation (frozen DINOv3 ViT-B/16 
 - [\[ICLR 2027\] FastOPD: On-Policy Distillation for Lightweight VLA Deployment](fastopd_on-policy_distillation_for_lightweight_vla_deployment.md)
 
 </div>
+
 <!-- RELATED:END -->

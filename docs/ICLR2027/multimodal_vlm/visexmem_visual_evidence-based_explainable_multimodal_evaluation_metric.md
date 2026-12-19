@@ -179,8 +179,10 @@ Training-stage ablation across five benchmarks at 4B and 9B scales (Verification
 
 - [\[ICLR 2027\] Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models](visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu.md)
 - [\[ICLR 2027\] AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding](agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding.md)
+- [\[ACL 2026\] Utility-Oriented Visual Evidence Selection for Multimodal Retrieval-Augmented Generation](../../ACL2026/multimodal_vlm/utility-oriented_visual_evidence_selection_for_multimodal_retrieval-augmented_ge.md)
 - [\[NeurIPS 2026\] The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric](../../NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric.md)
 - [\[CVPR 2026\] Learning complete and explainable visual representations from itemized text supervision](../../CVPR2026/multimodal_vlm/learning_complete_and_explainable_visual_representations_from_itemized_text_supe.md)
 
 </div>
+
 <!-- RELATED:END -->

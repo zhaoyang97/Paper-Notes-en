@@ -180,11 +180,12 @@ Against open-sourced coding models, LaDi-RL approaches rStar-Coder (77.08 vs. 80
 
 ## Related Papers
 
-- [\[ICLR 2027\] Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space](next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten.md)
 - [\[ICLR 2027\] Binary Discrete Diffusion: Candidate-Set Diffusion for Logic and Planning Tasks](binary_discrete_diffusion_candidate-set_diffusion_for_logic_and_planning_tasks.md)
+- [\[ICLR 2027\] Next Thoughts Are Distributions: Generative Autoregressive Reasoning in the Latent Space](next_thoughts_are_distributions_generative_autoregressive_reasoning_in_the_laten.md)
 - [\[ICLR 2027\] Nice Fold or Hero Call: Learning Budget-Efficient Thinking under Policy-Dependent Solvability](nice_fold_or_hero_call_learning_budget-efficient_thinking_under_policy-dependent.md)
 - [\[ICLR 2026\] RL of Thoughts: Navigating LLM Reasoning with Inference-Time Reinforcement Learning](../../ICLR2026/llm_reasoning/rl_of_thoughts_navigating_llm_reasoning_with_inference-time_reinforcement_learni.md)
 - [\[ICLR 2027\] Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale](multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult.md)
 
 </div>
+
 <!-- RELATED:END -->

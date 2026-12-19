@@ -177,6 +177,8 @@ In symbolic phase ablations on a random 500-file Goedel-Workbook slice (Table 9)
 - [\[ICLR 2027\] When Updating Stops Being Learning: Rethinking LLM Self-Evolution via learnable information gain](when_updating_stops_being_learning_rethinking_llm_self-evolution_via_learnable_i.md)
 - [\[ICLR 2027\] Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning](train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg.md)
 - [\[ICLR 2027\] Test-Time Adaptation of Reasoning Strategies with Bayesian Nonparametric Memory](test-time_adaptation_of_reasoning_strategies_with_bayesian_nonparametric_memory.md)
+- [\[ICLR 2027\] Aligning Faithfulness for Theory-Scale Autoformalization](aligning_faithfulness_for_theory-scale_autoformalization.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -141,9 +141,12 @@ Comparing the four internal variants—D (Decomposed, neither fused), M (fused M
 
 ## Related Papers
 
+- [\[NeurIPS 2025\] Approximate Domain Unlearning for Vision-Language Models](../../NeurIPS2025/llm_safety/approximate_domain_unlearning_for_visionlanguage_models.md)
 - [\[ICLR 2027\] Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models](defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo.md)
-- [\[ICLR 2027\] OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen.md)
 - [\[ACL 2026\] SWAN: Semantic Watermarking with Abstract Meaning Representation](../../ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation.md)
+- [\[ICLR 2027\] OLMo-Detect: A Multi-Stage, Confounder-Controlled Benchmark for Membership Inference on Large Language Models](olmo-detect_a_multi-stage_confounder-controlled_benchmark_for_membership_inferen.md)
+- [\[ICLR 2027\] Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models.md)
 
 </div>
+
 <!-- RELATED:END -->

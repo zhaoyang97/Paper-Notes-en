@@ -165,8 +165,11 @@ All ablations train ViT-L on ImageNet-22k for 250k steps and report ImageNet-1k 
 ## Related Papers
 
 - [\[ICLR 2027\] Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection](predictive_closure_a_set-level_characterization_of_jepas_feature_selection.md)
-- [\[ICLR 2027\] Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data](rethinking_representation_geometry_in_supervised_contrastive_learning_under_long.md)
 - [\[NeurIPS 2025\] Self-Supervised Contrastive Learning is Approximately Supervised Contrastive Learning](../../NeurIPS2025/self_supervised/self-supervised_contrastive_learning_is_approximately_supervised_contrastive_lea.md)
+- [\[ICLR 2026\] On the Alignment Between Supervised and Self-Supervised Contrastive Learning](../../ICLR2026/self_supervised/on_the_alignment_between_supervised_and_self-supervised_contrastive_learning.md)
+- [\[ICLR 2027\] Rethinking Representation Geometry in Supervised Contrastive Learning under Long-Tailed Data](rethinking_representation_geometry_in_supervised_contrastive_learning_under_long.md)
+- [\[ICML 2025\] ReSA: Clustering Properties of Self-Supervised Learning](../../ICML2025/self_supervised/clustering_properties_of_self-supervised_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

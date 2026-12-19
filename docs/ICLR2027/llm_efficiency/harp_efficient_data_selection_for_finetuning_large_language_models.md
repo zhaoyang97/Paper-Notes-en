@@ -141,6 +141,8 @@ Ablations on Qwen3-4B-Base with WizardLM (3 seeds) isolate hierarchy partitionin
 - [\[ICLR 2026\] PLoP: Precise LoRA Placement for Efficient Finetuning of Large Models](../../ICLR2026/llm_efficiency/plop_precise_lora_placement_for_efficient_finetuning_of_large_models.md)
 - [\[ICLR 2027\] On the SPOT: Enhancing Speculative Decoding for Diffusion Language Models via Commit-Order Prediction](on_the_spot_enhancing_speculative_decoding_for_diffusion_language_models_via_com.md)
 - [\[ICLR 2027\] MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models](melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo.md)
+- [\[EMNLP 2026\] MemDefrag: Latent Memory Defragmentation for Large Language Models](../../EMNLP2026/llm_efficiency/memdefrag_latent_memory_defragmentation_for_large_language_models.md)
 
 </div>
+
 <!-- RELATED:END -->

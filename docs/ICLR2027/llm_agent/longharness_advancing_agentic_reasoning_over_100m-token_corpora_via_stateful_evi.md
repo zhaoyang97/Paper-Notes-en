@@ -153,6 +153,8 @@ Using GPT-5.6-Luna (temperature 0) to audit incorrect trajectories, the authors 
 - [\[ACL 2026\] Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems](../../ACL2026/llm_agent/rethinking_reasoning-intensive_retrieval_evaluating_and_advancing_retrievers_in_.md)
 - [\[ICLR 2026\] MedAgent-Pro: Towards Evidence-based Multi-modal Medical Diagnosis via Reasoning Agentic Workflow](../../ICLR2026/llm_agent/medagent-pro_towards_evidence-based_multi-modal_medical_diagnosis_via_reasoning_.md)
 - [\[ICLR 2027\] JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution.md)
+- [\[ICLR 2027\] RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](rrsi_regularized_recursive_self-improvement_of_agent_harnesses.md)
 
 </div>
+
 <!-- RELATED:END -->

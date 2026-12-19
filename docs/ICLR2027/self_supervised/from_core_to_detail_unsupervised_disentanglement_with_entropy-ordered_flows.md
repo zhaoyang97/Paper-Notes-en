@@ -159,4 +159,5 @@ Mixing-layer architecture ablation on CelebA (Table G.1, 100 epochs, 3 seeds per
 - [\[ECCV 2024\] Rethinking Unsupervised Outlier Detection via Multiple Thresholding](../../ECCV2024/self_supervised/rethinking_unsupervised_outlier_detection_via_multiple_thresholding.md)
 
 </div>
+
 <!-- RELATED:END -->

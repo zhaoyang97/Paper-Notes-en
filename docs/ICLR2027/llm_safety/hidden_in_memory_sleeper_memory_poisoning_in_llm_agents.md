@@ -168,7 +168,8 @@ Table 4 presents the provider-setup swap ablation (100 samples: 50 Behavior + 50
 - [\[ICLR 2027\] Where You Inject Matters: The Trust Region Effect in LLM Agents](where_you_inject_matters_the_trust_region_effect_in_llm_agents.md)
 - [\[ICLR 2027\] Sequential Data Poisoning in LLM Post-Training](sequential_data_poisoning_in_llm_post-training.md)
 - [\[ICLR 2027\] PrivacyAlign: Contextual Privacy Alignment for LLM Agents](privacyalign_contextual_privacy_alignment_for_llm_agents.md)
-- [\[ICLR 2027\] Towards Safe Autonomy for Computer Use](towards_safe_autonomy_for_computer_use.md)
+- [\[ACL 2025\] Unveiling Privacy Risks in LLM Agent Memory](../../ACL2025/llm_safety/mextra_agent_memory_privacy.md)
 
 </div>
+
 <!-- RELATED:END -->

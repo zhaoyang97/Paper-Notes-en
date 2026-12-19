@@ -165,6 +165,8 @@ Component ablation on 40 matched 60-minute Moshi CANDOR replays (Table 3) and DR
 - [\[ICML 2026\] MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models](../../ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models.md)
 - [\[ICLR 2027\] Phonological Interference in Multilingual Speech Models](phonological_interference_in_multilingual_speech_models.md)
 - [\[NeurIPS 2026\] Decoupling Conversational Dynamics in Full-Duplex Spoken Models through Reinforcement Learning](../../NeurIPS2026/audio_speech/decoupling_conversational_dynamics_in_full-duplex_spoken_models_through_reinforc.md)
+- [\[ICLR 2027\] MuLA-Bench: A Multilingual Long-Form Audio Understanding Benchmark via Multi-Tier Auditing](mula-bench_a_multilingual_long-form_audio_understanding_benchmark_via_multi-tier.md)
 
 </div>
+
 <!-- RELATED:END -->

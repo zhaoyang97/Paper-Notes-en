@@ -161,6 +161,8 @@ The table below consolidates cross-prompt stability, cross-prover consensus, pre
 - [\[ACL 2026\] FormalScience: Scalable Human-in-the-Loop Autoformalisation of Science with Agentic Code Generation in Lean](../../ACL2026/code_intelligence/formalscience_scalable_human-in-the-loop_autoformalisation_of_science_with_agent.md)
 - [\[ACL 2026\] Discover and Prove: An Open-source Agentic Framework for Hard Mode Automated Theorem Proving in Lean 4](../../ACL2026/code_intelligence/discover_and_prove_an_open-source_agentic_framework_for_hard_mode_automated_theo.md)
 - [\[ICML 2026\] AlgoVeri: An Aligned Benchmark for Verified Code Generation on Classical Algorithms](../../ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith.md)
+- [\[ICLR 2027\] DuoDiscover: Code Optimization by Discovering What to Optimize and How to Evaluate](duodiscover_code_optimization_by_discovering_what_to_optimize_and_how_to_evaluat.md)
 
 </div>
+
 <!-- RELATED:END -->

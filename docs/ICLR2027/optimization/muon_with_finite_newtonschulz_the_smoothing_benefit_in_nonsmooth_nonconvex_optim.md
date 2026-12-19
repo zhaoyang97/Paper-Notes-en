@@ -154,8 +154,9 @@ Appendix G tests the depth-controlled penalty–stability tradeoff on a syntheti
 - [\[ICLR 2027\] Muon is Not That Special: Random or Inverted Spectra Work Just as Well](muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well.md)
 - [\[ICLR 2027\] Predictive Dual Smoothing for Column Generation](predictive_dual_smoothing_for_column_generation.md)
 - [\[ICLR 2026\] Convergence of Muon with Newton-Schulz](../../ICLR2026/optimization/convergence_of_muon_with_newton-schulz.md)
-- [\[ICLR 2027\] Constant Regret in Finite Games via Higher-Order Optimism](constant_regret_in_finite_games_via_higher-order_optimism.md)
 - [\[ICLR 2027\] Riemannian Newton Methods with Statistical Inference](riemannian_newton_methods_with_statistical_inference.md)
+- [\[ICLR 2027\] Constant Regret in Finite Games via Higher-Order Optimism](constant_regret_in_finite_games_via_higher-order_optimism.md)
 
 </div>
+
 <!-- RELATED:END -->

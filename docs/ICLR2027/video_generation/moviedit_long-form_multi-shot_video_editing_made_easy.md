@@ -167,6 +167,8 @@ Inference efficiency ablation at 540p resolution and 361 frames on 8 NVIDIA H100
 - [\[NeurIPS 2026\] EntityBench: Towards Entity-Consistent Long-Range Multi-Shot Video Generation](../../NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation.md)
 - [\[CVPR 2026\] HoloCine: Holistic Generation of Cinematic Multi-Shot Long Video Narratives](../../CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives.md)
 - [\[ICLR 2027\] Memento: Reconstruct to Remember for Consistent Long Video Generation](memento_reconstruct_to_remember_for_consistent_long_video_generation.md)
+- [\[ICML 2026\] LocoT2V-Bench: Benchmarking Long-form and Complex Text-to-Video Generation](../../ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

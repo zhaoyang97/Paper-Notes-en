@@ -149,10 +149,11 @@ Controller architecture ablation with fixed solver state and training objective:
 ## Related Papers
 
 - [\[ICLR 2027\] Acceleration and its Limits in Gaussian Variational Inference](acceleration_and_its_limits_in_gaussian_variational_inference.md)
+- [\[ICLR 2027\] Whitening Improves Robustness to Spurious Correlations in Linear Probes](whitening_improves_robustness_to_spurious_correlations_in_linear_probes.md)
 - [\[ICLR 2026\] From Sequential to Parallel: Reformulating Dynamic Programming as GPU Kernels for Large-Scale Stochastic Combinatorial Optimization](../../ICLR2026/optimization/from_sequential_to_parallel_reformulating_dynamic_programming_as_gpu_kernels_for.md)
 - [\[ICLR 2027\] DCEmbed: Scalable Optimization over Neural Surrogates](dcembed_scalable_optimization_over_neural_surrogates.md)
-- [\[ICLR 2027\] Whitening Improves Robustness to Spurious Correlations in Linear Probes](whitening_improves_robustness_to_spurious_correlations_in_linear_probes.md)
-- [\[ICLR 2027\] Online Automated Algorithm Design with Large Language Models](online_automated_algorithm_design_with_large_language_models.md)
+- [\[ICLR 2027\] Learn Feasibility Once, Optimize All Objectives: Derivative-Free Diffusion Models for Chance-Constrained Programming](learn_feasibility_once_optimize_all_objectives_derivative-free_diffusion_models_.md)
 
 </div>
+
 <!-- RELATED:END -->

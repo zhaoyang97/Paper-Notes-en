@@ -154,4 +154,5 @@ Comparing dimension-expansion strategies at the 500M scale (each taking the best
 - [\[ICLR 2026\] STEM: Scaling Transformers with Embedding Modules](../../ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules.md)
 
 </div>
+
 <!-- RELATED:END -->

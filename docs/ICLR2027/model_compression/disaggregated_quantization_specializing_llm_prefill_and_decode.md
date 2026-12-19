@@ -152,6 +152,8 @@ Table 2 evaluates prefiller–decoder interoperability on Qwen3.8-27B (%), compa
 - [\[ICLR 2027\] XOR-Trellis: Ultra-Low-Complexity Dequantization and Curvature-Aware Hadamard-Free LLM Quantization](xor-trellis_ultra-low-complexity_dequantization_and_curvature-aware_hadamard-fre.md)
 - [\[ICML 2025\] FlatQuant: Flatness Matters for LLM Quantization](../../ICML2025/model_compression/flatquant_flatness_matters_for_llm_quantization.md)
 - [\[ICLR 2026\] SERQ: Saliency-Aware Low-Rank Error Reconstruction for LLM Quantization](../../ICLR2026/model_compression/serq_saliency-aware_low-rank_error_reconstruction_for_llm_quantization.md)
+- [\[ICLR 2027\] JARQ: Joint Alternating Refinement for Quantization](jarq_joint_alternating_refinement_for_quantization.md)
 
 </div>
+
 <!-- RELATED:END -->

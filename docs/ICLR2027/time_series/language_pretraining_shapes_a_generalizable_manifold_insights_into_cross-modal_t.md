@@ -166,6 +166,8 @@ The $2 \times 2$ probe ablation above confirms that neither transformer architec
 - [\[ACL 2025\] CTPD: Cross-Modal Temporal Pattern Discovery for Enhanced Multimodal Electronic Health Records Analysis](../../ACL2025/time_series/ctpd_cross-modal_temporal_pattern_discovery_for_enhanced_multimodal_electronic_h.md)
 - [\[ICML 2025\] Learning Soft Sparse Shapes for Efficient Time-Series Classification](../../ICML2025/time_series/learning_soft_sparse_shapes_for_efficient_time-series_classification.md)
 - [\[ICLR 2026\] Repurposing Foundation Model for Generalizable Medical Time Series Classification](../../ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio.md)
+- [\[ICML 2026\] Mix, Don't Pick: Why Synthetic Corpus Composition Matters for Time Series Foundation Model Pretraining](../../ICML2026/time_series/mix_dont_pick_why_synthetic_corpus_composition_matters_for_time_series_foundatio.md)
 
 </div>
+
 <!-- RELATED:END -->

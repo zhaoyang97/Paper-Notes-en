@@ -158,8 +158,10 @@ Table 4 (Targeted LoRA on LIBERO-Spatial with $\pi_{0.5}$, rank=32, Success Rate
 
 - [\[ICLR 2027\] P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning](p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi.md)
 - [\[ICLR 2027\] Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration](dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration.md)
-- [\[ICLR 2027\] OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework](openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-.md)
 - [\[ICLR 2026\] SimpleVLA-RL: Scaling VLA Training via Reinforcement Learning](../../ICLR2026/robotics/simplevla-rl_scaling_vla_training_via_reinforcement_learning.md)
+- [\[ICLR 2027\] OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework](openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-.md)
+- [\[ICLR 2027\] FastOPD: On-Policy Distillation for Lightweight VLA Deployment](fastopd_on-policy_distillation_for_lightweight_vla_deployment.md)
 
 </div>
+
 <!-- RELATED:END -->

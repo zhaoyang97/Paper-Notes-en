@@ -141,10 +141,12 @@ On 7B / 4×GH200, Muon step time drops from 360.6 ms to 59.6 ms (6.05× speedup)
 
 ## Related Papers
 
+- [\[ICLR 2026\] MT-DAO: Multi-Timescale Distributed Adaptive Optimizers with Local Updates](../../ICLR2026/optimization/mt-dao_multi-timescale_distributed_adaptive_optimizers_with_local_updates.md)
+- [\[NeurIPS 2026\] Pion: A Spectrum-Preserving Optimizer via Orthogonal Equivalence Transformation](../../NeurIPS2026/optimization/pion_a_spectrum-preserving_optimizer_via_orthogonal_equivalence_transformation.md)
 - [\[ICLR 2027\] Muon is Not That Special: Random or Inverted Spectra Work Just as Well](muon_is_not_that_special_random_or_inverted_spectra_work_just_as_well.md)
 - [\[ICLR 2027\] Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization](muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md)
-- [\[ICLR 2027\] Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent](broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen.md)
-- [\[ICLR 2027\] Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining](curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra.md)
+- [\[ICLR 2026\] Learning to Recall with Transformers Beyond Orthogonal Embeddings](../../ICLR2026/optimization/learning_to_recall_with_transformers_beyond_orthogonal_embeddings.md)
 
 </div>
+
 <!-- RELATED:END -->

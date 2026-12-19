@@ -152,6 +152,9 @@ The table below contrasts PathLapPE with and without EdgeSPE across transductive
 - [\[ICLR 2026\] LEAP: Local ECT-Based Learnable Positional Encodings for Graphs](../../ICLR2026/graph_learning/leap_local_ect-based_learnable_positional_encodings_for_graphs.md)
 - [\[AAAI 2026\] Skill Path: Unveiling Language Skills from Circuit Graphs](../../AAAI2026/graph_learning/skill_path_unveiling_language_skills_from_circuit_graphs.md)
 - [\[ICML 2026\] Understanding Truncated Positional Encodings for Graph Neural Networks](../../ICML2026/graph_learning/understanding_truncated_positional_encodings_for_graph_neural_networks.md)
+- [\[AAAI 2026\] Enhancing Logical Expressiveness in GNNs via Path-Neighbor Aggregation](../../AAAI2026/graph_learning/enhancing_logical_expressiveness_in_graph_neural_networks_via_path-neighbor_aggr.md)
+- [\[ICLR 2026\] Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding](../../ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding.md)
 
 </div>
+
 <!-- RELATED:END -->

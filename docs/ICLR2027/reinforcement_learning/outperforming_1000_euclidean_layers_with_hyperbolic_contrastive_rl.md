@@ -142,4 +142,5 @@ On 8 OGBench offline navigation and stitching tasks, the table compares Euclidea
 - [\[ICLR 2026\] Understanding and Improving Hyperbolic Deep Reinforcement Learning](../../ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -146,6 +146,9 @@ Weight localization at the trough (step 50) shows that in the attention-only Tra
 - [\[ICLR 2026\] Learning is Forgetting: LLM Training As Lossy Compression](../../ICLR2026/interpretability/learning_is_forgetting_llm_training_as_lossy_compression.md)
 - [\[AAAI 2027\] HaarSAE: A Concept Is a Neighbourhood, Not an Atom](../../AAAI2027/interpretability/haarsae_a_concept_is_a_neighbourhood_not_an_atom.md)
 - [\[ICLR 2027\] Steering Language Model Goals with Value Transplant](steering_language_model_goals_with_value_transplant.md)
+- [\[ICLR 2027\] D-Scope: Decomposing and Steering Diffusion Transformers with Sparse Autoencoders](d-scope_decomposing_and_steering_diffusion_transformers_with_sparse_autoencoders.md)
+- [\[ICLR 2027\] dattri-LLM: A Unified and Efficient Library for Training Data Attribution at LLM Scale](dattri-llm_a_unified_and_efficient_library_for_training_data_attribution_at_llm_.md)
 
 </div>
+
 <!-- RELATED:END -->

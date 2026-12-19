@@ -161,7 +161,9 @@ The tables below summarize the five-variant component ablation on GPT-4.1-mini w
 - [\[AAAI 2027\] Controlled Memory Interference in Continual LLM Agents](../../AAAI2027/llm_agent/controlled_memory_interference_in_continual_llm_agents.md)
 - [\[ICLR 2027\] RPMem: Learning Long-Term Recurrent Parametric Memory Across Sessions for LLM Agents](rpmem_learning_long-term_recurrent_parametric_memory_across_sessions_for_llm_age.md)
 - [\[ICLR 2027\] Learning What to Remember: Long-horizon Counterfactual Memory Optimization](learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md)
+- [\[ICLR 2027\] LongHarness: Advancing Agentic Reasoning over 100M-Token Corpora via Stateful Evidence Management](longharness_advancing_agentic_reasoning_over_100m-token_corpora_via_stateful_evi.md)
 - [\[ICML 2026\] AdaMEM: Test-Time Adaptive Memory for Language Agents](../../ICML2026/llm_agent/adamem_test-time_adaptive_memory_for_language_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

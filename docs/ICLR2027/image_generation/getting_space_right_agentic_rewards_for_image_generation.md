@@ -172,4 +172,5 @@ SpatialCritic fine-tunes Qwen3-VL-8B (with Qwen3-VL-30B also evaluated under the
 - [\[ICLR 2027\] SALD: Self-Referenced Advantage Learning for Diffusion Models](sald_self-referenced_advantage_learning_for_diffusion_models.md)
 
 </div>
+
 <!-- RELATED:END -->

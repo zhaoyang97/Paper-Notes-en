@@ -151,6 +151,8 @@ Rather than neural module ablations, the paper validates its theoretical guarant
 - [\[ICLR 2027\] Nonstationary Generalized Linear Bandits with Discounted Online Mirror Descent](nonstationary_generalized_linear_bandits_with_discounted_online_mirror_descent.md)
 - [\[ICML 2025\] Solving Zero-Sum Convex Markov Games](../../ICML2025/reinforcement_learning/solving_zero-sum_convex_markov_games.md)
 - [\[ICLR 2027\] Mastering Atari 2600 Games With Discovered Options](mastering_atari_2600_games_with_discovered_options.md)
+- [\[ICLR 2027\] Solving Robust POMDPs with Omega-regular Objectives via Partially Observable Stochastic Games](solving_robust_pomdps_with_omega-regular_objectives_via_partially_observable_sto.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -162,6 +162,8 @@ Key RoboCasa ablations across decoding paradigms (AR vs. DR vs. DF), CFG weights
 - [\[ICLR 2027\] MOON: Learning When to Forget and How to Move On in Vision-and-Language Navigation](moon_learning_when_to_forget_and_how_to_move_on_in_vision-and-language_navigatio.md)
 - [\[ICML 2026\] Neural Implicit Action Fields: From Discrete Waypoints to Continuous Functions for Vision-Language-Action Models](../../ICML2026/robotics/neural_implicit_action_fields_from_discrete_waypoints_to_continuous_functions_fo.md)
 - [\[ICML 2026\] Discrete Diffusion VLA: Bringing Discrete Diffusion to Action Decoding in Vision-Language-Action Policies](../../ICML2026/robotics/discrete_diffusion_vla_bringing_discrete_diffusion_to_action_decoding_in_vision-.md)
+- [\[AAAI 2027\] Knowing When to Yield: An Anatomy of Runtime Failure Alarms for Chunked Diffusion Policies](../../AAAI2027/robotics/knowing_when_to_yield_an_anatomy_of_runtime_failure_alarms_for_chunked_diffusion.md)
 
 </div>
+
 <!-- RELATED:END -->

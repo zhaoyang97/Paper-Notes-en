@@ -165,4 +165,5 @@ Controlled single-input acquisition-variance study ($n=8{,}192$, 50,000 independ
 - [\[ICLR 2027\] Provable Compositional Reasoning via Curriculum Learning](provable_compositional_reasoning_via_curriculum_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

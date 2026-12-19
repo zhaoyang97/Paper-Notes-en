@@ -169,10 +169,12 @@ The paper analyzes hybrid composition order with a specialized geometric model (
 
 ## Related Papers
 
-- [\[ICLR 2027\] Focused Omni-Modal GUI Agents](focused_omni-modal_gui_agents.md)
-- [\[ICLR 2027\] From Uncertainty to Action: Learning to Steer LLM Agents](from_uncertainty_to_action_learning_to_steer_llm_agents.md)
-- [\[ICLR 2027\] Co-Evolving Acting and Forecasting for Language Agents](co-evolving_acting_and_forecasting_for_language_agents.md)
-- [\[ICLR 2027\] Agent-Reflex: Teaching Language Agents to Act Reflectively](agent-reflex_teaching_language_agents_to_act_reflectively.md)
+- [\[NeurIPS 2026\] General Agent Evaluation](../../NeurIPS2026/llm_agent/general_agent_evaluation.md)
+- [\[ACL 2025\] OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use](../../ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use.md)
+- [\[NeurIPS 2025\] ShapeCraft: LLM Agents for Structured, Textured and Interactive 3D Modeling](../../NeurIPS2025/llm_agent/shapecraft_llm_agents_for_structured_textured_and_interactive_3d_modeling.md)
+- [\[ICLR 2026\] SciNav: A General Agent Framework for Scientific Coding Tasks](../../ICLR2026/llm_agent/scinav_a_general_agent_framework_for_scientific_coding_tasks.md)
+- [\[CVPR 2026\] VULCAN: Tool-Augmented Multi Agents for Iterative 3D Object Arrangement](../../CVPR2026/llm_agent/vulcan_tool-augmented_multi_agents_for_iterative_3d_object_arrangement.md)
 
 </div>
+
 <!-- RELATED:END -->

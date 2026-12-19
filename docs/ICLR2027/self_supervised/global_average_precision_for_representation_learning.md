@@ -139,4 +139,5 @@ The table combines universal-threshold evaluation (Table 6, selecting a single t
 - [\[ICML 2026\] Statistical Consistency and Generalization of Contrastive Representation Learning](../../ICML2026/self_supervised/statistical_consistency_and_generalization_of_contrastive_representation_learnin.md)
 
 </div>
+
 <!-- RELATED:END -->

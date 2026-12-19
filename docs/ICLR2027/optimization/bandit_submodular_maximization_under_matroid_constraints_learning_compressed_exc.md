@@ -158,4 +158,5 @@ When $n(\mu^2+\mu)\log(en) \ge T$, playing any fixed base achieves the same boun
 - [\[ICLR 2027\] Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining](curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra.md)
 
 </div>
+
 <!-- RELATED:END -->

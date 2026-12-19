@@ -141,9 +141,11 @@ Trusted Content Labeling is evaluated on 160 hand-labeled captures spanning 18 w
 ## Related Papers
 
 - [\[ICLR 2027\] Securing Computer-Use Agents Against Branch Steering Attacks](securing_computer-use_agents_against_branch_steering_attacks.md)
-- [\[ICLR 2027\] Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models](safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo.md)
 - [\[ICLR 2026\] Optimizing Agent Planning for Security and Autonomy](../../ICLR2026/llm_safety/optimizing_agent_planning_for_security_and_autonomy.md)
+- [\[ICLR 2027\] Safe at One Loop, Risky at Another: Aligning Safety Across Recurrent Depths in Looped Language Models](safe_at_one_loop_risky_at_another_aligning_safety_across_recurrent_depths_in_loo.md)
 - [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
+- [\[ICLR 2027\] INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems](infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst.md)
 
 </div>
+
 <!-- RELATED:END -->

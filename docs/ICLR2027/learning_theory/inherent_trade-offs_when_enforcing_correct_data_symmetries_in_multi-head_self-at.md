@@ -132,4 +132,5 @@ Controlled comparisons across loss terms, generalization regimes, representation
 - [\[ICLR 2026\] The Effect of Attention Head Count on Transformer Approximation](../../ICLR2026/learning_theory/the_effect_of_attention_head_count_on_transformer_approximation.md)
 
 </div>
+
 <!-- RELATED:END -->

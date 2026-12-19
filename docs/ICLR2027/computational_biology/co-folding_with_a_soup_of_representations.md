@@ -146,10 +146,12 @@ Using ESMFold2 as the anchor on FoldBench, the authors ablate complementarity-ba
 
 ## Related Papers
 
-- [\[ICLR 2027\] When Do Biological Reasoning Models Use Their Biological Inputs?](when_do_biological_reasoning_models_use_their_biological_inputs.md)
-- [\[ICLR 2027\] Continuous Variational Synthesis](continuous_variational_synthesis.md)
-- [\[ICLR 2027\] RAGenome: Scaling Retrieval-Based Genomic Language Models to Long Contexts](ragenome_scaling_retrieval-based_genomic_language_models_to_long_contexts.md)
-- [\[ICLR 2027\] Finsler Flow Matching: Dynamics-Aware Geodesic Interpolation for Single-Snapshot Trajectory Inference](finsler_flow_matching_dynamics-aware_geodesic_interpolation_for_single-snapshot_.md)
+- [\[ICLR 2026\] PRISM: Enhancing Protein Inverse Folding through Fine-Grained Retrieval on Structure-Sequence Multimodal Representations](../../ICLR2026/computational_biology/prism_enhancing_protein_inverse_folding_through_fine-_grained_retrieval_on_struc.md)
+- [\[ICLR 2026\] HeurekaBench: A Benchmarking Framework for AI Co-scientist](../../ICLR2026/computational_biology/heurekabench_a_benchmarking_framework_for_ai_co-scientist.md)
+- [\[ICLR 2026\] SimpleFold: Folding Proteins is Simpler Than You Think](../../ICLR2026/computational_biology/simplefold_folding_proteins_is_simpler_than_you_think.md)
+- [\[ICML 2026\] Demystifying Multimodal Biomolecular Co-design with Intrinsic Geodesic Coupling](../../ICML2026/computational_biology/demystifying_multimodal_biomolecular_co-design_with_intrinsic_geodesic_coupling.md)
+- [\[ICML 2025\] Compositional Flows for 3D Molecule and Synthesis Pathway Co-design](../../ICML2025/computational_biology/compositional_flows_for_3d_molecule_and_synthesis_pathway_co-design.md)
 
 </div>
+
 <!-- RELATED:END -->

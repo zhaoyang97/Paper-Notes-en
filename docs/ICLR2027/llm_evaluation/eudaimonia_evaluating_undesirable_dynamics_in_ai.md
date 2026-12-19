@@ -147,9 +147,10 @@ Key ablations on thinking budget, model scale, cross-family judge agreement, hum
 
 - [\[ICLR 2027\] ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds](explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds.md)
 - [\[NeurIPS 2026\] Exact Flow Linear Attention: Exact Solution from Continuous-Time Dynamics](../../NeurIPS2026/llm_evaluation/exact_flow_linear_attention_exact_solution_from_continuous-time_dynamics.md)
-- [\[ICLR 2026\] PACEbench: A Framework for Evaluating Practical AI Cyber-Exploitation Capabilities](../../ICLR2026/llm_evaluation/pacebench_a_framework_for_evaluating_practical_ai_cyber-exploitation_capabilitie.md)
 - [\[ICLR 2027\] Evaluating Alignment of Behavioral Dispositions in LLMs](evaluating_alignment_of_behavioral_dispositions_in_llms.md)
-- [\[ICLR 2026\] SysMoBench: Evaluating AI on Formally Specifying Complex Real-World Systems](../../ICLR2026/llm_evaluation/sysmobench_evaluating_ai_on_formally_specifying_complex_real-world_systems.md)
+- [\[ICLR 2026\] PACEbench: A Framework for Evaluating Practical AI Cyber-Exploitation Capabilities](../../ICLR2026/llm_evaluation/pacebench_a_framework_for_evaluating_practical_ai_cyber-exploitation_capabilitie.md)
+- [\[ICLR 2027\] Unsatz: Evaluating Scientific Discovery Without a Given Ansatz](unsatz_evaluating_scientific_discovery_without_a_given_ansatz.md)
 
 </div>
+
 <!-- RELATED:END -->

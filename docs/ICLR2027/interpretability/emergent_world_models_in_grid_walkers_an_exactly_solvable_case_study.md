@@ -147,9 +147,11 @@ Table 3 summarizes the three targeted ablations: removing position embeddings, s
 ## Related Papers
 
 - [\[ACL 2026\] Understanding or Memorizing? A Case Study of German Definite Articles in Language Models](../../ACL2026/interpretability/understanding_or_memorizing_a_case_study_of_german_definite_articles_in_language.md)
-- [\[ICLR 2027\] ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams](regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where.md)
 - [\[ICML 2025\] Do Sparse Autoencoders Generalize? A Case Study of Answerability](../../ICML2025/interpretability/do_sparse_autoencoders_generalize_a_case_study_of_answerability.md)
+- [\[ICLR 2027\] ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams](regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where.md)
 - [\[ICLR 2027\] Subliminal Learning Through Mechanism Reuse: How Models Can Transmit Hidden Traits In Unrelated Data](subliminal_learning_through_mechanism_reuse_how_models_can_transmit_hidden_trait.md)
+- [\[ACL 2026\] On Emergent Social World Models -- Evidence for Functional Integration of Theory of Mind and Pragmatic Reasoning in Language Models](../../ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory.md)
 
 </div>
+
 <!-- RELATED:END -->

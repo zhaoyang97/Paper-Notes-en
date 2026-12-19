@@ -159,6 +159,10 @@ The table below consolidates the three controlled ablations (AMI on balanced ros
 
 - [\[ICLR 2027\] Scaling Multi-Agent Intelligence with Substrate-Centric Coordination](scaling_multi-agent_intelligence_with_substrate-centric_coordination.md)
 - [\[NeurIPS 2026\] Recursive Multi-Agent Systems](../../NeurIPS2026/llm_agent/recursive_multi_agent_systems.md)
+- [\[NeurIPS 2026\] VerifyMAS: Hypothesis Verification for Failure Attribution in LLM Multi-Agent Systems](../../NeurIPS2026/llm_agent/verifymas_hypothesis_verification_for_failure_attribution_in_llm_multi_agent_sys.md)
+- [\[NeurIPS 2026\] Colosseum: Auditing Collusion in Cooperative Multi-Agent Systems](../../NeurIPS2026/llm_agent/colosseum_auditing_collusion_in_cooperative_multi_agent_systems.md)
+- [\[NeurIPS 2026\] Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems](../../NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi_agent_llm_systems.md)
 
 </div>
+
 <!-- RELATED:END -->

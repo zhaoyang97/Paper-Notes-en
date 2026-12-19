@@ -156,6 +156,8 @@ Ablations on CelebA vary dictionary construction, NEXIS algorithmic components, 
 - [\[ICLR 2026\] Debiased Front-Door Learners for Heterogeneous Effects](../../ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects.md)
 - [\[AAAI 2026\] Learning Subgroups with Maximum Treatment Effects without Causal Heuristics](../../AAAI2026/causal_inference/learning_subgroups_with_maximum_treatment_effects_without_causal_heuristics.md)
 - [\[ICML 2026\] Rank-Learner: Orthogonal Ranking of Treatment Effects](../../ICML2026/causal_inference/rank-learner_orthogonal_ranking_of_treatment_effects.md)
+- [\[ICLR 2026\] Matching without Group Barrier for Heterogeneous Treatment Effect Estimation](../../ICLR2026/causal_inference/matching_without_group_barrier_for_heterogeneous_treatment_effect_estimation.md)
 
 </div>
+
 <!-- RELATED:END -->

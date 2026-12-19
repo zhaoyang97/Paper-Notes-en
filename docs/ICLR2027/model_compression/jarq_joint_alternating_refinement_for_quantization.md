@@ -174,6 +174,8 @@ Full-model component ablation (WT2 / C4 perplexity, lower is better) comparing t
 - [\[ICLR 2027\] Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization](understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q.md)
 - [\[ICLR 2027\] WaterKron and FlipFlop Hessian: Information-Theoretically Grounded Quantization with Kronecker-Factored Hessians](waterkron_and_flipflop_hessian_information-theoretically_grounded_quantization_w.md)
 - [\[ICLR 2026\] Optimal Brain Restoration for Joint Quantization and Sparsification of LLMs](../../ICLR2026/model_compression/optimal_brain_restoration_for_joint_quantization_and_sparsification_of_llms.md)
+- [\[ICLR 2027\] Disaggregated Quantization: Specializing LLM Prefill and Decode](disaggregated_quantization_specializing_llm_prefill_and_decode.md)
 
 </div>
+
 <!-- RELATED:END -->

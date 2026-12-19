@@ -146,8 +146,12 @@ In the perception-consensus analyses, the 19 non-position-biased judges agree on
 
 ## Related Papers
 
-- [\[ICLR 2027\] Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods](does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee.md)
 - [\[ICLR 2027\] Calibrate, Don't Curate: Label-Efficient Estimation from Noisy LLM Judges](calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges.md)
+- [\[ICLR 2027\] Does Steering Break Your Model? A Multi-Dimensional Evaluation Suite for LLM Steering Methods](does_steering_break_your_model_a_multi-dimensional_evaluation_suite_for_llm_stee.md)
+- [\[ACL 2025\] JuStRank: Benchmarking LLM Judges for System Ranking](../../ACL2025/llm_evaluation/justrank_llm_judge_system_ranking.md)
+- [\[NeurIPS 2025\] On Evaluating LLM Alignment by Evaluating LLMs as Judges](../../NeurIPS2025/llm_evaluation/on_evaluating_llm_alignment_by_evaluating_llms_as_judges.md)
+- [\[ICLR 2027\] LLM-as-a-Verifier: A General-Purpose Verification Framework](llm-as-a-verifier_a_general-purpose_verification_framework.md)
 
 </div>
+
 <!-- RELATED:END -->

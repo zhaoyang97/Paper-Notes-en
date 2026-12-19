@@ -144,8 +144,9 @@ When scaling curves are plotted against cumulative token consumption (Appendix H
 - [\[NeurIPS 2026\] Murphy: Feedback-Aware GRPO with Retrospective Credit Assignment for Multi-Turn Code Generation](../../NeurIPS2026/code_intelligence/murphy_feedback-aware_grpo_with_retrospective_credit_assignment_for_multi-turn_c.md)
 - [\[ACL 2026\] MARS2: Scaling Multi-Agent Tree Search via Reinforcement Learning for Code Generation](../../ACL2026/code_intelligence/mars2_scaling_multi-agent_tree_search_via_reinforcement_learning_for_code_genera.md)
 - [\[ACL 2025\] SHARE: An SLM-based Hierarchical Action CorREction Assistant for Text-to-SQL](../../ACL2025/code_intelligence/share_text_to_sql_correction.md)
-- [\[ICLR 2026\] A Problem-Oriented Perspective and Anchor Verification for Code Optimization](../../ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization.md)
 - [\[AAAI 2027\] COMPAS: Difficulty-Aware Joint Search for Optimizing Code Generation](../../AAAI2027/code_intelligence/compas_difficulty-aware_joint_search_for_optimizing_code_generation.md)
+- [\[ICLR 2026\] A Problem-Oriented Perspective and Anchor Verification for Code Optimization](../../ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization.md)
 
 </div>
+
 <!-- RELATED:END -->

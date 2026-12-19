@@ -142,8 +142,9 @@ Sabotage rates (%) across single-variable interventions on the five sabotage-pro
 - [\[NeurIPS 2026\] The Best-Laid SCHEMEs: Coordinated Sabotage and Monitoring in Multi-Agent Systems](../../NeurIPS2026/llm_safety/the_best-laid_schemes_coordinated_sabotage_and_monitoring_in_multi-agent_systems.md)
 - [\[ICLR 2027\] Agent Harness Distillation: Inference-Time Harness Extraction and Exploitation in Autonomous Multi-Agent Systems](agent_harness_distillation_inference-time_harness_extraction_and_exploitation_in.md)
 - [\[ICLR 2027\] Auditing Agent Harness Safety](auditing_agent_harness_safety.md)
+- [\[ICLR 2026\] A2ASecBench: A Protocol-Aware Security Benchmark for Agent-to-Agent Multi-Agent Systems](../../ICLR2026/llm_safety/a2asecbench_a_protocol-aware_security_benchmark_for_agent-to-agent_multi-agent_s.md)
 - [\[ICLR 2027\] Can AI Agents Covertly Sabotage the Training of Their Successors?](can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
-- [\[ICLR 2027\] INFUSE: A Unified Surface Benchmark for Indirect Prompt Injection in Agentic Systems](infuse_a_unified_surface_benchmark_for_indirect_prompt_injection_in_agentic_syst.md)
 
 </div>
+
 <!-- RELATED:END -->

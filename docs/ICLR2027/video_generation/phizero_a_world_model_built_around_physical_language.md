@@ -144,11 +144,12 @@ Component ablations for the Physical Language Tokenizer (500-video reconstructio
 
 ## Related Papers
 
-- [\[ICLR 2027\] WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation](wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati.md)
 - [\[CVPR 2026\] Physical Object Understanding with a Physically Controllable World Model](../../CVPR2026/video_generation/physical_object_understanding_with_a_physically_controllable_world_model.md)
+- [\[ICLR 2027\] WBench: A Comprehensive Multi-turn Benchmark for Interactive World Model Evaluation](wbench_a_comprehensive_multi-turn_benchmark_for_interactive_world_model_evaluati.md)
 - [\[ICML 2025\] How Far is Video Generation from World Model: A Physical Law Perspective](../../ICML2025/video_generation/how_far_is_video_generation_from_world_model_a_physical_law_perspective.md)
 - [\[ICLR 2027\] Can Video World Models Track Unobserved World States?](can_video_world_models_track_unobserved_world_states.md)
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

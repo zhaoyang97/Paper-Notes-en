@@ -166,6 +166,9 @@ Mechanism and RL design ablations on Qwen3.5-4B under the training-aligned short
 - [\[ICLR 2026\] Catching the Details: Self-Distilled RoI Predictors for Fine-Grained MLLM Perception](../../ICLR2026/multimodal_vlm/catching_the_details_self-distilled_roi_predictors_for_fine-grained_mllm_percept.md)
 - [\[CVPR 2026\] SketchVL: Policy Optimization via Fine-Grained Credit Assignment for Chart Understanding and More](../../CVPR2026/multimodal_vlm/sketchvl_policy_optimization_via_fine-grained_credit_assignment_for_chart_unders.md)
 - [\[NeurIPS 2026\] PRPO: Perception-Reinforced Policy Optimization via Token-Level Dynamic Advantage Reshaping](../../NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage.md)
+- [\[ICLR 2027\] Self-correction Optimization for Interleaved Multimodal Generation](self-correction_optimization_for_interleaved_multimodal_generation.md)
+- [\[ECCV 2024\] Elysium: Exploring Object-level Perception in Videos via MLLM](../../ECCV2024/multimodal_vlm/elysium_exploring_object-level_perception_in_videos_via_mllm.md)
 
 </div>
+
 <!-- RELATED:END -->

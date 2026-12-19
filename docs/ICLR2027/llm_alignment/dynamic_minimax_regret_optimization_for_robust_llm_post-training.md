@@ -158,6 +158,8 @@ The appendix analyzes runtime overhead, multi-seed variance on HelpSteer3 (Qwen2
 - [\[ICLR 2027\] Post-Training at the Edge of Detectability: A Game-Theoretic Approach to Fine-Tuning](post-training_at_the_edge_of_detectability_a_game-theoretic_approach_to_fine-tun.md)
 - [\[ACL 2025\] Robust Preference Optimization via Dynamic Target Margins](../../ACL2025/llm_alignment/robust_preference_optimization_via_dynamic_target_margins.md)
 - [\[ICLR 2027\] Weak-to-Strong On-Policy Distillation](weak-to-strong_on-policy_distillation.md)
+- [\[ICLR 2027\] HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL](harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end.md)
 
 </div>
+
 <!-- RELATED:END -->

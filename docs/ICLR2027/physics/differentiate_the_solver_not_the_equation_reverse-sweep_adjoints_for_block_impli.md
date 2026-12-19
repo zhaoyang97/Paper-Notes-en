@@ -146,8 +146,11 @@ Removing each of the three finite-depth exactness terms at $K=1$ reveals errors 
 ## Related Papers
 
 - [\[ICLR 2026\] $\partial^\infty$-Grid: A Neural Differential Equation Solver with Differentiable Feature Grids](../../ICLR2026/physics/boldsymbolpartialinfty-grid_a_neural_differential_equation_solver_with_different.md)
-- [\[ICLR 2026\] GenSR: Symbolic Regression based on Equation Generative Space](../../ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space.md)
+- [\[NeurIPS 2025\] Simulation-Based Inference for Neutrino Interaction Model Parameter Tuning](../../NeurIPS2025/physics/simulation-based_inference_for_neutrino_interaction_model_parameter_tuning.md)
 - [\[ICLR 2026\] OrthoSolver: A Neural Proper Orthogonal Decomposition Solver For PDEs](../../ICLR2026/physics/orthosolver_a_neural_proper_orthogonal_decomposition_solver_for_pdes.md)
+- [\[ICLR 2026\] GenSR: Symbolic Regression based on Equation Generative Space](../../ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space.md)
+- [\[ICLR 2027\] Learning to Outgrow a Theory: Experimental Discovery Beyond the Initial Hypothesis Space](learning_to_outgrow_a_theory_experimental_discovery_beyond_the_initial_hypothesi.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -164,6 +164,9 @@ For zero-shot structured downstream tasks on ZINC, a single frozen `AtomGrow` ch
 - [\[ICLR 2026\] Topological Flow Matching](../../ICLR2026/graph_learning/topological_flow_matching.md)
 - [\[ICLR 2026\] Bures-Wasserstein Flow Matching for Graph Generation](../../ICLR2026/graph_learning/bures-wasserstein_flow_matching_for_graph_generation.md)
 - [\[NeurIPS 2026\] DisRFM: Polar Riemannian Flow Matching for Structure-Preserving Graph Domain Adaptation](../../NeurIPS2026/graph_learning/disrfm_polar_riemannian_flow_matching_for_structure-preserving_graph_domain_adap.md)
+- [\[ICLR 2027\] Multi-Attractor GNNs: Set-Valued Expressivity Beyond Unique Equilibria](multi-attractor_gnns_set-valued_expressivity_beyond_unique_equilibria.md)
+- [\[ICLR 2027\] Constant-Depth Rational-Weight GNNs and their Connection to Schanuel's Conjecture](constant-depth_rational-weight_gnns_and_their_connection_to_schanuels_conjecture.md)
 
 </div>
+
 <!-- RELATED:END -->

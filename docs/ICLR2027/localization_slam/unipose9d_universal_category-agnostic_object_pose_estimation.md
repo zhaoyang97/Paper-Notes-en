@@ -152,3 +152,19 @@ Note: In Omni6D, DualPoseNet* is trained on Omni6D_train and tested on held-out 
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Evaluates across eight datasets (four in-domain, two cross-domain, two unseen-category benchmarks) plus unified-training baselines, ablations, latency profiling, and input perturbations.
 - Writing Quality: ⭐⭐⭐⭐ Clear motivation, transparent architectural and algorithmic details in the appendix, and candid discussion of monocular translation bottlenecks and protocol differences.
 - Value: ⭐⭐⭐⭐⭐ Open-source single-checkpoint unified model with strong reuse potential as a practical baseline for reference-free, category-agnostic 3D object perception.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[ICLR 2027\] UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching](ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md)
+- [\[ICLR 2027\] TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
+- [\[ICLR 2027\] Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
+- [\[AAAI 2027\] PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](../../AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
+- [\[AAAI 2027\] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](../../AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)
+
+</div>
+
+<!-- RELATED:END -->

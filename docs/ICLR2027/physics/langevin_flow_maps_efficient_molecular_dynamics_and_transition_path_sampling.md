@@ -162,7 +162,8 @@ Evaluated over $10^7$ function evaluations on nine held-out peptides of lengths 
 - [\[ICLR 2027\] Backward-Consistent Diffusion Sampling for Sparsely Observed PDE Inverse Problems](backward-consistent_diffusion_sampling_for_sparsely_observed_pde_inverse_problem.md)
 - [\[ICLR 2027\] VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective](vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object.md)
 - [\[ICLR 2027\] LunaTP: Enabling Efficient and Scalable Tensor Product for Equivariant MLIPs](lunatp_enabling_efficient_and_scalable_tensor_product_for_equivariant_mlips.md)
-- [\[ICLR 2027\] Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction](scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict.md)
+- [\[ICLR 2027\] Identifiability Guarantees for Drivers and Dynamics of Delayed Physical Systems](identifiability_guarantees_for_drivers_and_dynamics_of_delayed_physical_systems.md)
 
 </div>
+
 <!-- RELATED:END -->

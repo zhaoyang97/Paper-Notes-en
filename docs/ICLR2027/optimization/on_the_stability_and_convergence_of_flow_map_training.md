@@ -134,6 +134,9 @@ Appendix Table 2 evaluates the Lagrangian objective on CIFAR-10 across the same 
 - [\[ICLR 2027\] The Road Taken: The Role of Optimizers at the Edge of Stability](the_road_taken_the_role_of_optimizers_at_the_edge_of_stability.md)
 - [\[ICLR 2027\] AltGDA Achieves Global $O(1/T)$ Ergodic Convergence in Matrix Games](altgda_achieves_global_o1t_ergodic_convergence_in_matrix_games.md)
 - [\[ICLR 2027\] ExpertMuon-Compass: Alignment-Guided Step Sizes for Mixture-of-Experts Training](expertmuon-compass_alignment-guided_step_sizes_for_mixture-of-experts_training.md)
+- [\[ICLR 2027\] Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence](global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v.md)
+- [\[NeurIPS 2025\] Unveiling the Power of Multiple Gossip Steps: A Stability-Based Generalization Analysis in Decentralized Training](../../NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -151,7 +151,9 @@ Controlled ablations on 150M masking-ratio mixing and LM head decoupling (Table 
 - [\[ICLR 2027\] Latent Taxonomies: How Property Induction Develops in Language Model Pre-training](latent_taxonomies_how_property_induction_develops_in_language_model_pre-training.md)
 - [\[ICLR 2027\] Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior.md)
 - [\[ICLR 2027\] Delta-Matching: Closing the Final Gap of Native 8-bit Training for LLMs](delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms.md)
+- [\[ICLR 2026\] Pre-training under Infinite Compute](../../ICLR2026/llm_pretraining/pre-training_under_infinite_compute.md)
 - [\[ICLR 2027\] Broken Symmetry in BF16 Attention: Why FlashAttention Gradients Blow Up Late in Training](broken_symmetry_in_bf16_attention_why_flashattention_gradients_blow_up_late_in_t.md)
 
 </div>
+
 <!-- RELATED:END -->

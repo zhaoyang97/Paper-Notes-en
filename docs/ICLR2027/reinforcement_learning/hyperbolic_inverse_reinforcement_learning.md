@@ -141,6 +141,8 @@ The table below reproduces Appendix Table 1, comparing alignment between each ge
 - [\[ICLR 2026\] Understanding and Improving Hyperbolic Deep Reinforcement Learning](../../ICLR2026/reinforcement_learning/understanding_and_improving_hyperbolic_deep_reinforcement_learning.md)
 - [\[ICML 2026\] Distributional Inverse Reinforcement Learning](../../ICML2026/reinforcement_learning/distributional_inverse_reinforcement_learning.md)
 - [\[ICLR 2026\] GRACE: A Language Model Framework for Explainable Inverse Reinforcement Learning](../../ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning.md)
+- [\[ICLR 2027\] IDRF: Inverse-Distilled Reward Fine-Tuning of Masked Discrete Diffusion Models](idrf_inverse-distilled_reward_fine-tuning_of_masked_discrete_diffusion_models.md)
 
 </div>
+
 <!-- RELATED:END -->

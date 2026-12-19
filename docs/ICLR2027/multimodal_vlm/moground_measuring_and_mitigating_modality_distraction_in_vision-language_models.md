@@ -151,10 +151,12 @@ Component ablation of the robustness vector and controlled same-data comparison 
 
 ## Related Papers
 
-- [\[NeurIPS 2026\] Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models](../../NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod.md)
 - [\[CVPR 2026\] DeepAlign: Mitigating Modality Conflict through Modality-Specific Alignment](../../CVPR2026/multimodal_vlm/deepalign_mitigating_modality_conflict_through_modality-specific_alignment.md)
+- [\[NeurIPS 2026\] Diagnosing and Mitigating Modality Interference in Multimodal Large Language Models](../../NeurIPS2026/multimodal_vlm/diagnosing_and_mitigating_modality_interference_in_multimodal_large_language_mod.md)
 - [\[ICLR 2027\] RISE: Reliable Improvement in Self-Evolving Vision-Language Models](rise_reliable_improvement_in_self-evolving_vision-language_models.md)
 - [\[ICLR 2027\] SIMIT: Self-Improving Vision-Language Models via Imagination at Test-Time](simit_self-improving_vision-language_models_via_imagination_at_test-time.md)
+- [\[NeurIPS 2025\] SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models](../../NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo.md)
 
 </div>
+
 <!-- RELATED:END -->

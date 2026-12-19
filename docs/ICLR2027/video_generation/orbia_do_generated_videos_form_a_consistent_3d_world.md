@@ -142,7 +142,10 @@ Rather than architectural ablations, the paper validates metric complementarity,
 
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 - [\[ICLR 2027\] MoviEdit: Long-form Multi-Shot Video Editing Made Easy](moviedit_long-form_multi-shot_video_editing_made_easy.md)
+- [\[CVPR 2025\] World-Consistent Video Diffusion with Explicit 3D Modeling](../../CVPR2025/video_generation/world-consistent_video_diffusion_with_explicit_3d_modeling.md)
 - [\[ICLR 2026\] Geometry Forcing: Marrying Video Diffusion and 3D Representation for Consistent World Modeling](../../ICLR2026/video_generation/geometry_forcing_marrying_video_diffusion_and_3d_representation_for_consistent_w.md)
+- [\[ICLR 2027\] Can Video World Models Track Unobserved World States?](can_video_world_models_track_unobserved_world_states.md)
 
 </div>
+
 <!-- RELATED:END -->

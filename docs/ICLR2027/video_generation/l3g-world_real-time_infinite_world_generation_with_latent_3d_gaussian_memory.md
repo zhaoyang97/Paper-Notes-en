@@ -168,6 +168,8 @@ Ablations on DL3DV for both the standalone memory updater L3G-Mem (Table 3, NVS)
 - [\[ICLR 2027\] Can Video World Models Track Unobserved World States?](can_video_world_models_track_unobserved_world_states.md)
 - [\[CVPR 2026\] Endless World: Real-Time 3D-Aware Long Video Generation](../../CVPR2026/video_generation/endless_world_real-time_3d-aware_long_video_generation.md)
 - [\[ICLR 2027\] PhiZero: A World Model Built Around Physical Language](phizero_a_world_model_built_around_physical_language.md)
+- [\[ICLR 2027\] Learning the 4D World through Point Trajectory Forecasting](learning_the_4d_world_through_point_trajectory_forecasting.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -152,4 +152,5 @@ Appendices F.1 and F.2 vary the initialization scale $\gamma$, weight decay $\la
 - [\[ICLR 2026\] Cautious Weight Decay](../../ICLR2026/optimization/cautious_weight_decay.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -171,8 +171,9 @@ Delete-one ablation over actor input feature groups (Table 14, mean $\pm$ SEM ov
 - [\[ICML 2026\] RELO: Reinforcement Learning to Localize for Visual Object Tracking](../../ICML2026/video_understanding/relo_reinforcement_learning_to_localize_for_visual_object_tracking.md)
 - [\[ICLR 2027\] CogniRoute: Learning to Route Social Evidence in Omni-Modal Models](cogniroute_learning_to_route_social_evidence_in_omni-modal_models.md)
 - [\[AAAI 2027\] Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking](../../AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even.md)
-- [\[ICLR 2027\] MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories](memlife_curating_and_reasoning_over_long-term_egocentric_video_memories.md)
 - [\[CVPR 2026\] Learning to Assist: Physics-Grounded Human-Human Control via Multi-Agent Reinforcement Learning](../../CVPR2026/video_understanding/learning_to_assist_physics-grounded_human-human_control_via_multi-agent_reinforc.md)
+- [\[ICLR 2027\] MemLife: Curating and Reasoning over Long-Term Egocentric Video Memories](memlife_curating_and_reasoning_over_long-term_egocentric_video_memories.md)
 
 </div>
+
 <!-- RELATED:END -->

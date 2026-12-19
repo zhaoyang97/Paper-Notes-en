@@ -148,6 +148,9 @@ Component ablations independently retrained on Visual CoT and evaluated on V* ($
 - [\[NeurIPS 2026\] What’s Holding Back Latent Visual Reasoning?](../../NeurIPS2026/vlm_reasoning/whats_holding_back_latent_visual_reasoning.md)
 - [\[ICLR 2026\] Latent Visual Reasoning](../../ICLR2026/vlm_reasoning/latent_visual_reasoning.md)
 - [\[CVPR 2026\] Latent Implicit Visual Reasoning](../../CVPR2026/vlm_reasoning/latent_implicit_visual_reasoning.md)
+- [\[CVPR 2026\] Monet: Reasoning in Latent Visual Space Beyond Image and Language](../../CVPR2026/vlm_reasoning/monet_reasoning_in_latent_visual_space_beyond_image_and_language.md)
+- [\[ICML 2026\] Imagination Helps Visual Reasoning, But Not Yet in Latent Space](../../ICML2026/vlm_reasoning/imagination_helps_visual_reasoning_but_not_yet_in_latent_space.md)
 
 </div>
+
 <!-- RELATED:END -->

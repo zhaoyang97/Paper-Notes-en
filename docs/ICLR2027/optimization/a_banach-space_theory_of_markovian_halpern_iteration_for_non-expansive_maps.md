@@ -150,9 +150,10 @@ As a theory-first paper, the work does not include a modular component ablation 
 
 - [\[ICLR 2027\] Traversing the solution space of neural networks with Hessian Null Space Continuation](traversing_the_solution_space_of_neural_networks_with_hessian_null_space_continu.md)
 - [\[ICLR 2027\] Transformers Can Implement Preconditioned Richardson Iteration for In-Context Gaussian Kernel Regression](transformers_can_implement_preconditioned_richardson_iteration_for_in-context_ga.md)
+- [\[ICLR 2027\] Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization](rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz.md)
 - [\[ICLR 2027\] Learning without Overwriting: A Theory of Self-Distillation and Supervised Fine-Tuning in Continual Reasoning](learning_without_overwriting_a_theory_of_self-distillation_and_supervised_fine-t.md)
 - [\[ICLR 2027\] Stochastic Non-Smooth Convex Optimization with Unbounded Gradients](stochastic_non-smooth_convex_optimization_with_unbounded_gradients.md)
-- [\[ICLR 2027\] Rounding in Preconditioner Space: Redesigning 4-bit AdamW Optimizer-State Quantization](rounding_in_preconditioner_space_redesigning_4-bit_adamw_optimizer-state_quantiz.md)
 
 </div>
+
 <!-- RELATED:END -->

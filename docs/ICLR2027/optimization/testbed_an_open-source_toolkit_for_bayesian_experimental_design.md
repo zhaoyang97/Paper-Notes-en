@@ -168,7 +168,9 @@ In addition, an ablation on Temporal Discounting (Table 15) shows that placing J
 - [\[ICLR 2026\] DiffBED: Scaling Bayesian Experimental Design to High-Dimensions](../../ICLR2026/optimization/diffbed_scaling_bayesian_experimental_design_to_high-dimensions.md)
 - [\[ICLR 2027\] Online Automated Algorithm Design with Large Language Models](online_automated_algorithm_design_with_large_language_models.md)
 - [\[ICLR 2027\] Search Hardness-Aware LLM-Based Problem Formulation for Expensive Simulation-Driven Design](search_hardness-aware_llm-based_problem_formulation_for_expensive_simulation-dri.md)
+- [\[ICLR 2027\] Agentic Bayesian Optimization through Surrogate-Augmented Autoresearch](agentic_bayesian_optimization_through_surrogate-augmented_autoresearch.md)
 - [\[ICLR 2027\] Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models](prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec.md)
 
 </div>
+
 <!-- RELATED:END -->

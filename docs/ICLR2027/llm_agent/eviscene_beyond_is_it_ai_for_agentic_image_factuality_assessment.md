@@ -164,8 +164,11 @@ Tool-family ablations disable one external-evidence tool group at a time on Qwen
 ## Related Papers
 
 - [\[ICLR 2027\] Can It Actually Work? Synthesizing Functional CAD Mechanisms](can_it_actually_work_synthesizing_functional_cad_mechanisms.md)
-- [\[ICLR 2027\] Personal AI Agent for Camera Roll VQA](personal_ai_agent_for_camera_roll_vqa.md)
 - [\[ICLR 2027\] Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?](beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo.md)
+- [\[ICLR 2027\] Personal AI Agent for Camera Roll VQA](personal_ai_agent_for_camera_roll_vqa.md)
+- [\[AAAI 2027\] Beyond Binary: Reframing GUI Critique as Continuous Semantic Alignment](../../AAAI2027/llm_agent/beyond_binary_reframing_gui_critique_as_continuous_semantic_alignment.md)
+- [\[ACL 2026\] How Adversarial Environments Mislead Agentic AI](../../ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai.md)
 
 </div>
+
 <!-- RELATED:END -->

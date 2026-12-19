@@ -156,4 +156,5 @@ Appendix G.3 probes the two robustness factors highlighted by Theorem 3—measur
 - [\[ICML 2026\] Causal-JEPA: Learning World Models through Object-Level Latent Masking](../../ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking.md)
 
 </div>
+
 <!-- RELATED:END -->

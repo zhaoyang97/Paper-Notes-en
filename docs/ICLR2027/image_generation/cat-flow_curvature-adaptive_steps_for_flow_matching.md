@@ -150,6 +150,9 @@ Below are multi-seed comparisons across 100 prompts $\times$ 6 random seeds (Tab
 - [\[ICLR 2027\] NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning](normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear.md)
 - [\[ICLR 2027\] Improved Training of Strong Stochastic Flow Maps](improved_training_of_strong_stochastic_flow_maps.md)
 - [\[NeurIPS 2026\] Preconditioned Flow Matching](../../NeurIPS2026/image_generation/preconditioned_flow_matching.md)
+- [\[CVPR 2026\] Stepwise-Flow-GRPO: Assigning Stepwise Credit to Denoising Steps in Flow-Matching Models](../../CVPR2026/image_generation/stepwise_credit_assignment_for_grpo_on_flow-matching_models.md)
+- [\[ICLR 2026\] Delay Flow Matching](../../ICLR2026/image_generation/delay_flow_matching.md)
 
 </div>
+
 <!-- RELATED:END -->

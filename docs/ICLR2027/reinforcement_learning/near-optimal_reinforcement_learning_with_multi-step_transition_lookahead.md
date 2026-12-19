@@ -147,6 +147,8 @@ As a theory-first work validated on a single benchmark without modular ablation 
 - [\[ICLR 2026\] Near-Optimal Second-Order Guarantees for Model-Based Adversarial Imitation Learning](../../ICLR2026/reinforcement_learning/near-optimal_second-order_guarantees_for_model-based_adversarial_imitation_learn.md)
 - [\[ICLR 2027\] Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm](learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_.md)
 - [\[ICLR 2027\] Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits](vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch.md)
+- [\[NeurIPS 2025\] Near-Optimal Quantum Algorithms for Computing (Coarse) Correlated Equilibria of General-Sum Games](../../NeurIPS2025/reinforcement_learning/near-optimal_quantum_algorithms_for_computing_coarse_correlated_equilibria_of_ge.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -155,6 +155,9 @@ The table below summarizes learning (online RL and textual skill evolution), bud
 - [\[ICLR 2027\] Co-Evolving Acting and Forecasting for Language Agents](co-evolving_acting_and_forecasting_for_language_agents.md)
 - [\[ICLR 2027\] From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls](from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func.md)
 - [\[ICLR 2026\] Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models](../../ICLR2026/llm_agent/agentic_context_engineering_evolving_contexts_for_self-improving_language_models.md)
+- [\[ICLR 2027\] Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents](pack_light_carryon_building_object-oriented_context_for_long-horizon_agents.md)
+- [\[ICLR 2027\] OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew.md)
 
 </div>
+
 <!-- RELATED:END -->

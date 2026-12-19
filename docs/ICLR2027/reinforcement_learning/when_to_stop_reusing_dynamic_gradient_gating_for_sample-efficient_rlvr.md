@@ -148,4 +148,5 @@ To quantitatively ground Theorem 1, the paper measures the architectural constan
 - [\[ICLR 2026\] Stop Unnecessary Reflection: Training LRMs for Efficient Reasoning with Adaptive Reflection and Length Coordinated Penalty](../../ICLR2026/reinforcement_learning/stop_unnecessary_reflection_training_lrms_for_efficient_reasoning_with_adaptive_.md)
 
 </div>
+
 <!-- RELATED:END -->

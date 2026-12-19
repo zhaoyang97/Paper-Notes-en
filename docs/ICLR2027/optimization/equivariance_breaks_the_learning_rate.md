@@ -155,6 +155,8 @@ The authors evaluate base-optimizer substitution (SGD vs. Adam) on NequIP (rMD17
 - [\[ICLR 2027\] Efficient Long-Horizon Learning for Learned Optimization](efficient_long-horizon_learning_for_learned_optimization.md)
 - [\[NeurIPS 2025\] From Information to Generative Exponent: Learning Rate Induces Phase Transitions in SGD](../../NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_.md)
 - [\[ICLR 2026\] Seesaw: Accelerating Training by Balancing Learning Rate and Batch Size Scheduling](../../ICLR2026/optimization/seesaw_accelerating_training_by_balancing_batch_size_and_learning_rate_schedulin.md)
+- [\[ICLR 2027\] Bandit Submodular Maximization under Matroid Constraints: Learning Compressed Exchange Policy](bandit_submodular_maximization_under_matroid_constraints_learning_compressed_exc.md)
 
 </div>
+
 <!-- RELATED:END -->

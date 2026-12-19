@@ -145,6 +145,8 @@ A radius-search ablation (Table 6) further shows that gentler backtracking contr
 - [\[ICLR 2027\] Global Convergence of Gradient Descent for Score Matching in Gaussian Mixtures via Reverse Fisher Divergence](global_convergence_of_gradient_descent_for_score_matching_in_gaussian_mixtures_v.md)
 - [\[CVPR 2025\] Stop Walking in Circles! Bailing Out Early in Projected Gradient Descent](../../CVPR2025/optimization/stop_walking_in_circles_bailing_out_early_in_projected_gradient_descent.md)
 - [\[ICLR 2026\] Corner Gradient Descent](../../ICLR2026/optimization/corner_gradient_descent.md)
+- [\[ICLR 2027\] PLADOS: A Parameter-free Landing Algorithm for Decentralized Optimization on the Stiefel Manifold](plados_a_parameter-free_landing_algorithm_for_decentralized_optimization_on_the_.md)
 
 </div>
+
 <!-- RELATED:END -->

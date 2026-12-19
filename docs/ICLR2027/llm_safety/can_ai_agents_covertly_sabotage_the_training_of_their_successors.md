@@ -152,8 +152,9 @@ Breaking down default-framing installation rates by side-task class and pipeline
 - [\[ICLR 2027\] Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents](can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents.md)
 - [\[ICLR 2027\] Et Tu, Brute? Economic Misalignment in Personal AI Agents](et_tu_brute_economic_misalignment_in_personal_ai_agents.md)
 - [\[ICLR 2027\] Shutdown Sabotage Propensities in Multi-Agent Systems](shutdown_sabotage_propensities_in_multi-agent_systems.md)
-- [\[ICLR 2027\] Deception by Omission: Language Models Knowingly Hide Their Mistakes](deception_by_omission_language_models_knowingly_hide_their_mistakes.md)
 - [\[ICLR 2027\] DecodingTrust-Agent Platform (DTap): A Controllable and Interactive Red-Teaming Platform for AI Agents](decodingtrust-agent_platform_dtap_a_controllable_and_interactive_red-teaming_pla.md)
+- [\[ICLR 2027\] Deception by Omission: Language Models Knowingly Hide Their Mistakes](deception_by_omission_language_models_knowingly_hide_their_mistakes.md)
 
 </div>
+
 <!-- RELATED:END -->

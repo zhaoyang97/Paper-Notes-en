@@ -146,6 +146,8 @@ On KSounds calibration metrics (Table 2), MaxCR cuts Expected Calibration Error 
 - [\[ICML 2025\] CoCoA-Mix: Confusion-and-Confidence-Aware Mixture Model for Context Optimization](../../ICML2025/multimodal_vlm/cocoa-mix_confusion-and-confidence-aware_mixture_model_for_context_optimization.md)
 - [\[ICLR 2027\] Region-Level Policy Optimization for Fine-grained MLLM Perception](region-level_policy_optimization_for_fine-grained_mllm_perception.md)
 - [\[NeurIPS 2025\] Rethinking Multimodal Learning from the Perspective of Mitigating Classification Ability Disproportion](../../NeurIPS2025/multimodal_vlm/rethinking_multimodal_learning_from_the_perspective_of_mitig.md)
+- [\[CVPR 2026\] Linking Perception, Confidence and Accuracy in MLLMs](../../CVPR2026/multimodal_vlm/linking_perception_confidence_and_accuracy_in_mllms.md)
 
 </div>
+
 <!-- RELATED:END -->

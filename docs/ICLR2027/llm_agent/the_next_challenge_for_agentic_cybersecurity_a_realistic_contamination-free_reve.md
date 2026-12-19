@@ -154,6 +154,8 @@ Table 5 isolates the impact of program scale and contamination control across th
 - [\[AAAI 2026\] SoMe: A Realistic Benchmark for LLM-based Social Media Agents](../../AAAI2026/llm_agent/some_a_realistic_benchmark_for_llm-based_social_media_agents.md)
 - [\[ICLR 2026\] MCPMark: A Benchmark for Stress-Testing Realistic and Comprehensive MCP Use](../../ICLR2026/llm_agent/mcpmark_a_benchmark_for_stress-testing_realistic_and_comprehensive_mcp_use.md)
 - [\[NeurIPS 2025\] DefenderBench: A Toolkit for Evaluating Language Agents in Cybersecurity Environments](../../NeurIPS2025/llm_agent/defenderbench_a_toolkit_for_evaluating_language_agents_in_cybersecurity_environm.md)
+- [\[EMNLP 2026\] AGORA: An Archive-Grounded Benchmark for Agentic Workplace Document Reasoning](../../EMNLP2026/llm_agent/agora_an_archive_grounded_benchmark_for_agentic_web_traversal_and_historic.md)
 
 </div>
+
 <!-- RELATED:END -->

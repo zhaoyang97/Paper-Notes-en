@@ -148,6 +148,8 @@ To rule out the alternative hypothesis that NGC merely penalizes out-of-distribu
 - [\[NeurIPS 2026\] Predictive but Not Plannable: RC-aux for Latent World Models](../../NeurIPS2026/reinforcement_learning/predictive_but_not_plannable_rc-aux_for_latent_world_models.md)
 - [\[ICLR 2027\] Factorization Regret mediates compositional generalization in latent space](factorization_regret_mediates_compositional_generalization_in_latent_space.md)
 - [\[ICLR 2027\] Learning Commute-Time-Preserving World Models for Planning](learning_commute-time-preserving_world_models_for_planning.md)
+- [\[NeurIPS 2026\] Self-Improving World Modelling with Latent Actions](../../NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions.md)
 
 </div>
+
 <!-- RELATED:END -->

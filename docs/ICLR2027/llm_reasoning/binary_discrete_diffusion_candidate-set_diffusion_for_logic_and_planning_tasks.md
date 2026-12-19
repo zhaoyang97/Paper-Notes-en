@@ -158,6 +158,10 @@ Progressive sampler ablations from Appendix Table 10 on hard-subset solve rates 
 
 - [\[ICLR 2027\] LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning](ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md)
 - [\[ICLR 2026\] Improving Reasoning for Diffusion Language Models via Group Diffusion Policy Optimization](../../ICLR2026/llm_reasoning/improving_reasoning_for_diffusion_language_models_via_group_diffusion_policy_opt.md)
+- [\[ICML 2026\] Prism: Efficient Test-Time Scaling via Hierarchical Search and Self-Verification for Discrete Diffusion Language Models](../../ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_.md)
+- [\[ICLR 2026\] On the Reasoning Abilities of Masked Diffusion Language Models](../../ICLR2026/llm_reasoning/on_the_reasoning_abilities_of_masked_diffusion_language_models.md)
+- [\[EMNLP 2026\] Predict, Don’t Iterate: Efficient Adaptive-Length Infilling for Diffusion Language Models](../../EMNLP2026/llm_reasoning/predict_dont_iterate_efficient_adaptive-length_infilling_for_diffusion_language_.md)
 
 </div>
+
 <!-- RELATED:END -->

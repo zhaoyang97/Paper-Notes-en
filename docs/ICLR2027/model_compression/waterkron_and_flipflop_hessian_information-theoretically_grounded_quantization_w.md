@@ -130,8 +130,11 @@ To evaluate how alternating iterations affect Frobenius versus FlipFlop updates 
 ## Related Papers
 
 - [\[ICLR 2027\] LeapQuant: Efficient Linear Attention with Accurate Recurrent State Quantization](leapquant_efficient_linear_attention_with_accurate_recurrent_state_quantization.md)
-- [\[ICLR 2027\] Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization](understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q.md)
+- [\[CVPR 2025\] FIMA-Q: Post-Training Quantization for Vision Transformers by Fisher Information Matrix Approximation](../../CVPR2025/model_compression/fima-q_post-training_quantization_for_vision_transformers_by_fisher_information_.md)
 - [\[ICLR 2027\] JARQ: Joint Alternating Refinement for Quantization](jarq_joint_alternating_refinement_for_quantization.md)
+- [\[ICLR 2027\] Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization](understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q.md)
+- [\[ICLR 2026\] HEAPr: Hessian-based Efficient Atomic Expert Pruning in Output Space](../../ICLR2026/model_compression/heapr_hessian-based_efficient_atomic_expert_pruning_in_output_space.md)
 
 </div>
+
 <!-- RELATED:END -->

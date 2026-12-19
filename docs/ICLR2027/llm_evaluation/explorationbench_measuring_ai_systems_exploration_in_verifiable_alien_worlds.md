@@ -150,10 +150,11 @@ The table below summarizes the controlled conditions (RQ1/RQ2) and diagnostic pr
 ## Related Papers
 
 - [\[ICLR 2027\] Measuring Combinatorial Creativity in LLMs](measuring_combinatorial_creativity_in_llms.md)
-- [\[ICLR 2027\] CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds](civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox.md)
 - [\[ICLR 2027\] Measuring Progress in Reasoning Toward Mathematical Discovery with Automatic Verification](measuring_progress_in_reasoning_toward_mathematical_discovery_with_automatic_ver.md)
+- [\[ICLR 2027\] CivWorldBench: Evaluating Language World Models in Structured Multi-Agent Sandbox Worlds](civworldbench_evaluating_language_world_models_in_structured_multi-agent_sandbox.md)
 - [\[ICLR 2027\] EurekaBench: Measuring Agentic Ability to Discover New Scientific Insights](eurekabench_measuring_agentic_ability_to_discover_new_scientific_insights.md)
 - [\[ICLR 2027\] EUDAIMONIA: Evaluating Undesirable Dynamics in AI](eudaimonia_evaluating_undesirable_dynamics_in_ai.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -166,9 +166,10 @@ Comparison of uncertainty proxies on 37,614 held-out UltraFeedback comparisons (
 
 - [\[ICLR 2026\] Stackelberg Learning from Human Feedback: Preference Optimization as a Sequential Game](../../ICLR2026/llm_alignment/stackelberg_learning_from_human_feedback_preference_optimization_as_a_sequential.md)
 - [\[ICML 2026\] Reward Shaping for (Inference-Time) Alignment: A Stackelberg Game Perspective](../../ICML2026/llm_alignment/reward_shaping_for_inference-time_alignment_a_stackelberg_game_perspective.md)
-- [\[ICML 2025\] AssistanceZero: Scalably Solving Assistance Games](../../ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games.md)
 - [\[ICLR 2027\] HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL](harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end.md)
 - [\[ICLR 2027\] Interactive Task Alignment as a POMDP](interactive_task_alignment_as_a_pomdp.md)
+- [\[ICML 2025\] AssistanceZero: Scalably Solving Assistance Games](../../ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games.md)
 
 </div>
+
 <!-- RELATED:END -->

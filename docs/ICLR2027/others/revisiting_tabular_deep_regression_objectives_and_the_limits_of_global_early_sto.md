@@ -155,10 +155,12 @@ Table 3 ablates instance-wise adaptive smoothing on RealMLP (28 non-Tiny dataset
 
 ## Related Papers
 
-- [\[NeurIPS 2026\] STRABLE: Benchmarking Tabular Machine Learning with Strings](../../NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings.md)
 - [\[ACL 2025\] MEXMA: Token-level Objectives Improve Sentence Representations](../../ACL2025/others/mexma_token-level_objectives_improve_sentence_representations.md)
-- [\[CVPR 2026\] Adaptive Bayesian Early-Exit Networks for Efficient Non-Transferable Learning](../../CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning.md)
 - [\[ICML 2025\] Probably Approximately Global Robustness Certification](../../ICML2025/others/probably_approximately_global_robustness_certification.md)
+- [\[NeurIPS 2026\] STRABLE: Benchmarking Tabular Machine Learning with Strings](../../NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings.md)
+- [\[CVPR 2026\] Global Information Thresholding for Sufficient and Necessary Circuits](../../CVPR2026/others/global_information_thresholding_for_sufficient_and_necessary_circuits.md)
+- [\[CVPR 2026\] Adaptive Bayesian Early-Exit Networks for Efficient Non-Transferable Learning](../../CVPR2026/others/adaptive_bayesian_early-exit_networks_for_efficient_non-transferable_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

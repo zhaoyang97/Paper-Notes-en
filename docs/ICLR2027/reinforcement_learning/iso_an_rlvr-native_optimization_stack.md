@@ -158,8 +158,10 @@ The table below consolidates the ISO-Merger component ablations (DS-1.5B two-exp
 
 - [\[ICLR 2027\] When to Stop Reusing: Dynamic Gradient Gating for Sample-Efficient RLVR](when_to_stop_reusing_dynamic_gradient_gating_for_sample-efficient_rlvr.md)
 - [\[ACL 2026\] From Isolated Scoring to Collaborative Ranking: A Comparison-Native Framework for LLM-Based Paper Evaluation](../../ACL2026/reinforcement_learning/from_isolated_scoring_to_collaborative_ranking_a_comparison-native_framework_for.md)
-- [\[ICLR 2026\] Generalization of RLVR Using Causal Reasoning as a Testbed](../../ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed.md)
 - [\[NeurIPS 2026\] Self-Distilled RLVR](../../NeurIPS2026/reinforcement_learning/self-distilled_rlvr.md)
+- [\[ICLR 2026\] Generalization of RLVR Using Causal Reasoning as a Testbed](../../ICLR2026/reinforcement_learning/generalization_of_rlvr_using_causal_reasoning_as_a_testbed.md)
+- [\[ICLR 2027\] Vanilla Policy Optimization Is Both Optimal and Differentially Private for Stochastic Contextual Bandits](vanilla_policy_optimization_is_both_optimal_and_differentially_private_for_stoch.md)
 
 </div>
+
 <!-- RELATED:END -->

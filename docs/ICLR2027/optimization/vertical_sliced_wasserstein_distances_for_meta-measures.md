@@ -151,10 +151,12 @@ Ablation on the VSW-specific number of random Fourier features $R$ on FashionMNI
 
 ## Related Papers
 
-- [\[ICLR 2027\] Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin.md)
 - [\[ICML 2025\] Statistical and Computational Guarantees of Kernel Max-Sliced Wasserstein Distances](../../ICML2025/optimization/statistical_and_computational_guarantees_of_kernel_max-sliced_wasserstein_distan.md)
+- [\[ICLR 2027\] Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning](adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin.md)
 - [\[ICLR 2027\] Constant Regret in Finite Games via Higher-Order Optimism](constant_regret_in_finite_games_via_higher-order_optimism.md)
 - [\[ICLR 2027\] Mapping the Solution-Set Structure of Grokking on Latin Squares](mapping_the_solution-set_structure_of_grokking_on_latin_squares.md)
+- [\[ICLR 2027\] Efficient Long-Horizon Learning for Learned Optimization](efficient_long-horizon_learning_for_learned_optimization.md)
 
 </div>
+
 <!-- RELATED:END -->

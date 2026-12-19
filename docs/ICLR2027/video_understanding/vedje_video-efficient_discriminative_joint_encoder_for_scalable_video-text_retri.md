@@ -153,4 +153,5 @@ Controlled ablations on MSR-VTT with VideoPrism stage 1 (3-seed mean ± SD where
 - [\[CVPR 2026\] Attend Before Attention: Efficient and Scalable Video Understanding via Autoregressive Gazing](../../CVPR2026/video_understanding/autogaze_attend_before_attention_efficient_video.md)
 
 </div>
+
 <!-- RELATED:END -->

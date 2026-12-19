@@ -164,4 +164,5 @@ Table 3 ablates each Stage 1 objective on Digits-ImageNet. Common-only rFID meas
 - [\[NeurIPS 2025\] Foundation Models for Scientific Discovery: From Paradigm Enhancement to Paradigm Transition](../../NeurIPS2025/self_supervised/foundation_models_for_scientific_discovery_from_paradigm_enhancement_to_paradigm.md)
 
 </div>
+
 <!-- RELATED:END -->

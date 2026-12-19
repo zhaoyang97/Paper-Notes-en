@@ -174,4 +174,5 @@ As a benchmark paper, AgroVG does not include architectural ablations; instead, 
 - [\[CVPR 2026\] Small Object, Great Challenge: A Benchmark for Small Object Visual Grounding](../../CVPR2026/multimodal_vlm/small_object_great_challenge_a_benchmark_for_small_object_visual_grounding.md)
 
 </div>
+
 <!-- RELATED:END -->

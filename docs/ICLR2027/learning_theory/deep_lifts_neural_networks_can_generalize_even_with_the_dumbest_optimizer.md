@@ -141,10 +141,12 @@ No empirical ablations are reported; the table below contrasts the theoretical e
 
 ## Related Papers
 
-- [\[ICLR 2027\] Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones](quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin.md)
 - [\[ICLR 2027\] Universal interpolation for deep residual self-attention networks](universal_interpolation_for_deep_residual_self-attention_networks.md)
 - [\[ICLR 2026\] Why High-Rank Neural Networks Also Generalize?: An Algebraic Framework Based on RKHS](../../ICLR2026/learning_theory/why_high-rank_neural_networks_generalize_an_algebraic_framework_with_rkhss.md)
-- [\[ICLR 2027\] Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity](arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi.md)
+- [\[ICLR 2027\] Quantitative Generalization Bounds for Multi-Layer Transformers: A Few Long Strings can Beat Many Short Ones](quantitative_generalization_bounds_for_multi-layer_transformers_a_few_long_strin.md)
+- [\[ICLR 2026\] Random Label Prediction Heads for Studying Memorization in Deep Neural Networks](../../ICLR2026/learning_theory/random_label_prediction_heads_for_studying_memorization_in_deep_neural_networks.md)
+- [\[ICLR 2026\] On Universality of Deep Equivariant Networks](../../ICLR2026/learning_theory/on_universality_of_deep_equivariant_networks.md)
 
 </div>
+
 <!-- RELATED:END -->

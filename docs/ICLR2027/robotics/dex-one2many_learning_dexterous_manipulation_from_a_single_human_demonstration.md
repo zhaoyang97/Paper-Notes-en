@@ -165,4 +165,5 @@ Ablations on the simulated Sweep task (empty-hand full-task success rate after 2
 - [\[ICLR 2027\] ForagerSim: Evaluating Embodied Map-Based Reasoning in Large-Scale Dynamic Worlds](foragersim_evaluating_embodied_map-based_reasoning_in_large-scale_dynamic_worlds.md)
 
 </div>
+
 <!-- RELATED:END -->

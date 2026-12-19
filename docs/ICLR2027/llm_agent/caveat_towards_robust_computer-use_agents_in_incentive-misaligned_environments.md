@@ -179,7 +179,8 @@ Note: Table App.3 reports exact $P^{\star}$ and promoted-purchase rates for all 
 - [\[ICLR 2027\] OSReward: Instituting Standardized Evaluation for Cross-Platform Computer-Use Reward Models](osreward_instituting_standardized_evaluation_for_cross-platform_computer-use_rew.md)
 - [\[ICLR 2027\] CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline](clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable.md)
 - [\[ICLR 2026\] SCUBA: Salesforce Computer Use Benchmark](../../ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark.md)
-- [\[ICLR 2026\] AgentSynth: Scalable Task Generation for Generalist Computer-Use Agents](../../ICLR2026/llm_agent/agentsynth_scalable_task_generation_for_generalist_computer-use_agents.md)
+- [\[ICLR 2027\] OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools](openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app.md)
 
 </div>
+
 <!-- RELATED:END -->

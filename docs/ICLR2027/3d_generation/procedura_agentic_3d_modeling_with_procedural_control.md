@@ -165,3 +165,19 @@ For physical articulation, **14 out of 18** articulated objects pass every Isaac
 - Experimental Thoroughness: ⭐⭐⭐⭐☆ Evaluates across both a new hard-surface benchmark and P3D-Bench with blind judging, crease metrics, ablations, and Isaac Sim validation, though two ablations bundle draft-stage and missing-refine effects and evaluation relies on one VLM judge family.
 - Writing Quality: ⭐⭐⭐⭐⭐ Crisp problem framing, coherent method exposition, concrete refinement traces, and candid discussion of limitations.
 - Value: ⭐⭐⭐⭐⭐ Establishes a high-leverage, zero-3D-training blueprint for editable, simulation-ready 3D asset generation with strong engineering reusability.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[AAAI 2027\] TraceCAD: Trace-Guided Repair for Agentic CAD Generation](../../AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md)
+- [\[ICLR 2027\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation](gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation.md)
+- [\[NeurIPS 2026\] MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation](../../NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md)
+- [\[ICLR 2027\] CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md)
+- [\[ICLR 2027\] WorldSculpt: Generating Compositional Worlds from Grounded Videos](worldsculpt_generating_compositional_worlds_from_grounded_videos.md)
+
+</div>
+
+<!-- RELATED:END -->

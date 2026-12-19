@@ -146,10 +146,12 @@ In Appendix A.4, an optimization-efficiency study of DTap-Red in the CRM domain 
 
 ## Related Papers
 
+- [\[ICLR 2026\] RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](../../ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents.md)
 - [\[ICLR 2027\] Et Tu, Brute? Economic Misalignment in Personal AI Agents](et_tu_brute_economic_misalignment_in_personal_ai_agents.md)
 - [\[ICLR 2027\] Can AI Agents Covertly Sabotage the Training of Their Successors?](can_ai_agents_covertly_sabotage_the_training_of_their_successors.md)
-- [\[ICLR 2026\] RedCodeAgent: Automatic Red-teaming Agent against Diverse Code Agents](../../ICLR2026/llm_safety/redcodeagent_automatic_red-teaming_agent_against_diverse_code_agents.md)
+- [\[ACL 2026\] PIArena: A Platform for Prompt Injection Evaluation](../../ACL2026/llm_safety/piarena_a_platform_for_prompt_injection_evaluation.md)
 - [\[ICLR 2027\] Auditing Agent Harness Safety](auditing_agent_harness_safety.md)
 
 </div>
+
 <!-- RELATED:END -->

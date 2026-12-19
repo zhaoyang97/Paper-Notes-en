@@ -186,6 +186,8 @@ At depth one, holding the input piecewise constant between observations (rectili
 - [\[ICML 2025\] WAVE: Weighted Autoregressive Varying Gate for Time Series Forecasting](../../ICML2025/time_series/wave_weighted_autoregressive_varying_gate_for_time_series_forecasting.md)
 - [\[NeurIPS 2025\] Scalable Signature Kernel Computations for Long Time Series via Local Neumann Series Expansions](../../NeurIPS2025/time_series/scalable_signature_kernel_computations_for_long_time_series_via_local_neumann_se.md)
 - [\[ICLR 2027\] MUSE: Dependency-Aware Adaptation of a Frozen Vision Backbone for Multivariate Time Series Forecasting](muse_dependency-aware_adaptation_of_a_frozen_vision_backbone_for_multivariate_ti.md)
+- [\[ICLR 2027\] TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models](tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -147,9 +147,10 @@ Controlled simulations isolate three distinct mechanisms through which predictiv
 
 - [\[ICLR 2026\] Distribution-informed Online Conformal Prediction](../../ICLR2026/learning_theory/distribution-informed_online_conformal_prediction.md)
 - [\[ICLR 2026\] Multiple-Prediction-Powered Inference](../../ICLR2026/learning_theory/multiple-prediction-powered_inference.md)
-- [\[NeurIPS 2026\] Prediction-Powered Active Testing](../../NeurIPS2026/learning_theory/prediction-powered_active_testing.md)
 - [\[ICLR 2027\] Tree Search With Distributional Predictions](tree_search_with_distributional_predictions.md)
+- [\[NeurIPS 2026\] Prediction-Powered Active Testing](../../NeurIPS2026/learning_theory/prediction-powered_active_testing.md)
 - [\[ICLR 2027\] Martingalized U-statistics-based sequential inference: a blessing of degeneracy](martingalized_u-statistics-based_sequential_inference_a_blessing_of_degeneracy.md)
 
 </div>
+
 <!-- RELATED:END -->

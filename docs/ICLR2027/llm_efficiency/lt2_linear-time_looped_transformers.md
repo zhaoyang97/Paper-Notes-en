@@ -173,4 +173,5 @@ Ablations at 1.3B / $T=4$ / 100B tokens covering hybrid ratio, depth pattern, hy
 - [\[ICLR 2027\] Variable-Width Transformers](variable-width_transformers.md)
 
 </div>
+
 <!-- RELATED:END -->

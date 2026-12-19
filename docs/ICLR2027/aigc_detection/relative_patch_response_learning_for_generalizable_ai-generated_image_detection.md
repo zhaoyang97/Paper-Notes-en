@@ -167,4 +167,5 @@ Evaluated on four representative benchmarks (GenImage, AIGCDetect, Chameleon, an
 - [\[ICLR 2027\] Verus-Insight: Towards Explainable Artifact Detection in AI-Generated Videos](verus-insight_towards_explainable_artifact_detection_in_ai-generated_videos.md)
 
 </div>
+
 <!-- RELATED:END -->

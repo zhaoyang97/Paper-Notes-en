@@ -149,9 +149,12 @@ Ablations on Ouro-1.4B over JailbreakBench (48 attack-depth conditions) track Me
 
 ## Related Papers
 
-- [\[ICLR 2027\] Towards Safe Autonomy for Computer Use](towards_safe_autonomy_for_computer_use.md)
 - [\[ICLR 2026\] ARMOR: Aligning Secure and Safe Large Language Models via Meticulous Reasoning](../../ICLR2026/llm_safety/armor_aligning_secure_and_safe_large_language_models_via_meticulous_reasoning.md)
+- [\[ICLR 2027\] Towards Safe Autonomy for Computer Use](towards_safe_autonomy_for_computer_use.md)
 - [\[ICLR 2027\] CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs](ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms.md)
+- [\[ICLR 2027\] Auditing Agent Harness Safety](auditing_agent_harness_safety.md)
+- [\[ICLR 2027\] Deception by Omission: Language Models Knowingly Hide Their Mistakes](deception_by_omission_language_models_knowingly_hide_their_mistakes.md)
 
 </div>
+
 <!-- RELATED:END -->

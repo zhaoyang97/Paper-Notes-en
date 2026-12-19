@@ -161,6 +161,8 @@ Systematic regression-objective ablation on GR00T N1.7 / RoboCasa-GR1 (60k updat
 - [\[ICLR 2027\] Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md)
 - [\[NeurIPS 2026\] How to Instruct Your Robot: Dense Language Annotations Power Robot Policy Learning](../../NeurIPS2026/robotics/how_to_instruct_your_robot_dense_language_annotations_power_robot_policy_learnin.md)
 - [\[ICLR 2027\] World Action Modeling with Progressive Visual Planning](world_action_modeling_with_progressive_visual_planning.md)
+- [\[ICLR 2026\] Masked Generative Policy for Robotic Control](../../ICLR2026/robotics/masked_generative_policy_for_robotic_control.md)
 
 </div>
+
 <!-- RELATED:END -->

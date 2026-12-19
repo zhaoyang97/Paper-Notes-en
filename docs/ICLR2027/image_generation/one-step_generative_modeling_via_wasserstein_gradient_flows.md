@@ -166,6 +166,9 @@ Controlled ablations are conducted in SD-VAE latent space on ImageNet 256x256 us
 - [\[ICLR 2027\] One-Step Generative Modeling via Unbalanced Optimal Transport](one-step_generative_modeling_via_unbalanced_optimal_transport.md)
 - [\[NeurIPS 2026\] Beckmann Transport Models: From Autonomous Flows to One-Step Maps](../../NeurIPS2026/image_generation/beckmann_transport_models_from_autonomous_flows_to_one-step_maps.md)
 - [\[ICLR 2026\] TwinFlow: Realizing One-step Generation on Large Models with Self-adversarial Flows](../../ICLR2026/image_generation/twinflow_realizing_one-step_generation_on_large_models_with_self-adversarial_flo.md)
+- [\[NeurIPS 2026\] Generative Modeling via Drifting](../../NeurIPS2026/image_generation/generative_modeling_via_drifting.md)
+- [\[ICLR 2027\] FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows](flowbender_feedback-aware_training_for_self-correcting_conditional_flows.md)
 
 </div>
+
 <!-- RELATED:END -->

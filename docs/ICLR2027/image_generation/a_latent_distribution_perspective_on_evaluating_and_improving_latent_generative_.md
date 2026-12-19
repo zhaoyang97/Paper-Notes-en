@@ -151,6 +151,8 @@ Applying the same 1-epoch CFG-aware DA to other generator families improves 1-NF
 - [\[ICLR 2027\] Purify Before You Align: Improving Representation Alignment for Diffusion Models](purify_before_you_align_improving_representation_alignment_for_diffusion_models.md)
 - [\[ICML 2025\] Hessian Geometry of Latent Space in Generative Models](../../ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models.md)
 - [\[ICLR 2027\] Simplifying and Improving On-Policy Distillation for Few-Step Diffusion](simplifying_and_improving_on-policy_distillation_for_few-step_diffusion.md)
+- [\[ICLR 2026\] SpikeGen: Decoupling "Rod-Cone" Visual Representations with a Latent Generative Framework](../../ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g.md)
 
 </div>
+
 <!-- RELATED:END -->

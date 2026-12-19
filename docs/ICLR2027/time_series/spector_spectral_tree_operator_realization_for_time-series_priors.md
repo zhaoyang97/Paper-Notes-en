@@ -183,6 +183,8 @@ Component-wise ablations on PatchTST-FM isolate the effects of SPECTOR sampling,
 - [\[ICLR 2026\] A Spectral-Grassmann Wasserstein metric for operator representations of dynamical systems](../../ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica.md)
 - [\[AAAI 2027\] Beyond Synthetic Priors: Context-Aware Learning Curve Extrapolation for Data Collection](../../AAAI2027/time_series/beyond_synthetic_priors_context-aware_learning_curve_extrapolation_for_data_coll.md)
 - [\[ICML 2026\] Generalizing Multi-scale Time-Series Modeling with a Single Operator](../../ICML2026/time_series/generalizing_multi-scale_time-series_modeling_with_a_single_operator.md)
+- [\[ICLR 2027\] CTIA-ODE: Continuous-Time Inter-Variable Attention for Long-Term Time Series Forecasting](ctia-ode_continuous-time_inter-variable_attention_for_long-term_time_series_fore.md)
 
 </div>
+
 <!-- RELATED:END -->

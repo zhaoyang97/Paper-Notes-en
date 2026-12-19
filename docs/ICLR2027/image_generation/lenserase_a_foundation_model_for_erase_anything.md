@@ -175,6 +175,8 @@ On LensErase-Bench sub-dimensions, LensErase scores **95.15** Removal, **92.40**
 - [\[CVPR 2026\] You Only Erase Once: Erasing Anything without Bringing Unexpected Content](../../CVPR2026/image_generation/you_only_erase_once_erasing_anything_without_bringing_unexpected_content.md)
 - [\[ICLR 2027\] Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models](trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode.md)
 - [\[ICLR 2027\] SALD: Self-Referenced Advantage Learning for Diffusion Models](sald_self-referenced_advantage_learning_for_diffusion_models.md)
+- [\[ICLR 2027\] WeAgent-MMGenEdit: A Full-Stack Recipe for Multimodal Agentic Image Generation and Editing](weagent-mmgenedit_a_full-stack_recipe_for_multimodal_agentic_image_generation_an.md)
 
 </div>
+
 <!-- RELATED:END -->

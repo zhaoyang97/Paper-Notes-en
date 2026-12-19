@@ -145,8 +145,9 @@ Ablations over the co-state coefficient and readout head on velocity-removed Che
 - [\[ICLR 2026\] Distributional value gradients for stochastic environments](../../ICLR2026/reinforcement_learning/distributional_value_gradients_for_stochastic_environments.md)
 - [\[ICLR 2027\] FoSeRL: Formal Sequential Robustness Certification for Reinforcement Learning Policies](foserl_formal_sequential_robustness_certification_for_reinforcement_learning_pol.md)
 - [\[ICLR 2027\] Privileged Likelihood is not Automatically Value: Three Checks for Token Credit in On-Policy Self-Distillation](privileged_likelihood_is_not_automatically_value_three_checks_for_token_credit_i.md)
-- [\[ICLR 2026\] Recurrent Action Transformer with Memory](../../ICLR2026/reinforcement_learning/recurrent_action_transformer_with_memory.md)
 - [\[AAAI 2026\] DiffOP: Reinforcement Learning of Optimization-Based Control Policies via Implicit Policy Gradients](../../AAAI2026/reinforcement_learning/diffop_reinforcement_learning_of_optimization-based_control_policies_via_implici.md)
+- [\[NeurIPS 2026\] Your Language Model is Its Own Critic: Reinforcement Learning with Value Estimation from Actor’s Internal States](../../NeurIPS2026/reinforcement_learning/your_language_model_is_its_own_critic_reinforcement_learning_with_value_estimati.md)
 
 </div>
+
 <!-- RELATED:END -->

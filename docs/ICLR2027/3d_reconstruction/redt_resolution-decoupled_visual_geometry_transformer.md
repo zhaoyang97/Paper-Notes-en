@@ -151,9 +151,12 @@ Basis count ablation (ETH3D 1K): the default $K_{\mathrm{enc}}=512, K_{\mathrm{a
 
 ## Related Papers
 
-- [\[ICLR 2027\] T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images](t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f.md)
 - [\[NeurIPS 2026\] RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer](../../NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr.md)
+- [\[ICLR 2027\] T3lescope: Arbitrary-Resolution High-Fidelity Generative Surface Reconstruction from Images](t3lescope_arbitrary-resolution_high-fidelity_generative_surface_reconstruction_f.md)
 - [\[NeurIPS 2026\] TurboVGGT: Fast Visual Geometry Reconstruction with Adaptive Alternating Attention](../../NeurIPS2026/3d_reconstruction/turbovggt_fast_visual_geometry_reconstruction_with_adaptive_alternating_attentio.md)
+- [\[ICLR 2027\] RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction](rayco4dray-conditioned_continuous_motion_model_for_monocular_4d_dynamic_reconstr.md)
+- [\[ICLR 2027\] Light Field Primitive for Novel View Synthesis](light_field_primitive_for_novel_view_synthesis.md)
 
 </div>
+
 <!-- RELATED:END -->

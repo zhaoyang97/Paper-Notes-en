@@ -143,9 +143,12 @@ The table below reports 4-proxy means isolating Stage 1 trajectory representatio
 
 ## Related Papers
 
+- [\[NeurIPS 2026\] TextSeal: A Localized LLM Watermark for Provenance & Distillation Protection](../../NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection.md)
 - [\[ICLR 2027\] Sequential Data Poisoning in LLM Post-Training](sequential_data_poisoning_in_llm_post-training.md)
 - [\[ICLR 2027\] PrivacyAlign: Contextual Privacy Alignment for LLM Agents](privacyalign_contextual_privacy_alignment_for_llm_agents.md)
 - [\[ICLR 2027\] Hidden in Memory: Sleeper Memory Poisoning in LLM Agents](hidden_in_memory_sleeper_memory_poisoning_in_llm_agents.md)
+- [\[ICLR 2027\] Where You Inject Matters: The Trust Region Effect in LLM Agents](where_you_inject_matters_the_trust_region_effect_in_llm_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

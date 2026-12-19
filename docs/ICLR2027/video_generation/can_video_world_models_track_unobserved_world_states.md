@@ -151,6 +151,8 @@ Table 1 ablates LaCT8's inner architecture, trainable fast-weight subset, and in
 - [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 - [\[ICLR 2027\] Learning the 4D World through Point Trajectory Forecasting](learning_the_4d_world_through_point_trajectory_forecasting.md)
 - [\[ICLR 2027\] PhiZero: A World Model Built Around Physical Language](phizero_a_world_model_built_around_physical_language.md)
+- [\[ICLR 2027\] Orbia: Do Generated Videos Form a Consistent 3D World?](orbia_do_generated_videos_form_a_consistent_3d_world.md)
 
 </div>
+
 <!-- RELATED:END -->

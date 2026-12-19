@@ -139,9 +139,12 @@ Appendix G evaluates empirical regret scaling in $T$, sensitivity to $(S,H,K)$, 
 
 ## Related Papers
 
-- [\[ICLR 2027\] Rate-Optimal Algorithm for Learning Adversarial Linear CMDPs](rate-optimal_algorithm_for_learning_adversarial_linear_cmdps.md)
 - [\[ICML 2026\] Video-Based Optimal Transport for Feedback-Efficient Offline Preference-Based Reinforcement Learning](../../ICML2026/reinforcement_learning/video-based_optimal_transport_for_feedback-efficient_offline_preference-based_re.md)
 - [\[ICLR 2027\] Regret Analysis of Retry-Based Bandits](regret_analysis_of_retry-based_bandits.md)
+- [\[ICLR 2027\] Taylor Representations for Model-Free RL in Networked MDPs](taylor_representations_for_model-free_rl_in_networked_mdps.md)
+- [\[ICLR 2027\] Rate-Optimal Algorithm for Learning Adversarial Linear CMDPs](rate-optimal_algorithm_for_learning_adversarial_linear_cmdps.md)
+- [\[ICLR 2026\] Causally Robust Reward Learning from Reason-Augmented Preference Feedback](../../ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback.md)
 
 </div>
+
 <!-- RELATED:END -->

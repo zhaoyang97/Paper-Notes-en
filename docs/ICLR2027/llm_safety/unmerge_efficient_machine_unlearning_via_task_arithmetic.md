@@ -165,10 +165,12 @@ Objective-term ablation (with $\alpha$ re-swept per variant) and $\boldsymbol{W}
 
 ## Related Papers
 
-- [\[ICLR 2027\] Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models.md)
 - [\[ICLR 2026\] On Fairness of Task Arithmetic: The Role of Task Vectors](../../ICLR2026/llm_safety/on_fairness_of_task_arithmetic_the_role_of_task_vectors.md)
+- [\[ICLR 2027\] Is Forgetting Unified? Exploring Concept Unlearning in Unified Multimodal Models](is_forgetting_unified_exploring_concept_unlearning_in_unified_multimodal_models.md)
+- [\[ICML 2025\] NegMerge: Sign-Consensual Weight Merging for Machine Unlearning](../../ICML2025/llm_safety/negmerge_sign-consensual_weight_merging_for_machine_unlearning.md)
 - [\[ICLR 2027\] TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking](trace_task-aware_adaptive_self-evolving_agentic_jailbreaking.md)
-- [\[ICLR 2027\] Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning](open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning.md)
+- [\[NeurIPS 2025\] SIMU: Selective Influence Machine Unlearning](../../NeurIPS2025/llm_safety/simu_selective_influence_machine_unlearning.md)
 
 </div>
+
 <!-- RELATED:END -->

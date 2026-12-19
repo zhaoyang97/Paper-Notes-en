@@ -165,8 +165,11 @@ Additional ablations show that after Stage 1 on Qwen3.5-4B (fixed 75% savings), 
 ## Related Papers
 
 - [\[AAAI 2027\] DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs](../../AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_.md)
+- [\[ICLR 2026\] Enhancing Visual Token Representations for Video Large Language Models via Training-free Spatial-Temporal Pooling and Gridding](../../ICLR2026/vlm_efficiency/enhancing_visual_token_representations_for_video_large_language_models_via_train.md)
+- [\[NeurIPS 2025\] ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism](../../NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism.md)
+- [\[ICLR 2027\] Just MLPs: Efficient Visual State Reconstruction for Multimodal Language Models](just_mlps_efficient_visual_state_reconstruction_for_multimodal_language_models.md)
 - [\[ICLR 2027\] WIRE: Weight Space Implicit Representation Encoding of Frozen Video LLMs](wire_weight_space_implicit_representation_encoding_of_frozen_video_llms.md)
-- [\[ICLR 2027\] Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation](learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil.md)
 
 </div>
+
 <!-- RELATED:END -->

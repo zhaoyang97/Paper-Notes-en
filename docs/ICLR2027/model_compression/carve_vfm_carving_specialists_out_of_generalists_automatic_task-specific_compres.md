@@ -157,6 +157,10 @@ For deployment efficiency, Table 11 benchmarks ViT-L/16 at 224x224 on CPU (AMD E
 
 - [\[ICML 2026\] PRISM: Synergizing Vision Foundation Models via Self-Organized Expert Specialization](../../ICML2026/model_compression/prism_synergizing_vision_foundation_models_via_self-organized_expert_specializat.md)
 - [\[ICLR 2026\] Vulcan: Tailoring Compact Class-Specific Vision Transformers for Edge Intelligence](../../ICLR2026/model_compression/vulcan_crafting_compact_class-specific_vision_transformers_for_edge_intelligence.md)
+- [\[ICLR 2026\] Adaptive Nonlinear Compression for Large Foundation Models](../../ICLR2026/model_compression/adaptive_nonlinear_compression_for_large_foundation_models.md)
+- [\[ICML 2026\] End-to-End Compression for Tabular Foundation Models](../../ICML2026/model_compression/end-to-end_compression_for_tabular_foundation_models.md)
+- [\[ICLR 2026\] UNITE: Universal Knowledge Integration from Task-Specific Experts](../../ICLR2026/model_compression/unite_universal_knowledge_integration_from_task-specific_experts.md)
 
 </div>
+
 <!-- RELATED:END -->

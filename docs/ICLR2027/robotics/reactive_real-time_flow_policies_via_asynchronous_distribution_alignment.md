@@ -136,10 +136,11 @@ Component ablations at $d=10$ ($K=1$ vs. $K=32$ with PR) demonstrate that RFD an
 ## Related Papers
 
 - [\[ICLR 2027\] Uncertainty Quantification for Flow-Based Generalist Robot Policies](uncertainty_quantification_for_flow-based_generalist_robot_policies.md)
-- [\[ICLR 2027\] Manifold-Stable Flow Matching](manifold-stable_flow_matching.md)
 - [\[ICLR 2027\] Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies](revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol.md)
+- [\[ICLR 2027\] Manifold-Stable Flow Matching](manifold-stable_flow_matching.md)
+- [\[ICLR 2027\] OpenViTac: Learning and Benchmarking Visuo-Tactile Policies in a Unified Sim-and-Real Framework](openvitac_learning_and_benchmarking_visuo-tactile_policies_in_a_unified_sim-and-.md)
 - [\[ICLR 2027\] TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback](tacforcing_streaming_action_generation_with_execution-time_tactile_feedback.md)
-- [\[ICLR 2027\] Brain-Conditioned Action Policies for Neural Motor Decoding](brain-conditioned_action_policies_for_neural_motor_decoding.md)
 
 </div>
+
 <!-- RELATED:END -->

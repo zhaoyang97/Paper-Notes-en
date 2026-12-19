@@ -144,9 +144,11 @@ Controlled comparison of training signals and privileged hint types on Qwen3.5-4
 ## Related Papers
 
 - [\[ICLR 2027\] Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis](where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno.md)
-- [\[AAAI 2027\] Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs](../../AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms.md)
 - [\[NeurIPS 2026\] Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding](../../NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou.md)
+- [\[AAAI 2027\] Learning What to Look At: Visual-Advantage On-Policy Distillation for MLLMs](../../AAAI2027/multimodal_vlm/learning_what_to_look_at_visual-advantage_on-policy_distillation_for_mllms.md)
 - [\[ICLR 2027\] PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles](polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles.md)
+- [\[ICLR 2027\] Region-Level Policy Optimization for Fine-grained MLLM Perception](region-level_policy_optimization_for_fine-grained_mllm_perception.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -191,8 +191,11 @@ Summary of SAPR design, RMRL token/gate branch, and reward ablations on OmniSoci
 ## Related Papers
 
 - [\[ICLR 2027\] Live Assistant: Learning Whether, When, and Whom to Assist in Real-World Live Social Streams](live_assistant_learning_whether_when_and_whom_to_assist_in_real-world_live_socia.md)
-- [\[ICLR 2027\] SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking](sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking.md)
 - [\[ICML 2026\] OmniSIFT: Modality-Asymmetric Token Compression for Efficient Omni-modal Large Language Models](../../ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la.md)
+- [\[ICLR 2027\] SAM3RL: Memory Control via Reinforcement Learning for Visual Object Tracking](sam3rl_memory_control_via_reinforcement_learning_for_visual_object_tracking.md)
+- [\[NeurIPS 2026\] StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering](../../NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo.md)
+- [\[NeurIPS 2026\] VideoOdyssey: A Benchmark for Ultra-Long-Context and Omni-Modal Video Understanding](../../NeurIPS2026/video_understanding/videoodyssey_a_benchmark_for_ultra-long-context_and_omni-modal_video_understandi.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -159,9 +159,11 @@ Controlled consolidation ablation on the 35B-A3B track compares the shared backb
 ## Related Papers
 
 - [\[ICLR 2027\] TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback](tacforcing_streaming_action_generation_with_execution-time_tactile_feedback.md)
-- [\[ICLR 2027\] Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies](revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol.md)
 - [\[ICLR 2027\] ROMA: LLM System for Real-World Object-Centric Multi-Sensory Active Perception](roma_llm_system_for_real-world_object-centric_multi-sensory_active_perception.md)
 - [\[ICLR 2027\] Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
+- [\[ICLR 2027\] Revisiting Open-Loop Execution in Robotics: Toward Reactive, Higher-Performing Policies](revisiting_open-loop_execution_in_robotics_toward_reactive_higher-performing_pol.md)
+- [\[ICLR 2027\] SimpleVLN: Towards Simple and Frontier Vision-Language Navigation](simplevln_towards_simple_and_frontier_vision-language_navigation.md)
 
 </div>
+
 <!-- RELATED:END -->

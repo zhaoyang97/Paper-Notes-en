@@ -168,9 +168,10 @@ On benign and over-refusal benchmarks, DARWIN-Guard maintains nearly 100% averag
 
 - [\[ICLR 2027\] Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs](causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms.md)
 - [\[ICLR 2027\] TRACE: Task-Aware Adaptive Self-Evolving Agentic Jailbreaking](trace_task-aware_adaptive_self-evolving_agentic_jailbreaking.md)
-- [\[ICLR 2027\] Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning](open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning.md)
-- [\[ICLR 2027\] CoFiBreak: A Coarse-to-Fine Diversity Reward for Effective Multi-Turn Jailbreak](cofibreak_a_coarse-to-fine_diversity_reward_for_effective_multi-turn_jailbreak.md)
 - [\[ICLR 2026\] SafeDialBench: A Fine-grained Safety Evaluation Benchmark for LLMs in Multi-turn Dialogues and Diverse Jailbreak Attacks](../../ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode.md)
+- [\[ACL 2026\] On Safety Risks in Experience-Driven Self-Evolving Agents](../../ACL2026/llm_safety/on_safety_risks_in_experience-driven_self-evolving_agents.md)
+- [\[ICLR 2027\] Open-MMUnlearning: Unifying Methods and Evaluation for MLLM Unlearning](open-mmunlearning_unifying_methods_and_evaluation_for_mllm_unlearning.md)
 
 </div>
+
 <!-- RELATED:END -->

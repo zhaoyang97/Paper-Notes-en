@@ -161,7 +161,8 @@ On FS-Mol, the authors ablate the description similarity threshold $\gamma$, ran
 - [\[ICLR 2027\] Scalable Diffusion SBI for Compositional Inference under Simulator Misspecification](scalable_diffusion_sbi_for_compositional_inference_under_simulator_misspecificat.md)
 - [\[AAAI 2027\] DiscoMol: A Novel Meta-Learning Framework for Discovering Training Rules of Molecular Property Predictors](../../AAAI2027/computational_biology/discomol_a_novel_meta-learning_framework_for_discovering_training_rules_of_molec.md)
 - [\[ICLR 2026\] Meta-Learning Theory-Informed Inductive Biases using Deep Kernel Gaussian Processes](../../ICLR2026/computational_biology/meta-learning_theory-informed_inductive_biases_using_deep_kernel_gaussian_proces.md)
-- [\[ICLR 2026\] Test-Time Adaptation without Source Data for Out-of-Domain Bioactivity Prediction](../../ICLR2026/computational_biology/test-time_adaptation_without_source_data_for_out-of-domain_bioactivity_predictio.md)
+- [\[ICLR 2027\] KoopCell: Koopman-Based Generative Model for Learning Single-Cell Dynamics from Distribution Snapshots](koopcell_koopman-based_generative_model_for_learning_single-cell_dynamics_from_d.md)
 
 </div>
+
 <!-- RELATED:END -->

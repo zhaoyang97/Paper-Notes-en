@@ -156,9 +156,11 @@ At the 3B scale, the authors ablate both PT data composition on Marin (Table 3a)
 ## Related Papers
 
 - [\[ICLR 2027\] Small-Scale Experiments: Are We There Yet?](small-scale_experiments_are_we_there_yet.md)
-- [\[ICLR 2027\] Self-Play Pretraining with Zero Data](self-play_pretraining_with_zero-data.md)
 - [\[ICLR 2026\] Synthetic Bootstrapped Pretraining](../../ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining.md)
+- [\[ICLR 2027\] Self-Play Pretraining with Zero Data](self-play_pretraining_with_zero-data.md)
+- [\[ICLR 2027\] Nested Sparsity for Scalable Pretraining and Continual Learning](nested_sparsity_for_scalable_pretraining_and_continual_learning.md)
 - [\[ICLR 2027\] SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](smelt_scaling_laws_for_compute-matched_moe_looped_transformers.md)
 
 </div>
+
 <!-- RELATED:END -->

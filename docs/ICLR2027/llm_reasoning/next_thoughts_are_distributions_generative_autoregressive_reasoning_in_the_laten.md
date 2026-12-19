@@ -187,6 +187,11 @@ Ablating the CR-VAE compression ratio on Qwen3-1.7B-Base (Appendix Table 8) reve
 ## Related Papers
 
 - [\[ICLR 2027\] LaDi-RL: Latent Diffusion Reasoning Prevents Diversity Collapse in Reinforcement Learning](ladi-rl_latent_diffusion_reasoning_prevents_diversity_collapse_in_reinforcement_.md)
+- [\[EMNLP 2026\] LatentEvolve: Self-Evolving Test-Time Scaling in Latent Space](../../EMNLP2026/llm_reasoning/latentevolve_self-evolving_test-time_scaling_in_latent_space.md)
+- [\[ICLR 2026\] $\nabla$-Reasoner: LLM Reasoning via Test-Time Gradient Descent in Latent Space](../../ICLR2026/llm_reasoning/nabla-reasoner_llm_reasoning_via_test-time_gradient_descent_in_latent_space.md)
+- [\[ICLR 2027\] Multi-Token Prediction and Alternative Tokenization Improve Learning Latent Multi-Hop Graph Search at Scale](multi-token_prediction_and_alternative_tokenization_improve_learning_latent_mult.md)
+- [\[ICLR 2026\] FlowRL: Matching Reward Distributions for LLM Reasoning](../../ICLR2026/llm_reasoning/flowrl_matching_reward_distributions_for_llm_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

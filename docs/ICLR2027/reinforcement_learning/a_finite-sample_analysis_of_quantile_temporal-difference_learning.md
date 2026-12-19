@@ -138,4 +138,5 @@ Figure 1 and Appendix E (Figure 2) run targeted numerical diagnostics across mul
 - [\[ICLR 2027\] Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning](spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

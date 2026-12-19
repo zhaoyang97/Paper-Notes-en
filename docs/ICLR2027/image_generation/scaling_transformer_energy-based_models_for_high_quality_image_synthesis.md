@@ -158,4 +158,5 @@ Ablations on TEM-B at 50K steps (ImageNet $256\times 256$) isolate each loss ter
 - [\[NeurIPS 2025\] UltraHR-100K: Enhancing UHR Image Synthesis with A Large-Scale High-Quality Dataset](../../NeurIPS2025/image_generation/ultrahr-100k_enhancing_uhr_image_synthesis_with_a_large-scale_high-quality_datas.md)
 
 </div>
+
 <!-- RELATED:END -->

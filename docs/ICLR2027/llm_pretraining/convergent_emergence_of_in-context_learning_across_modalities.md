@@ -148,4 +148,5 @@ Rather than modular architecture ablations, the paper conducts controlled struct
 - [\[ICLR 2027\] Effective Learning Rate Governs Loss Dynamics in Language Model Pretraining](effective_learning_rate_governs_loss_dynamics_in_language_model_pretraining.md)
 
 </div>
+
 <!-- RELATED:END -->

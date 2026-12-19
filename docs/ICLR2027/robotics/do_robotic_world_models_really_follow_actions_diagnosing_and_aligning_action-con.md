@@ -162,11 +162,12 @@ Component ablation on 10 RoboTwin tasks (40k steps) demonstrates that expanded c
 
 ## Related Papers
 
-- [\[ICLR 2027\] When Do Discrete Actions Make Good Continuous Controllers?](when_do_discrete_actions_make_good_continuous_controllers.md)
 - [\[ICLR 2027\] CogWAM: Aligning Semantic Cognition with World Action Modeling via Event-Driven Interfaces](cogwam_aligning_semantic_cognition_with_world_action_modeling_via_event-driven_i.md)
+- [\[ICLR 2027\] When Do Discrete Actions Make Good Continuous Controllers?](when_do_discrete_actions_make_good_continuous_controllers.md)
 - [\[ICLR 2027\] Brain-Conditioned Action Policies for Neural Motor Decoding](brain-conditioned_action_policies_for_neural_motor_decoding.md)
-- [\[ICLR 2027\] FlowWAM: Optical Flow as a Unified Action Representation for World Action Models](flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md)
 - [\[ICLR 2027\] Long-WAM: Scaling the Context of World-Action Models](long-wam_scaling_the_context_of_world-action_models.md)
+- [\[ICLR 2027\] FlowWAM: Optical Flow as a Unified Action Representation for World Action Models](flowwam_optical_flow_as_a_unified_action_representation_for_world_action_models.md)
 
 </div>
+
 <!-- RELATED:END -->

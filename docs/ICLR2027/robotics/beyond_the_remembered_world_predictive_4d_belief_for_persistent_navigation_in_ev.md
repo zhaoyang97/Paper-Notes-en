@@ -171,6 +171,8 @@ Combining core component ablations (Fig. 6), negative-evidence update rules (Tab
 - [\[ICLR 2027\] Beyond Validation Loss: Coverage and Reliability Dynamics in Robot Policy Pretraining](beyond_validation_loss_coverage_and_reliability_dynamics_in_robot_policy_pretrai.md)
 - [\[AAAI 2027\] Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](../../AAAI2027/robotics/beyond_joint_generation_learning_visual--action_consistency_in_world_action_mode.md)
 - [\[NeurIPS 2025\] C-NAV: Towards Self-Evolving Continual Object Navigation in Open World](../../NeurIPS2025/robotics/c-nav_towards_self-evolving_continual_object_navigation_in_open_world.md)
+- [\[ICLR 2027\] World Action Modeling with Progressive Visual Planning](world_action_modeling_with_progressive_visual_planning.md)
 
 </div>
+
 <!-- RELATED:END -->

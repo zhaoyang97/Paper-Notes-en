@@ -184,4 +184,5 @@ For input-level query rewriting (fixed Lean Finder V2 retriever, mean ± std ove
 - [\[NeurIPS 2026\] LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving](../../NeurIPS2026/information_retrieval/leansearch_v2_global_premise_retrieval_for_lean_4_theorem_proving.md)
 
 </div>
+
 <!-- RELATED:END -->

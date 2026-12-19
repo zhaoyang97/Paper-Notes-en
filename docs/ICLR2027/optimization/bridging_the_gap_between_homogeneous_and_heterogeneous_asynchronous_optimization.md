@@ -130,6 +130,9 @@ Appendices H and I validate the theory via asynchronous simulations with $n=100$
 - [\[ICLR 2027\] Characterizing the Separability Gap in Prior-Data Fitted Networks](characterizing_the_separability_gap_in_prior-data_fitted_networks.md)
 - [\[NeurIPS 2026\] AsyncMesh: Fully Asynchronous Optimization for Data and Pipeline Parallelism](../../NeurIPS2026/optimization/asyncmesh_fully_asynchronous_optimization_for_data_and_pipeline_parallelism.md)
 - [\[ICLR 2027\] DCEmbed: Scalable Optimization over Neural Surrogates](dcembed_scalable_optimization_over_neural_surrogates.md)
+- [\[ICLR 2027\] Efficient Long-Horizon Learning for Learned Optimization](efficient_long-horizon_learning_for_learned_optimization.md)
+- [\[ICLR 2027\] Optimality in Decentralized Optimization under Bandwidth Constraints](optimality_in_decentralized_optimization_under_bandwidth_constraints.md)
 
 </div>
+
 <!-- RELATED:END -->

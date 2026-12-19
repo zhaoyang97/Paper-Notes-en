@@ -147,6 +147,8 @@ In the step-by-step pipeline ablation on JudgeBench (Appendix H.10), raw Bayesia
 - [\[ECCV 2024\] Instance-dependent Noisy-label Learning with Graphical Model Based Noise-rate Estimation](../../ECCV2024/llm_evaluation/instance-dependent_noisy-label_learning_with_graphical_model_based_noise-rate_es.md)
 - [\[ICLR 2027\] You Don't Need to Run Every Eval](you_dont_need_to_run_every_eval.md)
 - [\[ICLR 2026\] Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges](../../ICLR2026/llm_evaluation/noisy_but_valid_robust_statistical_evaluation_of_llms_with_imperfect_judges.md)
+- [\[ICLR 2027\] LLM-as-a-Verifier: A General-Purpose Verification Framework](llm-as-a-verifier_a_general-purpose_verification_framework.md)
 
 </div>
+
 <!-- RELATED:END -->

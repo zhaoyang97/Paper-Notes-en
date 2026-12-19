@@ -168,8 +168,9 @@ Controlled ablations on ImageNet 256×256 with a fixed BAR-B generator and ungui
 - [\[CVPR 2025\] Language-Guided Image Tokenization for Generation](../../CVPR2025/image_generation/language-guided_image_tokenization_for_generation.md)
 - [\[CVPR 2026\] MacTok: Robust Continuous Tokenization for Image Generation](../../CVPR2026/image_generation/mactok_robust_continuous_tokenization_for_image_generation.md)
 - [\[ICLR 2026\] GarmentGPT: Compositional Garment Pattern Generation via Discrete Latent Tokenization](../../ICLR2026/image_generation/garmentgpt_compositional_garment_pattern_generation_via_discrete_latent_tokeniza.md)
-- [\[NeurIPS 2026\] Representation Fréchet Loss for Visual Generation](../../NeurIPS2026/image_generation/representation_fréchet_loss_for_visual_generation.md)
+- [\[ICLR 2027\] Getting Space Right: Agentic Rewards for Image Generation](getting_space_right_agentic_rewards_for_image_generation.md)
 - [\[ICLR 2026\] Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss](../../ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo.md)
 
 </div>
+
 <!-- RELATED:END -->

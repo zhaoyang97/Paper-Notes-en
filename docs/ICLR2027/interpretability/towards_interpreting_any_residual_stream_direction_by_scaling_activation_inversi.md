@@ -141,6 +141,9 @@ At a matched compute budget of $10^{20}$ FLOPs and identical supervised pairs, t
 - [\[ICLR 2027\] LLM Priors and the Direction of Ignorance](llm_priors_and_the_direction_of_ignorance.md)
 - [\[NeurIPS 2026\] Dynamics of the Transformer Residual Stream: Coupling Spectral Geometry to Network Topology](../../NeurIPS2026/interpretability/dynamics_of_the_transformer_residual_stream_coupling_spectral_geometry_to_networ.md)
 - [\[AAAI 2027\] The Direction-Radius Law](../../AAAI2027/interpretability/the_direction-radius_law.md)
+- [\[AAAI 2026\] Distribution-Based Feature Attribution for Explaining the Predictions of Any Classifier](../../AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla.md)
+- [\[NeurIPS 2025\] Towards Scaling Laws for Symbolic Regression](../../NeurIPS2025/interpretability/towards_scaling_laws_for_symbolic_regression.md)
 
 </div>
+
 <!-- RELATED:END -->

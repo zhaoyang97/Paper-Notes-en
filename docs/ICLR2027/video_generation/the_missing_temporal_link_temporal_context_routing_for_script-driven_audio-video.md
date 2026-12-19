@@ -146,7 +146,9 @@ Table 2 isolates the temporal operator under the same LTX-2.3 backbone, refined 
 - [\[ICLR 2026\] JavisDiT: Joint Audio-Video Diffusion Transformer with Hierarchical Spatio-Temporal Prior Synchronization](../../ICLR2026/video_generation/javisdit_joint_audio-video_diffusion_transformer_with_hierarchical_spatio-tempor.md)
 - [\[ICLR 2027\] Geometry as Address: Routing Attention to Visual Memory for Long-Horizon Camera-Controlled Video Generation](geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c.md)
 - [\[ICLR 2027\] WeLike2Party! In-Context Motion Transfer for Multi-Human Image Animation](welike2party_in-context_motion_transfer_for_multi-human_image_animation.md)
-- [\[AAAI 2027\] AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation](../../AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation.md)
+- [\[ICCV 2025\] EfficientMT: Efficient Temporal Adaptation for Motion Transfer in Text-to-Video Diffusion Models](../../ICCV2025/video_generation/efficientmt_efficient_temporal_adaptation_for_motion_transfer_in_text-to-video_d.md)
+- [\[ICLR 2026\] TPDiff: Temporal Pyramid Video Diffusion Model](../../ICLR2026/video_generation/tpdiff_temporal_pyramid_video_diffusion_model.md)
 
 </div>
+
 <!-- RELATED:END -->

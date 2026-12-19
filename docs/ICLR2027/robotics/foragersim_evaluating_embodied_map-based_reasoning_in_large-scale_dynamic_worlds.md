@@ -145,9 +145,11 @@ The upper half breaks down collected objects (OBJ) and explored area (Coverage, 
 ## Related Papers
 
 - [\[ICLR 2027\] Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds](beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev.md)
+- [\[ICLR 2027\] Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
+- [\[ICLR 2026\] ExoPredicator: Learning Abstract Models of Dynamic Worlds for Robot Planning](../../ICLR2026/robotics/exopredicator_learning_abstract_models_of_dynamic_worlds_for_robot_planning.md)
 - [\[ICLR 2027\] The Low-Rank Structure of VLA Reinforcement Learning](the_low-rank_structure_of_vla_reinforcement_learning.md)
 - [\[ICLR 2027\] Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration](dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration.md)
-- [\[ICLR 2027\] Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary](commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni.md)
 
 </div>
+
 <!-- RELATED:END -->

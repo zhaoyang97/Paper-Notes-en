@@ -133,9 +133,12 @@ On LibriBrain100 (subject 0, 5 seeds, 250-word candidate pool, frozen d'Ascoli c
 
 ## Related Papers
 
+- [\[NeurIPS 2026\] NeuroAtlas: Benchmarking Foundation Models for Clinical EEG and Brain-Computer Interfaces](../../NeurIPS2026/medical_imaging/neuroatlas_benchmarking_foundation_models_for_clinical_eeg_and_brain-computer_in.md)
 - [\[NeurIPS 2026\] LEAF: Language-EEG Aligned Foundation Model for Brain-Computer Interfaces](../../NeurIPS2026/medical_imaging/leaf_language-eeg_aligned_foundation_model_for_brain-computer_interfaces.md)
 - [\[ICML 2025\] The Brain's Bitter Lesson: Scaling Speech Decoding With Self-Supervised Learning](../../ICML2025/medical_imaging/the_brains_bitter_lesson_scaling_speech_decoding_with_self-supervised_learning.md)
 - [\[ICLR 2027\] LD-RSVIS: A Large-Scale and Diverse Benchmark for Referring Surgical Video Instrument Segmentation](ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru.md)
+- [\[ICLR 2027\] SCOPE-4D: Endoscopic 4D Geometry Foundation Models](scope-4d_endoscopic_4d_geometry_foundation_models.md)
 
 </div>
+
 <!-- RELATED:END -->

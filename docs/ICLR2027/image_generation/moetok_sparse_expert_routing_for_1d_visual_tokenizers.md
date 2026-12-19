@@ -159,8 +159,9 @@ Controlled ablations are trained on ImageNet $256\times 256$ for 20 epochs and e
 - [\[CVPR 2026\] Prompt Yourself: Awakening Textual Semantics in 1D Visual Tokenizers](../../CVPR2026/image_generation/prompt_yourself_awakening_textual_semantics_in_1d_visual_tokenizers.md)
 - [\[ICLR 2027\] FeaTok: Feature-Loss Tokenization for Image Generation](featok_feature-loss_tokenization_for_image_generation.md)
 - [\[ICLR 2027\] AffineTok: Semantic Affine Consistency for Diffusion-Friendly Visual Tokenizer](affinetok_semantic_affine_consistency_for_diffusion-friendly_visual_tokenizer.md)
-- [\[CVPR 2026\] VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations](../../CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso.md)
 - [\[NeurIPS 2026\] Improving Flexible Image Tokenizers for Autoregressive Image Generation](../../NeurIPS2026/image_generation/improving_flexible_image_tokenizers_for_autoregressive_image_generation.md)
+- [\[CVPR 2026\] VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations](../../CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -157,9 +157,10 @@ The table below consolidates three key controlled analyses: (1) **Shared-Belief 
 
 - [\[ICML 2025\] Communicating Activations Between Language Model Agents](../../ICML2025/llm_evaluation/communicating_activations_between_language_model_agents.md)
 - [\[NeurIPS 2025\] Toward Engineering AGI: Benchmarking the Engineering Design Capabilities of LLMs](../../NeurIPS2025/llm_evaluation/toward_engineering_agi_benchmarking_the_engineering_design_capabilities_of_llms.md)
-- [\[ICLR 2027\] Evaluating Alignment of Behavioral Dispositions in LLMs](evaluating_alignment_of_behavioral_dispositions_in_llms.md)
 - [\[ACL 2026\] BizCompass: Benchmarking the Reasoning Capabilities of LLMs in Business Knowledge and Applications](../../ACL2026/llm_evaluation/bizcompass_benchmarking_the_reasoning_capabilities_of_llms_in_business_knowledge.md)
+- [\[ICLR 2027\] Evaluating Alignment of Behavioral Dispositions in LLMs](evaluating_alignment_of_behavioral_dispositions_in_llms.md)
 - [\[ICLR 2027\] Measuring Combinatorial Creativity in LLMs](measuring_combinatorial_creativity_in_llms.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -137,9 +137,11 @@ Rather than component-removal ablations, the paper conducts a controlled sensiti
 ## Related Papers
 
 - [\[ICLR 2027\] Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference](beyond_point_predictions_distribution-informed_prediction-powered_inference.md)
-- [\[ICLR 2027\] Arbitrary-Accuracy Neural Approximation with Optimal Neuron Count and Optimal Bit Complexity](arbitrary-accuracy_neural_approximation_with_optimal_neuron_count_and_optimal_bi.md)
-- [\[ICLR 2027\] Dirichlet Follow-the-Leader Closes the Gap in Simultaneous Multiclass U-Calibration](dirichlet_follow-the-leader_closes_the_gap_in_simultaneous_multiclass_u-calibrat.md)
-- [\[ICLR 2027\] Uniform Discrete Diffusion Models Are Minimax Optimal for Estimating Distributions with Small Effective Support Size](uniform_discrete_diffusion_models_are_minimax_optimal_for_estimating_distributio.md)
+- [\[ICLR 2026\] To Augment or Not to Augment? Diagnosing Distributional Symmetry Breaking](../../ICLR2026/learning_theory/to_augment_or_not_to_augment_diagnosing_distributional_symmetry_breaking.md)
+- [\[AAAI 2027\] Verifiability by Typing for Tree Ensembles](../../AAAI2027/learning_theory/verifiability_by_typing_for_tree_ensembles.md)
+- [\[AAAI 2026\] A Switching Framework for Online Interval Scheduling with Predictions](../../AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr.md)
+- [\[ICML 2026\] Tree-Structured Orthonormal Decomposition of the Aitchison Simplex](../../ICML2026/learning_theory/tree-structured_orthonormal_decomposition_of_the_aitchison_simplex.md)
 
 </div>
+
 <!-- RELATED:END -->

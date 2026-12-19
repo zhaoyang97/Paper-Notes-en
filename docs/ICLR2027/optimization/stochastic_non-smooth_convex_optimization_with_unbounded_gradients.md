@@ -143,10 +143,11 @@ The table below isolates the theoretical impact of averaging schemes, $\alpha_k$
 ## Related Papers
 
 - [\[NeurIPS 2025\] Stochastic Momentum Methods for Non-smooth Non-Convex Finite-Sum Coupled Compositional Optimization](../../NeurIPS2025/optimization/stochastic_momentum_methods_for_non-smooth_non-convex_finite-sum_coupled_composi.md)
-- [\[ICLR 2027\] A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization](a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o.md)
 - [\[ICLR 2027\] Lower Bounds for Randomized Linear-Oracle Optimization over Strongly Convex Sets](lower_bounds_for_randomized_linear-oracle_optimization_over_strongly_convex_sets.md)
+- [\[ICLR 2027\] A Single-Loop, Constant-Batch First-Order Penalty Method for Stochastic Bilevel Optimization](a_single-loop_constant-batch_first-order_penalty_method_for_stochastic_bilevel_o.md)
 - [\[ICLR 2027\] LatentFlow: A General Framework for Conditioning Stochastic Processes](latentflow_a_general_framework_for_conditioning_stochastic_processes.md)
 - [\[ICLR 2027\] ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation](encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat.md)
 
 </div>
+
 <!-- RELATED:END -->

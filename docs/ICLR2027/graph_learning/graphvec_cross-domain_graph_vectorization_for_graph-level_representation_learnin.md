@@ -171,7 +171,9 @@ The authors ablate the density-maximization alignment module and the hierarchica
 - [\[ICML 2026\] T-GINEE: A Tensor-Based Multilayer Graph Representation Learning](../../ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning.md)
 - [\[AAAI 2027\] Collaboration without Representation Alignment: Sparse Prediction Topology Learning for Vertical Graph Views](../../AAAI2027/graph_learning/collaboration_without_representation_alignment_sparse_prediction_topology_learni.md)
 - [\[ICLR 2026\] On the Trade-off Between Expressivity and Privacy in Graph Representation Learning](../../ICLR2026/graph_learning/on_the_trade-off_between_expressivity_and_privacy_in_graph_representation_learni.md)
-- [\[ICLR 2027\] When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models](when_graph_tokens_sink_a_mechanistic_analysis_of_graph_language_models.md)
+- [\[ICLR 2026\] Temporal Graph Thumbnail: Robust Representation Learning with Global Evolutionary Skeleton](../../ICLR2026/graph_learning/temporal_graph_thumbnail_robust_representation_learning_with_global_evolutionary.md)
+- [\[ICLR 2026\] Multi-Domain Riemannian Graph Gluing for Building Graph Foundation Models](../../ICLR2026/graph_learning/multi-domain_riemannian_graph_gluing_for_building_graph_foundation_models.md)
 
 </div>
+
 <!-- RELATED:END -->

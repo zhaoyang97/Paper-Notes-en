@@ -166,9 +166,10 @@ Full $2^3$ ablation on Spider 2.0-Snow (DeepSeek-V3.2) toggling structural compr
 
 - [\[ACL 2026\] PV-SQL: Synergizing Database Probing and Rule-based Verification for Text-to-SQL Agents](../../ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_.md)
 - [\[ICLR 2027\] DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis](datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis.md)
-- [\[ICLR 2027\] TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases](tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases.md)
 - [\[ACL 2026\] R$^3$-SQL: Ranking Reward and Resampling for Text-to-SQL](../../ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql.md)
+- [\[ICLR 2027\] TQTS-Bench: A Multi-Syntax Benchmark for Text-to-Query over Time-Series Databases](tqts-bench_a_multi-syntax_benchmark_for_text-to-query_over_time-series_databases.md)
 - [\[ACL 2025\] STaR-SQL: Self-Taught Reasoner for Text-to-SQL](../../ACL2025/code_intelligence/star-sql_self-taught_reasoner_for_text-to-sql.md)
 
 </div>
+
 <!-- RELATED:END -->

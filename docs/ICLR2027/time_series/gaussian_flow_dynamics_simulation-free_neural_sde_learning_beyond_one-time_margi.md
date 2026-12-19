@@ -146,9 +146,10 @@ A $2 \times 2$ ablation separates the contribution of full Cholesky covariance $
 
 - [\[ICLR 2027\] Learning Collective Dynamics with Differentiable Gaussian Representations](learning_collective_dynamics_with_differentiable_gaussian_representations.md)
 - [\[NeurIPS 2025\] Neural Stochastic Flows: Solver-Free Modelling and Inference for SDE Solutions](../../NeurIPS2025/time_series/neural_stochastic_flows_solver-free_modelling_and_inference_for_sde_solutions.md)
-- [\[ICLR 2027\] Learning Continuous Patient Trajectories from Electronic Health Records](learning_continuous_patient_trajectories_from_electronic_health_records.md)
 - [\[NeurIPS 2026\] Tyche: One Step Flow for Efficient Probabilistic Weather Forecasting](../../NeurIPS2026/time_series/tyche_one_step_flow_for_efficient_probabilistic_weather_forecasting.md)
+- [\[ICLR 2027\] Learning Continuous Patient Trajectories from Electronic Health Records](learning_continuous_patient_trajectories_from_electronic_health_records.md)
 - [\[ICML 2026\] Learning Manifold and Itô Dynamics with Branched Neural Rough Differential Equations](../../ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat.md)
 
 </div>
+
 <!-- RELATED:END -->

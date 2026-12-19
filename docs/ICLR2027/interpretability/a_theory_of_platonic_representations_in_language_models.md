@@ -137,10 +137,11 @@ Multiple architectural and algorithmic ablations test the robustness of the BP c
 ## Related Papers
 
 - [\[ICLR 2027\] Matryoshka attribution: Learning to attribute language model outputs to representations and weights](matryoshka_attribution_learning_to_attribute_language_model_outputs_to_represent.md)
-- [\[ICLR 2027\] CANS: Capability-Preserving Neuron Steering for Large Language Models](cans_capability-preserving_neuron_steering_for_large_language_models.md)
 - [\[ICLR 2027\] Beliefs in feedback: Factored representations of interacting agents in transformers](beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme.md)
+- [\[ICLR 2027\] CANS: Capability-Preserving Neuron Steering for Large Language Models](cans_capability-preserving_neuron_steering_for_large_language_models.md)
 - [\[ICLR 2027\] Cognitive Expert Language Models Better Align with the Corresponding Brain Systems](cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste.md)
 - [\[ICLR 2027\] Language models recognize dropout and Gaussian noise applied to their activations](language_models_recognize_dropout_and_gaussian_noise_applied_to_their_activation.md)
 
 </div>
+
 <!-- RELATED:END -->

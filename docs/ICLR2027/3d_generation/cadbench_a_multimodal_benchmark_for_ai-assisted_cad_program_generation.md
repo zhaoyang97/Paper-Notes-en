@@ -143,3 +143,19 @@ Consolidated modality-shift robustness results (Appendix C.3 Tables 10–13) and
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Comprehensive empirical study spanning 11 specialized and frontier models, >1.4M generated programs, per-split breakdowns, inference latency, and 1M-sample metric correlation analysis.
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear diagnostic framing with transparent, reproducible documentation of filtering pipelines, rendering setups, mathematical definitions, and inference settings.
 - Value: ⭐⭐⭐⭐⭐ Establishes a much-needed unified yardstick for multimodal CAD program generation and pinpoints concrete gaps in complexity scaling and modality-shift robustness.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[AAAI 2027\] TraceCAD: Trace-Guided Repair for Agentic CAD Generation](../../AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md)
+- [\[ICLR 2027\] GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation](gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation.md)
+- [\[ICLR 2027\] WorldSculpt: Generating Compositional Worlds from Grounded Videos](worldsculpt_generating_compositional_worlds_from_grounded_videos.md)
+- [\[ICLR 2027\] Procedura: Agentic 3D Modeling with Procedural Control](procedura_agentic_3d_modeling_with_procedural_control.md)
+- [\[NeurIPS 2026\] MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation](../../NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md)
+
+</div>
+
+<!-- RELATED:END -->

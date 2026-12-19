@@ -170,8 +170,11 @@ Hyperparameter sensitivity on LaViDa / COCO Caption at $k=2$ (Table 3) and infer
 ## Related Papers
 
 - [\[ICLR 2027\] AgroVG: A Large-Scale Multi-Source Benchmark for Agricultural Visual Grounding](agrovg_a_large-scale_multi-source_benchmark_for_agricultural_visual_grounding.md)
+- [\[ICCV 2025\] Controlling Multimodal LLMs via Reward-guided Decoding](../../ICCV2025/multimodal_vlm/controlling_multimodal_llms_via_rewardguided_decoding.md)
 - [\[ICLR 2027\] VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric](visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric.md)
-- [\[ICLR 2027\] Where-OPD: Spatially Guided On-Policy Self-Distillation of MLLMs with Synthetic Scenes](where-opd_spatially_guided_on-policy_self-distillation_of_mllms_with_synthetic_s.md)
+- [\[CVPR 2026\] Diffusion Guided Chain-of-Vision for Large Autoregressive Vision Models](../../CVPR2026/multimodal_vlm/diffusion_guided_chain-of-vision_for_large_autoregressive_vision_models.md)
+- [\[CVPR 2026\] LLaDA-V: Large Language Diffusion Models with Visual Instruction Tuning](../../CVPR2026/multimodal_vlm/llada-v_large_language_diffusion_models_with_visual_instruction_tuning.md)
 
 </div>
+
 <!-- RELATED:END -->

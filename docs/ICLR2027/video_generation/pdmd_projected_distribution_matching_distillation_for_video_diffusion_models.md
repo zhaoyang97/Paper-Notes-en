@@ -157,4 +157,5 @@ Controlled ablations on MiniMax-H3 (update ratios, 2-NFE distillation, learning-
 - [\[CVPR 2026\] Transition Matching Distillation for Fast Video Generation](../../CVPR2026/video_generation/transition_matching_distillation_for_fast_video_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

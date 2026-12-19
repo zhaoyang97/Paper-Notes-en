@@ -142,6 +142,8 @@ The paper does not include a component-removal ablation table; instead, it valid
 - [\[ICLR 2027\] OxiGen: Oxidation-State-Aware Crystal Generation](oxigen_oxidation-state-aware_crystal_generation.md)
 - [\[AAAI 2027\] Q-REM: Hybrid Quantum-Conditioned Physics-Aware Latent Diffusion for Continuous Radio Map Generation](../../AAAI2027/physics/q-rem_hybrid_quantum-conditioned_physics-aware_latent_diffusion_for_continuous_r.md)
 - [\[ICLR 2027\] Generative Forecasting from Coarse Observations: Does Cascading Help?](generative_forecasting_from_coarse_observations_does_cascading_help.md)
+- [\[ICLR 2026\] CFO: Learning Continuous-Time PDE Dynamics via Flow-Matched Neural Operators](../../ICLR2026/physics/cfo_learning_continuous-time_pde_dynamics_via_flow-matched_neural_operators.md)
 
 </div>
+
 <!-- RELATED:END -->

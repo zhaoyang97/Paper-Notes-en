@@ -154,8 +154,9 @@ Evaluated on a stratified sample of 20 SWE-fficiency tasks and 50 SOL-Exec kerne
 - [\[ICLR 2026\] BOAD: Discovering Hierarchical Software Engineering Agents via Bandit Optimization](../../ICLR2026/code_intelligence/boad_discovering_hierarchical_software_engineering_agents_via_bandit_optimizatio.md)
 - [\[ICLR 2026\] A Problem-Oriented Perspective and Anchor Verification for Code Optimization](../../ICLR2026/code_intelligence/a_problem-oriented_perspective_and_anchor_verification_for_code_optimization.md)
 - [\[ICLR 2027\] Isomorphism Is Not Enough: An Agentic Audit of Verified Code Generation in Lean](isomorphism_is_not_enough_an_agentic_audit_of_verified_code_generation_in_lean.md)
+- [\[NeurIPS 2026\] SlopCodeBench: Benchmarking How Coding Agents Degrade Over Long-Horizon Iterative Tasks](../../NeurIPS2026/code_intelligence/slopcodebench_benchmarking_how_coding_agents_degrade_over_long-horizon_iterative.md)
 - [\[ICLR 2027\] Database Context Compression for Text-to-SQL on Real-World Large Databases](database_context_compression_for_text-to-sql_on_real-world_large_databases.md)
-- [\[ICLR 2027\] 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes](4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -166,8 +166,10 @@ Key ablations on SANA 0.6B for COCO 2017 ($512\times 512$) and MAGICK ($1024\tim
 
 - [\[ICLR 2027\] NormGuard: Reward-Preserving Norm Constraints in Flow-Matching Reinforcement Learning](normguard_reward-preserving_norm_constraints_in_flow-matching_reinforcement_lear.md)
 - [\[ICLR 2026\] RefAny3D: 3D Asset-Referenced Diffusion Models for Image Generation](../../ICLR2026/image_generation/refany3d_3d_asset-referenced_diffusion_models_for_image_generation.md)
-- [\[ICLR 2027\] Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models](trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode.md)
 - [\[ICLR 2027\] FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows](flowbender_feedback-aware_training_for_self-correcting_conditional_flows.md)
+- [\[ICLR 2027\] Trajectory Replay: Continuous-Time Mixture Transport for Lifelong Generative Models](trajectory_replay_continuous-time_mixture_transport_for_lifelong_generative_mode.md)
+- [\[ICLR 2026\] TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models](../../ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models.md)
 
 </div>
+
 <!-- RELATED:END -->

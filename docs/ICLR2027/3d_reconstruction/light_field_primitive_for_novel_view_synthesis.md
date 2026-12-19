@@ -147,3 +147,19 @@ All ablations are conducted on the 9 Mip-NeRF 360 scenes:
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Evaluates five distinct optical setups against specialized baselines and supports every design choice with targeted ablations and mechanism diagnostics.
 - Writing Quality: ⭐⭐⭐⭐⭐ Exceptionally clear narrative that connects optical first principles to practical CUDA rasterizer engineering while candidly documenting limitations and approximation errors.
 - Value: ⭐⭐⭐⭐⭐ Provides a clean, unified foundation for non-ideal imaging and complex light transport, with immediately reusable ideas in projection-free rasterization and anchor-reflected ASG appearance.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[ICLR 2027\] WorldRoPE: Probabilistic World-Centric Rotary Embedding for Multi-View Attention](worldrope_probabilistic_world-centric_rotary_embedding_for_multi-view_attention.md)
+- [\[NeurIPS 2026\] Déjà View: Looping Transformers for Multi-View 3D Reconstruction](../../NeurIPS2026/3d_reconstruction/déjà_view_looping_transformers_for_multi-view_3d_reconstruction.md)
+- [\[ICLR 2027\] LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md)
+- [\[NeurIPS 2026\] GenRecon: Bridging Generative Priors for Multi-View 3D Scene Reconstruction](../../NeurIPS2026/3d_reconstruction/genrecon_bridging_generative_priors_for_multi-view_3d_scene_reconstruction.md)
+- [\[NeurIPS 2026\] No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos](../../NeurIPS2026/3d_reconstruction/no_pose_no_problem_in_4d_feed-forward_dynamic_gaussians_from_unposed_multi-view_.md)
+
+</div>
+
+<!-- RELATED:END -->

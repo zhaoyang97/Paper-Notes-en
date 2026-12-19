@@ -168,6 +168,8 @@ Appendix D evaluates HVFT's sensitivity to the interaction set size $n$ on the 5
 - [\[NeurIPS 2026\] Jacobian Descent for Multi-Objective Optimization](../../NeurIPS2026/optimization/jacobian_descent_for_multi-objective_optimization.md)
 - [\[ICLR 2027\] Interacting Particle Guidance for Sampling Reward-tilted Generative Priors](interacting_particle_guidance_for_sampling_reward-tilted_generative_priors.md)
 - [\[ICLR 2026\] In-Context Multi-Objective Optimization](../../ICLR2026/optimization/in-context_multi-objective_optimization.md)
+- [\[ICLR 2027\] Multi-Task Evolution for Zero-Shot Cross-Problem Generalization using LLMs](multi-task_evolution_for_zero-shot_cross-problem_generalization_using_llms.md)
 
 </div>
+
 <!-- RELATED:END -->

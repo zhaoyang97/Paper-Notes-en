@@ -147,6 +147,8 @@ Controlled ablations on 3,327 gaming battles (Appendix E, traces from GPT 5.4 Mi
 - [\[ICML 2026\] Investigating Advanced Reasoning of Large Language Models via Black-Box Environment Interaction](../../ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm.md)
 - [\[ACL 2026\] Stability vs. Manipulability: Evaluating Robustness Under Post-Decision Interaction in LLM Judges](../../ACL2026/llm_evaluation/stability_vs_manipulability_evaluating_robustness_under_post-decision_interactio.md)
 - [\[AAAI 2027\] When Majority Vote Hurts: LLM-Judge Panels Can Trail a Single Judge under Frozen Evaluation Protocols](../../AAAI2027/llm_evaluation/when_majority_vote_hurts_llm-judge_panels_can_trail_a_single_judge_under_frozen_.md)
+- [\[ICLR 2026\] Rethinking LLM-as-a-Judge: Representation-as-a-Judge with Small Language Models via Semantic Capacity Asymmetry](../../ICLR2026/llm_evaluation/rethinking_llm-as-a-judge_representation-as-a-judge_with_small_language_models_v.md)
 
 </div>
+
 <!-- RELATED:END -->

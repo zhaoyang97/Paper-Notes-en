@@ -151,4 +151,5 @@ Ablations and diagnostics compare CANS against `CANS-Grad-Only` (uniform top-$k$
 - [\[ICLR 2027\] Language Model Activations Inhabit Privileged Error-Correcting Basins](language_model_activations_inhabit_privileged_error-correcting_basins.md)
 
 </div>
+
 <!-- RELATED:END -->

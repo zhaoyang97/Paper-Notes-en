@@ -149,3 +149,19 @@ All experiments are executed on CPU only (Intel Core i9-13900HX, 64 GB RAM), eva
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Thoroughly validates theory on linear graphs, fill-in scaling, 9 PGO benchmarks, and 10 BA benchmarks against strong modern baselines.
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear intuition, rigorous operator derivations and proofs, and transparent discussion of implementation details and open questions.
 - Value: ⭐⭐⭐⭐⭐ Directly resolves GBP's long-range convergence bottleneck and delivers practical state-of-the-art speed and accuracy on large-scale spatial estimation.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[ICLR 2027\] UniPose9D: Universal Category-Agnostic Object Pose Estimation](unipose9d_universal_category-agnostic_object_pose_estimation.md)
+- [\[ICLR 2027\] TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
+- [\[ICLR 2027\] UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching](ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md)
+- [\[AAAI 2027\] PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](../../AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
+- [\[AAAI 2027\] StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry](../../AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr.md)
+
+</div>
+
+<!-- RELATED:END -->

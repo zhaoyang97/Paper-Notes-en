@@ -150,4 +150,5 @@ Appendix Table 1 dissects exact 1-WL success ratio versus non-finite (`NaN`/`+âˆ
 - [\[ACL 2026\] Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval](../../ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval.md)
 
 </div>
+
 <!-- RELATED:END -->

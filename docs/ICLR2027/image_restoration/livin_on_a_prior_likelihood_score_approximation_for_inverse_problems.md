@@ -167,6 +167,8 @@ The table below summarizes two key ablations: (1) inference-time refinement on t
 - [\[ICLR 2027\] Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data](reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da.md)
 - [\[ICLR 2026\] FAST-DIPS: Adjoint-Free Analytic Steps and Hard-Constrained Likelihood Correction for Diffusion-Prior Inverse Problems](../../ICLR2026/image_restoration/fastdips_adjointfree_analytic_steps_and_hardconstrained_likelihood_correction_fo.md)
 - [\[NeurIPS 2026\] Exact Posterior Score Estimation for Solving Linear Inverse Problems](../../NeurIPS2026/image_restoration/exact_posterior_score_estimation_for_solving_linear_inverse_problems.md)
+- [\[CVPR 2026\] Dual Ascent Diffusion for Inverse Problems](../../CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -157,6 +157,8 @@ Summary of key mechanism diagnostics and Stage 2/3 mixture and scheduling ablati
 - [\[ICLR 2026\] Exploratory Memory-Augmented LLM Agent via Hybrid On- and Off-Policy Optimization](../../ICLR2026/llm_agent/exploratory_memory-augmented_llm_agent_via_hybrid_on-_and_off-policy_optimizatio.md)
 - [\[ICLR 2027\] Agent-Reflex: Teaching Language Agents to Act Reflectively](agent-reflex_teaching_language_agents_to_act_reflectively.md)
 - [\[ICLR 2027\] Learning What to Remember: Long-horizon Counterfactual Memory Optimization](learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md)
+- [\[ICLR 2027\] EviScene: Beyond “Is It AI?” for Agentic Image Factuality Assessment](eviscene_beyond_is_it_ai_for_agentic_image_factuality_assessment.md)
 
 </div>
+
 <!-- RELATED:END -->

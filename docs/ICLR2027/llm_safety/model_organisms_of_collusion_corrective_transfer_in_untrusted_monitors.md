@@ -153,8 +153,11 @@ Comparing caught-behavior honest reviews against two alternative datasets requir
 ## Related Papers
 
 - [\[NeurIPS 2026\] Training Deliberative Monitors for Black-Box Scheming Detection](../../NeurIPS2026/llm_safety/training_deliberative_monitors_for_black_box_scheming_d.md)
-- [\[NeurIPS 2026\] Untrusted Content Masking for Web Agents with Security Guarantees](../../NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees.md)
 - [\[ICLR 2026\] Monitoring Decomposition Attacks with Lightweight Sequential Monitors](../../ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors.md)
+- [\[NeurIPS 2026\] Untrusted Content Masking for Web Agents with Security Guarantees](../../NeurIPS2026/llm_safety/untrusted_content_masking_for_web_agents_with_security_guarantees.md)
+- [\[AAAI 2027\] Untrusted Audio Adapters: Supply-Chain Risks in Audio Language Models](../../AAAI2027/llm_safety/untrusted_audio_adapters_supply-chain_risks_in_audio_language_models.md)
+- [\[ICML 2025\] X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP](../../ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip.md)
 
 </div>
+
 <!-- RELATED:END -->

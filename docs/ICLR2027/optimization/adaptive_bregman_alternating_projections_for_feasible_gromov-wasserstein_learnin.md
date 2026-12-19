@@ -158,9 +158,11 @@ Comparing alternative step-size schedules and post-hoc rounding isolates the rol
 ## Related Papers
 
 - [\[ICLR 2027\] Vertical Sliced Wasserstein Distances for Meta-Measures](vertical_sliced_wasserstein_distances_for_meta-measures.md)
+- [\[NeurIPS 2025\] Wasserstein Transfer Learning](../../NeurIPS2025/optimization/wasserstein_transfer_learning.md)
 - [\[ICLR 2027\] AHEAD: Adaptive Neural Acceleration for Large-Scale Linear Programming](ahead_adaptive_neural_acceleration_for_large-scale_linear_programming.md)
 - [\[ICLR 2027\] Efficient Long-Horizon Learning for Learned Optimization](efficient_long-horizon_learning_for_learned_optimization.md)
 - [\[ICLR 2027\] Equivariance Breaks the Learning Rate](equivariance_breaks_the_learning_rate.md)
 
 </div>
+
 <!-- RELATED:END -->

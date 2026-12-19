@@ -178,4 +178,5 @@ IDRF is evaluated across three discrete diffusion modalities: biological sequenc
 - [\[CVPR 2026\] PlannerRFT: Reinforcing Diffusion Planners through Closed-Loop and Sample-Efficient Fine-Tuning](../../CVPR2026/reinforcement_learning/plannerrft_reinforcing_diffusion_planners.md)
 
 </div>
+
 <!-- RELATED:END -->

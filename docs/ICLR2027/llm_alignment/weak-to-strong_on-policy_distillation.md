@@ -161,6 +161,8 @@ To inspect what each contrast teaches, the authors classify the top-1% highest-$
 - [\[ICLR 2027\] Efficient Best-of-N Policy Evaluation for Inference-Time Alignment](efficient_best-of-n_policy_evaluation_for_inference-time_alignment.md)
 - [\[ICLR 2027\] Metropolis-Hastings Dominates Importance Resampling for Policy Composition](metropolis-hastings_dominates_importance_resampling_for_policy_composition.md)
 - [\[ICLR 2027\] Dynamic Minimax Regret Optimization for Robust LLM Post-Training](dynamic_minimax_regret_optimization_for_robust_llm_post-training.md)
+- [\[ACL 2025\] Synergistic Weak-Strong Collaboration by Aligning Preferences](../../ACL2025/llm_alignment/synergistic_weak-strong_collaboration_by_aligning_preferences.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -147,7 +147,9 @@ Across seeds, the 9 `blind`-seeded runs reach training scores of 0.528–0.606 v
 - [\[ICLR 2026\] From Assistant to Independent Developer — Are GPTs Ready for Software Development?](../../ICLR2026/code_intelligence/from_assistant_to_independent_developer_are_gpts_ready_for_software_development.md)
 - [\[NeurIPS 2026\] P$^{3}$: Joint Program-and-Proof Planning for Verified Code Generation](../../NeurIPS2026/code_intelligence/p3_joint_program-and-proof_planning_for_verified_code_generation.md)
 - [\[ACL 2026\] KoCo-Bench: Can Large Language Models Leverage Domain Knowledge in Software Development?](../../ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel.md)
+- [\[ICLR 2026\] InnoGym: Benchmarking the Innovation Potential of AI Agents](../../ICLR2026/code_intelligence/innogym_benchmarking_the_innovation_potential_of_ai_agents.md)
 - [\[ICLR 2026\] RPG: A Repository Planning Graph for Unified and Scalable Codebase Generation](../../ICLR2026/code_intelligence/rpg_a_repository_planning_graph_for_unified_and_scalable_codebase_generation.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -168,4 +168,5 @@ Ablation of register-drop probability $p$ on JiT-B/16 trained from scratch for 6
 - [\[ICLR 2027\] GeoShrink: Accelerating Diffusion Transformers with Two Lines of Code](geoshrink_accelerating_diffusion_transformers_with_two_lines_of_code.md)
 
 </div>
+
 <!-- RELATED:END -->

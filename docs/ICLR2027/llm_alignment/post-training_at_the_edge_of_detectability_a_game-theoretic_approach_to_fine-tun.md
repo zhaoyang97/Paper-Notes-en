@@ -138,9 +138,10 @@ Across models and calibration margins $\rho$, the table below summarizes the equ
 
 - [\[ICLR 2027\] Dynamic Minimax Regret Optimization for Robust LLM Post-Training](dynamic_minimax_regret_optimization_for_robust_llm_post-training.md)
 - [\[ICLR 2027\] Post-Training Leaves Behavioral Shadows on Unrelated Decisions](post-training_leaves_behavioral_shadows_on_unrelated_decisions.md)
-- [\[ICML 2026\] HRC + DSPPO: Separating Transitive and Cyclic Preferences via Game-Theoretic Decomposition](../../ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large.md)
 - [\[ICLR 2026\] Spectrum Tuning: Post-Training for Distributional Coverage and In-Context Steerability](../../ICLR2026/llm_alignment/spectrum_tuning_post-training_for_distributional_coverage_and_in-context_steerab.md)
+- [\[ICML 2026\] HRC + DSPPO: Separating Transitive and Cyclic Preferences via Game-Theoretic Decomposition](../../ICML2026/llm_alignment/transitivity_meets_cyclicity_explicit_preference_decomposition_for_dynamic_large.md)
 - [\[ICLR 2027\] HarnessRL: Co-Evolving Policies with a Just-in-Time Training Harness for Open-Ended RL](harnessrl_co-evolving_policies_with_a_just-in-time_training_harness_for_open-end.md)
 
 </div>
+
 <!-- RELATED:END -->

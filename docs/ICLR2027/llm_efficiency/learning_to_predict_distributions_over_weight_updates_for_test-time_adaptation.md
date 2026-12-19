@@ -171,7 +171,9 @@ In covariance ablations (8 benchmarks at $K=8$), diagonal covariance achieves ~7
 - [\[AAAI 2026\] MoETTA: Test-Time Adaptation Under Mixed Distribution Shifts with MoE-LayerNorm](../../AAAI2026/llm_efficiency/moetta_test-time_adaptation_under_mixed_distribution_shifts_with_moe-layernorm.md)
 - [\[ICLR 2027\] LT2: Linear-Time Looped Transformers](lt2_linear-time_looped_transformers.md)
 - [\[ICLR 2026\] In-Place Test-Time Training](../../ICLR2026/llm_efficiency/in-place_test-time_training.md)
+- [\[ICLR 2026\] LoRAGen: Structure-Aware Weight Space Learning for LoRA Generation](../../ICLR2026/llm_efficiency/loragen_structure-aware_weight_space_learning_for_lora_generation.md)
 - [\[ICLR 2026\] Test-Time Training Done Right](../../ICLR2026/llm_efficiency/test-time_training_done_right.md)
 
 </div>
+
 <!-- RELATED:END -->

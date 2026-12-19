@@ -144,3 +144,19 @@ Ablation of frozen backbones and comparator components on wide-viewpoint VSCD an
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Extensive evaluation across 8 synthetic/real and paired/video benchmarks, sim-to-real transfer, backbone/module ablations, O-SCD failure analysis, ghost-point quantification, and live robot trials.
 - Writing Quality: ⭐⭐⭐⭐⭐ Crisp motivation backed by attention probing, well-structured methodology, and candid analysis of failure cases and system-level bottlenecks.
 - Value: ⭐⭐⭐⭐⭐ Delivers a practical sub-second foundation-style baseline, a large-scale Argos-CD benchmark, and an open path toward real-time change-aware 4D robotic mapping.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[AAAI 2027\] CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](../../AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
+- [\[AAAI 2027\] ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction](../../AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md)
+- [\[AAAI 2027\] In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments](../../AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human.md)
+- [\[ICLR 2027\] Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting](sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting.md)
+- [\[ICLR 2027\] S4VY: Segment Anything in Feed-Forward 4D Visual Geometry](s4vy_segment_anything_in_feed-forward_4d_visual_geometry.md)
+
+</div>
+
+<!-- RELATED:END -->

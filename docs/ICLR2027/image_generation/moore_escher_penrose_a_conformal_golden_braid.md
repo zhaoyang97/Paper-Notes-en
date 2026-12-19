@@ -156,4 +156,5 @@ Figure 8 fixes the base prompt and initial seed per row (e.g., cereal box and li
 - [\[CVPR 2026\] Beyond the Golden Data: Resolving the Motion-Vision Quality Dilemma via Timestep Selective Training](../../CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -144,6 +144,9 @@ In the PS-MinCost local-gate ablation on ClawMark, Pareto promotion advances 11 
 - [\[ICLR 2027\] RRSI: Regularized Recursive Self-Improvement of Agent Harnesses](rrsi_regularized_recursive_self-improvement_of_agent_harnesses.md)
 - [\[ICML 2026\] Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization](../../ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz.md)
 - [\[ICLR 2027\] Learning What to Remember: Long-horizon Counterfactual Memory Optimization](learning_what_to_remember_long-horizon_counterfactual_memory_optimization.md)
+- [\[ICLR 2027\] Learning from Research: Toward Lifelong Agent Harness Evolution](learning_from_research_toward_lifelong_agent_harness_evolution.md)
+- [\[ICLR 2027\] Personal AI Agent for Camera Roll VQA](personal_ai_agent_for_camera_roll_vqa.md)
 
 </div>
+
 <!-- RELATED:END -->

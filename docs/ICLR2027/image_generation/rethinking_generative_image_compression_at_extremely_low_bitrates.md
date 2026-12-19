@@ -163,6 +163,8 @@ BD-rate is computed over four operating points from 0.001 to 0.008 bpp (more neg
 - [\[ICLR 2026\] Autoregressive-based Progressive Coding for Ultra-Low Bitrate Image Compression](../../ICLR2026/image_generation/autoregressive-based_progressive_coding_for_ultra-low_bitrate_image_compression.md)
 - [\[ICCV 2025\] Learning to See in the Extremely Dark](../../ICCV2025/image_generation/learning_to_see_in_the_extremely_dark.md)
 - [\[NeurIPS 2025\] Diff-ICMH: Harmonizing Machine and Human Vision in Image Compression with Generative Prior](../../NeurIPS2025/image_generation/diff-icmh_harmonizing_machine_and_human_vision_in_image_compression_with_generat.md)
+- [\[ICLR 2027\] Distilling Drifting Transformers with Representation Autoencoders](distilling_drifting_transformers_with_representation_autoencoders.md)
 
 </div>
+
 <!-- RELATED:END -->

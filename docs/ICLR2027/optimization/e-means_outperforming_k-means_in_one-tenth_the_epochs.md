@@ -167,6 +167,8 @@ Component ablation on DEEP* ($n = 10^6, k = 16{,}384, T = 3$ epochs, median over
 - [\[ICLR 2026\] Scalable Second-Order Riemannian Optimization for K-means Clustering](../../ICLR2026/optimization/scalable_second-order_riemannian_optimization_for_k-means_clustering.md)
 - [\[NeurIPS 2026\] Flash-KMeans: Fast and Memory-Efficient Exact K-Means](../../NeurIPS2026/optimization/flash_kmeans_fast_and_memory_efficient_exact_k_means.md)
 - [\[AAAI 2026\] Convex Clustering Redefined: Robust Learning with the Median of Means Estimator](../../AAAI2026/optimization/convex_clustering_redefined_robust_learning_with_higher_order_norms_and_beyond.md)
+- [\[ICLR 2027\] Stochastic Non-Smooth Convex Optimization with Unbounded Gradients](stochastic_non-smooth_convex_optimization_with_unbounded_gradients.md)
 
 </div>
+
 <!-- RELATED:END -->

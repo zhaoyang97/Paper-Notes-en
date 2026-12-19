@@ -152,8 +152,10 @@ Note: Table 4 in the paper reports 67.9 for InternVL3-8B MERIT Video-MME Overall
 
 - [\[ICML 2026\] Temporal-Aware Reasoning Optimization for Video Temporal Grounding](../../ICML2026/vlm_reasoning/temporal-aware_reasoning_optimization_for_video_temporal_grounding.md)
 - [\[CVPR 2026\] Learning Transferable Temporal Primitives for Video Reasoning via Synthetic Videos](../../CVPR2026/vlm_reasoning/learning_transferable_temporal_primitives_for_video_reasoning_via_synthetic_vide.md)
+- [\[ICLR 2027\] VisualTrust: Video Reasoning under On-Screen Claim Framing](visualtrust_video_reasoning_under_on-screen_claim_framing.md)
 - [\[ICLR 2026\] GTR-Bench: Evaluating Geo-Temporal Reasoning in Vision-Language Models](../../ICLR2026/vlm_reasoning/gtr-bench_evaluating_geo-temporal_reasoning_in_vision-language_mod.md)
 - [\[CVPR 2025\] Coarse Correspondences Boost Spatial-Temporal Reasoning in Multimodal Language Models](../../CVPR2025/vlm_reasoning/coarse_correspondences_boost_spatial-temporal_reasoning_in_multimodal_language_m.md)
 
 </div>
+
 <!-- RELATED:END -->

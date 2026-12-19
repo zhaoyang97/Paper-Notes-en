@@ -188,8 +188,10 @@ Ablations are conducted on 100-scene subsets of CLEVRER (435 questions) and Cont
 
 - [\[NeurIPS 2026\] Thinking with Imagination: Agentic Visual-Spatial Reasoning with World Simulators](../../NeurIPS2026/vlm_reasoning/thinking_with_imagination_agentic_visual_spatial_reasoning_with_world_simulators.md)
 - [\[ICLR 2026\] Reasoning in Space via Grounding in the World](../../ICLR2026/vlm_reasoning/reasoning_in_space_via_grounding_in_the_world.md)
-- [\[ICLR 2027\] Reason Through the Latent! Making Latent Visual Reasoning Necessary](reason_through_the_latent_making_latent_visual_reasoning_necessary.md)
 - [\[CVPR 2025\] Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World](../../CVPR2025/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea.md)
+- [\[ICLR 2027\] Reason Through the Latent! Making Latent Visual Reasoning Necessary](reason_through_the_latent_making_latent_visual_reasoning_necessary.md)
+- [\[ICLR 2026\] SpaCE-Eval: A Benchmark for Real-World Multi-Modal Reasoning](../../ICLR2026/vlm_reasoning/space-eval_a_benchmark_for_real-world_multi-modal_reasoning.md)
 
 </div>
+
 <!-- RELATED:END -->

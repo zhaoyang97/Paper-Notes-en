@@ -151,7 +151,9 @@ Removing each component individually on the two AgentNoiseBench settings yields:
 - [\[ICLR 2027\] Co-Evolving Acting and Forecasting for Language Agents](co-evolving_acting_and_forecasting_for_language_agents.md)
 - [\[ICLR 2027\] Context Language Models](context_language_models.md)
 - [\[ICLR 2027\] From Fixed Keys to Readable Schemas: Small Language Models for Vehicle Agent Function Calls](from_fixed_keys_to_readable_schemas_small_language_models_for_vehicle_agent_func.md)
-- [\[ICLR 2027\] DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents](divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t.md)
+- [\[ACL 2026\] Don't Click That: Teaching Web Agents to Resist Deceptive Interfaces](../../ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces.md)
+- [\[ICLR 2027\] Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?](beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo.md)
 
 </div>
+
 <!-- RELATED:END -->

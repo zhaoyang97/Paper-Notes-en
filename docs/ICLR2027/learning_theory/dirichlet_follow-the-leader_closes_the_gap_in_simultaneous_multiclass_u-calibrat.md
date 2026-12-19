@@ -127,9 +127,12 @@ This is a purely theoretical paper with no large-scale empirical benchmark evalu
 
 ## Related Papers
 
-- [\[ICLR 2027\] Mistake-Bounded Language Generation](mistake-bounded_language_generation.md)
-- [\[ICLR 2027\] Tree Search With Distributional Predictions](tree_search_with_distributional_predictions.md)
-- [\[ICLR 2027\] Parallelism, critical windows, and separations among diffusion language models](parallelism_critical_windows_and_separations_among_diffusion_language_models.md)
+- [\[ICLR 2026\] Dimension-Free Decision Calibration for Nonlinear Loss Functions](../../ICLR2026/learning_theory/dimension-free_decision_calibration_for_nonlinear_loss_functions.md)
+- [\[ICLR 2026\] Smooth Calibration Error: Uniform Convergence and Functional Gradient Analysis](../../ICLR2026/learning_theory/smooth_calibration_error_uniform_convergence_and_functional_gradient_analysis.md)
+- [\[ICLR 2026\] Practical Estimation of the Optimal Classification Error with Soft Labels and Calibration](../../ICLR2026/learning_theory/practical_estimation_of_the_optimal_classification_error_with_soft_labels_and_ca.md)
+- [\[ICLR 2026\] Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs](../../ICLR2026/learning_theory/trained_on_tokens_calibrated_on_concepts_the_emergence_of_semantic_calibration_i.md)
+- [\[ICLR 2026\] Theoretical Modeling of Large Language Model Self-Improvement Training Dynamics Through Solver-Verifier Gap](../../ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_.md)
 
 </div>
+
 <!-- RELATED:END -->

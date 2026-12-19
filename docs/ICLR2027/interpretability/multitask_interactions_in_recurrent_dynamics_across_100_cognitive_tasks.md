@@ -151,4 +151,5 @@ Varying the number of nonlinear units $P$ at fixed $N_{\mathrm{feat}}=16$ (Table
 - [\[ICLR 2027\] Cognitive Expert Language Models Better Align with the Corresponding Brain Systems](cognitive_expert_language_models_better_align_with_the_corresponding_brain_syste.md)
 
 </div>
+
 <!-- RELATED:END -->

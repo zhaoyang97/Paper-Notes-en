@@ -174,6 +174,8 @@ Cumulatively adding the two refinement stages on self-collected tasks and TACO i
 - [\[ICLR 2027\] Perceive, Predict, and Plan: A Unified World Action Model for Egocentric Dexterous Manipulation](perceive_predict_and_plan_a_unified_world_action_model_for_egocentric_dexterous_.md)
 - [\[ICLR 2027\] DiscoDemo: Discovering Efficient and Diverse Robot Demonstrations for Imitation Learning](discodemo_discovering_efficient_and_diverse_robot_demonstrations_for_imitation_l.md)
 - [\[NeurIPS 2026\] METIS: Multi-Source Egocentric Training for Integrated Dexterous Vision-Language-Action Model](../../NeurIPS2026/robotics/metis_multi-source_egocentric_training_for_integrated_dexterous_vision-language-.md)
+- [\[ICML 2026\] Moving Out: Physically-grounded Human-AI Collaboration](../../ICML2026/robotics/moving_out_physically-grounded_human-ai_collaboration.md)
 
 </div>
+
 <!-- RELATED:END -->

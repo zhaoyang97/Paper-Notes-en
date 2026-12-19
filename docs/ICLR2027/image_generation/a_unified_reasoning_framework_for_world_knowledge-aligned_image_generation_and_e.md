@@ -141,6 +141,8 @@ Starting from the BAGEL base model, incrementally adding two-stage training, pre
 - [\[ICLR 2027\] VibeEdit: Image Editing with Canvas Instructions](vibeedit_image_editing_with_canvas_instructions.md)
 - [\[CVPR 2026\] UniVerse: Empower Unified Generation with Reasoning and Knowledge](../../CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge.md)
 - [\[ICLR 2026\] ChronoEdit: Towards Temporal Reasoning for In-Context Image Editing and World Simulation](../../ICLR2026/image_generation/chronoedit_towards_temporal_reasoning_for_in-context_image_editing_and_world_sim.md)
+- [\[ICCV 2025\] A Unified Framework for Motion Reasoning and Generation in Human Interaction](../../ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction.md)
 
 </div>
+
 <!-- RELATED:END -->

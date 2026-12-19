@@ -159,4 +159,5 @@ The table below summarizes controlled scripted peer interventions (Table 9) and 
 - [\[ICLR 2027\] Pack Light, CarryOn: Building Object-Oriented Context for Long-Horizon Agents](pack_light_carryon_building_object-oriented_context_for_long-horizon_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

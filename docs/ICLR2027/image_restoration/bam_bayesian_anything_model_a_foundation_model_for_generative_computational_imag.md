@@ -173,4 +173,5 @@ The table below consolidates key ablations on measurement conditioning (Appendix
 - [\[ICLR 2027\] Super-Resolution in the Right Latent Space: A Frozen Vision-Foundation Substrate](super-resolution_in_the_right_latent_space_a_frozen_vision-foundation_substrate.md)
 
 </div>
+
 <!-- RELATED:END -->

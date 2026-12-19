@@ -165,3 +165,19 @@ The tables below summarize the Grounder input ablation on ScanRefer (Table 10a) 
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Covers static 3D, dynamic video, zero-shot egocentric and driving, sparse/shuffled robustness, corrupted prompts, language grounding, ablations, and hardware scaling.
 - Writing Quality: ⭐⭐⭐⭐⭐ Crisp problem framing with transparent architectural, algorithmic (ATS), and data-curation details across main text and appendix.
 - Value: ⭐⭐⭐⭐⭐ Establishes a strong RGB-only instance-level foundation for embodied perception and 4D scene understanding, with several immediately reusable design patterns.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[AAAI 2027\] ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction](../../AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md)
+- [\[NeurIPS 2026\] Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](../../NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_.md)
+- [\[AAAI 2027\] In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments](../../AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human.md)
+- [\[AAAI 2027\] CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](../../AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
+- [\[ICLR 2027\] Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting](sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting.md)
+
+</div>
+
+<!-- RELATED:END -->

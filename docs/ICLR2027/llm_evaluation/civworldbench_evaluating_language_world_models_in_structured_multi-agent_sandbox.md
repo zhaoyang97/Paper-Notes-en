@@ -168,9 +168,10 @@ The tables below summarize paired information ablations of `Qwen3.8-Flash-Next` 
 
 - [\[ICLR 2027\] ExplorationBench: Measuring AI Systems' Exploration in Verifiable Alien Worlds](explorationbench_measuring_ai_systems_exploration_in_verifiable_alien_worlds.md)
 - [\[ACL 2026\] Evaluating Temporal Consistency in Multi-Turn Language Models](../../ACL2026/llm_evaluation/evaluating_temporal_consistency_in_multi-turn_language_models.md)
-- [\[ICLR 2027\] Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models?](spurious_prompts_can_irrelevant_prompts_steer_large_language_models.md)
 - [\[ACL 2025\] EducationQ: Evaluating LLMs' Teaching Capabilities Through Multi-Agent Dialogue Framework](../../ACL2025/llm_evaluation/educationq_evaluating_llms_teaching_capabilities_through_multi-agent_dialogue_fr.md)
+- [\[ICLR 2027\] Spurious Prompts: Can Irrelevant Prompts Steer Large Language Models?](spurious_prompts_can_irrelevant_prompts_steer_large_language_models.md)
 - [\[ACL 2025\] SeedBench: A Multi-task Benchmark for Evaluating Large Language Models in Seed Science](../../ACL2025/llm_evaluation/seedbench_a_multi-task_benchmark_for_evaluating_large_language_models_in_seed_sc.md)
 
 </div>
+
 <!-- RELATED:END -->

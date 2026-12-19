@@ -149,9 +149,11 @@ Supporting the sparsity-conditional formulation, measured expert-path diversity 
 ## Related Papers
 
 - [\[ICLR 2027\] SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](smelt_scaling_laws_for_compute-matched_moe_looped_transformers.md)
+- [\[NeurIPS 2026\] How Much Is One Recurrence Worth? Iso-Depth Scaling Laws for Looped Language Models](../../NeurIPS2026/llm_pretraining/how_much_is_one_recurrence_worth_iso_depth_scaling_laws_for_looped_language_mode.md)
 - [\[ICLR 2027\] Nested Sparsity for Scalable Pretraining and Continual Learning](nested_sparsity_for_scalable_pretraining_and_continual_learning.md)
 - [\[ICLR 2027\] Skaling: Chinchilla's Exponents Meet Kaplan's Coupling](skaling_chinchillas_exponents_meet_kaplans_coupling.md)
 - [\[ICLR 2027\] Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior.md)
 
 </div>
+
 <!-- RELATED:END -->

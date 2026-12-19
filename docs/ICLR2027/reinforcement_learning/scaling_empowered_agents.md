@@ -147,7 +147,8 @@ SEE is evaluated on three high-DoF continuous control tasks (Ant, AntSoccer, Bui
 - [\[ICLR 2027\] GROW: Aligning GRPO with State-Action Modeling for Open-World VLM Agents](grow_aligning_grpo_with_state-action_modeling_for_open-world_vlm_agents.md)
 - [\[ICLR 2026\] ComputerRL: Scaling End-to-End Online Reinforcement Learning for Computer Use Agents](../../ICLR2026/reinforcement_learning/computerrl_scaling_end-to-end_online_reinforcement_learning_for_computer_use_age.md)
 - [\[ICLR 2027\] Measuring Empowerment from Offline Data for Intrinsically Motivated Exploration](measuring_empowerment_from_offline_data_for_intrinsically_motivated_exploration.md)
-- [\[NeurIPS 2025\] Reinforcement Learning Teachers of Test Time Scaling](../../NeurIPS2025/reinforcement_learning/reinforcement_learning_teachers_of_test_time_scaling.md)
+- [\[AAAI 2027\] Learning What to Activate: Combinatorial Capability Allocation for Long-Horizon Multimodal Agents](../../AAAI2027/reinforcement_learning/learning_what_to_activate_combinatorial_capability_allocation_for_long-horizon_m.md)
 
 </div>
+
 <!-- RELATED:END -->

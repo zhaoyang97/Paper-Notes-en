@@ -150,3 +150,19 @@ Ablations on RealEstate10K isolate backbone capacity, representation shaping, re
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Rigorous controlled comparison across seven latent families under an identical 0.93B flow protocol spanning diagnostics, reconstruction, RGB generation, independent 3D consistency, and native geometry; only held back by qualitative-only long-rollout and dynamic-scene coverage.
 - Writing Quality: ⭐⭐⭐⭐⭐ Crisp problem framing, transparent three-step shaping analysis, and candid reporting of subtle controls such as raw-L0 special-token initialization.
 - Value: ⭐⭐⭐⭐⭐ Provides a clean, reproducible blueprint for unifying 3D perception and generative world models through a shared geometry-native latent space.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[ICLR 2027\] Procedura: Agentic 3D Modeling with Procedural Control](procedura_agentic_3d_modeling_with_procedural_control.md)
+- [\[NeurIPS 2026\] MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation](../../NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md)
+- [\[ICLR 2027\] CADBench: A Multimodal Benchmark for AI-Assisted CAD Program Generation](cadbench_a_multimodal_benchmark_for_ai-assisted_cad_program_generation.md)
+- [\[NeurIPS 2026\] ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation](../../NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen.md)
+- [\[ICLR 2027\] WorldSculpt: Generating Compositional Worlds from Grounded Videos](worldsculpt_generating_compositional_worlds_from_grounded_videos.md)
+
+</div>
+
+<!-- RELATED:END -->

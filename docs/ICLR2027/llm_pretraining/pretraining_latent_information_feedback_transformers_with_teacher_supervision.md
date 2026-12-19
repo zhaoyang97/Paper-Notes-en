@@ -179,4 +179,5 @@ The table summarizes key ablations at 135M and 1B covering teacher roles, channe
 - [\[ICLR 2027\] Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior.md)
 
 </div>
+
 <!-- RELATED:END -->

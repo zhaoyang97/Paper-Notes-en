@@ -148,6 +148,9 @@ Breaking down paired gains by fault group (Table 3) and evaluating the frozen ha
 - [\[ICLR 2027\] 4DCodeBench: Benchmarking Agents on Inverse Graphics of Dynamic Scenes](4dcodebench_benchmarking_agents_on_inverse_graphics_of_dynamic_scenes.md)
 - [\[ICLR 2027\] SWE-Interact: Reimagining SWE Benchmarks as User-Driven Long-Horizon Coding Sessions](swe-interact_reimagining_swe_benchmarks_as_user-driven_long-horizon_coding_sessi.md)
 - [\[ACL 2025\] DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal](../../ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_.md)
+- [\[NeurIPS 2026\] SWE Atlas: Benchmarking Coding Agents Beyond Issue Resolution](../../NeurIPS2026/code_intelligence/swe_atlas_benchmarking_coding_agents_beyond_issue_resolution.md)
+- [\[NeurIPS 2026\] MOSAIC-Bench: Measuring Compositional Vulnerability Induction in Coding Agents](../../NeurIPS2026/code_intelligence/mosaic-bench_measuring_compositional_vulnerability_induction_in_coding_agents.md)
 
 </div>
+
 <!-- RELATED:END -->

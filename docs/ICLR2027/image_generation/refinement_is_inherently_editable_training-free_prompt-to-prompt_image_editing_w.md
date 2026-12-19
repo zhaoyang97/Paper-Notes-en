@@ -165,6 +165,9 @@ The table below reports leave-one-out mechanism ablations on the PIE-Bench objec
 - [\[AAAI 2027\] Training-Free Hidden-State Refinement for Flow-Matching Image Generators](../../AAAI2027/image_generation/training-free_hidden-state_refinement_for_flow-matching_image_generators.md)
 - [\[CVPR 2026\] PromptLoop: Plug-and-Play Prompt Refinement via Latent Feedback for Diffusion Model Alignment](../../CVPR2026/image_generation/promptloop_plug-and-play_prompt_refinement_via_latent_feedback_for_diffusion_mod.md)
 - [\[CVPR 2026\] DTG-Restore: Training-Free Diffusion Refinement for Generative Video Super-Resolution](../../CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu.md)
+- [\[CVPR 2026\] RAISE: Requirement-Adaptive Evolutionary Refinement for Training-Free Text-to-Image Alignment](../../CVPR2026/image_generation/raise_requirement-adaptive_evolutionary_refinement_for_training-free_text-to-ima.md)
+- [\[ICLR 2027\] Rethinking Generative Image Compression at Extremely Low Bitrates](rethinking_generative_image_compression_at_extremely_low_bitrates.md)
 
 </div>
+
 <!-- RELATED:END -->

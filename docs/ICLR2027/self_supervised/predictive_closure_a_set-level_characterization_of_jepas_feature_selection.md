@@ -166,8 +166,11 @@ Appendices D and E evaluate sensitivity to the regularization weight $r \in \{0.
 ## Related Papers
 
 - [\[ICLR 2027\] Scalable Patch-Level Self-Supervised Learning](scalable_patch-level_self-supervised_learning.md)
-- [\[ICLR 2027\] World Modeling Through Spectral Alignment](world_modeling_through_spectral_alignment.md)
+- [\[ICLR 2026\] Bidirectional Predictive Coding](../../ICLR2026/self_supervised/bidirectional_predictive_coding.md)
+- [\[NeurIPS 2026\] SPHERE-JEPA: Spherical Prediction with Homogeneous Embeddings](../../NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings.md)
 - [\[ICLR 2026\] Rethinking JEPA: Compute-Efficient Video Self-Supervised Learning with Frozen Teachers](../../ICLR2026/self_supervised/rethinking_jepa_computeefficient_video_self-supervised_learning_with_frozen_teac.md)
+- [\[ICLR 2027\] World Modeling Through Spectral Alignment](world_modeling_through_spectral_alignment.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -149,6 +149,9 @@ For multivariate inference, the paper evaluates simultaneous coverage up to $N=2
 - [\[ICLR 2027\] Limitations on Autoregressive Token Generation via Sequential Sampling](limitations_on_autoregressive_token_generation_via_sequential_sampling.md)
 - [\[ICLR 2027\] Tight Mistake–Abstention Tradeoffs for Sequential Prediction under Adversarial Injections](tight_mistakeabstention_tradeoffs_for_sequential_prediction_under_adversarial_in.md)
 - [\[ICLR 2027\] Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference](beyond_point_predictions_distribution-informed_prediction-powered_inference.md)
+- [\[ICLR 2026\] Memory-Statistics Tradeoff in Continual Learning with Structural Regularization](../../ICLR2026/learning_theory/memory-statistics_tradeoff_in_continual_learning_with_structural_regularization.md)
+- [\[ICLR 2026\] Variational Inference for Cyclic Learning](../../ICLR2026/learning_theory/variational_inference_for_cyclic_learning.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -152,6 +152,8 @@ The table below summarizes the ranking budget–accuracy trade-off on Terminal-B
 - [\[ACL 2025\] skLEP: A Slovak General Language Understanding Benchmark](../../ACL2025/llm_evaluation/sklep_a_slovak_general_language_understanding_benchmark.md)
 - [\[ICLR 2027\] JudgeProfile: Understanding and Steering Subjectivity in LLM Judges](judgeprofile_understanding_and_steering_subjectivity_in_llm_judges.md)
 - [\[ICLR 2027\] Dataset Signatures in Human-LLM Interactions and User Modeling](dataset_signatures_in_human-llm_interactions_and_user_modeling.md)
+- [\[ICLR 2027\] Calibrate, Don't Curate: Label-Efficient Estimation from Noisy LLM Judges](calibrate_dont_curate_label-efficient_estimation_from_noisy_llm_judges.md)
 
 </div>
+
 <!-- RELATED:END -->

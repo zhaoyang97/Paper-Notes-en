@@ -148,4 +148,5 @@ To test the theoretical $b_{\mathrm{STL}} = \Omega(d)$ batch requirement of STL-
 - [\[ICLR 2027\] Moment-Accurate Gaussian Mixtures for Constant-Step Stochastic Approximation](moment-accurate_gaussian_mixtures_for_constant-step_stochastic_approximation.md)
 
 </div>
+
 <!-- RELATED:END -->

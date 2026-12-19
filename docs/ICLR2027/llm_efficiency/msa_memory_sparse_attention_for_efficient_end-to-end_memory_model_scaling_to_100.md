@@ -145,11 +145,12 @@ Ablating core components from `MSA-S1` and comparing against the two-stage 64K c
 
 ## Related Papers
 
-- [\[ICLR 2027\] Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head](scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-.md)
 - [\[ICLR 2027\] Integral DeltaNet: Improved Linear Attention with Adaptive Memory Integration](integral_deltanet_improved_linear_attention_with_adaptive_memory_integration.md)
+- [\[ICLR 2027\] Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head](scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-.md)
 - [\[ICLR 2026\] The End of Manual Decoding: Towards Truly End-to-End Language Models](../../ICLR2026/llm_efficiency/the_end_of_manual_decoding_towards_truly_end-to-end_language_models.md)
-- [\[NeurIPS 2026\] SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking](../../NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki.md)
 - [\[ICLR 2027\] MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models](melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo.md)
+- [\[NeurIPS 2026\] SAS: Simple Attention Sparsification via End-to-End Optimization of Context Ranking](../../NeurIPS2026/llm_efficiency/sas_simple_attention_sparsification_via_end-to-end_optimization_of_context_ranki.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -149,9 +149,10 @@ Component ablations at $B=32$, with unnecessary revision rate measured on the su
 
 - [\[ICLR 2027\] Scaling Density Functional Theory with Gaussian Splatting](scaling_density_functional_theory_with_gaussian_splatting.md)
 - [\[NeurIPS 2025\] Transfer Learning Beyond the Standard Model](../../NeurIPS2025/physics/transfer_learning_beyond_the_standard_model.md)
-- [\[ICLR 2027\] VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective](vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object.md)
 - [\[CVPR 2025\] Learning Phase Distortion with Selective State Space Models for Video Turbulence Mitigation](../../CVPR2025/physics/learning_phase_distortion_with_selective_state_space_models_for_video_turbulence.md)
-- [\[ICML 2025\] Gravity-Bench-v1: A Benchmark on Gravitational Physics Discovery for Agents](../../ICML2025/physics/gravity-bench-v1_a_benchmark_on_gravitational_physics_discovery_for_agents.md)
+- [\[ICLR 2027\] VESPER: Online Learning of Free Energies with a Multi-Tempered Variational Objective](vesper_online_learning_of_free_energies_with_a_multi-tempered_variational_object.md)
+- [\[ICLR 2026\] GenSR: Symbolic Regression based on Equation Generative Space](../../ICLR2026/physics/gensr_symbolic_regression_based_on_equation_generative_space.md)
 
 </div>
+
 <!-- RELATED:END -->

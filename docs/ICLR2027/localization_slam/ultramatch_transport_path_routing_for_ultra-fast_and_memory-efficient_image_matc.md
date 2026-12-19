@@ -169,3 +169,19 @@ All ablation variants are retrained from scratch under the same MegaDepth protoc
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Comprehensive evaluation across pose estimation, homography, visual localization, 6K scalability, four cross-architecture transfers, streaming dense comparison, FP32 controlled benchmarks, and thorough ablations.
 - Writing Quality: ⭐⭐⭐⭐⭐ Crisp motivation, concise math and complexity analysis, and transparent implementation and evaluation protocols in the appendices.
 - Value: ⭐⭐⭐⭐⭐ First semi-dense matcher to surpass SuperPoint+LightGlue in both speed and memory while scaling to 6K on a single consumer GPU, with a directly transferable routing module.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[ICLR 2027\] TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
+- [\[ICLR 2027\] UniPose9D: Universal Category-Agnostic Object Pose Estimation](unipose9d_universal_category-agnostic_object_pose_estimation.md)
+- [\[ICLR 2027\] Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
+- [\[AAAI 2027\] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](../../AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)
+- [\[AAAI 2027\] StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry](../../AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr.md)
+
+</div>
+
+<!-- RELATED:END -->

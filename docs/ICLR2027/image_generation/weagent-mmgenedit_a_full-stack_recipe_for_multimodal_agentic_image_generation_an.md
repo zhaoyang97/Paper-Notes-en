@@ -172,6 +172,9 @@ Table 2: Ablation of WeAgent-Harness components and agent post-training stages (
 - [\[ICLR 2027\] Getting Space Right: Agentic Rewards for Image Generation](getting_space_right_agentic_rewards_for_image_generation.md)
 - [\[ICLR 2027\] A Unified Reasoning Framework for World Knowledge-Aligned Image Generation and Editing](a_unified_reasoning_framework_for_world_knowledge-aligned_image_generation_and_e.md)
 - [\[NeurIPS 2026\] Gen-Searcher: Reinforcing Agentic Search for Image Generation](../../NeurIPS2026/image_generation/gen-searcher_reinforcing_agentic_search_for_image_generation.md)
+- [\[CVPR 2026\] Agentic Retoucher for Text-To-Image Generation](../../CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation.md)
+- [\[ICLR 2027\] VibeEdit: Image Editing with Canvas Instructions](vibeedit_image_editing_with_canvas_instructions.md)
 
 </div>
+
 <!-- RELATED:END -->

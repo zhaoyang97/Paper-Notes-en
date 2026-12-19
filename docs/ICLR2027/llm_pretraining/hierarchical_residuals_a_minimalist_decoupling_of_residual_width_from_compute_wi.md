@@ -159,8 +159,11 @@ Component ablations and structural sweeps on $(d, L) = (768, 12)$ trained for 50
 ## Related Papers
 
 - [\[ICLR 2027\] SMELT: Scaling Laws for Compute-Matched MoE Looped Transformers](smelt_scaling_laws_for_compute-matched_moe_looped_transformers.md)
+- [\[ICLR 2026\] Pre-training under Infinite Compute](../../ICLR2026/llm_pretraining/pre-training_under_infinite_compute.md)
 - [\[ICLR 2027\] Skaling: Chinchilla's Exponents Meet Kaplan's Coupling](skaling_chinchillas_exponents_meet_kaplans_coupling.md)
 - [\[ICLR 2027\] Synthetic Pre-pretraining Survives Scale, but Not as a Grammatical Prior](synthetic_pre-pretraining_survives_scale_but_not_as_a_grammatical_prior.md)
+- [\[ICLR 2027\] Small-Scale Experiments: Are We There Yet?](small-scale_experiments_are_we_there_yet.md)
 
 </div>
+
 <!-- RELATED:END -->

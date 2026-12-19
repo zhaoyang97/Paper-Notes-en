@@ -146,4 +146,5 @@ Supplementary link prediction interventions (Appendix Table 2) and LLaGA sink-re
 - [\[ICLR 2027\] GraphVec: Cross-Domain Graph Vectorization for Graph-Level Representation Learning](graphvec_cross-domain_graph_vectorization_for_graph-level_representation_learnin.md)
 
 </div>
+
 <!-- RELATED:END -->

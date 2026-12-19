@@ -149,4 +149,5 @@ Table 2 consolidates the geometric diagnostics, causal interventions, control te
 - [\[ICLR 2027\] LLM Priors and the Direction of Ignorance](llm_priors_and_the_direction_of_ignorance.md)
 
 </div>
+
 <!-- RELATED:END -->

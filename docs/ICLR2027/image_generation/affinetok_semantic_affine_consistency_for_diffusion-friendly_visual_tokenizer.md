@@ -178,4 +178,5 @@ On ImageNet-1K tokenizer reconstruction and representation benchmarks, AffineTok
 - [\[ICLR 2026\] Aligning Visual Foundation Encoders to Tokenizers for Diffusion Models](../../ICLR2026/image_generation/aligning_visual_foundation_encoders_to_tokenizers_for_diffusion_models.md)
 
 </div>
+
 <!-- RELATED:END -->

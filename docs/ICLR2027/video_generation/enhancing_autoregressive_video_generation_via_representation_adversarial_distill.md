@@ -166,4 +166,5 @@ The table below consolidates the controlled ablations over representation space 
 - [\[ACL 2026\] Accelerating Training of Autoregressive Video Generation Models via Local Optimization with Representation Continuity](../../ACL2026/video_generation/accelerating_training_of_autoregressive_video_generation_models_via_local_optimi.md)
 
 </div>
+
 <!-- RELATED:END -->

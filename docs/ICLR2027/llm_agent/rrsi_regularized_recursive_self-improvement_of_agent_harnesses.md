@@ -168,8 +168,9 @@ Table 2 ablates the proposal-side and acceptance/selection-side regularizers on 
 - [\[ACL 2025\] Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement](../../ACL2025/llm_agent/gödel_agent_a_self-referential_agent_framework_for_recursive_self-improvement.md)
 - [\[NeurIPS 2026\] MetaN: Recursive Self-Improvement through Emergent Depth](../../NeurIPS2026/llm_agent/metan_recursive_self_improvement_through_emergent_depth.md)
 - [\[ICLR 2027\] ParetoSaddler: Pareto-Guided Optimization of Agent Harnesses for Quality and Cost](paretosaddler_pareto-guided_optimization_of_agent_harnesses_for_quality_and_cost.md)
-- [\[NeurIPS 2026\] Meta$^n$: Recursive Self-Improvement through Emergent Depth](../../NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth.md)
 - [\[ICLR 2027\] JIT-Agent: Scaling Harness Intelligence via Just-in-Time Harness Evolution](jit-agent_scaling_harness_intelligence_via_just-in-time_harness_evolution.md)
+- [\[NeurIPS 2026\] Meta$^n$: Recursive Self-Improvement through Emergent Depth](../../NeurIPS2026/llm_agent/metan_recursive_self-improvement_through_emergent_depth.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -164,3 +164,19 @@ Independent component removals (Table 7) and cumulative additions from Mini Work
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Covers two benchmarks (including source-exclusion and reference-frame checks), cross-model transfer, bidirectional ablations, generation scoring, and real-robot transfer.
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear narrative progression, restrained and purposeful equations, and thorough appendices with slice encodings, prompts, and failure analyses.
 - Value: ⭐⭐⭐⭐⭐ Bridges mobile scanning to simulation-ready Isaac Sim USD assets with minimal manual effort, offering high practical value for embodied AI and real-to-sim-to-real robotics.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[NeurIPS 2026\] RegimeVGGT: Layer-Wise Spatially Preserving Redundancy Removal for Visual Geometry Grounded Transformer](../../NeurIPS2026/3d_reconstruction/regimevggt_layer-wise_spatially_preserving_redundancy_removal_for_visual_geometr.md)
+- [\[ICLR 2027\] LoCoSplat: Real-Time Feed-Forward 3D Gaussian Splatting with Minimal 3D Reasoning](locosplat_real-time_feed-forward_3d_gaussian_splatting_with_minimal_3d_reasoning.md)
+- [\[ICLR 2027\] ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction](revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction.md)
+- [\[ICLR 2027\] RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting](rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting.md)
+- [\[ICLR 2027\] Gaussian Stippling: Efficient Sorting-Free 3D Gaussian Rendering through Hybrid Sampling and Spatiotemporal Reconstruction](gaussian_stippling_efficient_sorting-free_3d_gaussian_rendering_through_hybrid_s.md)
+
+</div>
+
+<!-- RELATED:END -->

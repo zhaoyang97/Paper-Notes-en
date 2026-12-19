@@ -134,7 +134,11 @@ As a theory-and-algorithm paper, the authors evaluate the two stages (CAT-FTPL r
 ## Related Papers
 
 - [\[ICLR 2026\] Online Decision Making with Generative Action Sets](../../ICLR2026/learning_theory/online_decision_making_with_generative_action_sets.md)
+- [\[ICLR 2026\] Differentially Private Equilibrium Finding in Polymatrix Games](../../ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games.md)
 - [\[ICLR 2026\] Testing Most Influential Sets](../../ICLR2026/learning_theory/testing_most_influential_sets.md)
+- [\[ICLR 2026\] Computing Equilibrium beyond Unilateral Deviation](../../ICLR2026/learning_theory/computing_equilibrium_beyond_unilateral_deviation.md)
+- [\[NeurIPS 2025\] The Parameterized Complexity of Computing the VC-Dimension](../../NeurIPS2025/learning_theory/the_parameterized_complexity_of_computing_the_vc-dimension.md)
 
 </div>
+
 <!-- RELATED:END -->

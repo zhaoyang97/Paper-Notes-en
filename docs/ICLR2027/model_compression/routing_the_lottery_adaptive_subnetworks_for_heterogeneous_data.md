@@ -162,6 +162,8 @@ Rather than a standard module-removal table, the paper isolates the effects of p
 - [\[CVPR 2026\] Adaptive Depth Lightweight RGB-T Tracking with Holistic Token Routing](../../CVPR2026/model_compression/adaptive_depth_lightweight_rgb-t_tracking_with_holistic_token_routing.md)
 - [\[NeurIPS 2026\] HiLoRA: Adaptive Hierarchical LoRA Routing for Training-Free Domain Generalization](../../NeurIPS2026/model_compression/hilora_adaptive_hierarchical_lora_routing_for_training-free_domain_generalizatio.md)
 - [\[CVPR 2025\] PrunNet: Learning Compatible Multi-Prize Subnetworks for Asymmetric Retrieval](../../CVPR2025/model_compression/learning_compatible_multi-prize_subnetworks_for_asymmetric_retrieval.md)
+- [\[ICML 2025\] Predictive Data Selection: The Data That Predicts Is the Data That Teaches](../../ICML2025/model_compression/predictive_data_selection_the_data_that_predicts_is_the_data_that_teaches.md)
 
 </div>
+
 <!-- RELATED:END -->

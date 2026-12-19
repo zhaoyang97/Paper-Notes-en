@@ -145,8 +145,9 @@ Controlled ablations isolate the causal impact of noise level, effective SNR wei
 - [\[ICLR 2027\] When do data mixtures improve scaling laws? Insights from high-dimensional regression.](when_do_data_mixtures_improve_scaling_laws_insights_from_high-dimensional_regres.md)
 - [\[ICLR 2027\] Inherent Trade-offs when Enforcing Correct Data Symmetries in Multi-head Self-attention](inherent_trade-offs_when_enforcing_correct_data_symmetries_in_multi-head_self-at.md)
 - [\[NeurIPS 2026\] When Does LeJEPA Learn a World Model?](../../NeurIPS2026/learning_theory/when_does_lejepa_learn_a_world_model.md)
-- [\[ICLR 2026\] On the Interpolation Effect of Score Smoothing in Diffusion Models](../../ICLR2026/learning_theory/on_the_interpolation_effect_of_score_smoothing_in_diffusion_models.md)
 - [\[ICLR 2027\] Compositional Generalization in Autoregressive Models via Logit Composition](compositional_generalization_in_autoregressive_models_via_logit_composition.md)
+- [\[ICLR 2027\] Benign Overfitting Does Not Occur in Diffusion Models](benign_overfitting_does_not_occur_in_diffusion_models.md)
 
 </div>
+
 <!-- RELATED:END -->

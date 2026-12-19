@@ -146,3 +146,19 @@ Summary of architectural, static/dynamic decomposition, voxel-size (PointOdyssey
 - Experimental Thoroughness: ⭐⭐⭐⭐⭐ Covers short and full-length TAPVid-3D, 1000+ frame PointOdyssey scaling, query-count complexity curves, geometry-source swaps, throughput analysis, and unified re-evaluations of baselines.
 - Writing Quality: ⭐⭐⭐⭐⭐ Crisp problem framing, coherent architecture exposition, and thorough appendices covering inverse unvoxelization, gradient flow, and dataset fixes.
 - Value: ⭐⭐⭐⭐⭐ Makes single-GPU 1000+ frame dense 3D tracking practical for the first time, laying a strong dynamic 3D representation substrate for embodied policies, 3D VLMs, and world models.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[AAAI 2027\] RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](../../AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)
+- [\[AAAI 2027\] PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](../../AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
+- [\[ICLR 2027\] UniPose9D: Universal Category-Agnostic Object Pose Estimation](unipose9d_universal_category-agnostic_object_pose_estimation.md)
+- [\[ICLR 2027\] UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching](ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md)
+- [\[ICLR 2027\] Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
+
+</div>
+
+<!-- RELATED:END -->

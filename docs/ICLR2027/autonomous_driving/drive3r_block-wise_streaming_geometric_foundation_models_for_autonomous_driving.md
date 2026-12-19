@@ -160,6 +160,9 @@ Note: `†` indicates StreamVGGT ran out of memory on sequences 00, 02, 05, and 
 - [\[ICLR 2027\] GeoWAM: Visual Geometry World Action Models for Autonomous Driving](geowam_visual_geometry_world_action_models_for_autonomous_driving.md)
 - [\[CVPR 2026\] VGGDrive: Empowering Vision-Language Models with Cross-View Geometric Grounding for Autonomous Driving](../../CVPR2026/autonomous_driving/vggdrive_empowering_vision-language_models_with_cross-view_geometric_grounding_f.md)
 - [\[ICLR 2027\] Grounding What Shapes the Plan: Rethinking Groundedness for Physical Intelligence in Autonomous Driving](grounding_what_shapes_the_plan_rethinking_groundedness_for_physical_intelligence.md)
+- [\[ECCV 2024\] Neural Volumetric World Models for Autonomous Driving](../../ECCV2024/autonomous_driving/neural_volumetric_world_models_for_autonomous_driving.md)
+- [\[NeurIPS 2026\] DriveFuture: Future-Aware Latent World Models for Autonomous Driving](../../NeurIPS2026/autonomous_driving/drivefuture_future-aware_latent_world_models_for_autonomous_driving.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -146,6 +146,8 @@ Systematic ablations are performed on configuration C5 (NequIP-XL, $L_{\max}=4$,
 - [\[ICLR 2027\] Langevin Flow Maps: Efficient Molecular Dynamics and Transition Path Sampling](langevin_flow_maps_efficient_molecular_dynamics_and_transition_path_sampling.md)
 - [\[ICLR 2027\] Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction](scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict.md)
 - [\[NeurIPS 2026\] Structured Unitary Tensor Network Representations for Circuit-Efficient Quantum Data Encoding](../../NeurIPS2026/physics/structured_unitary_tensor_network_representations_for_circuit-efficient_quantum_.md)
+- [\[ICML 2026\] Interpretable Equivariant Marks for Contrastive Cosmological Inference](../../ICML2026/physics/interpretable_neural_marked_statistics_for_cosmological_inference.md)
 
 </div>
+
 <!-- RELATED:END -->

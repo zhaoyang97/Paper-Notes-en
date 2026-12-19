@@ -181,4 +181,5 @@ The following tables summarize the SIP adaptation and prompt-format ablations (T
 - [\[ACL 2026\] Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair](../../ACL2026/llm_agent/polaris_a_gödel_agent_framework_for_small_language_models_through_experience-abs.md)
 
 </div>
+
 <!-- RELATED:END -->

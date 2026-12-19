@@ -149,3 +149,19 @@ Table 4: Sensitivity to codebook size $L$ and sparsity level $K$ on LERF-OVS (de
 - Experimental Thoroughness: ⭐⭐⭐⭐☆ Covers three standard benchmarks with synchronized local runtime/memory/FPS measurements, solid ablations, and entropy analysis, though 3D-OVS trails some baselines and no code link is provided.
 - Writing Quality: ⭐⭐⭐⭐⭐ Clear problem framing, cohesive prose from motivation to math, and informative appendix analyses.
 - Value: ⭐⭐⭐⭐⭐ Cuts per-scene 3DLGS reconstruction from hours to under a minute without sacrificing storage, rendering speed, or accuracy, making deployment far more practical.
+
+<!-- RELATED:START -->
+
+<div class="related-papers" markdown="1">
+
+## Related Papers
+
+- [\[AAAI 2027\] GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding](../../AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding.md)
+- [\[NeurIPS 2026\] Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control](../../NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_.md)
+- [\[AAAI 2027\] ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction](../../AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md)
+- [\[AAAI 2027\] CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](../../AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
+- [\[ICLR 2027\] Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection](argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md)
+
+</div>
+
+<!-- RELATED:END -->

@@ -176,6 +176,8 @@ Ablating the null-feedback dropout probability $p_{\text{un}}$ on Super-Resoluti
 - [\[ICLR 2027\] One-Step Generative Modeling via Wasserstein Gradient Flows](one-step_generative_modeling_via_wasserstein_gradient_flows.md)
 - [\[ICLR 2027\] SALD: Self-Referenced Advantage Learning for Diffusion Models](sald_self-referenced_advantage_learning_for_diffusion_models.md)
 - [\[ICLR 2027\] Improved Training of Strong Stochastic Flow Maps](improved_training_of_strong_stochastic_flow_maps.md)
+- [\[ICLR 2027\] Refinement Is Inherently Editable: Training-Free Prompt-to-Prompt Image Editing with Generative Refinement Network](refinement_is_inherently_editable_training-free_prompt-to-prompt_image_editing_w.md)
 
 </div>
+
 <!-- RELATED:END -->

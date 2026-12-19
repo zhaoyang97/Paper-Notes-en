@@ -139,7 +139,10 @@ The table below consolidates key controlled ablations covering interaction-regim
 
 - [\[ICLR 2027\] CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery](caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery.md)
 - [\[ICLR 2027\] Discrete Score Matching Enables Causal Discovery from Count Data](discrete_score_matching_enables_causal_discovery_from_count_data.md)
-- [\[ICLR 2027\] From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification](from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i.md)
+- [\[ICML 2026\] Toward Scalable and Valid Conditional Independence Testing with Spectral Representations](../../ICML2026/causal_inference/toward_scalable_and_valid_conditional_independence_testing_with_spectral_represe.md)
+- [\[NeurIPS 2026\] Offloading Score: Measuring AI Reliance through Counterfactual Workflows](../../NeurIPS2026/causal_inference/offloading_score_measuring_ai_reliance_through_counterfactual_workflows.md)
+- [\[ICLR 2026\] Modeling Interference for Treatment Effect Estimation in Network Dynamic Environment](../../ICLR2026/causal_inference/modeling_interference_for_treatment_effect_estimation_in_network_dynamic_environ.md)
 
 </div>
+
 <!-- RELATED:END -->

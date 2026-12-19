@@ -155,7 +155,10 @@ Out-of-distribution size generalization on CSP (trained on $n \in \{500, \dots, 
 
 - [\[ICLR 2027\] Muon with Finite Newton–Schulz: The Smoothing Benefit in Nonsmooth Nonconvex Optimization](muon_with_finite_newtonschulz_the_smoothing_benefit_in_nonsmooth_nonconvex_optim.md)
 - [\[ICLR 2027\] ENCORE: Exact Non-equilibrium COntrol with Replica Exchange for Diffusion Generation](encore_exact_non-equilibrium_control_with_replica_exchange_for_diffusion_generat.md)
+- [\[AAAI 2027\] Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement](../../AAAI2027/optimization/assemble_from_motifs_efficient_training-free_milp_instance_generation_via_agenti.md)
+- [\[ICLR 2026\] Differentiable Model Predictive Control on the GPU](../../ICLR2026/optimization/differentiable_model_predictive_control_on_the_gpu.md)
 - [\[ICLR 2027\] AHEAD: Adaptive Neural Acceleration for Large-Scale Linear Programming](ahead_adaptive_neural_acceleration_for_large-scale_linear_programming.md)
 
 </div>
+
 <!-- RELATED:END -->

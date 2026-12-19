@@ -162,8 +162,9 @@ At 340M parameters (15B tokens) on top of KDA, the authors isolate the effects o
 - [\[ICLR 2027\] History Replays Itself: Unleashing Long-Context Capability in Linear Attention](history_replays_itself_unleashing_long-context_capability_in_linear_attention.md)
 - [\[ICLR 2027\] LT2: Linear-Time Looped Transformers](lt2_linear-time_looped_transformers.md)
 - [\[ICLR 2027\] Kalman Delta Networks: Uncertainty-aware Associative Memory](kalman_delta_networks_uncertainty-aware_associative_memory.md)
-- [\[NeurIPS 2026\] Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention](../../NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention.md)
 - [\[ICLR 2027\] MSA: Memory Sparse Attention for Efficient End-to-End Memory Model Scaling to 100M Tokens](msa_memory_sparse_attention_for_efficient_end-to-end_memory_model_scaling_to_100.md)
+- [\[NeurIPS 2026\] Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention](../../NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention.md)
 
 </div>
+
 <!-- RELATED:END -->

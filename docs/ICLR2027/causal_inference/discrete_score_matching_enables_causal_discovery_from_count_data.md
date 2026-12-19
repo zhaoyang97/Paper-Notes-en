@@ -148,7 +148,9 @@ In the monotone transformation test on Poisson DAGs ($d=50, n=5000$), DISCO pres
 - [\[ICLR 2027\] CausaLab: A Scalable Environment for Interactive Causal Discovery Toward AI Scientists](causalab_a_scalable_environment_for_interactive_causal_discovery_toward_ai_scien.md)
 - [\[ICLR 2027\] CauTion: Knowing When to Trust LLMs for Ensemble Causal Discovery](caution_knowing_when_to_trust_llms_for_ensemble_causal_discovery.md)
 - [\[NeurIPS 2025\] Differentiable Structure Learning and Causal Discovery for General Binary Data](../../NeurIPS2025/causal_inference/differentiable_structure_learning_and_causal_discovery_for_general_binary_data.md)
-- [\[ICLR 2027\] From Tokens to Policy: Causal and Interpretable Heterogeneous Treatment Effects Identification](from_tokens_to_policy_causal_and_interpretable_heterogeneous_treatment_effects_i.md)
+- [\[ICLR 2026\] Independence Test for Linear Non-Gaussian Data and Applications in Causal Discovery](../../ICLR2026/causal_inference/independence_test_for_linear_non-gaussian_data_and_applications_in_causal_discov.md)
+- [\[ICLR 2026\] Influence without Confounding: Causal Discovery from Temporal Data with Long-term Carry-over Effects](../../ICLR2026/causal_inference/influence_without_confounding_causal_discovery_from_temporal_data_with_long-term.md)
 
 </div>
+
 <!-- RELATED:END -->

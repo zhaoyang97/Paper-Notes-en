@@ -164,4 +164,5 @@ Ablations examine calibration size and corpus sensitivity (DeltaNet 370M, 75% re
 - [\[ICLR 2026\] LaplacianFormer: Rethinking Linear Attention with Laplacian Kernels](../../ICLR2026/model_compression/laplacianformerrethinking_linear_attention_with_laplacian_kernel.md)
 
 </div>
+
 <!-- RELATED:END -->

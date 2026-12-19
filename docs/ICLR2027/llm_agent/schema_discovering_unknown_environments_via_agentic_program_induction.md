@@ -150,9 +150,10 @@ Evaluated with Claude Opus 4.8 on the 10 hardest ARC-AGI-3 games (75 levels, 2,0
 
 - [\[ICLR 2027\] CAVEAT: Towards Robust Computer-Use Agents in Incentive-Misaligned Environments](caveat_towards_robust_computer-use_agents_in_incentive-misaligned_environments.md)
 - [\[ICLR 2027\] OpenMobile-2: Building Versatile Mobile Agents with Scalable Environments and App-Native Tools](openmobile-2_building_versatile_mobile_agents_with_scalable_environments_and_app.md)
-- [\[EMNLP 2026\] Dockerless: Environment-Free Program Verifier for Coding Agents](../../EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents.md)
 - [\[ACL 2026\] How Adversarial Environments Mislead Agentic AI](../../ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai.md)
+- [\[EMNLP 2026\] Dockerless: Environment-Free Program Verifier for Coding Agents](../../EMNLP2026/llm_agent/dockerless_environment_free_program_verifier_for_coding_agents.md)
 - [\[ICML 2026\] Lifting Traces to Logic: Programmatic Skill Induction with Neuro-Symbolic Learning for Long-Horizon Agentic Tasks](../../ICML2026/llm_agent/lifting_traces_to_logic_programmatic_skill_induction_with_neuro-symbolic_learnin.md)
 
 </div>
+
 <!-- RELATED:END -->

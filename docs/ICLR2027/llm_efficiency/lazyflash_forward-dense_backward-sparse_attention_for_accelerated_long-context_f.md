@@ -163,8 +163,9 @@ Sensitivity to the gradient-mass budget $\delta$ on long-form ASR (lower is bett
 - [\[ICLR 2027\] CISA: Retrofitting Dense Attention Models with Chunk-Indexed Sparse Attention](cisa_retrofitting_dense_attention_models_with_chunk-indexed_sparse_attention.md)
 - [\[ICLR 2027\] Scaling Parameter and Context in Attention: Native Sparse Attention from Mixture-of-Head](scaling_parameter_and_context_in_attention_native_sparse_attention_from_mixture-.md)
 - [\[ICLR 2027\] SAC: Disaggregated KV Cache System for Sparse Attention LLMs with CXL](sac_disaggregated_kv_cache_system_for_sparse_attention_llms_with_cxl.md)
-- [\[ICLR 2027\] LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention](litetopk_exploiting_the_curse_of_dimensionality_for_a_fused_indexer-topk_kernel_.md)
 - [\[ICLR 2026\] Three Forward, One Backward: Memory-Efficient Full-Rank Fine-Tuning of Large Models via Extra Forward Passes](../../ICLR2026/llm_efficiency/three_forward_one_backward_memory-efficient_full-rank_fine-tuning_of_large_model.md)
+- [\[ICLR 2027\] LiteTopK: Exploiting the Curse of Dimensionality for a Fused Indexer-TopK Kernel in Long-Context Sparse Attention](litetopk_exploiting_the_curse_of_dimensionality_for_a_fused_indexer-topk_kernel_.md)
 
 </div>
+
 <!-- RELATED:END -->

@@ -167,6 +167,8 @@ Controlled ablations on VP-WorldBench under the same training budget compare mod
 - [\[NeurIPS 2026\] OpenCoF: Learning to Reason Through Video Generation](../../NeurIPS2026/video_generation/opencof_learning_to_reason_through_video_generation.md)
 - [\[AAAI 2027\] VibeFlow: Versatile Video Chroma-Lux Editing through Self-Supervised Learning](../../AAAI2027/video_generation/vibeflow_versatile_video_chroma-lux_editing_through_self-supervised_learning.md)
 - [\[ICLR 2027\] Can Video World Models Track Unobserved World States?](can_video_world_models_track_unobserved_world_states.md)
+- [\[ICLR 2027\] L3G-World: Real-Time Infinite World Generation with Latent 3D Gaussian Memory](l3g-world_real-time_infinite_world_generation_with_latent_3d_gaussian_memory.md)
 
 </div>
+
 <!-- RELATED:END -->

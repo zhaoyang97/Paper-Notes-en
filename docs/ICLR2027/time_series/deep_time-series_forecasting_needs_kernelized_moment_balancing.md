@@ -154,6 +154,8 @@ Comparing kernel choices on ETTh1 and ETTm1 (Table 4, relative MSE reduction vs.
 - [\[ICLR 2026\] DistDF: Time-series Forecasting Needs Joint-distribution Wasserstein Alignment](../../ICLR2026/time_series/distdf_time-series_forecasting_needs_joint-distribution_wasserstein_alignment.md)
 - [\[NeurIPS 2025\] Selective Learning for Deep Time Series Forecasting](../../NeurIPS2025/time_series/selective_learning_for_deep_time_series_forecasting.md)
 - [\[ICLR 2027\] WhatIf-Bench: Benchmarking Intervention-Aware Time Series Forecasting](whatif-bench_benchmarking_intervention-aware_time_series_forecasting.md)
+- [\[ICLR 2027\] TSFMAudit: Data Contamination Auditing in Forecasting Time Series Foundation Models](tsfmaudit_data_contamination_auditing_in_forecasting_time_series_foundation_mode.md)
 
 </div>
+
 <!-- RELATED:END -->

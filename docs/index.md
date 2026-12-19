@@ -60,6 +60,9 @@ hide:
 
 <div class="conf-card" markdown>
 
+
+<div class="conf-new-badge" title="Newly added">NEW</div>
+
 ### 🤖 [AAAI2027](AAAI2027/index.md)
 
 <div class="conf-count">271 notes · 46 areas</div>

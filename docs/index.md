@@ -25,8 +25,8 @@ hide:
 <p class="hero-subtitle">AI / LLM / NLP / CV top-venue paper notes — 5-minute reads of core ideas.<br>Covers ACL · CVPR · ICLR · AAAI · NeurIPS · ICCV · ICML · ECCV<br>Continuously updated</p>
 
 <div class="hero-stats">
-<div class="stat"><span class="stat-number">23760</span><span class="stat-label">Notes</span></div>
-<div class="stat"><span class="stat-number">12</span><span class="stat-label">Conferences</span></div>
+<div class="stat"><span class="stat-number">24425</span><span class="stat-label">Notes</span></div>
+<div class="stat"><span class="stat-number">13</span><span class="stat-label">Conferences</span></div>
 <div class="stat"><span class="stat-number">55</span><span class="stat-label">Areas</span></div>
 </div>
 
@@ -35,6 +35,28 @@ hide:
 ---
 
 <div class="conf-grid" markdown>
+
+<div class="conf-card" markdown>
+
+<div class="conf-new-badge" title="Newly added">NEW</div>
+
+### 🔬 [ICLR2027](ICLR2027/index.md)
+
+<div class="conf-count">665 notes · 46 areas</div>
+
+<div class="area-tags">
+<a class="area-tag" href="ICLR2027/optimization/">Optimization & Theory 61</a>
+<a class="area-tag" href="ICLR2027/reinforcement_learning/">Reinforcement Learning 47</a>
+<a class="area-tag" href="ICLR2027/llm_agent/">LLM Agent 45</a>
+<a class="area-tag" href="ICLR2027/llm_safety/">Safety 38</a>
+<a class="area-tag" href="ICLR2027/robotics/">Robotics & Embodied AI 35</a>
+<a class="area-tag" href="ICLR2027/image_generation/">Image Generation 34</a>
+<a class="area-tag" href="ICLR2027/learning_theory/">Learning Theory 33</a>
+<a class="area-tag" href="ICLR2027/interpretability/">Interpretability 30</a>
+<a class="area-tag area-tag--more" href="ICLR2027/">All 46 areas →</a>
+</div>
+
+</div>
 
 <div class="conf-card" markdown>
 

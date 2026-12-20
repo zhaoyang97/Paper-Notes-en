@@ -298,7 +298,7 @@ item_total: 271
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (5) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (5) { #3d_understanding }
 
 - [CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation](3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md)
 - [FlexPT: Learning Flexible Point Transformers with FlexBuckets](3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets.md)
@@ -308,7 +308,7 @@ item_total: 271
 
 ---
 
-## 🧭 Geometric Matching & Localization (3) { #localization_slam }
+## 🧭 3D Localization & SLAM (3) { #localization_slam }
 
 - [PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations](localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md)
 - [RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations](localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md)

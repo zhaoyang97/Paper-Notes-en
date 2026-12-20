@@ -366,7 +366,7 @@ item_total: 1819
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (47) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (47) { #3d_understanding }
 
 - [Open-Vocabulary Functional 3D Scene Graphs for Real-World Indoor Spaces](3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces.md)
 - [CrossOver: 3D Scene Cross-Modal Alignment](3d_understanding/crossover_3d_scene_cross-modal_alignment.md)
@@ -379,11 +379,11 @@ item_total: 1819
 - [BFANet: Revisiting 3D Semantic Segmentation with Boundary Feature Analysis](3d_understanding/bfanet_revisiting_3d_semantic_segmentation_with_boundary_feature_analysis.md)
 - [Relation3D: Enhancing Relation Modeling for Point Cloud Instance Segmentation](3d_understanding/relation3d_enhancing_relation_modeling_for_point_cloud_instance_segmentation.md)
 
-[Browse all 47 3D Representation & Scene Understanding papers →](3d_understanding/index.md)
+[Browse all 47 3D Scene Understanding papers →](3d_understanding/index.md)
 
 ---
 
-## 📏 Depth, Normals & Stereo (23) { #depth_stereo }
+## 📏 3D Depth & Stereo (23) { #depth_stereo }
 
 - [FoundationStereo: Zero-Shot Stereo Matching](depth_stereo/foundationstereo_zero-shot_stereo_matching.md)
 - [Seurat: From Moving Points to Depth](depth_stereo/seurat_from_moving_points_to_depth.md)
@@ -396,11 +396,11 @@ item_total: 1819
 - [PS-EIP: Robust Photometric Stereo Based on Event Interval Profile](depth_stereo/ps-eip_robust_photometric_stereo_based_on_event_interval_profile.md)
 - [Blurry-Edges: Photon-Limited Depth Estimation from Defocused Boundaries](depth_stereo/blurry-edges_photon-limited_depth_estimation_from_defocused_boundaries.md)
 
-[Browse all 23 Depth, Normals & Stereo papers →](depth_stereo/index.md)
+[Browse all 23 3D Depth & Stereo papers →](depth_stereo/index.md)
 
 ---
 
-## 🧭 Geometric Matching & Localization (38) { #localization_slam }
+## 🧭 3D Localization & SLAM (38) { #localization_slam }
 
 - [VGGT: Visual Geometry Grounded Transformer](localization_slam/vggt_visual_geometry_grounded_transformer.md)
 - [MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos](localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos.md)
@@ -413,7 +413,7 @@ item_total: 1819
 - [Matrix3D: Large Photogrammetry Model All-in-One](localization_slam/matrix3d_large_photogrammetry_model_all-in-one.md)
 - [MUSt3R: Multi-view Network for Stereo 3D Reconstruction](localization_slam/must3r_multi-view_network_for_stereo_3d_reconstruction.md)
 
-[Browse all 38 Geometric Matching & Localization papers →](localization_slam/index.md)
+[Browse all 38 3D Localization & SLAM papers →](localization_slam/index.md)
 
 ---
 

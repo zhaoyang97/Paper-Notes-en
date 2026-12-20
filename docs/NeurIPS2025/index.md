@@ -426,7 +426,7 @@ item_total: 2530
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (13) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (13) { #3d_understanding }
 
 - [EA3D: Online Open-World 3D Object Extraction from Streaming Videos](3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos.md)
 - [From Objects to Anywhere: A Holistic Benchmark for Multi-level Visual Grounding in 3D Scenes](3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i.md)
@@ -439,11 +439,11 @@ item_total: 2530
 - [Online Segment Any 3D Thing as Instance Tracking](3d_understanding/online_segment_any_3d_thing_as_instance_tracking.md)
 - [OpenLex3D: A Tiered Evaluation Benchmark for Open-Vocabulary 3D Scene Representations](3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat.md)
 
-[Browse all 13 3D Representation & Scene Understanding papers →](3d_understanding/index.md)
+[Browse all 13 3D Scene Understanding papers →](3d_understanding/index.md)
 
 ---
 
-## 📏 Depth, Normals & Stereo (5) { #depth_stereo }
+## 📏 3D Depth & Stereo (5) { #depth_stereo }
 
 - [3D Visual Illusion Depth Estimation](depth_stereo/3d_visual_illusion_depth_estimation.md)
 - [DualFocus: Depth from Focus with Spatio-Focal Dual Variational Constraints](depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints.md)
@@ -453,7 +453,7 @@ item_total: 2530
 
 ---
 
-## 🧭 Geometric Matching & Localization (6) { #localization_slam }
+## 🧭 3D Localization & SLAM (6) { #localization_slam }
 
 - [Rectified Point Flow: Generic Point Cloud Pose Estimation](localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation.md)
 - [RGB-Only Supervised Camera Parameter Optimization in Dynamic Scenes](localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes.md)

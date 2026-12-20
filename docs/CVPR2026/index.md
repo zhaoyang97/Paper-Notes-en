@@ -345,7 +345,7 @@ item_total: 4064
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (101) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (101) { #3d_understanding }
 
 - [Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding](3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding.md)
 - [S2AM3D: Scale-controllable Part Segmentation of 3D Point Clouds](3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud.md)
@@ -358,11 +358,11 @@ item_total: 4064
 - [Uni3R: Unified 3D Reconstruction and Semantic Understanding via Generalizable Gaussian Splatting from Unposed Multi-View Images](3d_understanding/uni3r_unified_3d_reconstruction_and_semantic_understanding_via_generalizable_gau.md)
 - [Changes in Real Time: Online Scene Change Detection with Multi-View Fusion](3d_understanding/changes_in_real_time_online_scene_change_detection_with_multi-view_fusion.md)
 
-[Browse all 101 3D Representation & Scene Understanding papers →](3d_understanding/index.md)
+[Browse all 101 3D Scene Understanding papers →](3d_understanding/index.md)
 
 ---
 
-## 📏 Depth, Normals & Stereo (43) { #depth_stereo }
+## 📏 3D Depth & Stereo (43) { #depth_stereo }
 
 - [SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping](depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine.md)
 - [What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching?](depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching.md)
@@ -375,11 +375,11 @@ item_total: 4064
 - [Depth Any Panoramas: A Foundation Model for Panoramic Depth Estimation](depth_stereo/depth_any_panoramas_a_foundation_model_for_panoramic_depth_estimation.md)
 - [InfiniDepth: Arbitrary-Resolution and Fine-Grained Depth Estimation with Neural Implicit Fields](depth_stereo/infinidepth_arbitrary-resolution_and_fine-grained_depth_estimation_with_neural_i.md)
 
-[Browse all 43 Depth, Normals & Stereo papers →](depth_stereo/index.md)
+[Browse all 43 3D Depth & Stereo papers →](depth_stereo/index.md)
 
 ---
 
-## 🧭 Geometric Matching & Localization (100) { #localization_slam }
+## 🧭 3D Localization & SLAM (100) { #localization_slam }
 
 - [FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement](localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi.md)
 - [From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection](localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection.md)
@@ -392,7 +392,7 @@ item_total: 4064
 - [Linear Fundamental Matrix Estimation from 7 or 5 Points](localization_slam/linear_fundamental_matrix_estimation_from_7_or_5_points.md)
 - [Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics](localization_slam/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics.md)
 
-[Browse all 100 Geometric Matching & Localization papers →](localization_slam/index.md)
+[Browse all 100 3D Localization & SLAM papers →](localization_slam/index.md)
 
 ---
 

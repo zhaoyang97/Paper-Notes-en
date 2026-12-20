@@ -399,13 +399,13 @@ nav:
       - 'GAE: Learning a Geometry-Native Latent Space for 3D-Consistent World Generation': ICLR2027/3d_generation/gae_learning_a_geometry-native_latent_space_for_3d-consistent_world_generation.md
       - 'Procedura: Agentic 3D Modeling with Procedural Control': ICLR2027/3d_generation/procedura_agentic_3d_modeling_with_procedural_control.md
       - 'WorldSculpt: Generating Compositional Worlds from Grounded Videos': ICLR2027/3d_generation/worldsculpt_generating_compositional_worlds_from_grounded_videos.md
-    - 🗺️ 3D Representation & Scene Understanding (3):
-      - 🗺️ 3D Representation & Scene Understanding: ICLR2027/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (3):
+      - 🗺️ 3D Scene Understanding: ICLR2027/3d_understanding/index.md
       - 'Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection': ICLR2027/3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md
       - 'S4VY: Segment Anything in Feed-Forward 4D Visual Geometry': ICLR2027/3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry.md
       - Sparse Code Uplifting for Efficient 3D Language Gaussian Splatting: ICLR2027/3d_understanding/sparse_code_uplifting_for_efficient_3d_language_gaussian_splatting.md
-    - 🧭 Geometric Matching & Localization (4):
-      - 🧭 Geometric Matching & Localization: ICLR2027/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (4):
+      - 🧭 3D Localization & SLAM: ICLR2027/localization_slam/index.md
       - 'Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery': ICLR2027/localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md
       - 'TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations': ICLR2027/localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md
       - 'UltraMatch: Transport Path Routing for Ultra-Fast and Memory-Efficient Image Matching': ICLR2027/localization_slam/ultramatch_transport_path_routing_for_ultra-fast_and_memory-efficient_image_matc.md
@@ -977,15 +977,15 @@ nav:
       - 🪄 3D Generation & Editing: AAAI2027/3d_generation/index.md
       - 'SceneFabric: Compiling Language into Executable Dynamic Scenes': AAAI2027/3d_generation/scenefabric_compiling_language_into_executable_dynamic_scenes.md
       - 'TraceCAD: Trace-Guided Repair for Agentic CAD Generation': AAAI2027/3d_generation/tracecad_trace-guided_repair_for_agentic_cad_generation.md
-    - 🗺️ 3D Representation & Scene Understanding (5):
-      - 🗺️ 3D Representation & Scene Understanding: AAAI2027/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (5):
+      - 🗺️ 3D Scene Understanding: AAAI2027/3d_understanding/index.md
       - 'CrossSeg3D: Segment 3D Instances Online across Embodiments via Nonlinear Spatiotemporal State Estimation': AAAI2027/3d_understanding/crossseg3d_segment_3d_instances_online_across_embodiments_via_nonlinear_spatiote.md
       - 'FlexPT: Learning Flexible Point Transformers with FlexBuckets': AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets.md
       - 'GEC: Graph-Guided Evidence Chain for Zero-Shot 3D Understanding': AAAI2027/3d_understanding/gec_graph-guided_evidence_chain_for_zero-shot_3d_understanding.md
       - 'In4Graph: Incremental Global-Temporal 4D Scene Graph Generation for Dynamic Human Environments': AAAI2027/3d_understanding/in4graph_incremental_global-temporal_4d_scene_graph_generation_for_dynamic_human.md
       - 'ParS3R: Feed-Forward Part-Aware Hierarchical Semantic 3D Scene Reconstruction': AAAI2027/3d_understanding/pars3r_feed-forward_part-aware_hierarchical_semantic_3d_scene_reconstruction.md
-    - 🧭 Geometric Matching & Localization (3):
-      - 🧭 Geometric Matching & Localization: AAAI2027/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (3):
+      - 🧭 3D Localization & SLAM: AAAI2027/localization_slam/index.md
       - 'PRISM: Prompt-Queried Rotation-Equivariant Representations for Outdoor Point Cloud Registration under Large Rotations': AAAI2027/localization_slam/prism_prompt-queried_rotation-equivariant_representations_for_outdoor_point_clou.md
       - RGB SLAM with Deep Flow Priors and Per-Pixel Planar Gaussian Representations: AAAI2027/localization_slam/rgb_slam_with_deep_flow_priors_and_per-pixel_planar_gaussian_representations.md
       - 'StructRecon: Robust Prior-Guided Neural Mapping under Trajectory-Constrained Degraded Geometry': AAAI2027/localization_slam/structrecon_robust_prior-guided_neural_mapping_under_trajectory-constrained_degr.md
@@ -1867,12 +1867,12 @@ nav:
       - 'Articraft: An Agentic System for Scalable Articulated 3D Asset Generation': NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation.md
       - 'ELSA3D: Elastic Semantic Anchoring for Unified 3D Understanding and Generation': NeurIPS2026/3d_generation/elsa3d_elastic_semantic_anchoring_for_unified_3d_understanding_and_gen.md
       - 'MoCA: Mixture-of-Components Attention for Scalable Compositional 3D Generation': NeurIPS2026/3d_generation/moca_mixture-of-components_attention_for_scalable_compositional_3d_generation.md
-    - 🗺️ 3D Representation & Scene Understanding (2):
-      - 🗺️ 3D Representation & Scene Understanding: NeurIPS2026/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (2):
+      - 🗺️ 3D Scene Understanding: NeurIPS2026/3d_understanding/index.md
       - 'Instruct-Particulate: Scaling Feed-Forward 3D Object Articulation with Kinematic Control': NeurIPS2026/3d_understanding/instruct-particulate_scaling_feed-forward_3d_object_articulation_with_kinematic_.md
       - Diffusion Masked Pretraining for Dynamic Point Cloud: NeurIPS2026/3d_understanding/diffusion_masked_pretraining_for_dynamic_point_cloud.md
-    - 🧭 Geometric Matching & Localization (1):
-      - 🧭 Geometric Matching & Localization: NeurIPS2026/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (1):
+      - 🧭 3D Localization & SLAM: NeurIPS2026/localization_slam/index.md
       - 'MoSE3: Learning World-Space SE(3) at Every Pixel': NeurIPS2026/localization_slam/mose3_learning_world_space_se3_at_every_pixel.md
     - 🎯 Object Detection (3):
       - 🎯 Object Detection: NeurIPS2026/object_detection/index.md
@@ -4804,8 +4804,8 @@ nav:
       - ? 'VDFE: Difference-Aware 3D Scene Editing with Non-Intrusive Video Diffusion
           Priors for Multi-View Consistency and Efficiency'
         : CVPR2026/3d_generation/vdfe_difference-aware_3d_scene_editing_with_non-intrusive_video_diffusion_priors.md
-    - 🗺️ 3D Representation & Scene Understanding (101):
-      - 🗺️ 3D Representation & Scene Understanding: CVPR2026/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (101):
+      - 🗺️ 3D Scene Understanding: CVPR2026/3d_understanding/index.md
       - 'Chorus: Multi-Teacher Pretraining for Holistic 3D Gaussian Scene Encoding': CVPR2026/3d_understanding/chorus_multi-teacher_pretraining_for_holistic_3d_gaussian_scene_encoding.md
       - 'S2AM3D: Scale-controllable Part Segmentation of 3D Point Clouds': CVPR2026/3d_understanding/s2am3d_scale-controllable_part_segmentation_of_3d_point_cloud.md
       - Residual Primitive Fitting of 3D Shapes with SuperFrusta: CVPR2026/3d_understanding/residual_primitive_fitting_of_3d_shapes_with_superfrusta.md
@@ -4909,8 +4909,8 @@ nav:
       - 'ST4R-Splat: Spatio-Temporal Referring Segmentation in 4D Gaussian Splatting': CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting.md
       - 'UZ3DVG: Unaided Zero-Shot 3D Visual Grounding with Generated Language Conditions': CVPR2026/3d_understanding/uz3dvg_unaided_zero-shot_3d_visual_grounding_with_generated_language_conditions.md
       - 'X-Part: High Fidelity And Structure Coherent Shape Decomposition And Completion': CVPR2026/3d_understanding/x-part_high_fidelity_and_structure_coherent_shape_decomposition_and_completion.md
-    - 📏 Depth, Normals & Stereo (43):
-      - 📏 Depth, Normals & Stereo: CVPR2026/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (43):
+      - 📏 3D Depth & Stereo: CVPR2026/depth_stereo/index.md
       - 'SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping': CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine.md
       - What Makes Good Synthetic Training Data for Zero-Shot Stereo Matching?: CVPR2026/depth_stereo/what_makes_good_synthetic_training_data_for_zero-shot_stereo_matching.md
       - The Midas Touch for Metric Depth: CVPR2026/depth_stereo/the_midas_touch_for_metric_depth.md
@@ -4956,8 +4956,8 @@ nav:
       - Variational Graph-based Normal Integration: CVPR2026/depth_stereo/variational_graph-based_normal_integration.md
       - 'XPaintNet: An eXtreme Lightweight Framework for Stereoscopic Conversion without Inpainting Network': CVPR2026/depth_stereo/xpaintnet_an_extreme_lightweight_framework_for_stereoscopic_conversion_without_i.md
       - Zero-Shot Depth Completion with Vision-Language Model: CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model.md
-    - 🧭 Geometric Matching & Localization (100):
-      - 🧭 Geometric Matching & Localization: CVPR2026/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (100):
+      - 🧭 3D Localization & SLAM: CVPR2026/localization_slam/index.md
       - 'FUSER: Feed-Forward Multiview 3D Registration Transformer and SE(3)$^N$ Diffusion Refinement': CVPR2026/localization_slam/fuser_feed-forward_multiview_3d_registration_transformer_and_se3n_diffusion_refi.md
       - 'From Pairs to Sequences: Track-Aware Policy Gradients for Keypoint Detection': CVPR2026/localization_slam/from_pairs_to_sequences_track-aware_policy_gradients_for_keypoint_detection.md
       - Global-Aware Edge Prioritization for Pose Graph Initialization: CVPR2026/localization_slam/global-aware_edge_prioritization_for_pose_graph_initialization.md
@@ -9391,8 +9391,8 @@ nav:
       - 'SpaceControl: Introducing Test-Time Spatial Control to 3D Generative Modeling': ICLR2026/3d_generation/spacecontrol_introducing_test-time_spatial_control_to_3d_generative_modeling.md
       - 'UniUGG: Unified 3D Understanding and Generation via Geometric-Semantic Encoding': ICLR2026/3d_generation/uniugg_unified_3d_understanding_and_generation_via_geometric-semantic_encoding.md
       - Variation-Aware Flexible 3D Gaussian Editing: ICLR2026/3d_generation/variation-aware_flexible_3d_gaussian_editing.md
-    - 🗺️ 3D Representation & Scene Understanding (21):
-      - 🗺️ 3D Representation & Scene Understanding: ICLR2026/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (21):
+      - 🗺️ 3D Scene Understanding: ICLR2026/3d_understanding/index.md
       - 'Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images': ICLR2026/3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model.md
       - 'PartSAM: A Scalable Promptable Part Segmentation Model Trained on Native 3D Data': ICLR2026/3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data.md
       - 'pySpatial: Generating 3D Visual Programs for Zero-Shot Spatial Reasoning': ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning.md
@@ -9414,8 +9414,8 @@ nav:
       - Spiking Discrepancy Transformer for Point Cloud Analysis: ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis.md
       - Test-Time Optimization of 3D Point Cloud LLM via Manifold-Aware In-Context Guidance and Refinement: ICLR2026/3d_understanding/test-time_optimization_of_3d_point_cloud_llm_via_manifold-aware_in-context_guida.md
       - 'TIGaussian: Disentangle Gaussians for Spatial-Aware Text-Image-3D Alignment': ICLR2026/3d_understanding/tigaussian_disentangle_gaussians_for_spatial-awared_text-image-3d_alignment.md
-    - 📏 Depth, Normals & Stereo (10):
-      - 📏 Depth, Normals & Stereo: ICLR2026/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (10):
+      - 📏 3D Depth & Stereo: ICLR2026/depth_stereo/index.md
       - 'DepthLM: Metric Depth from Vision Language Models': ICLR2026/depth_stereo/depthlm_metric_depth_from_vision_language_models.md
       - 'DA$^{2}$: Depth Anything in Any Direction': ICLR2026/depth_stereo/da2_depth_anything_in_any_direction.md
       - Depth Anything with Any Prior: ICLR2026/depth_stereo/depth_anything_with_any_prior.md
@@ -9426,8 +9426,8 @@ nav:
       - 'ORCaS: Unsupervised Depth Completion via Occluded Region Completion as Supervision': ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio.md
       - 'PatchRefiner V2: Fast and Lightweight Real-Domain High-Resolution Metric Depth Estimation': ICLR2026/depth_stereo/patchrefiner_v2_fast_and_lightweight_real-domain_high-resolution_metric_depth_es.md
       - 'SpikeStereoNet: A Brain-Inspired Stereo Depth Estimation Framework for Spike Streams': ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike.md
-    - 🧭 Geometric Matching & Localization (12):
-      - 🧭 Geometric Matching & Localization: ICLR2026/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (12):
+      - 🧭 3D Localization & SLAM: ICLR2026/localization_slam/index.md
       - 'WAFT: Warping-Alone Field Transforms for Optical Flow': ICLR2026/localization_slam/waft_warping-alone_field_transforms_for_optical_flow.md
       - '$\pi^3$: Permutation-Equivariant Visual Geometry Learning': ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning.md
       - 'A Scene is Worth a Thousand Features: Feed-Forward Camera Localization from a Collection of Image Features': ICLR2026/localization_slam/a_scene_is_worth_a_thousand_features_feed-forward_camera_localization_from_a_col.md
@@ -14941,14 +14941,14 @@ nav:
       - 'PhyScene3D: Physically Consistent Interactive 3D Tabletop Scene Generation': ICML2026/3d_generation/physcene3d_physically_consistent_interactive_3d_tabletop_scene_generation.md
       - 'Fast-SAM3D: 3Dfy Anything in Images but Faster': ICML2026/3d_generation/fast-sam3d_3dfy_anything_in_images_but_faster.md
       - 'LabBuilder: Protocol-Grounded 3D Layout Generation for Interactable and Safe Laboratory': ICML2026/3d_generation/labbuilder_protocol-grounded_3d_layout_generation_for_interactable_and_safe_labo.md
-    - 🗺️ 3D Representation & Scene Understanding (4):
-      - 🗺️ 3D Representation & Scene Understanding: ICML2026/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (4):
+      - 🗺️ 3D Scene Understanding: ICML2026/3d_understanding/index.md
       - 'EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation': ICML2026/3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation.md
       - 'APEIRIA: Distilling Neuro-Symbolic Programs into 3D Multi-modal LLMs': ICML2026/3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms.md
       - 'SVL: Spike-based Vision-Language Pretraining for Efficient 3D Open-World Understanding': ICML2026/3d_understanding/svl_spike-based_vision-language_pretraining_for_efficient_3d_open-world_understa.md
       - 'FoundObj: Self-supervised Foundation Models as Rewards for Label-free 3D Object Segmentation': ICML2026/3d_understanding/foundobj_self-supervised_foundation_models_as_rewards_for_label-free_3d_object_s.md
-    - 🧭 Geometric Matching & Localization (2):
-      - 🧭 Geometric Matching & Localization: ICML2026/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (2):
+      - 🧭 3D Localization & SLAM: ICML2026/localization_slam/index.md
       - 'FSI2P: A Hierarchical Focus–Sweep Registration Network with Dynamically Allocated Depth': ICML2026/localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated.md
       - Geodesic Flow Matching for Denoising High-Dimensional Structured Representations: ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations.md
     - 🎯 Object Detection (6):
@@ -16697,8 +16697,8 @@ nav:
       - Debiasing Diffusion Priors via 3D Attention for Consistent Gaussian Splatting: AAAI2026/3d_generation/debiasing_diffusion_priors_via_3d_attention_for_consistent_gaussian_splatting.md
       - Class-Partitioned VQ-VAE and Latent Flow Matching for Point Cloud Scene Generation: AAAI2026/3d_generation/class-partitioned_vq-vae_and_latent_flow_matching_for_point_cloud_scene_generati.md
       - 'DANCE: Density-Agnostic and Class-Aware Network for Point Cloud Completion': AAAI2026/3d_generation/dance_density-agnostic_and_class-aware_network_for_point_cloud_completion.md
-    - 🗺️ 3D Representation & Scene Understanding (16):
-      - 🗺️ 3D Representation & Scene Understanding: AAAI2026/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (16):
+      - 🗺️ 3D Scene Understanding: AAAI2026/3d_understanding/index.md
       - 'SplatSSC: Decoupled Depth-Guided Gaussian Splatting for Semantic Scene Completion': AAAI2026/3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion.md
       - Open-World 3D Scene Graph Generation for Retrieval-Augmented Reasoning: AAAI2026/3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning.md
       - Graph Smoothing for Enhanced Local Geometry Learning in Point Cloud Analysis: AAAI2026/3d_understanding/graph_smoothing_for_enhanced_local_geometry_learning_in_point_cloud_analysis.md
@@ -16715,14 +16715,14 @@ nav:
       - 'MR-CoSMo: Visual-Text Memory Recall and Direct Cross-Modal Alignment Method for Query-Driven 3D Segmentation': AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q.md
       - Point Cloud Quantization through Multimodal Prompting for 3D Understanding: AAAI2026/3d_understanding/point_cloud_quantization_through_multimodal_prompting_for_3d_understanding.md
       - 'UniC-Lift: Unified 3D Instance Segmentation via Contrastive Learning': AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning.md
-    - 📏 Depth, Normals & Stereo (4):
-      - 📏 Depth, Normals & Stereo: AAAI2026/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (4):
+      - 📏 3D Depth & Stereo: AAAI2026/depth_stereo/index.md
       - 'Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues': AAAI2026/depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere.md
       - Enhancing Generalization of Depth Estimation Foundation Model via Weakly-Supervised Adaptation with Regularization: AAAI2026/depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi.md
       - Generalized Geometry Encoding Volume for Real-time Stereo Matching: AAAI2026/depth_stereo/generalized_geometry_encoding_volume_for_real-time_stereo_matching.md
       - Domain Generalized Stereo Matching with Uncertainty-guided Data Augmentation: AAAI2026/depth_stereo/domain_generalized_stereo_matching_with_uncertainty-guided_data_augmentation.md
-    - 🧭 Geometric Matching & Localization (1):
-      - 🧭 Geometric Matching & Localization: AAAI2026/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (1):
+      - 🧭 3D Localization & SLAM: AAAI2026/localization_slam/index.md
       - 'FoundationSLAM: Unleashing the Power of Depth Foundation Models for End-to-End Dense Visual SLAM': AAAI2026/localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for.md
     - 🎯 Object Detection (29):
       - 🎯 Object Detection: AAAI2026/object_detection/index.md
@@ -18734,8 +18734,8 @@ nav:
       - 'SceneWeaver: All-in-One 3D Scene Synthesis with an Extensible and Self-Reflective Agent': NeurIPS2025/3d_generation/sceneweaver_all-in-one_3d_scene_synthesis_with_an_extensible_and_self-reflective.md
       - 'TRIM: Scalable 3D Gaussian Diffusion Inference with Temporal and Spatial Trimming': NeurIPS2025/3d_generation/trim_scalable_3d_gaussian_diffusion_inference_with_temporal_and_spatial_trimming.md
       - 'Walking the Schrödinger Bridge: A Direct Trajectory for Text-to-3D Generation': NeurIPS2025/3d_generation/walking_the_schrödinger_bridge_a_direct_trajectory_for_text-to-3d_generation.md
-    - 🗺️ 3D Representation & Scene Understanding (13):
-      - 🗺️ 3D Representation & Scene Understanding: NeurIPS2025/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (13):
+      - 🗺️ 3D Scene Understanding: NeurIPS2025/3d_understanding/index.md
       - 'EA3D: Online Open-World 3D Object Extraction from Streaming Videos': NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos.md
       - 'From Objects to Anywhere: A Holistic Benchmark for Multi-level Visual Grounding in 3D Scenes': NeurIPS2025/3d_understanding/from_objects_to_anywhere_a_holistic_benchmark_for_multi-level_visual_grounding_i.md
       - 'HouseLayout3D: A Benchmark and Training-Free Baseline for 3D Layout Estimation in the Wild': NeurIPS2025/3d_understanding/houselayout3d_a_benchmark_and_training-free_baseline_for_3d_layout_estimation_in.md
@@ -18749,15 +18749,15 @@ nav:
       - 'SceneForge: Enhancing 3D-text alignment with Structured Scene Compositions': NeurIPS2025/3d_understanding/sceneforge_enhancing_3d-text_alignment_with_structured_scene_compositions.md
       - 'Segment then Splat: Unified 3D Open-Vocabulary Segmentation via Gaussian Splatting': NeurIPS2025/3d_understanding/segment_then_splat_unified_3d_open-vocabulary_segmentation_via_gaussian_splattin.md
       - Towards 3D Objectness Learning in an Open World: NeurIPS2025/3d_understanding/towards_3d_objectness_learning_in_an_open_world.md
-    - 📏 Depth, Normals & Stereo (5):
-      - 📏 Depth, Normals & Stereo: NeurIPS2025/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (5):
+      - 📏 3D Depth & Stereo: NeurIPS2025/depth_stereo/index.md
       - 3D Visual Illusion Depth Estimation: NeurIPS2025/depth_stereo/3d_visual_illusion_depth_estimation.md
       - 'DualFocus: Depth from Focus with Spatio-Focal Dual Variational Constraints': NeurIPS2025/depth_stereo/dualfocus_depth_from_focus_with_spatio-focal_dual_variational_constraints.md
       - 'Jasmine: Harnessing Diffusion Prior for Self-Supervised Depth Estimation': NeurIPS2025/depth_stereo/jasmine_harnessing_diffusion_prior_for_self-supervised_depth_estimation.md
       - 'MVSMamba: Multi-View Stereo with State Space Model': NeurIPS2025/depth_stereo/mvsmamba_multi-view_stereo_with_state_space_model.md
       - Pixel-Perfect Depth with Semantics-Prompted Diffusion Transformers: NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers.md
-    - 🧭 Geometric Matching & Localization (6):
-      - 🧭 Geometric Matching & Localization: NeurIPS2025/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (6):
+      - 🧭 3D Localization & SLAM: NeurIPS2025/localization_slam/index.md
       - 'Rectified Point Flow: Generic Point Cloud Pose Estimation': NeurIPS2025/localization_slam/rectified_point_flow_generic_point_cloud_pose_estimation.md
       - RGB-Only Supervised Camera Parameter Optimization in Dynamic Scenes: NeurIPS2025/localization_slam/rgb-only_supervised_camera_parameter_optimization_in_dynamic_scenes.md
       - 'E-MoFlow: Learning Egomotion and Optical Flow from Event Data via Implicit Regularization': NeurIPS2025/localization_slam/e-moflow_learning_egomotion_and_optical_flow_from_event_data_via_implicit_regula.md
@@ -21090,8 +21090,8 @@ nav:
       - Unleashing Vecset Diffusion Model for Fast Shape Generation (FlashVDM): ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation.md
       - 'VertexRegen: Mesh Generation with Continuous Level of Detail': ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail.md
       - 'WonderTurbo: Generating Interactive 3D World in 0.72 Seconds': ICCV2025/3d_generation/wonderturbo_generating_interactive_3d_world_in_072_seconds.md
-    - 🗺️ 3D Representation & Scene Understanding (38):
-      - 🗺️ 3D Representation & Scene Understanding: ICCV2025/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (38):
+      - 🗺️ 3D Scene Understanding: ICCV2025/3d_understanding/index.md
       - 'Easy3D: A Simple Yet Effective Method for 3D Interactive Segmentation': ICCV2025/3d_understanding/easy3d_a_simple_yet_effective_method_for_3d_interactive_segmentation.md
       - Find Any Part in 3D: ICCV2025/3d_understanding/find_any_part_in_3d.md
       - Geometry Distributions: ICCV2025/3d_understanding/geometry_distributions.md
@@ -21130,8 +21130,8 @@ nav:
       - 'UST-SSM: Unified Spatio-Temporal State Space Models for Point Cloud Video Modeling': ICCV2025/3d_understanding/ust-ssm_unified_spatio-temporal_state_space_models_for_point_cloud_video_modelin.md
       - 'WildSeg3D: Segment Any 3D Objects in the Wild from 2D Images': ICCV2025/3d_understanding/wildseg3d_segment_any_3d_objects_in_the_wild_from_2d_images.md
       - 'χ: Symmetry Understanding of 3D Shapes via Chirality Disentanglement': ICCV2025/3d_understanding/kh_symmetry_understanding_of_3d_shapes_via_chirality_disentanglement.md
-    - 📏 Depth, Normals & Stereo (15):
-      - 📏 Depth, Normals & Stereo: ICCV2025/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (15):
+      - 📏 3D Depth & Stereo: ICCV2025/depth_stereo/index.md
       - Diving into the Fusion of Monocular Priors for Generalized Stereo Matching: ICCV2025/depth_stereo/diving_into_the_fusion_of_monocular_priors_for_generalized_stereo_matching.md
       - 'FlashDepth: Real-time Streaming Video Depth Estimation at 2K Resolution': ICCV2025/depth_stereo/flashdepth_real-time_streaming_video_depth_estimation_at_2k_resolution.md
       - Learning Robust Stereo Matching in the Wild with Selective Mixture-of-Experts: ICCV2025/depth_stereo/learning_robust_stereo_matching_in_the_wild_with_selective_mixture-of-experts.md
@@ -21149,8 +21149,8 @@ nav:
           Reconstruction via Physics Simulation for Scene Update'
         : ICCV2025/depth_stereo/2d_gaussian_splattingbased_sparseview_transparent_object_dep.md
       - 'ZeroStereo: Zero-shot Stereo Matching from Single Images': ICCV2025/depth_stereo/zerostereo_zero-shot_stereo_matching_from_single_images.md
-    - 🧭 Geometric Matching & Localization (28):
-      - 🧭 Geometric Matching & Localization: ICCV2025/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (28):
+      - 🧭 3D Localization & SLAM: ICCV2025/localization_slam/index.md
       - 'Back on Track: Bundle Adjustment for Dynamic Scene Reconstruction': ICCV2025/localization_slam/back_on_track_bundle_adjustment_for_dynamic_scene_reconstruction.md
       - 'Image as an IMU: Estimating Camera Motion from a Single Motion-Blurred Image': ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image.md
       - Multi-View 3D Point Tracking: ICCV2025/localization_slam/multi-view_3d_point_tracking.md
@@ -22176,15 +22176,15 @@ nav:
     - 🪄 3D Generation & Editing (1):
       - 🪄 3D Generation & Editing: ICML2025/3d_generation/index.md
       - 'FreeMesh: Boosting Mesh Generation with Coordinates Merging': ICML2025/3d_generation/freemesh_boosting_mesh_generation_with_coordinates_merging.md
-    - 🗺️ 3D Representation & Scene Understanding (5):
-      - 🗺️ 3D Representation & Scene Understanding: ICML2025/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (5):
+      - 🗺️ 3D Scene Understanding: ICML2025/3d_understanding/index.md
       - 'ReferSplat: Referring Segmentation in 3D Gaussian Splatting': ICML2025/3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting.md
       - 'GAPrompt: Geometry-Aware Point Cloud Prompt for 3D Vision Model': ICML2025/3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model.md
       - 'LaGa: Tackling View-Dependent Semantics in 3D Language Gaussian Splatting': ICML2025/3d_understanding/tackling_view-dependent_semantics_in_3d_language_gaussian_splatting.md
       - Probabilistic Interactive 3D Segmentation with Hierarchical Neural Processes: ICML2025/3d_understanding/probabilistic_interactive_3d_segmentation_with_hierarchical_neural_processes.md
       - Thickness-aware E(3)-Equivariant 3D Mesh Neural Networks: ICML2025/3d_understanding/thickness-aware_e3-equivariant_3d_mesh_neural_networks.md
-    - 🧭 Geometric Matching & Localization (2):
-      - 🧭 Geometric Matching & Localization: ICML2025/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (2):
+      - 🧭 3D Localization & SLAM: ICML2025/localization_slam/index.md
       - Symmetry-Robust 3D Orientation Estimation: ICML2025/localization_slam/symmetry-robust_3d_orientation_estimation.md
       - 'VTGaussian-SLAM: RGBD SLAM for Large Scale Scenes with Splatting View-Tied 3D Gaussians': ICML2025/localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau.md
     - 🎯 Object Detection (12):
@@ -25957,8 +25957,8 @@ nav:
       - 'TriTex: Learning Texture from a Single Mesh via Triplane Semantic Features': CVPR2025/3d_generation/tritex_learning_texture_from_a_single_mesh_via_triplane_semantic_features.md
       - 'Turbo3D: Ultra-Fast Text-to-3D Generation': CVPR2025/3d_generation/turbo3d_ultra-fast_text-to-3d_generation.md
       - 'UVGS: Reimagining Unstructured 3D Gaussian Splatting using UV Mapping': CVPR2025/3d_generation/uvgs_reimagining_unstructured_3d_gaussian_splatting_using_uv_mapping.md
-    - 🗺️ 3D Representation & Scene Understanding (47):
-      - 🗺️ 3D Representation & Scene Understanding: CVPR2025/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (47):
+      - 🗺️ 3D Scene Understanding: CVPR2025/3d_understanding/index.md
       - Open-Vocabulary Functional 3D Scene Graphs for Real-World Indoor Spaces: CVPR2025/3d_understanding/open-vocabulary_functional_3d_scene_graphs_for_real-world_indoor_spaces.md
       - 'CrossOver: 3D Scene Cross-Modal Alignment': CVPR2025/3d_understanding/crossover_3d_scene_cross-modal_alignment.md
       - 'Dr. Splat: Directly Referring 3D Gaussian Splatting via Direct Language Embedding Registration': CVPR2025/3d_understanding/dr_splat_directly_referring_3d_gaussian_splatting_via_direct_language_embedding_.md
@@ -26006,8 +26006,8 @@ nav:
       - 'SemAlign3D: Semantic Correspondence Between RGB-Images Through Aligning 3D Object-Class Representations': CVPR2025/3d_understanding/semalign3d_semantic_correspondence_between_rgb-images_through_aligning_3d_object.md
       - Sketchy Bounding-Box Supervision for 3D Instance Segmentation: CVPR2025/3d_understanding/sketchy_bounding-box_supervision_for_3d_instance_segmentation.md
       - 'SUM Parts: Benchmarking Part-Level Semantic Segmentation of Urban Meshes': CVPR2025/3d_understanding/sum_parts_benchmarking_part-level_semantic_segmentation_of_urban_meshes.md
-    - 📏 Depth, Normals & Stereo (23):
-      - 📏 Depth, Normals & Stereo: CVPR2025/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (23):
+      - 📏 3D Depth & Stereo: CVPR2025/depth_stereo/index.md
       - 'FoundationStereo: Zero-Shot Stereo Matching': CVPR2025/depth_stereo/foundationstereo_zero-shot_stereo_matching.md
       - 'Seurat: From Moving Points to Depth': CVPR2025/depth_stereo/seurat_from_moving_points_to_depth.md
       - 'DepthCrafter: Generating Consistent Long Depth Sequences for Open-world Videos': CVPR2025/depth_stereo/depthcrafter_generating_consistent_long_depth_sequences_for_open-world_videos.md
@@ -26031,8 +26031,8 @@ nav:
       - 'UniK3D: Universal Camera Monocular 3D Estimation': CVPR2025/depth_stereo/unik3d_universal_camera_monocular_3d_estimation.md
       - Video Depth Without Video Models: CVPR2025/depth_stereo/video_depth_without_video_models.md
       - Vision-Language Embodiment for Monocular Depth Estimation: CVPR2025/depth_stereo/vision-language_embodiment_for_monocular_depth_estimation.md
-    - 🧭 Geometric Matching & Localization (38):
-      - 🧭 Geometric Matching & Localization: CVPR2025/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (38):
+      - 🧭 3D Localization & SLAM: CVPR2025/localization_slam/index.md
       - 'VGGT: Visual Geometry Grounded Transformer': CVPR2025/localization_slam/vggt_visual_geometry_grounded_transformer.md
       - 'MegaSaM: Accurate, Fast and Robust Structure and Motion from Casual Dynamic Videos': CVPR2025/localization_slam/megasam_accurate_fast_and_robust_structure_and_motion_from_casual_dynamic_videos.md
       - 'SLAM3R: Real-Time Dense Scene Reconstruction from Monocular RGB Videos': CVPR2025/localization_slam/slam3r_real-time_dense_scene_reconstruction_from_monocular_rgb_videos.md
@@ -27342,8 +27342,8 @@ nav:
       - 'UniDream: Unifying Diffusion Priors for Relightable Text-to-3D Generation': ECCV2024/3d_generation/unidream_unifying_diffusion_priors_for_relightable_text-to-3d_generation.md
       - 'VCD-Texture: Variance Alignment based 3D-2D Co-Denoising for Text-Guided Texturing': ECCV2024/3d_generation/vcd-texture_variance_alignment_based_3d-2d_co-denoising_for_text-guided_texturin.md
       - 'WaSt-3D: Wasserstein-2 Distance for Scene-to-Scene Stylization on 3D Gaussians': ECCV2024/3d_generation/wast-3d_wasserstein-2_distance_for_scene-to-scene_stylization_on_3d_gaussians.md
-    - 🗺️ 3D Representation & Scene Understanding (20):
-      - 🗺️ 3D Representation & Scene Understanding: ECCV2024/3d_understanding/index.md
+    - 🗺️ 3D Scene Understanding (20):
+      - 🗺️ 3D Scene Understanding: ECCV2024/3d_understanding/index.md
       - Bi-directional Contextual Attention for 3D Dense Captioning: ECCV2024/3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning.md
       - 'PointLLM: Empowering Large Language Models to Understand Point Clouds': ECCV2024/3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds.md
       - 'RISurConv: Rotation Invariant Surface Attention-Augmented Convolutions for 3D Point Cloud Classification and Segmentation': ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi.md
@@ -27364,8 +27364,8 @@ nav:
       - 'SceneVerse: Scaling 3D Vision-Language Learning for Grounded Scene Understanding': ECCV2024/3d_understanding/sceneverse_scaling_3d_vision-language_learning_for_grounded_scene_understanding.md
       - 'SegPoint: Segment Any Point Cloud via Large Language Model': ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model.md
       - 'VersatileGaussian: Real-Time Neural Rendering for Versatile Tasks Using Gaussian Splatting': ECCV2024/3d_understanding/versatilegaussian_real-time_neural_rendering_for_versatile_tasks_using_gaussian_.md
-    - 📏 Depth, Normals & Stereo (11):
-      - 📏 Depth, Normals & Stereo: ECCV2024/depth_stereo/index.md
+    - 📏 3D Depth & Stereo (11):
+      - 📏 3D Depth & Stereo: ECCV2024/depth_stereo/index.md
       - Binomial Self-compensation for Motion Error in Dynamic 3D Scanning: ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning.md
       - 'Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions': ECCV2024/depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition.md
       - 'DiffusionDepth: Diffusion Denoising Approach for Monocular Depth Estimation': ECCV2024/depth_stereo/diffusiondepth_diffusion_denoising_approach_for_monocular_depth_estimation.md
@@ -27377,8 +27377,8 @@ nav:
       - 'SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models': ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d.md
       - 'SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition': ECCV2024/depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com.md
       - 'TC-Stereo: Temporally Consistent Stereo Matching': ECCV2024/depth_stereo/temporally_consistent_stereo_matching.md
-    - 🧭 Geometric Matching & Localization (18):
-      - 🧭 Geometric Matching & Localization: ECCV2024/localization_slam/index.md
+    - 🧭 3D Localization & SLAM (18):
+      - 🧭 3D Localization & SLAM: ECCV2024/localization_slam/index.md
       - A Direct Approach to Viewing Graph Solvability: ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability.md
       - 'Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration': ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio.md
       - '3D Congealing: 3D-Aware Image Alignment in the Wild': ECCV2024/localization_slam/3d_congealing_3d-aware_image_alignment_in_the_wild.md

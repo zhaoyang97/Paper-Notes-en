@@ -426,7 +426,7 @@ item_total: 5322
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (21) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (21) { #3d_understanding }
 
 - [Omni-View: Unlocking How Generation Facilitates Understanding in Unified 3D Model based on Multiview images](3d_understanding/omni-view_unlocking_how_generation_facilitates_understanding_in_unified_3d_model.md)
 - [PartSAM: A Scalable Promptable Part Segmentation Model Trained on Native 3D Data](3d_understanding/partsam_a_scalable_promptable_part_segmentation_model_trained_on_native_3d_data.md)
@@ -439,11 +439,11 @@ item_total: 5322
 - [Exploring the Potential of Encoder-free Architectures in 3D LMMs](3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms.md)
 - [GOLDILOCS: General Object-Level Detection and Labeling of Changes in Scenes](3d_understanding/goldilocs_general_object-level_detection_and_labeling_of_changes_in_scenes.md)
 
-[Browse all 21 3D Representation & Scene Understanding papers →](3d_understanding/index.md)
+[Browse all 21 3D Scene Understanding papers →](3d_understanding/index.md)
 
 ---
 
-## 📏 Depth, Normals & Stereo (10) { #depth_stereo }
+## 📏 3D Depth & Stereo (10) { #depth_stereo }
 
 - [DepthLM: Metric Depth from Vision Language Models](depth_stereo/depthlm_metric_depth_from_vision_language_models.md)
 - [DA$^{2}$: Depth Anything in Any Direction](depth_stereo/da2_depth_anything_in_any_direction.md)
@@ -458,7 +458,7 @@ item_total: 5322
 
 ---
 
-## 🧭 Geometric Matching & Localization (12) { #localization_slam }
+## 🧭 3D Localization & SLAM (12) { #localization_slam }
 
 - [WAFT: Warping-Alone Field Transforms for Optical Flow](localization_slam/waft_warping-alone_field_transforms_for_optical_flow.md)
 - [$\pi^3$: Permutation-Equivariant Visual Geometry Learning](localization_slam/pi3_permutation-equivariant_visual_geometry_learning.md)
@@ -471,7 +471,7 @@ item_total: 5322
 - [RobustSpring: Benchmarking Robustness to Image Corruptions for Optical Flow, Scene Flow and Stereo](localization_slam/robustspring_benchmarking_robustness_to_image_corruptions_for_optical_flow_scene.md)
 - [Special Unitary Parameterized Estimators of Rotation](localization_slam/special_unitary_parameterized_estimators_of_rotation.md)
 
-[Browse all 12 Geometric Matching & Localization papers →](localization_slam/index.md)
+[Browse all 12 3D Localization & SLAM papers →](localization_slam/index.md)
 
 ---
 

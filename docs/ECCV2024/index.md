@@ -312,7 +312,7 @@ item_total: 869
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (20) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (20) { #3d_understanding }
 
 - [Bi-directional Contextual Attention for 3D Dense Captioning](3d_understanding/bi-directional_contextual_attention_for_3d_dense_captioning.md)
 - [PointLLM: Empowering Large Language Models to Understand Point Clouds](3d_understanding/pointllm_empowering_large_language_models_to_understand_point_clouds.md)
@@ -325,11 +325,11 @@ item_total: 869
 - [FlashSplat: 2D to 3D Gaussian Splatting Segmentation Solved Optimally](3d_understanding/flashsplat_2d_to_3d_gaussian_splatting_segmentation_solved_optimally.md)
 - [Gaussian Grouping: Segment and Edit Anything in 3D Scenes](3d_understanding/gaussian_grouping_segment_and_edit_anything_in_3d_scenes.md)
 
-[Browse all 20 3D Representation & Scene Understanding papers →](3d_understanding/index.md)
+[Browse all 20 3D Scene Understanding papers →](3d_understanding/index.md)
 
 ---
 
-## 📏 Depth, Normals & Stereo (11) { #depth_stereo }
+## 📏 3D Depth & Stereo (11) { #depth_stereo }
 
 - [Binomial Self-compensation for Motion Error in Dynamic 3D Scanning](depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning.md)
 - [Diffusion Models for Monocular Depth Estimation: Overcoming Challenging Conditions](depth_stereo/diffusion_models_for_monocular_depth_estimation_overcoming_challenging_condition.md)
@@ -342,11 +342,11 @@ item_total: 869
 - [SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models](depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d.md)
 - [SpectraM-PS: Spectrally Multiplexed Photometric Stereo Under Unknown Spectral Composition](depth_stereo/spectram-ps_spectrally_multiplexed_photometric_stereo_under_unknown_spectral_com.md)
 
-[Browse all 11 Depth, Normals & Stereo papers →](depth_stereo/index.md)
+[Browse all 11 3D Depth & Stereo papers →](depth_stereo/index.md)
 
 ---
 
-## 🧭 Geometric Matching & Localization (18) { #localization_slam }
+## 🧭 3D Localization & SLAM (18) { #localization_slam }
 
 - [A Direct Approach to Viewing Graph Solvability](localization_slam/a_direct_approach_to_viewing_graph_solvability.md)
 - [Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration](localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio.md)
@@ -359,7 +359,7 @@ item_total: 869
 - [FastCAD: Real-Time CAD Retrieval and Alignment from Scans and Videos](localization_slam/fastcad_real-time_cad_retrieval_and_alignment_from_scans_and_videos.md)
 - [GaussReg: Fast 3D Registration with Gaussian Splatting](localization_slam/gaussreg_fast_3d_registration_with_gaussian_splatting.md)
 
-[Browse all 18 Geometric Matching & Localization papers →](localization_slam/index.md)
+[Browse all 18 3D Localization & SLAM papers →](localization_slam/index.md)
 
 ---
 

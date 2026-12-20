@@ -396,7 +396,7 @@ item_total: 1845
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (4) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (4) { #3d_understanding }
 
 - [EPS3D: End-to-End Feed-Forward 3D Panoptic Segmentation](3d_understanding/eps3d_end-to-end_feed-forward_3d_panoptic_segmentation.md)
 - [APEIRIA: Distilling Neuro-Symbolic Programs into 3D Multi-modal LLMs](3d_understanding/distilling_neuro-symbolic_programs_into_3d_multi-modal_llms.md)
@@ -405,7 +405,7 @@ item_total: 1845
 
 ---
 
-## 🧭 Geometric Matching & Localization (2) { #localization_slam }
+## 🧭 3D Localization & SLAM (2) { #localization_slam }
 
 - [FSI2P: A Hierarchical Focus–Sweep Registration Network with Dynamically Allocated Depth](localization_slam/fs-i2pa_hierarchical_focus-sweep_registration_network_with_dynamically_allocated.md)
 - [Geodesic Flow Matching for Denoising High-Dimensional Structured Representations](localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations.md)

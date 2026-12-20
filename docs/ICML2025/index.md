@@ -366,7 +366,7 @@ item_total: 1060
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (5) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (5) { #3d_understanding }
 
 - [ReferSplat: Referring Segmentation in 3D Gaussian Splatting](3d_understanding/refersplat_referring_segmentation_in_3d_gaussian_splatting.md)
 - [GAPrompt: Geometry-Aware Point Cloud Prompt for 3D Vision Model](3d_understanding/gaprompt_geometry-aware_point_cloud_prompt_for_3d_vision_model.md)
@@ -376,7 +376,7 @@ item_total: 1060
 
 ---
 
-## 🧭 Geometric Matching & Localization (2) { #localization_slam }
+## 🧭 3D Localization & SLAM (2) { #localization_slam }
 
 - [Symmetry-Robust 3D Orientation Estimation](localization_slam/symmetry-robust_3d_orientation_estimation.md)
 - [VTGaussian-SLAM: RGBD SLAM for Large Scale Scenes with Splatting View-Tied 3D Gaussians](localization_slam/vtgaussian-slam_rgbd_slam_for_large_scale_scenes_with_splatting_view-tied_3d_gau.md)

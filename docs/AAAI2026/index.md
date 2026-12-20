@@ -406,7 +406,7 @@ item_total: 1380
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (16) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (16) { #3d_understanding }
 
 - [SplatSSC: Decoupled Depth-Guided Gaussian Splatting for Semantic Scene Completion](3d_understanding/splatssc_decoupled_depth-guided_gaussian_splatting_for_semantic_scene_completion.md)
 - [Open-World 3D Scene Graph Generation for Retrieval-Augmented Reasoning](3d_understanding/open-world_3d_scene_graph_generation_for_retrieval-augmented_reasoning.md)
@@ -419,11 +419,11 @@ item_total: 1380
 - [Retrieving Objects from 3D Scenes with Box-Guided Open-Vocabulary Instance Segmentation](3d_understanding/retrieving_objects_from_3d_scenes_with_box-guided_open-vocabulary_instance_segme.md)
 - [EPSegFZ: Efficient Point Cloud Semantic Segmentation for Few- and Zero-Shot Scenarios](3d_understanding/epsegfz_efficient_point_cloud_semantic_segmentation_for_few-_and_zero-shot_scena.md)
 
-[Browse all 16 3D Representation & Scene Understanding papers →](3d_understanding/index.md)
+[Browse all 16 3D Scene Understanding papers →](3d_understanding/index.md)
 
 ---
 
-## 📏 Depth, Normals & Stereo (4) { #depth_stereo }
+## 📏 3D Depth & Stereo (4) { #depth_stereo }
 
 - [Geometry Meets Light: Leveraging Geometric Priors for Universal Photometric Stereo under Limited Multi-Illumination Cues](depth_stereo/geometry_meets_light_leveraging_geometric_priors_for_universal_photometric_stere.md)
 - [Enhancing Generalization of Depth Estimation Foundation Model via Weakly-Supervised Adaptation with Regularization](depth_stereo/enhancing_generalization_of_depth_estimation_foundation_model_via_weakly-supervi.md)
@@ -432,7 +432,7 @@ item_total: 1380
 
 ---
 
-## 🧭 Geometric Matching & Localization (1) { #localization_slam }
+## 🧭 3D Localization & SLAM (1) { #localization_slam }
 
 - [FoundationSLAM: Unleashing the Power of Depth Foundation Models for End-to-End Dense Visual SLAM](localization_slam/foundationslam_unleashing_the_power_of_depth_foundation_models_for.md)
 

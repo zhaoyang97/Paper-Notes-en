@@ -371,7 +371,7 @@ item_total: 665
 
 ---
 
-## 🗺️ 3D Representation & Scene Understanding (3) { #3d_understanding }
+## 🗺️ 3D Scene Understanding (3) { #3d_understanding }
 
 - [Argos: Adapt Rich Geometric Priors for Generalizable Online Scene-Change-Detection](3d_understanding/argos_adapt_rich_geometric_priors_for_generalizable_online_scene-change-detectio.md)
 - [S4VY: Segment Anything in Feed-Forward 4D Visual Geometry](3d_understanding/s4vy_segment_anything_in_feed-forward_4d_visual_geometry.md)
@@ -379,7 +379,7 @@ item_total: 665
 
 ---
 
-## 🧭 Geometric Matching & Localization (4) { #localization_slam }
+## 🧭 3D Localization & SLAM (4) { #localization_slam }
 
 - [Hierarchy-GBP: Accelerating Factor Graph Inference via Abstraction and Recovery](localization_slam/hierarchy-gbp_accelerating_factor_graph_inference_via_abstraction_and_recovery.md)
 - [TrackEverything: Long Horizon Dense Tracking via De-Duplicating 3D Scene Representations](localization_slam/trackeverything_long_horizon_dense_tracking_via_de-duplicating_3d_scene_represen.md)
